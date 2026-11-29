@@ -1,97 +1,166 @@
 {
-  "generatedAt": "2026-11-28T23:25:34.306Z",
-  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T23:44:47.083Z",
+  "date": "2026-11-30",
   "failedSources": [],
   "articles": [
     {
-      "id": "scitechdaily-dinosaurs-may-have-been-eating-their-prey-differently-than",
-      "title": "Dinosaurs May Have Been Eating Their Prey Differently Than We Imagined",
-      "dek": "Experiments with a replica dinosaur tooth suggest that prehistoric predators may have relied on more than powerful jaws to tear through flesh efficiently.",
-      "category": "校园",
+      "id": "scitechdaily-eating-late-at-night-could-be-damaging-your-liver-major-st",
+      "title": "Eating Late at Night Could Be Damaging Your Liver, Major Study Warns",
+      "dek": "When you eat may matter more than previously thought. New research links late-night eating to an increased risk of liver disease.",
+      "category": "健康",
       "tags": [
         "SciTechDaily"
       ],
-      "date": "2026-11-29",
-      "publishedAt": "2026-11-28T21:58:11.000Z",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-29T20:53:57.000Z",
       "source": {
         "name": "SciTechDaily",
         "license": "Free daily tech news",
         "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/dinosaurs-may-have-been-eating-their-prey-differently-than-we-imagined/"
+        "url": "https://scitechdaily.com/eating-late-at-night-could-be-damaging-your-liver-major-study-warns/"
       },
-      "cover": "pencil",
-      "accent": "blue",
+      "cover": "flower",
+      "accent": "pink",
       "paragraphs": [
-        "Experiments with a replica dinosaur tooth suggest that prehistoric predators may have relied on more than powerful jaws to tear through flesh efficiently.",
-        "Komodo dragons are the only living reptiles with teeth resembling those of many meat-eating dinosaurs. The way they tear flesh by pulling backward, a feeding motion also used by birds of prey, may offer clues to how prehistoric predators ate millions of years ago.",
-        "Scientists at the University of Reading and the University of Illinois Urbana-Champaign found that the curved, serrated teeth of predatory dinosaurs required about a third less force to cut through a flesh-like material when pulled diagonally backward rather than pushed straight down. Published in Palaeontology , the study is the first to physically test the cutting performance of these teeth.",
-        "Many theropods, a group of dinosaurs that includes Allosaurus , Velociraptor , and modern birds, had flat, backward-curving teeth with serrations along both edges, much like the blade of a steak knife. To investigate how these teeth worked, the researchers built a machine called the DinoSAW, which drove a replica allosaur tooth into ballistic gel, a material commonly used to mimic flesh.",
-        "Sensors recorded an average peak force of 14 newtons for a diagonal pull, compared with 21. 4 newtons for a vertical bite. The researchers also filmed the gel under polarized light, allowing them to see how stress developed inside the material. Biting straight down produced bright flashes of concentrated stress, while pulling backward distributed lower levels of stress more evenly.",
-        "Dr. Manabu Sakamoto, a paleobiologist at the University of Reading who led the study, said: “We often picture meat-eating dinosaurs crunching straight down on their prey, but their teeth tell a different story. These teeth are curved backwards and serrated on both edges, so we wanted to test whether pulling them through flesh worked better than biting down. It did, by a clear margin.",
-        "“This suggests these dinosaurs fed much like an eagle tearing at a carcass, sinking their teeth in and using their strong necks to pull back. It also means scientists modeling dinosaur skulls and teeth need to think about the direction of the bite, not just its strength. You might say this is the most cutting-edge dinosaur science ever conducted.”",
-        "When a tooth is driven straight down, only its serrated front edge cuts through the material. Pulling backward follows the natural curvature of the tooth, allowing both edges to contribute to the cut. The researchers suspect that theropods used their powerful, S-shaped necks to drive this motion. Fossil evidence supports this interpretation, as bite marks on dinosaur bones often take the form of grooves left by teeth dragged across the surface.",
-        "The experiments also challenge an earlier theory that theropods bit down before pulling backward. Such a feeding strategy would likely have wasted energy, since the pulling motion itself could have been responsible for both piercing and slicing through flesh.",
-        "“We can never truly know how an extinct animal behaved since we cannot directly observe it,” added study co-author Dr. Philip Anderson, a professor of evolution, ecology, and behavior at the University of Illinois Urbana-Champaign. “But using theory and methods from physics and engineering allows us to investigate what types of feeding behaviors may have been more efficient and perhaps more likely to have occurred.”",
-        "The researchers plan to extend their experiments beyond dinosaurs, using the DinoSAW to investigate other prehistoric feeding mechanisms, including how extinct saber-toothed cats used their cookie-cutter incisors.",
-        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
-        "Save my name, email, and website in this browser for the next time I comment.",
-        "Type above and press Enter to search. Press Esc to cancel."
+        "When you eat may matter more than previously thought. New research links late-night eating to an increased risk of liver disease.",
+        "Eating late at night may be linked to more than weight gain and heart disease. A large study led by Oregon Health & Science University (OHSU) found that people who ate after dinner or around bedtime had a 20% to 30% higher likelihood of reporting liver disease than those who avoided late-night eating.",
+        "Published in Clinical Gastroenterology and Hepatology , the research examined two conditions: metabolic dysfunction-associated steatotic liver disease, which involves excess fat accumulating in the liver, and cirrhosis, a serious condition characterized by extensive liver scarring. The findings suggest that meal timing could play a role in liver health, although the study does not establish that eating late causes either disease.",
+        "Researchers examined dietary and lifestyle information from almost 200,000 participants in three major U. S. studies: the Nurses’ Health Study, Nurses’ Health Study II, and Health Professionals Follow-up Study. They compared participants’ reported eating habits with their reports of fatty liver disease and cirrhosis, looking for associations between nighttime food consumption and liver health.",
+        "The analysis adds to earlier research connecting late-night eating with obesity and cardiovascular disease. However, relatively few long-term studies have specifically investigated its relationship with liver disorders.",
+        "“A few studies have hinted at this idea, but this is among the first long-term analyses to explicitly draw the connection to fatty liver disease,” said lead author Robert Wilechansky, M. D. , an OHSU hepatologist specializing in liver transplantation.",
+        "The liver operates according to circadian rhythms, the roughly 24-hour biological cycles that coordinate sleep, metabolism, hormone activity, and other essential functions. Eating when the body is biologically prepared for sleep may disrupt normal metabolic processes, potentially affecting how efficiently nutrients are processed.",
+        "“We know the liver is very much in tune with the body’s circadian rhythms,” Wilechansky said. “So we’re interested in changing the timing of eating in a way that could make a difference in health without changing the composition of what people eat.”",
+        "Previous studies have found that night shift workers, whose schedules often conflict with their natural sleep-wake cycles, experience elevated rates of obesity and heart disease. Animal research has also identified the liver as particularly sensitive to mismatches between feeding schedules and the body’s internal clock.",
+        "Andrew McHill, Ph. D. , an OHSU sleep and circadian physiologist and study co-author, has investigated how eating at night affects metabolism. “For example, we have shown that eating during the night, when the internal biological clock is promoting sleep, reduces the ability of your body to metabolize foods as efficiently and can eventually lead to obesity, diabetes, and now poor liver health.”",
+        "The findings point to meal timing as a possible target for improving liver health, but important questions remain. The research was observational and relied on self-reported eating habits and medical information. Consequently, it cannot determine whether nighttime eating directly contributes to liver disease or whether other factors explain some of the association.",
+        "Wilechansky also emphasized that fatty liver disease does not necessarily progress to severe liver damage. “It’s important to remember, of the people who developed fatty liver disease, only a small fraction develop serious forms of the condition like liver cirrhosis,” he said. “Even so, the big take-away here is that confining your calorie intake to several hours before bedtime might be beneficial.”",
+        "To investigate that possibility, OHSU researchers are recruiting participants for a clinical study that will directly monitor eating behaviors and examine whether earlier meals improve clinical measures of existing fatty liver disease. Unlike the large observational analysis, this follow-up research is intended to test whether changing meal timing can produce measurable improvements in liver health.",
+        "The research was supported by the American Association of the Study of Liver Diseases Foundation, award CTORA24-179910."
       ],
       "external": true,
       "order": 0
     },
     {
-      "id": "scitechdaily-a-lost-human-species-survived-in-a-place-scientists-though",
-      "title": "A Lost Human Species Survived in a Place Scientists Thought Was Impossible",
-      "dek": "The tropical forests linked to the disappearance of ancient human groups may have sheltered Homo erectus in southern China long after scientists thought the species had vanished.",
-      "category": "校园",
+      "id": "scitechdaily-taking-fish-oil-scientists-say-the-form-you-choose-could-m",
+      "title": "Taking Fish Oil? Scientists Say the Form You Choose Could Make a Big Difference",
+      "dek": "If you take fish oil, a small trial suggests the form you choose may influence how much of the omega-3 dose on the label reaches your bloodstream.",
+      "category": "健康",
       "tags": [
         "SciTechDaily"
       ],
-      "date": "2026-11-29",
-      "publishedAt": "2026-11-28T21:23:03.000Z",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-29T20:18:54.000Z",
       "source": {
         "name": "SciTechDaily",
         "license": "Free daily tech news",
         "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/a-lost-human-species-survived-in-a-place-scientists-thought-was-impossible/"
+        "url": "https://scitechdaily.com/taking-fish-oil-scientists-say-the-form-you-choose-could-make-a-big-difference/"
       },
-      "cover": "leaf",
-      "accent": "green",
+      "cover": "flower",
+      "accent": "pink",
       "paragraphs": [
-        "The tropical forests linked to the disappearance of ancient human groups may have sheltered Homo erectus in southern China long after scientists thought the species had vanished.",
-        "Eight fossil teeth from southern China are challenging long-held assumptions about where Homo erectus could survive. The remains show that these ancient humans were living in dense tropical rainforests between 324,000 and 184,000 years ago, an environment scientists had largely considered beyond their capabilities.",
-        "The discovery also pushes back the known timeline of Homo erectus in mainland China, raising new questions about how long the species survived and what ultimately led to its disappearance.",
-        "The findings, published in two papers in Nature , come from an international team of Australian, Chinese, and European researchers.",
-        "They offer a new look at an ancient human species that survived for nearly two million years and spread from Africa across Asia, reaching China and Java in Indonesia. Despite its extraordinary longevity and geographic range, scientists still have an incomplete understanding of how Homo erectus adapted to different environments and what caused its eventual extinction.",
-        "The evidence comes from two caves, Baxian and Naxian, in the karst landscapes of Guangxi province in southern China. Separated by approximately 15 kilometers, the caves sit among steep limestone hills and tropical vegetation. Researchers recovered eight human teeth alongside thousands of animal fossils, providing an opportunity to investigate both the age of the ancient inhabitants and the environment they shared.",
-        "The team identified the teeth as belonging to Homo erectus using their physical characteristics and ancient genetic signatures. Five independent dating techniques applied to the teeth, surrounding sediments, and mineral formations placed the remains between 324,000 and 184,000 years old. This makes them the youngest securely dated evidence of Homo erectus in mainland China, showing that the species persisted in the region much later than previously thought.",
-        "“This is a fascinating discovery because it confirms the presence of Homo erectus in a location we were not expecting and at a time we hadn’t considered,” said geochronologist and co-lead author Professor Kira Westaway of Macquarie University in Sydney, Australia. “This has huge implications for the timeline of Homo erectus as we attempt to understand the causes of its extinction.”",
-        "The teeth also revealed what life was like in this unexpected habitat. Chemical traces preserved in tooth enamel reflect the food and water consumed during an individual’s lifetime, allowing researchers to reconstruct aspects of ancient environments. Analyses of both human and animal teeth pointed to a dense tropical rainforest ecosystem, rather than the open grasslands and woodland savannas typically associated with Homo erectus .",
-        "“Teeth can record the environments in which animals and humans lived,” said Dr. Nicolas Bourgon of the Max Planck Institute of Geoanthropology in Jena, Germany. “In this case, the animal teeth and the Homo erectus teeth are telling the same story – these individuals were part of a rainforest ecosystem.”",
-        "Chemical evidence from the human teeth also provided clues about where these individuals grew up. Researchers examined strontium in the enamel, an element whose chemical signature reflects the geology of the surrounding landscape. Some individuals appeared to have spent their childhoods moving through forested karst regions well beyond the immediate cave area, rather than remaining in one small locality.",
-        "“Some of the chemical signatures in the fossil teeth point well beyond the immediate cave region, potentially towards northern Vietnam and mainland Southeast Asia,” said Professor Renaud Joannes-Boyau of Southern Cross University in Lismore, co-lead author of the study. “This suggests these humans were far more mobile than previously recognized, moving across surprisingly large distances through a complex rainforest landscape.”",
-        "The evidence adds complexity to the relationship between rainforest expansion and the disappearance of ancient human populations. The spread of tropical forests across Southeast Asia has been linked to the loss of some human groups outside Homo sapiens . Dense rainforests can make finding food, traveling, and surviving difficult, leading researchers to question whether these environments contributed to the disappearance of other ancient human populations.",
-        "However, the southern China fossils show that Homo erectus could occupy these challenging habitats, complicating assumptions about its environmental limitations."
+        "If you take fish oil, a small trial suggests the form you choose may influence how much of the omega-3 dose on the label reaches your bloodstream.",
+        "The amount of omega-3 your body absorbs may depend on more than the dose listed on a supplement bottle. A clinical trial found that fish oil delivered in a specially formulated chewable supplement produced substantially higher blood levels of omega-3 fatty acids than conventional softgel capsules.",
+        "The study, published in the European Journal of Lipid Science and Technology , found that the chewable formulation increased overall exposure to omega-3 fatty acids by 25% over 24 hours. Peak blood concentrations were nearly 50% higher and were reached an average of 80 minutes earlier.",
+        "The difference may come down to how the digestive system processes fats. Normally, bile acids help break large fat droplets into smaller ones, increasing the surface area available to digestive enzymes. This process helps release fatty acids so they can be absorbed through the intestinal wall.",
+        "The chewable supplement contains microscopic fish oil droplets dispersed throughout a soft gelatin matrix. These droplets provide a much larger surface area for digestive enzymes to act on, potentially bypassing a natural bottleneck in fat digestion.",
+        "Researchers conducted a randomized crossover trial involving 12 healthy adults between the ages of 22 and 34. Each participant received a single dose of 1. 1 grams of combined eicosapentaenoic acid (EPA) and docosahexaenoic acid (DHA) in both supplement formats, with one week separating the treatments. Blood samples collected over 24 hours allowed researchers to track changes in circulating fatty acid concentrations.",
+        "“The findings strengthen the evidence that omega-3 emulsions provide faster and more efficient absorption than standard soft-gel capsules,” said corresponding author Professor Renger Witkamp, PhD, from Wageningen University, in the Netherlands. “Because the study used a dose similar to what people normally take, these results are considered highly relevant.”",
+        "The findings raise the possibility that emulsified fish oil supplements could achieve comparable omega-3 levels at lower doses. The chewable format may also offer a practical alternative for people who have difficulty swallowing capsules.",
+        "However, the trial measured the effects of only a single dose in a small group of healthy adults. Longer studies are needed to determine whether improved short-term absorption translates into sustained increases in tissue omega-3 levels or greater health benefits.",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "EVERYONE NEEDS SALVATION HERE ARE THE WORDS OF SALVATION PLEASE FORGIVE ME JESUS IM A SINNER COME INTO MY HEART AND SAVE ME FROM MY SIN I NO THAT YOU ARE THE SAVIOR AND I NO THAT YOU DIED FOR ME ON CALVARY AND I NO THAT GOD RAISE YOU FROM THE DEAD AND YOU ARE ALIVE AND I THANKYOU FOR YOUR SALVATION IN JESUS HOLY NAME AMEN AND ITS IMPORTANT TO ALWAYS ASK FOR FORGIVENESS EVERY NIGHT AND HOPE SOMEONE GETS SAVED ITS IMPORTANT",
+        "Save my name, email, and website in this browser for the next time I comment.",
+        "Type above and press Enter to search. Press Esc to cancel."
       ],
       "external": true,
       "order": 1
     },
     {
-      "id": "phys-lab-experiment-shows-how-electrons-gain-energy-during-magn",
-      "title": "Lab experiment shows how electrons gain energy during magnetic reconnection",
+      "id": "nasa-nasa-science-cargo-launch-aboard-northrop-grumman-crs-25",
+      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+      "dek": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s…",
+      "category": "科学",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-29T20:17:39.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25.",
+        "The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a. m. EST Sunday aboard a SpaceX Falcon 9 rocket from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida.",
+        "The spacecraft is scheduled to be captured at approximately 2:35 a. m. Tuesday, Dec. 1, using the station’s Canadarm2 robotic arm. NASA astronauts Jessica Watkins and Luke Delaney will operate the arm from aboard the station. After capture, robotics flight controllers in NASA’s Mission Control Center at the agency’s Johnson Space Center in Houston will install Cygnus on the Earth-facing port of the Unity module, where astronauts will begin unloading cargo.",
+        "NASA’s arrival and capture coverage is as follows (all times Eastern and subject to change based on real-time operations):",
+        "2:35 a. m. : Capture of Cygnus XL with the space station’s robotic arm",
+        "The resupply mission is carrying dozens of experiments, including research to improve drug delivery for cancer and osteoarthritis treatment, predict cancer spread, advance treatments for muscle loss, enhance radiation sensing, and support food production for future long-duration missions to the Moon and Mars. These investigations are among hundreds of scientific studies conducted aboard the space station each year to benefit humanity and support future exploration.",
+        "Cygnus XL is scheduled to remain at the orbital outpost until May 2027, then depart with several thousand pounds of disposal items and other unneeded cargo, harmlessly burning up during re-entry.",
+        "Northrop Grumman named the spacecraft the S. S. James “Jim” A. Lovell in honor of the late NASA astronaut. Lovell flew four missions, including Gemini VII, Gemini XII, Apollo 8, and the Apollo 13 mission around the Moon.",
+        "Learn more about this NASA commercial resupply mission at:",
+        "Josh Finch / Jimi Russell Headquarters, Washington 202-358-1100 joshua. a. finch@nasa. gov / james. j. russell@nasa. gov",
+        "Steven Siceloff Kennedy Space Center, Fla. 321-876-2468 steven. p. siceloff@nasa. gov",
+        "Sandra Jones Johnson Space Center, Houston 281-483-5111 sandra. p. jones@nasa. gov"
+      ],
+      "external": true,
+      "order": 2
+    },
+    {
+      "id": "nasa-news-nasa-science-cargo-launch-aboard-northrop-grumman-crs-25",
+      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+      "dek": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s…",
+      "category": "科学",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-29T20:17:39.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25.",
+        "The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a. m. EST Sunday aboard a SpaceX Falcon 9 rocket from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida.",
+        "The spacecraft is scheduled to be captured at approximately 2:35 a. m. Tuesday, Dec. 1, using the station’s Canadarm2 robotic arm. NASA astronauts Jessica Watkins and Luke Delaney will operate the arm from aboard the station. After capture, robotics flight controllers in NASA’s Mission Control Center at the agency’s Johnson Space Center in Houston will install Cygnus on the Earth-facing port of the Unity module, where astronauts will begin unloading cargo.",
+        "NASA’s arrival and capture coverage is as follows (all times Eastern and subject to change based on real-time operations):",
+        "2:35 a. m. : Capture of Cygnus XL with the space station’s robotic arm",
+        "The resupply mission is carrying dozens of experiments, including research to improve drug delivery for cancer and osteoarthritis treatment, predict cancer spread, advance treatments for muscle loss, enhance radiation sensing, and support food production for future long-duration missions to the Moon and Mars. These investigations are among hundreds of scientific studies conducted aboard the space station each year to benefit humanity and support future exploration.",
+        "Cygnus XL is scheduled to remain at the orbital outpost until May 2027, then depart with several thousand pounds of disposal items and other unneeded cargo, harmlessly burning up during re-entry.",
+        "Northrop Grumman named the spacecraft the S. S. James “Jim” A. Lovell in honor of the late NASA astronaut. Lovell flew four missions, including Gemini VII, Gemini XII, Apollo 8, and the Apollo 13 mission around the Moon.",
+        "Learn more about this NASA commercial resupply mission at:",
+        "Josh Finch / Jimi Russell Headquarters, Washington 202-358-1100 joshua. a. finch@nasa. gov / james. j. russell@nasa. gov",
+        "Steven Siceloff Kennedy Space Center, Fla. 321-876-2468 steven. p. siceloff@nasa. gov",
+        "Sandra Jones Johnson Space Center, Houston 281-483-5111 sandra. p. jones@nasa. gov"
+      ],
+      "external": true,
+      "order": 3
+    },
+    {
+      "id": "phys-two-experiments-extend-qubit-lifetime-without-repeated-err",
+      "title": "Two experiments extend qubit lifetime without repeated error syndrome measurements",
       "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
       "category": "科学",
       "tags": [
         "Phys.org"
       ],
-      "date": "2026-11-29",
-      "publishedAt": "2026-11-28T20:00:01.000Z",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-29T20:00:01.000Z",
       "source": {
         "name": "Phys.org",
         "license": "Free daily science news",
         "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-11-lab-electrons-gain-energy-magnetic.html"
+        "url": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html"
       },
       "cover": "bulb",
       "accent": "yellow",
@@ -103,254 +172,32 @@
         "Phys. org can't send alerts until you allow them in your browser.",
         "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
         "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Within a plasma, magnetic field lines can break apart and join up again in a new arrangement, releasing huge amounts of stored magnetic energy in the process. Named magnetic reconnection, this phenomenon is known to power dramatic solar flares and has also been recreated in lab experiments on Earth.",
-        "So far, however, some key details about the process remain poorly understood. In particular, physicists have yet to explain how energy is transferred to a plasma's electrons during reconnection.",
-        "Through new research published in Physical Review Letters , a team led by Sonu Yadav at West Virginia University has found direct evidence that this handover is carried out by \"lower-hybrid drift waves\": ripples that form at the sharp boundaries created by reconnection.",
-        "To date, physicists have proposed several ways that electrons could be indirectly energized by reconnection. Previous theories have suggested that while some electrons may be sped up directly by the electric fields the process creates, others gain energy by bouncing off shrinking loops of magnetic field.",
-        "A combination of simulations, lab experiments and spacecraft observations has now all pointed to lower-hybrid drift waves as another possibility: these waves form where the plasma's density drops steeply over a short distance, which is exactly what happens at the edges of reconnection regions. Until now, however, researchers had yet to observe how electrons respond to these waves.",
-        "To address the challenge, Yadav's team used the PHASMA facility at West Virginia University: a vacuum chamber almost 5 meters (16 feet) long. Inside, they created two twisted columns of magnetized helium plasma and pushed them together to trigger reconnection.",
-        "Because each merger played out in almost exactly the same way, the researchers could run the experiment many times. In some runs, they measured the waves with electrical probes—while in others, they recorded the electrons' speeds by measuring their scattering of laser light. They then compared their observations with theoretical predictions for lower-hybrid drift waves."
-      ],
-      "external": true,
-      "order": 2
-    },
-    {
-      "id": "phys-symmetry-shortcut-narrows-the-search-for-hidden-magnetic-p",
-      "title": "Symmetry shortcut narrows the search for hidden magnetic patterns",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "科学",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-11-29",
-      "publishedAt": "2026-11-28T18:20:01.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-11-symmetry-shortcut-narrows-hidden-magnetic.html"
-      },
-      "cover": "orbit",
-      "accent": "lilac",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "In some magnetic materials, the spins of individual atoms line up in highly ordered patterns but point in directions that almost completely cancel out, leaving the material unmagnetized. The exact arrangement of these spins can strongly affect how electrons move through a material, shaping both its electrical and magnetic properties. But because a single crystal can support such a huge number of plausible spin patterns, it would be impossible to test them one at a time.",
-        "Two independent research teams have now revealed how this search could be dramatically narrowed down. One team was led by Qihang Liu at the Southern University of Science and Technology in China, and the other by Takuya Nomoto at Tokyo Metropolitan University in Japan. Using differing methods, both teams have reproduced the known spin patterns of real magnets with strikingly different crystal structures.",
-        "Both studies have been published in Physical Review X .",
-        "While the arrangement of atoms in a crystal can be easily worked out, its magnetic structure is far harder to pin down and usually requires specialized measurements such as neutron diffraction. Researchers usually interpret these measurements using standard symmetry methods, which work out which spin patterns fit the shape of the crystal.",
-        "However, these methods often leave key details unresolved, such as the angles between neighboring spins or whether equivalent atoms carry spins of equal strength. In recent years, physicists have shown that treating rotations of the spins separately from the symmetry of the crystal itself can reveal patterns that would be missed by conventional methods.",
-        "Building on this idea, Liu's and Nomoto's teams each questioned whether crystal symmetry could narrow the search even further. To do this, the two groups first generated manageable lists of candidate patterns, then ranked them with computer simulations in two stages. First, they compared how the spins lined up relative to each other. Then they brought in spin–orbit coupling to work out how the favored patterns were oriented within the crystal.",
-        "From here, the two teams diverged in their approaches. In their study, Liu's team searched for patterns repeating over regions up to four times the size of the crystal's basic building block, without having to specify the repeat length in advance. They then reproduced the known spin patterns in three very different magnets: a straight-line arrangement in MnTe, a triangular pattern in Mn₃Sn and a fully 3D arrangement in CoNb₃S₆. In a broader test, they recovered the reported magnetic structures for 73% of 1,178 materials screened."
-      ],
-      "external": true,
-      "order": 3
-    },
-    {
-      "id": "phys-how-learning-on-the-land-is-bringing-back-traditional-food",
-      "title": "How learning on the land is bringing back traditional food knowledge and healing",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "科学",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-11-29",
-      "publishedAt": "2026-11-28T17:40:01.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-11-traditional-food-knowledge.html"
-      },
-      "cover": "orbit",
-      "accent": "lilac",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "A viral 2017 poll claimed that 7% of American adults believe chocolate milk comes from brown cows. The results drew a lot of laughs, along with criticism of the poll's accuracy. But nearly a decade later, the results still raise an important question: How much do people really know about where their food comes from and how it's grown?",
-        "Grocery prices are skyrocketing in Canada amid a series of crises, from the lingering effects of the COVID-19 pandemic to global conflict, climate change and cyberattacks on grocery chains.",
-        "As these events disrupt food supplies, it's time to revisit a skill set humans have valued for millennia— food literacy . Knowing how to grow, harvest, hunt, process and cook our own food can help us become more self-sufficient, and it starts with learning from the land.",
-        "The disconnect between the food we eat and the land can be explained by the concept of distancing . It also involves complex power dynamics, financing and entities in the global food system that make our food hard to understand.",
-        "Distancing shapes how we value our food, the Earth and the people who work in the food system. Indigenous scholars Linda Clarkson and Vern Morrissette, along with Gabriel Régallet, argue that when we are separated from the source of our sustenance , we lose sight of \"our responsibility and our kinship to the Earth.\" In essence, we collectively forget our responsibilities to the land.",
-        "For many Indigenous communities, food can no longer serve as medicine in the way it once did because colonization and the residential school system turned it into a tool of control. These systems forcibly disrupted intergenerational knowledge transfer, removed people from their lands, stigmatized traditional food and knowledge and ruptured relationships that had sustained people for generations.",
-        "While many initiatives now offer students and adults opportunities to learn traditional food knowledge , these efforts are not yet mainstream."
+        "Quantum technologies, systems that process, store or collect data leveraging quantum mechanical effects, may outperform their classical counterparts in some tasks. However, the delicate quantum states they use to encode and process information can be easily disrupted by disturbances or changes in their surroundings, which can lead to errors.",
+        "Quantum scientists and engineers have thus been developing quantum error correction techniques, which can protect information by encoding it in a logical qubit. This is a carefully arranged quantum state that allows systems to reverse some errors.",
+        "Many quantum error correction techniques work by repeatedly collecting measurements to detect signs of error, then using this information to decide what correction to apply. While some have achieved promising results, imperfect measurements and delays can introduce further issues and errors.",
+        "In two papers recently published in Nature Physics , independent teams based at Tsinghua University and other institutions and the International Quantum Academy and other institutions , respectively, demonstrated an alternative approach called autonomous quantum error correction (AQEC). Using this approach, both teams were able to restore a protected state without repeatedly collecting error syndrome measurements, ultimately extending qubit lifetime.",
+        "\"Our study was inspired by our group's previous research on quantum channel simulation and the implementation of arbitrary quantum operations,\" Weizhou Cai, a researcher at the University of Science and Technology of China and co-author of the first paper, told Phys. org.",
+        "\"Quantum channels, mathematically described by completely positive and trace-preserving (CPTP) maps, provide a general framework for describing physically realizable quantum processes, including quantum error correction. Importantly, some methods for implementing quantum channels do not require measurements or real-time feedback.\"",
+        "To test their idea, the researchers used controlled interactions with auxiliary qubits to reproduce the error correction process. In simpler terms, they used 'helper' qubits in a system to carry error-related information away, restoring stored quantum information without the need to measure error syndromes."
       ],
       "external": true,
       "order": 4
     },
     {
-      "id": "scitechdaily-new-drug-combination-delivers-remarkable-results-against-p",
-      "title": "New Drug Combination Delivers Remarkable Results Against Pancreatic Cancer",
-      "dek": "An experimental drug combined with chemotherapy produced substantial tumor shrinkage in an early clinical trial, offering renewed hope for treating advanced pancreatic cancer.",
-      "category": "健康",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-11-29",
-      "publishedAt": "2026-11-28T17:21:46.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/new-drug-combination-delivers-remarkable-results-against-pancreatic-cancer/"
-      },
-      "cover": "flower",
-      "accent": "pink",
-      "paragraphs": [
-        "An experimental drug combined with chemotherapy produced substantial tumor shrinkage in an early clinical trial, offering renewed hope for treating advanced pancreatic cancer.",
-        "For people whose pancreatic cancer has spread to other organs, the chances of long-term survival remain slim. Most patients treated with standard chemotherapy survive between eight and 11 months, and only 3% are alive five years after diagnosis. Researchers are now testing whether an experimental drug that blocks the signals driving cancer growth can make chemotherapy more effective and keep the disease under control for longer.",
-        "Early results suggest the drug, called daraxonrasib, could offer a promising new treatment option. Dr. Wungki Park, a gastrointestinal medical oncologist at Memorial Sloan Kettering Cancer Center in New York City and principal investigator of the phase I/II RMC-GI-102 trial, presented the findings on November 19, 2026, at the 38th EORTC-NCI-AACR Symposium on Molecular Targets and Cancer Therapeutics in Barcelona, Spain.",
-        "“Pancreatic cancer remains one of the most challenging cancers to treat, particularly because more than half of patients present with disease that has already spread to other organs. We need effective treatments that can achieve deep responses and prolong disease control to curb this aggressively devastating disease. For most patients with previously untreated metastatic pancreatic cancer, chemotherapy remains the foundation of treatment. Although chemotherapy can shrink tumors by a modest amount and help some patients, the cancer frequently develops resistance and begins growing again.”",
-        "More than 90% of pancreatic cancers carry mutations in RAS, a gene that acts like a molecular switch controlling cell growth. These mutations effectively jam the switch in the “on” position, causing cells to divide uncontrollably. Although scientists have long recognized RAS as an important treatment target, successfully blocking its activity has only recently become possible.",
-        "Daraxonrasib is designed to inhibit the active form of the RAS protein, known as RAS (ON), disrupting the signals that cancer cells rely on for survival. Researchers tested the drug alongside two standard chemotherapy medications in patients who had not previously received treatment for metastatic pancreatic cancer.",
-        "Patients took 200 mg of daraxonrasib orally each day and received intravenous gemcitabine (1,000 mg/m² of body surface area) and nab-paclitaxel (125 mg/m²) on days 1 and 15 of each treatment cycle.",
-        "“By combining daraxonrasib with chemotherapy, we are seeing remarkably deep tumor responses in a substantial proportion of patients, together with durable disease control, with a median progression-free survival exceeding one year,” said Dr. Park.",
-        "As of September 28, 2026, 61 patients had received the combination, with a median follow-up of 18. 3 months, ranging from 13. 1 to 23. 7 months. Tumors shrank or disappeared in 60. 7% of patients, including 8. 2% whose tumors were no longer detectable. Overall, the disease was controlled in 90. 2% of patients.",
-        "For comparison, standard chemotherapy typically produces tumor shrinkage in 23% to 42% of patients, with most tumors beginning to grow again after five to six months. The experimental combination achieved a median progression-free survival of 12. 8 months.",
-        "“What is particularly encouraging about these new and updated results I am presenting today is that we are beginning to see not only a higher percentage of tumor response rates, but also deeper responses and a near doubling in the duration of disease control, which may eventually translate into longer survival,” Park said.",
-        "“This represents a potentially transformative advance in first-line treatment for patients with metastatic pancreatic cancer, already outpacing the high end for the historical overall survival of 8. 5-11. 1 months with conventional chemotherapy.”",
-        "Progression-free survival and overall survival measure different outcomes, however, and the historical comparison does not establish that the combination helps patients live longer.",
-        "Common side effects included rash, diarrhea, fatigue, and chemotherapy-related complications such as reduced blood cell counts, known as cytopenia. These were adequately managed with standard medical interventions. Only 5% of patients discontinued treatment because of daraxonrasib-related side effects."
-      ],
-      "external": true,
-      "order": 5
-    },
-    {
-      "id": "phys-plant-inspired-adhesive-joins-tiny-blood-vessels-without-s",
-      "title": "Plant-inspired adhesive joins tiny blood vessels without stitches",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "科技",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-11-29",
-      "publishedAt": "2026-11-28T17:00:01.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-11-adhesive-tiny-blood-vessels.html"
-      },
-      "cover": "bulb",
-      "accent": "blue",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Sewing together a blood vessel just a millimeter wide is delicate work. The connection must withstand each pulse while limiting damage to the vessel's inner lining. A new adhesive inspired by plant roots offers another approach. In rats, it cut the average joining time from about 39 minutes to less than nine while preserving a smoother passage for blood.",
-        "The material combines water-repelling glue with microscopic anchors that grip tissue, and an embedded battery-free wireless sensor can monitor a repaired vessel's pulse or the beating of a transplanted heart.",
-        "Researchers including Wen Zeng of Third Military Medical University in China and Malcolm Xing of the University of Manitoba describe the system in the journal Science . If clinically validated, the system could simplify small-vessel connections during transplantation and reconstructive surgery.",
-        "Previous adhesives have been largely ineffective in wet or blood-filled surgical settings. A film of water can prevent surgical glue from forming a strong bond with tissue. Adhering to blood vessels poses another challenge because they repeatedly expand and contract.",
-        "\"The core of our innovation is a plant root–inspired design that enables robust adhesion in wet, dynamic conditions where traditional adhesives fail,\" the researchers write.",
-        "Their new silicone-based adhesive displaces surface water and forms chemical bonds with tissue. Embedded within it are tiny, 3D-printed anchors with four needlelike arms. These interlock with the vessel wall, much as roots anchor a plant in wet soil.",
-        "A temporary cuff supports and aligns the vessel ends during joining. The procedure keeps the adhesive outside the inner channel that carries blood, limiting the risk of the glue entering circulation."
-      ],
-      "external": true,
-      "order": 6
-    },
-    {
-      "id": "scitechdaily-popular-fish-oil-supplements-may-have-an-unexpected-effect",
-      "title": "Popular Fish Oil Supplements May Have an Unexpected Effect on the Brain",
-      "dek": "Fish oil supplements are widely regarded as beneficial for brain health, but new research challenges that assumption in the context of repeated brain injuries.",
-      "category": "健康",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-11-29",
-      "publishedAt": "2026-11-28T16:46:02.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/popular-fish-oil-supplements-may-have-an-unexpected-effect-on-the-brain/"
-      },
-      "cover": "flower",
-      "accent": "pink",
-      "paragraphs": [
-        "Fish oil supplements are widely regarded as beneficial for brain health, but new research challenges that assumption in the context of repeated brain injuries.",
-        "Fish oil supplements are often taken to support brain health, but new research suggests that one of their main ingredients may interfere with the brain’s ability to heal after repeated head injuries. The problem appears to involve the growth and repair of blood vessels, a process that helps restore oxygen and nutrient delivery to damaged brain tissue.",
-        "In a first-of-its-kind study published in the journal Cell Reports , researchers led by the Medical University of South Carolina (MUSC) found that elevated levels of the omega-3 fatty acid eicosapentaenoic acid (EPA) impaired neurovascular repair in experimental models of repetitive mild traumatic brain injury (TBI). The scientists also identified related metabolic and vascular abnormalities in human brain tissue from individuals with chronic traumatic encephalopathy (CTE).",
-        "“This is the first study to show that fish oils might not be beneficial in all situations,” said Onder Albayram, Ph. D. , associate professor in the Department of Neuroscience at MUSC and lead investigator. “Concussion and brain injury can happen to anybody, and through MUSC’s high-quality research in this field, I hope to extend this study to other brain disorders to discover how recovery context, including nutrition, could influence brain health over time.”",
-        "Fish oil contains two major omega-3 fatty acids that behave differently in the brain. Docosahexaenoic acid (DHA) is an important structural component of neuronal membranes and has substantial evidence supporting its health benefits. EPA is incorporated into these membranes to a lesser extent, and its biological effects can vary depending on the duration of exposure and the physiological condition of surrounding tissues.",
-        "Despite the growing popularity of omega-3 supplements and their addition to products ranging from beverages to dairy alternatives, relatively little is known about how prolonged consumption affects the brain’s response to injury.",
-        "“Fish oil supplements are everywhere, and people take them for a range of reasons, often without a clear understanding of their long-term effects,” Albayram said.",
-        "“But in terms of neuroscience, we still don’t know whether the brain has resilience or resistance to this supplement. That’s why ours is the first such study in the field.”",
-        "To investigate how omega-3 fatty acids influence recovery, Albayram and his colleagues examined mice given long-term fish oil supplementation and subjected to repeated mild head impacts. They found that EPA accumulation created a metabolic vulnerability that reduced the injured brain’s capacity to repair itself.",
-        "The supplemented animals experienced deteriorating neurological function and spatial learning performance over time. Researchers also detected abnormal accumulations of tau, a protein associated with several neurodegenerative diseases, around blood vessels in the cerebral cortex.",
-        "“In a sensitive brain state modeled in mice, long-term fish oil supplementation revealed a delayed vulnerability. The animals showed poorer neurological and spatial learning performance over time, together with clear evidence of vascular-associated tau accumulation in the cortex, linking impaired recovery to neurovascular dysfunction and perivascular tau pathology,” Albayram said.",
-        "Further analysis revealed that EPA altered the activity of genes involved in maintaining and rebuilding the brain’s vascular network. Among the affected processes was angiogenesis, the formation of new blood vessels, which helps restore blood supply to injured tissue.",
-        "EPA’s ability to suppress blood vessel formation may be beneficial in certain biological settings, such as limiting the growth of vessels that supply tumors. Following brain trauma, however, suppressing this same process could compromise recovery.",
-        "“In the injured cortex, the team observed a coordinated shift in gene programs that normally support vascular stability and repair,” Albayram said. “The pattern included reduced expression of genes tied to extracellular matrix organization and endothelial integrity, alongside broader changes consistent with altered lipid handling after injury.”"
-      ],
-      "external": true,
-      "order": 7
-    },
-    {
-      "id": "scitechdaily-this-simple-liquid-can-stop-tooth-decay-without-drilling-o",
-      "title": "This Simple Liquid Can Stop Tooth Decay Without Drilling or Needles",
-      "dek": "A simple, inexpensive liquid that takes only seconds to apply could spare thousands of children from painful dental procedures. ",
-      "category": "健康",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-11-29",
-      "publishedAt": "2026-11-28T16:11:59.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/this-simple-liquid-can-stop-tooth-decay-without-drilling-or-needles/"
-      },
-      "cover": "flower",
-      "accent": "pink",
-      "paragraphs": [
-        "A simple, inexpensive liquid that takes only seconds to apply could spare thousands of children from painful dental procedures. New research led by the University of Michigan provides strong clinical evidence that silver diamine fluoride, or SDF, can safely halt tooth decay without drilling, injections, or sedation.",
-        "Each year, thousands of young children in the United States end up in emergency departments because of untreated cavities. Emergency physicians are often unable to address the underlying dental problem, leaving many children to endure pain and infection or eventually undergo surgery under general anesthesia.",
-        "SDF offers a much less invasive alternative. A dental professional uses a tiny applicator with a sponge tip to paint the liquid directly onto a cavity, a process that takes just a few seconds per tooth.",
-        "Dentists in many countries have successfully used SDF for decades. In the United States, it has been used off-label since 2014, when it received approval as a medical device for treating tooth sensitivity. However, obtaining approval from the U. S. Food and Drug Administration (FDA) as a drug for treating cavities has required additional evidence from large clinical trials involving U. S. patients.",
-        "The new University of Michigan study has now provided that evidence.",
-        "Published in JAMA Pediatrics , the Phase III clinical trial involved 830 children younger than 6. Participants were recruited through dental offices, pediatric medical practices, and Head Start and Early Head Start programs across Michigan, New York, and Iowa.",
-        "The researchers found that applying a 38% solution of SDF every six months stopped the progression of decay in more than half of the affected baby teeth. Traditional cavity treatment typically involves removing decayed tooth material and restoring the damaged area with a filling. SDF requires neither of these steps and is instead applied directly to the cavity.",
-        "“This is a very effective and safe treatment—even in children as young as 1,” said Margherita Fontana , the study’s lead investigator and a professor of dentistry at the University of Michigan School of Dentistry.",
-        "Tooth decay is the most widespread chronic disease among children, affecting more than 40% of children in the United States. Without appropriate treatment, cavities can lead to serious infections, intense pain, problems with eating and sleeping, school absences, and frequent trips to medical providers.",
-        "According to Fontana, SDF could be particularly beneficial for very young children, older adults, individuals with developmental or physical disabilities, and people with severe dental anxiety. It could also help patients who face barriers to obtaining conventional dental care or have difficulty tolerating traditional procedures.",
-        "The treatment does have one significant disadvantage, although it is primarily cosmetic. The silver permanently darkens the portion of the tooth affected by decay.",
-        "“If we want more children and families to benefit from this treatment, we need rigorous evidence showing both that it works and that it’s safe. From a public health perspective, if we want broader implementation across the United States, including in medical settings, we need carefully collected data in U. S. populations, and we now have that,” Fontana said.",
-        "The research project launched in 2018 and continued despite the disruptions caused by the COVID-19 pandemic. Its findings could help encourage the use of SDF beyond traditional dental offices, particularly in pediatric medical practices where young children often receive care long before their first dental appointment.",
-        "Treating decay earlier could prevent cavities from progressing to the point where children experience severe pain, develop infections, or require surgery."
-      ],
-      "external": true,
-      "order": 8
-    },
-    {
-      "id": "phys-snapping-shrimp-without-their-helmets-show-signs-of-disori",
-      "title": "Snapping shrimp without their 'helmets' show signs of disorientation after a blast from a nearby neighbor",
+      "id": "phys-a-distant-galaxy-may-host-two-supermassive-black-holes-mer",
+      "title": "A distant galaxy may host two supermassive black holes merging into one",
       "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
       "category": "科学",
       "tags": [
         "Phys.org"
       ],
-      "date": "2026-11-29",
-      "publishedAt": "2026-11-28T16:00:01.000Z",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-29T18:20:01.000Z",
       "source": {
         "name": "Phys.org",
         "license": "Free daily science news",
         "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-11-snapping-shrimp-helmets-disorientation-blast.html"
+        "url": "https://phys.org/news/2026-11-distant-galaxy-host-supermassive-black.html"
       },
       "cover": "star",
       "accent": "blue",
@@ -362,35 +209,109 @@
         "Phys. org can't send alerts until you allow them in your browser.",
         "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
         "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Snapping shrimp wield weapons powerful enough to endanger their own nervous systems. By quickly closing an oversized claw, they create a bubble whose collapse releases a shock wave. During fights, rivals can fire these blasts within a centimeter (0. 4 inches) of each other's eyes and brains.",
-        "They are protected by a transparent, helmet-like extension of the shell called an orbital hood. A new analysis shows what happens when that protection is removed: After exposure to another shrimp's snaps, the animals travel toward shelter along slower, longer and more winding paths.",
-        "Tanner Mierow of the University of Tulsa and colleagues describe their findings in Scientific Reports . By tracking movements in videos from an earlier experiment, they identified signs of disorientation that a simple measure of journey time could not distinguish.",
-        "The study builds on research published in 2022 that found that orbital hoods roughly halved the strength of shock waves reaching the shrimp's brains. Water trapped under the hood appeared to help carry energy away as it was expelled. That work also showed that shrimp without hoods took longer to reach shelter after a blast.",
-        "The new study focused on determining the cause of the delay. Were the shrimp simply moving slowly, or were they also having trouble navigating?",
-        "The researchers examined recordings of 120 bigclaw snapping shrimp, Alpheus heterochaelis. They were split into two groups: half had their hoods surgically removed and half were left intact. In experiments, half of the unprotected group were exposed to three snaps from another shrimp positioned with its claw 1 centimeter (0. 4 inches) from the head. The remaining animals encountered another shrimp without experiencing induced snaps. The same experiments were run on the group that kept their hoods.",
-        "Each animal was then released at one end of a tank less than 30 centimeters (12 inches) long. At the opposite end stood a short PVC pipe it had already adopted as a burrow. The team tracked each shrimp's movements until it reached the shelter."
+        "Galaxy mergers are common in the early universe. Many large galaxies that we see now were assembled through mergers. When two galaxies merge, their central supermassive black holes can sink toward the new center and end up in a binary system, orbiting each other. Astronomers have found possible evidence for one such pair of supermassive black holes in AzTEC-1, a massive galaxy observed as it appeared about 1. 4 billion years after the Big Bang. The paper was published in The Astrophysical Journal Letters on Oct. 30.",
+        "When two supermassive black holes get close, spiral together and merge, they create ripples in spacetime called gravitational waves. They can merge into one or they can be kicked through the system or out of it. Observing these events using light is tricky because black holes are shrouded in dust, which absorbs and blocks much of the light they emit. LISA (a future space-based detector) and pulsar timing arrays are designed to detect gravitational waves.",
+        "AzTEC-1, first discovered almost two decades ago, is a bright millimeter-wavelength galaxy in a well-studied patch of deep space called the COSMOS field. It is dusty and forms stars at a furious rate of roughly 1,170 solar masses per year.",
+        "In this new study, a team of astronomers led by Jed McKinney of the University of Texas at Austin uses JWST spectroscopy to study this galaxy. It shows certain emission-line ratios that are signs of a black hole actively feeding on gas. Next, a strange hydrogen-alpha line was observed. Gas swirling around a black hole produces broad spectral lines centered on the galaxy's own velocity.",
+        "This is not the case for AzTEC-1. The broad component of hydrogen-alpha emission was blueshifted by approximately 1,245 kilometers per second relative to the galaxy. In other words, the gas near the black hole is moving toward us at about 1,245 kilometers per second relative to the galaxy. They found that the emission line is about 2,500 kilometers wide, which means the gas is swirling around the black hole.",
+        "Based on the brightness of the broad emission, researchers estimated the size and mass of the black hole producing these lines. The emission comes from a region smaller than about 675 parsecs (roughly 2,200 light-years) and the black hole has a mass of about 160 million suns.",
+        "Researchers put forward three possible explanations. First, a powerful wind blowing out from the black hole could produce a blueshifted line. But because they found no sign of any extended gas, radio data also did not show any fast-moving component, and the required energetics would be greater than those of the most extreme outflows found to date, an outflow was disfavored but not completely ruled out."
       ],
       "external": true,
-      "order": 9
+      "order": 5
     },
     {
-      "id": "phys-new-agent-framework-facilitates-biological-database-retrie",
-      "title": "New agent framework facilitates biological database retrieval and integration",
+      "id": "scitechdaily-without-marine-life-atmospheric-co2-could-surge-by-65",
+      "title": "Without Marine Life, Atmospheric CO2 Could Surge by 65%",
+      "dek": "New research warns that protecting the ocean and making it a more effective carbon sink are not necessarily the same thing.",
+      "category": "环境",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-29T17:16:48.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/without-marine-life-atmospheric-co2-could-surge-by-65/"
+      },
+      "cover": "wave",
+      "accent": "blue",
+      "paragraphs": [
+        "New research warns that protecting the ocean and making it a more effective carbon sink are not necessarily the same thing.",
+        "Without marine life transporting carbon into the deep ocean, atmospheric carbon dioxide levels in 2100 could be 35% to 65% higher than projected. A new policy brief presented at the United Nations Climate Change Conference (COP31) in Türkiye highlights how much the global climate depends on marine organisms and warns that current climate models overlook important parts of this process.",
+        "Developed through the European OceanICU project, the brief brings together scientific evidence on ocean carbon for climate negotiators and policymakers. Patrizia Ziveri, research professor at the Institute of Environmental Science and Technology of the Universitat Autònoma de Barcelona (ICTA-UAB), Spain, contributed to the work following an international workshop earlier this year.",
+        "The ocean absorbs carbon dioxide through physical and chemical processes at its surface, taking up approximately 27% of human-caused emissions since 1850. However, marine organisms help keep that carbon out of the atmosphere by moving it into deeper waters through the biological carbon pump. Plankton and marine food webs drive this movement, transporting carbon from surface waters into the ocean interior.",
+        "The policy brief warns that Earth System Models used by the Intergovernmental Panel on Climate Change (IPCC) oversimplify these processes. Many omit important contributors, including fish, marine mammals, and the movement of animals between ocean depths. These omissions could reduce the accuracy of future climate projections.",
+        "The researchers also urge caution over proposals for marine carbon dioxide removal (mCDR), including ocean alkalinity enhancement, which uses minerals to help seawater absorb CO 2 , and ocean fertilization. They stress that not all carbon sequestration delivers genuine climate benefits. An intervention must demonstrate a net increase in carbon storage lasting more than 100 years, isolated from the atmosphere, and show that the carbon will not return to the surface.",
+        "Long-term ocean observation networks are essential for measuring whether these requirements are met and providing reliable evidence for global carbon accounting.",
+        "The brief also clarifies that protecting marine biodiversity does not automatically increase the ocean’s uptake of human-generated CO 2 . Conservation remains essential for maintaining healthy ecosystems and preserving carbon already stored in blue carbon habitats, but the ocean’s absorption of human emissions is governed primarily by physical and chemical processes.",
+        "Restoring coral reefs and shellfish beds, including mussel beds, does not increase carbon capture. As these organisms build their skeletons and shells, they make seawater more acidic and less able to absorb CO 2 . These habitats nevertheless remain important for biodiversity and the benefits they provide to people.",
+        "Fishing also appears to have little effect on the ocean’s carbon sink. According to the report, increases in prey populations can help rebalance marine food webs, although researchers say this relationship requires further study.",
+        "Meeting: United Nations Climate Change Conference (COP31)",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "“Without marine life transporting carbon into the deep ocean, atmospheric carbon dioxide levels in 2100 could be 35% to 65% higher than projected.”",
+        "Assuming that this mini-fact is true, of what importance is it? What would cause it? A nuclear exchange comes to mind. A loss of marine life would coincide with a mass extinction which would probably wipe out humans as well. What I think that they overlooked in their attempt to scare the public is that any significant loss of marine life would be preceded by a massive die off of plankton and other marine life, which would immediately draw down the atmospheric oxygen as microbial decomposers carry the rain of organic material into the abyss. As terrestrial organisms that depend on oxygen start dying, the newly created CO2 will cause the loss of those that depend on oxygen, like us."
+      ],
+      "external": true,
+      "order": 6
+    },
+    {
+      "id": "scitechdaily-robot-submarine-uncovers-unprecedented-volcanic-activity-i",
+      "title": "Robot Submarine Uncovers Unprecedented Volcanic Activity in Earth’s Deepest Ocean Trench",
+      "dek": "Samples from the Mariana Trench suggest its seafloor is stretching in two different ways, a process that could influence tectonic plate movements across the western Pacific.",
+      "category": "环境",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-29T16:41:47.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/robot-submarine-uncovers-unprecedented-volcanic-activity-in-earths-deepest-ocean-trench/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "Samples from the Mariana Trench suggest its seafloor is stretching in two different ways, a process that could influence tectonic plate movements across the western Pacific.",
+        "Scientists exploring the Mariana Trench have discovered evidence of the deepest explosive underwater volcanic eruptions ever documented. The finding came from thin layers of volcanic rock along the trench’s western forearc, an unexpected location where young volcanic activity is rarely found.",
+        "The Mariana Trench began forming about 52 million years ago as the Pacific plate started sliding beneath the Philippine Sea plate. In late 2024, researchers sent the remotely operated vehicle (ROV) Jason/Medea to investigate a 550-kilometer stretch of the forearc near Challenger Deep, the trench’s deepest point. Although the vehicle could descend only 6,500 meters, seven dives across approximately 300 kilometers revealed significant differences between the eastern and western sections. The eastern section had deeper waters and steeper walls, while the western section contained the unexpected volcanic deposits.",
+        "“Explosive volcanism near trenches is unusual, so we were very surprised,” said Dr. Robert J. Stern of the University of Texas at Dallas, lead author of the study published in Frontiers in Earth Science . “These are the deepest pyroclastic rocks documented to date from anywhere in the ocean.”",
+        "The discovery is particularly unusual because the mantle beneath the forearc is generally not hot enough to melt, making young volcanic rocks rare. Extreme underwater pressure also changes how these eruptions behave by restricting the expansion of gases inside magma.",
+        "“The intense pressures at the depths that these submarine volcanoes erupted makes the eruption style different than it would be on land or in shallow water, where the pressures are much lower,” said Stern. “The explosive eruptions observed on land cannot be as powerful under these high-pressure conditions because the gases in the magma cannot expand so much. We are still studying this phenomenon and trying to understand it.”",
+        "The rocks also revealed differences in how the forearc is stretching. Older rocks in the east suggest that tectonic plates are being pulled apart mechanically, while younger volcanic rocks in the west point to magma rising from the mantle and adding new material. The researchers believe both processes are occurring, although additional samples and radiometric dating are needed to confirm the explanation.",
+        "The findings also help explain the Challenger Deep’s extraordinary depth. The tectonic plates are relatively weakly attached, allowing the descending Pacific plate to move more easily. Because the plate is relatively narrow and short, it can bend more sharply as it sinks, creating a steeper trench. The researchers also expect the stretching forearc to widen the existing subduction zone, potentially affecting plate movements across the western Pacific.",
+        "“The sinking of oceanic plates in subduction zones provides most of the energy that make Earth’s tectonic plates move, so as this subduction zone widens, it will affect plate motions at least in the western Pacific,” said Stern.",
+        "The team has yet to locate the volcanic eruption sites. However, the condition of the recovered rocks offers a clue about how far the volcanic material traveled.",
+        "“We haven’t identified the eruption sites yet,” said Stern. “We know that these hot pyroclastic flows moved down slopes, but we don’t think they moved very far. They retained enough heat to re-weld themselves into pretty hard rocks, and that heat would’ve been lost if the pyroclastic flows traveled great distances.”",
+        "The researchers hope to return to explore deeper sections of the trench. Reaching Challenger Deep, nearly 11,000 meters below sea level, remains beyond the capabilities of the equipment used in this expedition.",
+        "“We would like to study more of the Challenger Deep forearc segment and go to greater depths,” added Stern. “We were unable to study the seafloor between the depths of 6,500 meters and 11,000 meters, the depth of the Challenger Deep. Only Chinese scientists and some wealthy entrepreneurs now have research tools capable of working down to the bottom of the Challenger Deep.”",
+        "This research is supported by NSF OCE-Marine Geology and Geophysics grants 205455 to RS and IP, 2054551 to ND, 2054539 to VL, 2016378 to EC, and OCE-Postdoctoral Research Fellowship 2308183 to MA."
+      ],
+      "external": true,
+      "order": 7
+    },
+    {
+      "id": "phys-bumblebee-workers-housed-alone-lived-three-times-longer-th",
+      "title": "Bumblebee workers housed alone lived three times longer than their nestmates",
       "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "科技",
+      "category": "科学",
       "tags": [
         "Phys.org"
       ],
-      "date": "2026-11-28",
-      "publishedAt": "2026-11-28T15:00:04.000Z",
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-29T16:40:01.000Z",
       "source": {
         "name": "Phys.org",
         "license": "Free daily science news",
         "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-11-agent-framework-biological-database.html"
+        "url": "https://phys.org/news/2026-11-bumblebee-workers-housed-longer-nestmates.html"
       },
-      "cover": "orbit",
-      "accent": "lilac",
+      "cover": "star",
+      "accent": "blue",
       "paragraphs": [
         "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
         "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
@@ -399,53 +320,236 @@
         "Phys. org can't send alerts until you allow them in your browser.",
         "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
         "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Biological research questions often span multiple bioinformatics databases, which differ in data structures, access interfaces and coverage. To retrieve and integrate data across databases, researchers need to select suitable sources and call the corresponding query interfaces.",
-        "Interpreting the results requires consideration of species information, entity relationships and evidence from the literature. Building these steps into a natural-language query application also requires connecting database interfaces, writing assistant instructions and defining how information passes between query steps, making the process tedious and complex to implement.",
-        "Recently, the National Genomics Data Center, as part of the Beijing Institute of Genomics (China National Center for Bioinformation), has developed and released Dingent , a configurable agent framework. The framework integrates data-access plugins, assistant configurations, directed workflows and model configurations, and provides a configuration interface for building agent applications.",
-        "The study \"Dingent: a configurable agent framework for biological database retrieval and integration\" was published online in Computational and Structural Biotechnology on Nov. 18.",
-        "To evaluate the retrieval performance and operational characteristics of the Dingent agent framework, the research team constructed 55 questions using fixed data snapshots from the integrated canine multiomics resource iDog and the biomarker knowledge base BioKA . The questions covered six task categories: exact matching, single-attribute filtering, condition combinations, cross-table joins, missing information and synonym understanding.",
-        "Dingent was compared with a single-assistant baseline that supported tool calling. Each system answered each question three times, producing 330 outputs in total. Two reviewers independently scored the outputs under blinded conditions. The fully correct rates were 60. 00% for Dingent and 63. 03% for the single-assistant baseline. The difference was −3. 03 percentage points (95% confidence interval: −13. 94 to 8. 48, based on paired comparison).",
-        "The study also recorded query latency, model calls and token usage for both systems under their respective execution settings, providing experimental data for analyzing retrieval performance and resource consumption. These measurements also provide a reference for future evaluations of more complex, multi-step biological tasks under uniform, controlled conditions."
+        "While earlier experiments have shown that ant and honeybee workers die sooner when separated from their nestmates, buff-tailed bumblebees appear to buck this trend. In a new laboratory study, bumblebee workers that were given a box of their own typically lived three times as long as those that stayed in the nest. Many of the bees in these boxes even raised sons.",
+        "Buff-tailed workers have more opportunities than the ant and honeybee workers studied earlier to raise young of their own, sometimes away from their home nest. Over generations, those opportunities may have favored bumblebees that could survive on their own, Liliana Fischer and her colleagues at the University of East Anglia suggest in their new study published in Biology Letters .",
+        "In a colony of buff-tailed bumblebees (Bombus terrestris), workers gather food and help feed their younger siblings . Their mother, the queen, lays most of the eggs, though some of her daughters start laying eggs of their own as the colony matures.",
+        "Fischer's team tagged newly emerged workers in four colonies, giving every other bee a box of her own and returning the rest to the nest. Both groups had all the pollen and artificial nectar they could eat. The median life span was about 130 days for the bees in the boxes and just over 40 days among the nestmates whose deaths the team could date.",
+        "Each box held a little ball of pollen mixed with artificial nectar on which a worker could build cells for her eggs. In this species, an unfertilized egg develops into a male, so a worker could raise a son without ever mating. About 7 in 10 isolated workers laid eggs, and nearly all of those mothers raised at least one son to adulthood. One worker raised 13.",
+        "The researchers checked the boxes every day or two and removed any sons that had reached adulthood. That way, a mother could rear her young without ever sharing her box for long with another adult. Yet even the workers that never laid an egg had a median life span of about 125 days. Living apart might offer a worker \"escape from aggressive interactions over egg-laying within older colonies,\" the researchers wrote.",
+        "A buff-tailed worker can lay eggs in her home nest or enter another colony and lay them there. She can even have daughters, something usually only queen honeybees and queens in many ant colonies can do. In an earlier study, some young workers mated when researchers introduced them to males after a spell away from the colony. The same team artificially inseminated other workers and watched them start colonies of their own, with daughters that grew into workers and new queens."
+      ],
+      "external": true,
+      "order": 8
+    },
+    {
+      "id": "scitechdaily-scientists-discover-how-tiny-tremors-may-trigger-earthquak",
+      "title": "Scientists Discover How Tiny Tremors May Trigger Earthquakes Thousands of Miles Away",
+      "dek": "Even tiny stresses from passing earthquake waves may gradually weaken distant faults by increasing fluid pressure inside the crushed rock lining them, researchers’…",
+      "category": "环境",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-11-30",
+      "publishedAt": "2026-11-29T16:06:49.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/scientists-discover-how-tiny-tremors-may-trigger-earthquakes-thousands-of-miles-away/"
+      },
+      "cover": "wave",
+      "accent": "blue",
+      "paragraphs": [
+        "Even tiny stresses from passing earthquake waves may gradually weaken distant faults by increasing fluid pressure inside the crushed rock lining them, researchers’ simulations suggest.",
+        "Earthquake waves can trigger seismic activity thousands of kilometers away, sometimes long after the shaking has stopped.",
+        "A study led by Professor Jun Yang and his team at the Department of Civil Engineering, Faculty of Engineering, The University of Hong Kong (HKU) , offers an explanation for this delayed triggering and a long-standing puzzle about why some seismic waves are more effective than others.",
+        "The researchers focused on fault gouge, a porous, granular material that lines fault surfaces. Using a new analysis framework based on critical-state soil mechanics, they simulated how this material responds to the stress changes caused by passing seismic waves.",
+        "Even tiny wave-induced stresses caused fluid pressure, known as pore pressure, to build up gradually inside the gouge. As pressure increased, it reduced the effective normal stress, the force pressing the two sides of a fault together. This weakened the fault and made it more susceptible to rupture.",
+        "The findings offer an alternative to the traditional view that seismic waves must generate enough direct stress to push an already vulnerable fault into failure. Instead, waves may trigger earthquakes indirectly by increasing pore pressure. Because that pressure does not disappear immediately after the waves pass, the fault can remain weakened long enough for an earthquake to occur later.",
+        "The simulations also help explain why Rayleigh waves appear more effective at triggering distant earthquakes than Love waves, despite the latter producing stronger theoretical shear stresses. The researchers found that the compressional, or dilatational, component of seismic waves builds pore pressure much more efficiently than their shear component.",
+        "“The core significance of this work extends beyond proposing a novel remote triggering mechanism,” Professor Yang explained. “It transforms the remote-triggering problem from a classical stress-amplitude question into a coupled problem involving material rheology, fluid dynamics, and wave propagation.”",
+        "Support from Research Grants Council of Hong Kong under grant nos. 17214724 and N-HKU723/23 (awarded to J. Y. ).",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "Save my name, email, and website in this browser for the next time I comment.",
+        "Type above and press Enter to search. Press Esc to cancel."
+      ],
+      "external": true,
+      "order": 9
+    },
+    {
+      "id": "phys-tiny-black-holes-could-have-heated-the-early-universe-more",
+      "title": "Tiny black holes could have heated the early universe more quietly than expected",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-11-29",
+      "publishedAt": "2026-11-29T15:30:02.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-11-tiny-black-holes-early-universe.html"
+      },
+      "cover": "bulb",
+      "accent": "yellow",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "A team of astrophysicists has determined that a population of tiny black holes could have heated the early universe as they evaporated, leaving a much fainter gravitational-wave trace than some models have predicted. The new calculations weaken a constraint that had ruled out some versions of this proposed chapter in cosmic history.",
+        "Yann Gouttenoire, Nicholas Leister and Pedro Schwaller report their findings in Physical Review Letters . Their crucial change was to include a spread of black-hole masses required by the physics of their formation.",
+        "The proposed objects are primordial black holes, which could have formed from unusually dense patches of the early universe. Those considered here would weigh less than roughly 1 billion grams, or 1,000 metric tons—tiny by black-hole standards.",
+        "Under Stephen Hawking's theory, they would lose mass by emitting radiation and evaporate before the first light atomic nuclei formed. If abundant enough, they could briefly contain most of the universe's energy, then transfer it into radiation as they disappeared.",
+        "Earlier work explored a \"poltergeist\" mechanism in which nearly simultaneous evaporation would set off strong sound waves in the hot radiation, producing gravitational waves—traveling distortions of spacetime. The black holes would be gone, yet their disappearance would leave the universe shaking. That work also showed that a spread of masses, and therefore evaporation times, weakens the signal.",
+        "The new team asked whether the primordial black holes could be alike enough for the strong signal to survive. They modeled the narrowest mass distribution allowed by the physics of collapse . A dense patch barely above the collapse threshold makes a lighter black hole than one farther above it. Even objects formed during the same cosmic period therefore need not weigh the same.",
+        "In the calculation, the team kept the unavoidable lighter black holes but cut off the heavier end of the distribution as sharply as possible. This gave evaporation its best chance to produce a strong gravitational-wave signal."
       ],
       "external": true,
       "order": 10
     },
     {
-      "id": "scitechdaily-a-supermassive-black-hole-may-be-producing-the-universes-m",
-      "title": "A Supermassive Black Hole May Be Producing the Universe’s Most Elusive Particles",
-      "dek": "Unusual radiation from a distant galaxy powered by a supermassive black hole may offer clues to the origins of some of the universe’s most elusive particles.",
+      "id": "phys-rare-2-500-year-old-iron-bars-from-germany-help-trace-celt",
+      "title": "Rare 2,500-year-old iron bars from Germany help trace Celtic Europe's most widespread ingots",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
       "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-11-29",
+      "publishedAt": "2026-11-29T15:00:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-11-rare-year-iron-bars-germany.html"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "In the Early Iron Age, deep within a forest, someone dug a pit into the sandy soil. Then they took 20 iron bars, called ingots, each half a meter (1. 6 feet) long and weighing around 5 kg (11 pounds), and left them there. Whoever it was, they never came back to retrieve them. Over 2,000 years later, archaeologists rediscovered the deposit.",
+        "Found between Speyer and Schifferstadt in Germany, the 20 ingots belong to a group of around 2,000 similar double-pointed iron ingots known from sites across central Europe. Despite nearly two centuries of study, no one knows where the iron came from.",
+        "Now, a new study published in the Journal of Archaeological Science suggests the Speyer ingots may have come from a source more than 100 kilometers (60 miles) away, in Lorraine, France, or southern Luxembourg.",
+        "\"For us, the most exciting aspect of our findings is that they bring us much closer to solving a long-standing archaeological mystery: where did the double-pointed iron ingots of early Celtic Europe come from?\" Ivan Stepanov and Michael Brauns, researchers at the Curt-Engelhorn-Zentrum Archäometrie in Mannheim, Germany, said in a joint statement.",
+        "According to the study, these iron ingots first appeared between the eighth and fifth centuries B. C. , during the Hallstatt and La Tène periods. Around the same time, major fortified hilltop settlements called \"princely residences\" and lavish burials known as \"princely graves\" began popping up across central Europe.",
+        "Each iron ingot typically contained around 4 to 8 kg (9 to 18 pounds) of metal that could be used to forge swords and build chariots. \"Such objects were not only practical but also important symbols of power and status among high-ranking Celtic warriors,\" Stepanov and Brauns said.",
+        "The Speyer ingots were found in 2020 about 3 km (1. 9 miles) from the Rhine River, a major trade and transport route within the sphere of influence of Bad Dürkheim, an Early Iron Age power center, the study reported."
+      ],
+      "external": true,
+      "order": 11
+    },
+    {
+      "id": "phys-proposed-experiment-with-ultracold-atoms-could-settle-a-de",
+      "title": "Proposed experiment with ultracold atoms could settle a decades-old debate about quantum particle arrival times",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-11-29",
+      "publishedAt": "2026-11-29T13:00:06.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-11-ultracold-atoms-decades-debate-quantum.html"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Despite its success in explaining phenomena such as the wavelike behavior of particles, quantum theory has no universally accepted answer to what seems like a very basic question: How long does it take a particle to reach a specific location or detector after it is emitted? This is known as the quantum arrival-time problem, and it concerns the probabilities of different arrival times, rather than predicting exactly when a particle will arrive.",
+        "There are plenty of ideas and discussions, with much of the debate focusing on competing theoretical approaches and definitions. And while a definitive answer remains elusive, a proposed experiment with ultracold atoms could rule out some of the possibilities.",
+        "Pascal Naidon and Lucas Happ at RIKEN in Japan and Denis Boiron at Université Paris-Saclay in France designed the proposed setup. To assess its feasibility, they used mathematical models and computer simulations to predict what the detector would record.",
+        "The team describes its work in a paper accepted for publication in Physical Review Letters and posted on the arXiv preprint server.",
+        "The experiment would use a cloud of 10,000 helium atoms cooled to near absolute zero to form what is known as a Bose-Einstein condensate. Under these conditions, the atoms share the same quantum state, meaning they behave collectively as a single quantum system. This makes it possible to study the behavior of thousands of identical atoms at the same time.",
+        "The experiment aims to measure arrival times indirectly by counting how many atoms reach a detector placed at different positions in successive trials. \"The key idea is not to measure arrival times directly, but the arrival flux on the detector as a function of its position,\" wrote the researchers.",
+        "Two intersecting laser beams would hold the cloud of atoms in place. Once the lasers are switched off, the cloud would fall under gravity while expanding sideways. A vertical detector positioned 45 centimeters below the trap would record atoms arriving horizontally. The procedure would be repeated with the detector placed at different horizontal distances from the center of the falling cloud."
+      ],
+      "external": true,
+      "order": 12
+    },
+    {
+      "id": "scitechdaily-harvard-scientists-develop-incredibly-thin-lenses-that-cou",
+      "title": "Harvard Scientists Develop Incredibly Thin Lenses That Could Transform the Future of Optics",
+      "dek": "Researchers are developing ultra-thin lenses that could transform how future devices capture and control light.",
+      "category": "校园",
       "tags": [
         "SciTechDaily"
       ],
-      "date": "2026-11-28",
-      "publishedAt": "2026-11-28T13:05:50.000Z",
+      "date": "2026-11-29",
+      "publishedAt": "2026-11-29T12:58:01.000Z",
       "source": {
         "name": "SciTechDaily",
         "license": "Free daily tech news",
         "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/a-supermassive-black-hole-may-be-producing-the-universes-most-elusive-particles/"
+        "url": "https://scitechdaily.com/harvard-scientists-develop-incredibly-thin-lenses-that-could-transform-the-future-of-optics/"
       },
-      "cover": "bulb",
-      "accent": "yellow",
+      "cover": "leaf",
+      "accent": "green",
       "paragraphs": [
-        "Unusual radiation from a distant galaxy powered by a supermassive black hole may offer clues to the origins of some of the universe’s most elusive particles.",
-        "Some galaxies launch jets of glowing matter that can extend tens of millions of light-years into space. When one of these jets points almost directly toward Earth, the galaxy is known as a blazar. Nearly 20 years of observations of one such galaxy have revealed patterns of radiation that challenge leading explanations for how these powerful cosmic objects behave.",
-        "Astronomers believe this activity is powered by violent processes occurring as matter falls toward a central supermassive black hole. Narrow streams of electrically charged matter emerge from near the black hole’s poles, producing radiation across a broad range of energies, from radio waves and visible light to ultraviolet light, X-rays, and gamma rays.",
-        "Understanding what drives these emissions is particularly difficult because blazars can behave unpredictably.",
-        "“The variability of blazars is a characteristic feature that has long been recognized. Blazars are capable of emitting radiation not only in different ways during different observations, but even within the same observation, when variations in some energy ranges may differ from those in others,” notes Dr. Alicja Wierzcholska of the Institute of Nuclear Physics of the Polish Academy of Sciences (IFJ PAN).",
-        "No existing observatory can continuously monitor blazars across the entire electromagnetic spectrum. Astronomers typically observe individual blazars every few months or years, collecting data over several days to around two weeks and within limited energy ranges.",
-        "To gain a more complete picture, researchers from Heidelberg University and IFJ PAN in Cracow conducted the first long-term analysis of PKS 2155-304, a blazar located 1. 5 billion light-years away in the direction of the southern constellation Piscis Austrinus.",
-        "Led by Wierzcholska, the team combined nearly two decades of optical, ultraviolet, and X-ray measurements from the Neil Gehrels Swift Observatory with gamma-ray data from the Fermi Gamma-ray Space Telescope, both American satellite observatories. The Polish contribution was funded by the National Agency for Academic Exchange.",
-        "Current theoretical models commonly assume that a single population of electrons within one region of a jet produces the observed radiation. If the same electrons generate both visible light and X-rays, changes in their emissions should follow similar patterns, perhaps with a slight delay. However, the researchers found no long-term correlation between changes in different energy ranges.",
-        "“The key conclusion from our analyses is that the currently most popular theoretical models, which assume that radiation is emitted within a single jet zone by a single population of electrons, can only describe the variability of our blazar over short time scales. However, something more complex is clearly happening in this object, which short observation campaigns are unable to capture,” says Dr. Wierzcholska.",
-        "Blazars also tend to produce proportionally more high-energy X-rays during sudden bursts of radiation known as flares. This relationship appeared during shorter observations of PKS 2155-304 but disappeared when researchers examined the full monitoring period. The pattern also differed between individual flares, suggesting that somewhat different physical mechanisms may drive each outburst.",
-        "Another unexpected finding emerged from two observations made in 2012. When astronomers plot the radiation emitted by a blazar across different energies, the resulting spectrum typically contains two peaks separated by a trough. The lower-energy peak is thought to come from electrons releasing radiation as they move through magnetic fields, a process known as synchrotron radiation.",
-        "The origin of the higher-energy peak remains uncertain. It could result from electrons transferring energy to photons through a process called inverse Compton scattering or from interactions involving hadrons, a family of particles that includes protons and neutrons. The 2012 observations revealed an additional, statistically significant dip in the spectrum.",
-        "“The presence of a new inflection in the blazar’s spectrum tells us that some additional physical mechanism must have been at work between the two observations – and this at a time when there was no outburst! Various theoretical considerations suggest that this mechanism was most likely hadronic in nature. This is extremely interesting, as theorists are increasingly arguing that neutrino production is possible in such situations,” explains Dr. Wierzcholska."
+        "Researchers are developing ultra-thin lenses that could transform how future devices capture and control light.",
+        "Flat, lightweight lenses are already replacing plastic lenses in smartphone depth-sensing systems. Known as metalenses, they belong to a class of ultra-thin optical devices called metasurfaces, which use nanoscale structures to control light. Making these devices more efficient could open the door to a much wider range of optical technologies.",
+        "Researchers at the Harvard John A. Paulson School of Engineering and Applied Sciences (SEAS) have developed a metasurface with built-in protection against unwanted reflections, which redirect light away from its intended path.",
+        "Published in Nature Nanotechnology , the research was led by Federico Capasso, the Robert L. Wallace Professor of Applied Physics and Vinton Hayes Senior Research Fellow in Electrical Engineering. His group has long studied metasurfaces and was the first to demonstrate the fabrication of a bilayer titanium dioxide metasurface made of two stacked layers of freestanding nanostructures.",
+        "“Antireflection coatings are widely used in technology to minimize residual reflections that are detrimental to device performance,” Capasso said. “The work we have done here is a first application for bilayer metasurfaces that we expect will lead to a wide-ranging impact in photonics.”",
+        "Under close inspection, a seemingly uniform metasurface consists of tiny pillars with varying dimensions. Each has a different effective refractive index, a measure of how much light slows down as it passes through. A conventional antireflection coating could reduce overall reflection, but it would not be optimized for every pillar, explained co-first author Davide Cassara, a graduate student who led the experiments.",
+        "Rather than applying a separate coating, the researchers designed the two titanium dioxide layers to work together.",
+        "“In the bilayer design, the upper pillar is tailored to the geometry beneath it, allowing local reflection control,” Cassara said.",
+        "Stacking layers also makes it possible to introduce optical functions that a single layer cannot provide. Varying their shapes and orientations could control the direction of reflected light or its polarization, which describes how light waves oscillate. Additional layers could further improve efficiency and enable achromatic lenses that correct color distortion for sharper images.",
+        "Multilayer metalenses could advance augmented and virtual reality, facial recognition, spectroscopy, and biological imaging. They might even serve as optical traps that use light to hold cold atoms in quantum computers.",
+        "Cassara noted that the design approach could extend to other materials, such as silicon, if suitable methods for fabricating two-layer structures become widely available.",
+        "The research builds on a longstanding collaboration with Corning Incorporated, a leading innovator in glass, ceramics, and optical physics.",
+        "“This research with Harvard showcases the value of long-term collaborations between academia and industry as well as the importance of combining materials science and engineering expertise to real-world product advancements,” said Paulo Dainese, Senior Principal Scientist, Corning. “By combining Corning and Harvard’s deep expertise in optical physics, this research has the potential to drive advancements in optical lens technology across multiple industries.”",
+        "The work was supported by Corning through industry-sponsored research. Experiments were performed in part at the Harvard University Center for Nanoscale Systems (CNS), a member of the National Nanotechnology Coordinated Infrastructure Network (NNCI), which is supported by the National Science Foundation under NSF award no. ECCS-2025158. Support also came from the Air Force Office of Scientific Research under Award FA9550-21-1-0312."
       ],
       "external": true,
-      "order": 11
+      "order": 13
+    },
+    {
+      "id": "scitechdaily-scientists-create-remarkable-new-material-that-gets-strong",
+      "title": "Scientists Create Remarkable New Material That Gets Stronger the More You Use It",
+      "dek": "A collagen-inspired polymer could make future medical devices stronger without sacrificing flexibility.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-11-29",
+      "publishedAt": "2026-11-29T12:23:08.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/scientists-create-remarkable-new-material-that-gets-stronger-the-more-you-use-it/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "A collagen-inspired polymer could make future medical devices stronger without sacrificing flexibility.",
+        "Most materials become weaker the more they are used. A new polymer developed at Washington University in St. Louis could turn that expectation on its head. Repeated bending and stretching actually make the material stronger, reinforcing the areas under the most strain while leaving the rest flexible. The unusual behavior could eventually prove useful in artificial joints, tissue repair, and other medical applications.",
+        "“Our smart material actually gets stronger the more it’s bent and strained,” said Chenfeng Ke, a professor of chemistry in Arts & Sciences at Washington University in St. Louis . “It has properties we have never seen before. It can remember, adapt, learn, and grow. We’re excited to think about the possible applications.”",
+        "The patented polymer is made from a biodegradable blend of sugar crystals and polyethylene glycol, a compound commonly used in laxatives and other health products. Together, the ingredients form a hydrogel, a flexible material that absorbs and retains large amounts of water. The mixture is also compatible with 3D printing.",
+        "Its unusual behavior comes from cyclodextrin, a sugar-based compound that forms ring-shaped structures. When the polymer bends or stretches, these rings slide into position, reinforcing the areas experiencing the greatest strain. The result is a material that becomes stronger precisely where repeated movement puts it under pressure.",
+        "Ke and his team tested the polymer using a flexible, knee-like joint, bending it 10,000 times. The repeated movement helped organize the polymers within the hydrogel, strengthening the stressed areas.",
+        "“We bent it 10,000 times, and the material performed just as we predicted,” Ke said. “The polymers in the hydrogel become more uniform and organized, making it stronger in exactly the places where the strain is happening.”",
+        "The design draws inspiration from biological materials such as collagen, the protein that gives skin its strength and elasticity.",
+        "“Some of the most impressive smart materials are found in biology,” Ke said. “We used nature for inspiration.”",
+        "Ke sees particular promise in medicine, where materials must provide support without becoming unnecessarily rigid. The polymer could potentially help support artificial joints or repair damaged tissues, with areas exposed to repeated stress becoming stronger while surrounding sections remain pliable.",
+        "“Because it’s made of sugar and polyethylene glycol, it’s completely compatible with biological tissues,” Ke said. “We expect this material to attract interest from surgeons or orthopedic medical device companies who are looking for new approaches.”",
+        "“If you’re putting material into a body, you don’t necessarily want it to be completely rigid,” Ke said. “The material gets stronger only where it’s needed.”",
+        "Those applications will require further exploration. Ke is a chemist rather than an orthopedist or medical device specialist, and he hopes to collaborate with experts who can identify practical uses for the material.",
+        "“We want to work with experts at WashU Medicine and elsewhere to explore the possibilities,” Ke said. “Hopefully this paper will help us get the word out to researchers and potential investors.”"
+      ],
+      "external": true,
+      "order": 14
     },
     {
       "id": "nasa-nasas-ng-25-mission-to-launch-pioneering-space-crops-resea",
@@ -477,7 +581,7 @@
         "NASA’s Biological and Physical Sciences Division pioneers scientific discovery and enables exploration by using space environments to conduct investigations not possible on Earth. Studying biological and physical phenomena under extreme conditions allows researchers to advance the fundamental scientific knowledge required to go farther and stay longer in space, while also benefitting life on Earth."
       ],
       "external": true,
-      "order": 12
+      "order": 15
     },
     {
       "id": "nasa-news-nasas-ng-25-mission-to-launch-pioneering-space-crops-resea",
@@ -509,7 +613,7 @@
         "NASA’s Biological and Physical Sciences Division pioneers scientific discovery and enables exploration by using space environments to conduct investigations not possible on Earth. Studying biological and physical phenomena under extreme conditions allows researchers to advance the fundamental scientific knowledge required to go farther and stay longer in space, while also benefitting life on Earth."
       ],
       "external": true,
-      "order": 13
+      "order": 16
     },
     {
       "id": "nasa-shivelyuch-socked-in",
@@ -536,7 +640,7 @@
         "On the day of this image, KVERT reported that a plume of resuspended ash drifted 120 kilometers (75 miles) to the east. That kind of activity is relatively tame for the mountain. Explosions from Shivelyuch periodically send ash several kilometers up into the atmosphere, where it can travel great distances and pose risks to aircraft . In July 2026, an ash plume rode the jet stream over the Bering Sea into Alaskan airspace, according to news reports , prompting the cancellation of multiple flights."
       ],
       "external": true,
-      "order": 14
+      "order": 17
     },
     {
       "id": "nasa-news-shivelyuch-socked-in",
@@ -563,7 +667,7 @@
         "On the day of this image, KVERT reported that a plume of resuspended ash drifted 120 kilometers (75 miles) to the east. That kind of activity is relatively tame for the mountain. Explosions from Shivelyuch periodically send ash several kilometers up into the atmosphere, where it can travel great distances and pose risks to aircraft . In July 2026, an ash plume rode the jet stream over the Bering Sea into Alaskan airspace, according to news reports , prompting the cancellation of multiple flights."
       ],
       "external": true,
-      "order": 15
+      "order": 18
     },
     {
       "id": "nasa-seeking-refuge-on-resolution-island",
@@ -592,7 +696,7 @@
         "In 1900, however, people began spotting mustelids on Resolution. It turns out the island is within swimming distance for animals such as stoats. Henry was intent on trapping the interlopers but eventually abandoned the project and moved on to caretaking work on another island. The spirit of his efforts lives on, though. A Department of Conservation program started in 2008 aims to control stoat populations and bolster native species on Resolution."
       ],
       "external": true,
-      "order": 16
+      "order": 19
     },
     {
       "id": "nasa-news-seeking-refuge-on-resolution-island",
@@ -621,7 +725,7 @@
         "In 1900, however, people began spotting mustelids on Resolution. It turns out the island is within swimming distance for animals such as stoats. Henry was intent on trapping the interlopers but eventually abandoned the project and moved on to caretaking work on another island. The spirit of his efforts lives on, though. A Department of Conservation program started in 2008 aims to control stoat populations and bolster native species on Resolution."
       ],
       "external": true,
-      "order": 17
+      "order": 20
     },
     {
       "id": "nasa-nasa-enhances-supplier-program-announces-mentor-prote-ge-a",
@@ -652,7 +756,7 @@
         "NASA’s enhanced supplier program is part of the agency’s broader Office of Small Business Programs."
       ],
       "external": true,
-      "order": 18
+      "order": 21
     },
     {
       "id": "nasa-news-nasa-enhances-supplier-program-announces-mentor-prote-ge-a",
@@ -683,155 +787,7 @@
         "NASA’s enhanced supplier program is part of the agency’s broader Office of Small Business Programs."
       ],
       "external": true,
-      "order": 19
-    },
-    {
-      "id": "nasa-nasa-eyes-crop-candidates-for-future-menus",
-      "title": "NASA Eyes Crop Candidates for Future Menus",
-      "dek": "As NASA prepares for future missions to the Moon and Mars, researchers are studying crops that could provide astronauts with fresh food, nutrition, and variety far from…",
-      "category": "科学",
-      "tags": [
-        "NASA"
-      ],
-      "date": "2026-11-26",
-      "publishedAt": "2026-11-25T17:53:42.000Z",
-      "source": {
-        "name": "NASA",
-        "license": "Public Domain",
-        "licenseLabel": "公有领域",
-        "url": "https://science.nasa.gov/directorates/smd/nasa-eyes-crop-candidates-for-future-menus/"
-      },
-      "cover": "star",
-      "accent": "blue",
-      "paragraphs": [
-        "As NASA prepares for future missions to the Moon and Mars, researchers are studying crops that could provide astronauts with fresh food, nutrition, and variety far from Earth. Such crop variety can help with menus in deep space, something top of mind this week as the nation celebrates Thanksgiving.",
-        "Recent testing points to strawberries, cucumbers, and lemon basil as potential options for future explorers. Space crops can absorb carbon dioxide, produce oxygen, and recycle water. These capabilities will become increasingly important as crewed missions extend farther from our home planet.",
-        "While space crop research advances on Earth, capabilities are also expanding in space. A new investigation from NASA’s Biological and Physical Sciences Division is set to launch to the International Space Station, where the first-of-its-kind prototype growth chamber will provide critical insights for developing crop production systems that could grow crops like these for future Moon Base habitats and Mars missions.",
-        "Strawberries are among the few sweet fruits under consideration for spaceflight and are nutritious, aromatic, and self-pollinating.",
-        "Researchers at NASA’s Kennedy Space Center in Florida are growing strawberries in flight-like growth chambers to evaluate the potential space crop, and NASA partners at The Australian Research Council Centre for Excellence in Plants for Space also are helping expand knowledge of space strawberries.",
-        "Researchers at NASA Kennedy, the University of Melbourne, and the University of Western Australia recently tested a wild strawberry against NASA’s leading strawberry candidate, ‘Delizz,’ to see which thrived better under simulated space conditions.",
-        "Delizz and the wild strawberry produced very different fruits, according to a study published in September in the journal Life Sciences in Space Research. Delizz grew large, red fruit, while the wild strawberry produced small, yellow fruit due to a recessive genetic mutation.",
-        "But looks are not everything. When grown from a seed, the wild strawberry produced twice as many buds, flowers, and fruit as Delizz. Ultimately, however, NASA’s pick kept its top spot, as the wild strawberry grew too many runners that would take up valuable room aboard a spacecraft.",
-        "Many crops have been grown in space, but none so far have come from the gourd family. Cucumbers could be the first.",
-        "Before crops like cucumbers can be grown and eaten in space, they must undergo extensive testing. NASA-funded researchers recently evaluated cucumbers for their growth, yield, and nutrition under spaceflight conditions.",
-        "The researchers found that while the plants showed some signs of enlarged leaves, they produced a steady stream of edible fruit, according to a study published in August in the journal HortScience.",
-        "Offering a variety of crops, such as cucumbers, not only benefits astronauts’ diets and mental well-being, but it also increases plant biodiversity, which can improve the likelihood of crop success on long-duration missions.",
-        "Herbs can spice up life in space, turning a bland meal into a bold one.",
-        "Lemon basil, an edible herb with a citrus scent and taste, is making strides in testing at NASA Kennedy."
-      ],
-      "external": true,
-      "order": 20
-    },
-    {
-      "id": "nasa-news-nasa-eyes-crop-candidates-for-future-menus",
-      "title": "NASA Eyes Crop Candidates for Future Menus",
-      "dek": "As NASA prepares for future missions to the Moon and Mars, researchers are studying crops that could provide astronauts with fresh food, nutrition, and variety far from…",
-      "category": "科学",
-      "tags": [
-        "NASA News"
-      ],
-      "date": "2026-11-26",
-      "publishedAt": "2026-11-25T17:53:42.000Z",
-      "source": {
-        "name": "NASA News",
-        "license": "Public Domain",
-        "licenseLabel": "公有领域",
-        "url": "https://science.nasa.gov/directorates/smd/nasa-eyes-crop-candidates-for-future-menus/"
-      },
-      "cover": "star",
-      "accent": "blue",
-      "paragraphs": [
-        "As NASA prepares for future missions to the Moon and Mars, researchers are studying crops that could provide astronauts with fresh food, nutrition, and variety far from Earth. Such crop variety can help with menus in deep space, something top of mind this week as the nation celebrates Thanksgiving.",
-        "Recent testing points to strawberries, cucumbers, and lemon basil as potential options for future explorers. Space crops can absorb carbon dioxide, produce oxygen, and recycle water. These capabilities will become increasingly important as crewed missions extend farther from our home planet.",
-        "While space crop research advances on Earth, capabilities are also expanding in space. A new investigation from NASA’s Biological and Physical Sciences Division is set to launch to the International Space Station, where the first-of-its-kind prototype growth chamber will provide critical insights for developing crop production systems that could grow crops like these for future Moon Base habitats and Mars missions.",
-        "Strawberries are among the few sweet fruits under consideration for spaceflight and are nutritious, aromatic, and self-pollinating.",
-        "Researchers at NASA’s Kennedy Space Center in Florida are growing strawberries in flight-like growth chambers to evaluate the potential space crop, and NASA partners at The Australian Research Council Centre for Excellence in Plants for Space also are helping expand knowledge of space strawberries.",
-        "Researchers at NASA Kennedy, the University of Melbourne, and the University of Western Australia recently tested a wild strawberry against NASA’s leading strawberry candidate, ‘Delizz,’ to see which thrived better under simulated space conditions.",
-        "Delizz and the wild strawberry produced very different fruits, according to a study published in September in the journal Life Sciences in Space Research. Delizz grew large, red fruit, while the wild strawberry produced small, yellow fruit due to a recessive genetic mutation.",
-        "But looks are not everything. When grown from a seed, the wild strawberry produced twice as many buds, flowers, and fruit as Delizz. Ultimately, however, NASA’s pick kept its top spot, as the wild strawberry grew too many runners that would take up valuable room aboard a spacecraft.",
-        "Many crops have been grown in space, but none so far have come from the gourd family. Cucumbers could be the first.",
-        "Before crops like cucumbers can be grown and eaten in space, they must undergo extensive testing. NASA-funded researchers recently evaluated cucumbers for their growth, yield, and nutrition under spaceflight conditions.",
-        "The researchers found that while the plants showed some signs of enlarged leaves, they produced a steady stream of edible fruit, according to a study published in August in the journal HortScience.",
-        "Offering a variety of crops, such as cucumbers, not only benefits astronauts’ diets and mental well-being, but it also increases plant biodiversity, which can improve the likelihood of crop success on long-duration missions.",
-        "Herbs can spice up life in space, turning a bland meal into a bold one.",
-        "Lemon basil, an edible herb with a citrus scent and taste, is making strides in testing at NASA Kennedy."
-      ],
-      "external": true,
-      "order": 21
-    },
-    {
-      "id": "nasa-childhood-career-come-full-circle-for-budget-analyst-at-na",
-      "title": "Childhood, Career Come Full Circle for Budget Analyst at NASA Goddard",
-      "dek": "Conversations about NASA were the norm around the dinner table during Ashley Knight’s childhood. ",
-      "category": "科学",
-      "tags": [
-        "NASA"
-      ],
-      "date": "2026-11-26",
-      "publishedAt": "2026-11-25T16:47:29.000Z",
-      "source": {
-        "name": "NASA",
-        "license": "Public Domain",
-        "licenseLabel": "公有领域",
-        "url": "https://www.nasa.gov/centers-and-facilities/goddard/childhood-career-come-full-circle-for-budget-analyst-at-nasa-goddard/"
-      },
-      "cover": "star",
-      "accent": "blue",
-      "paragraphs": [
-        "Conversations about NASA were the norm around the dinner table during Ashley Knight’s childhood. Her parents worked at NASA’s Goddard Space Flight Center in Greenbelt, Maryland, and discussions about happenings at the agency continued even when they came home from the office.",
-        "“I remember a poignant dialogue we had after the space shuttle Challenger disaster,” Knight recalled. “However, we talked just as much about the engaging work my parents were doing inside Goddard’s gates.”",
-        "Her father Lyle Knight was a mechanical engineer, while her mother Julia Knight worked the bulk of her career in human resources. They brought their daughter on center for Take Your Child to Work Day and other events, and over time she became hooked.",
-        "“I saw the chambers where spacecraft and instruments were being tested, as well as other facilities used to help further space exploration. Above all, I witnessed the passion and collaborative spirit everyone had at Goddard,” Knight said. “As a child, I found it incredibly fascinating.”",
-        "It all came full circle in late August when, after growing up around NASA and later working several contractor roles for the agency, Knight and a number of her colleagues in the Goddard Office of the Chief Financial Officer were sworn in as federal employees as part of a workforce directive to strengthen the agency’s technical core competencies by bringing mission-critical positions into the civil service.",
-        "She began her Goddard career more than two decades ago following graduation from the University of Maryland in nearby College Park. As the job search began after commencement, one organization inevitably stood out, along with one particular mission.",
-        "When she came across a contractor job opening at Goddard in support of the Hubble Space Telescope team, Knight jumped at the opportunity.",
-        "“Hubble was doing amazing things, and I always admired how they fixed the faulty mirror,” she said, referring to how astronauts and team members corrected an early spherical aberration during the observatory’s first servicing mission. “It was exciting to become involved with such a flagship mission, especially coming right out of college.”",
-        "As a project support analyst, Knight assisted engineers with test plans, data gathering, and hardware procurement for Hubble’s fifth and final shuttle servicing mission.",
-        "Following the mission’s completion in 2009 and subsequent end of the Hubble shuttle servicing era, she took on a similar role with the Robotic Refueling Mission in what was then the Satellite Servicing Capabilities Office at Goddard – now known as NASA’s In-Space Servicing, Assembly, and Manufacturing Capabilities Office.",
-        "Knight left Goddard momentarily afterward to perform contracting work in support of the U. S. Naval Research Laboratory in Washington. After a phone call, she found her way back as a contractor program analyst in the Goddard Office of the Chief Financial Officer, helping manage labor budgets within programs by avoiding funding lapses and ensuring employees received their paychecks on time.",
-        "Following the August ceremony, Knight now carries the title of budget analyst in the Program Analysis Office within the Goddard Office of the Chief Financial Officer, performing many of the same critical duties as a civil servant.",
-        "“While many functions are similar, transitioning into the civil service makes it easier for my colleagues and I to help keep NASA’s missions going from the financial aspect,” said Knight. “We have more autonomy to perform certain government-related tasks by being on the government side.”",
-        "The civil service also provides additional training and growth opportunities for such positions."
-      ],
-      "external": true,
       "order": 22
-    },
-    {
-      "id": "nasa-news-childhood-career-come-full-circle-for-budget-analyst-at-na",
-      "title": "Childhood, Career Come Full Circle for Budget Analyst at NASA Goddard",
-      "dek": "Conversations about NASA were the norm around the dinner table during Ashley Knight’s childhood. ",
-      "category": "科学",
-      "tags": [
-        "NASA News"
-      ],
-      "date": "2026-11-26",
-      "publishedAt": "2026-11-25T16:47:29.000Z",
-      "source": {
-        "name": "NASA News",
-        "license": "Public Domain",
-        "licenseLabel": "公有领域",
-        "url": "https://www.nasa.gov/centers-and-facilities/goddard/childhood-career-come-full-circle-for-budget-analyst-at-nasa-goddard/"
-      },
-      "cover": "star",
-      "accent": "blue",
-      "paragraphs": [
-        "Conversations about NASA were the norm around the dinner table during Ashley Knight’s childhood. Her parents worked at NASA’s Goddard Space Flight Center in Greenbelt, Maryland, and discussions about happenings at the agency continued even when they came home from the office.",
-        "“I remember a poignant dialogue we had after the space shuttle Challenger disaster,” Knight recalled. “However, we talked just as much about the engaging work my parents were doing inside Goddard’s gates.”",
-        "Her father Lyle Knight was a mechanical engineer, while her mother Julia Knight worked the bulk of her career in human resources. They brought their daughter on center for Take Your Child to Work Day and other events, and over time she became hooked.",
-        "“I saw the chambers where spacecraft and instruments were being tested, as well as other facilities used to help further space exploration. Above all, I witnessed the passion and collaborative spirit everyone had at Goddard,” Knight said. “As a child, I found it incredibly fascinating.”",
-        "It all came full circle in late August when, after growing up around NASA and later working several contractor roles for the agency, Knight and a number of her colleagues in the Goddard Office of the Chief Financial Officer were sworn in as federal employees as part of a workforce directive to strengthen the agency’s technical core competencies by bringing mission-critical positions into the civil service.",
-        "She began her Goddard career more than two decades ago following graduation from the University of Maryland in nearby College Park. As the job search began after commencement, one organization inevitably stood out, along with one particular mission.",
-        "When she came across a contractor job opening at Goddard in support of the Hubble Space Telescope team, Knight jumped at the opportunity.",
-        "“Hubble was doing amazing things, and I always admired how they fixed the faulty mirror,” she said, referring to how astronauts and team members corrected an early spherical aberration during the observatory’s first servicing mission. “It was exciting to become involved with such a flagship mission, especially coming right out of college.”",
-        "As a project support analyst, Knight assisted engineers with test plans, data gathering, and hardware procurement for Hubble’s fifth and final shuttle servicing mission.",
-        "Following the mission’s completion in 2009 and subsequent end of the Hubble shuttle servicing era, she took on a similar role with the Robotic Refueling Mission in what was then the Satellite Servicing Capabilities Office at Goddard – now known as NASA’s In-Space Servicing, Assembly, and Manufacturing Capabilities Office.",
-        "Knight left Goddard momentarily afterward to perform contracting work in support of the U. S. Naval Research Laboratory in Washington. After a phone call, she found her way back as a contractor program analyst in the Goddard Office of the Chief Financial Officer, helping manage labor budgets within programs by avoiding funding lapses and ensuring employees received their paychecks on time.",
-        "Following the August ceremony, Knight now carries the title of budget analyst in the Program Analysis Office within the Goddard Office of the Chief Financial Officer, performing many of the same critical duties as a civil servant.",
-        "“While many functions are similar, transitioning into the civil service makes it easier for my colleagues and I to help keep NASA’s missions going from the financial aspect,” said Knight. “We have more autonomy to perform certain government-related tasks by being on the government side.”",
-        "The civil service also provides additional training and growth opportunities for such positions."
-      ],
-      "external": true,
-      "order": 23
     },
     {
       "id": "conversation-ancient-cahokia-was-transformed-amid-droughts-and-flooding",
@@ -875,7 +831,7 @@
         "AJ White does not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment."
       ],
       "external": true,
-      "order": 24
+      "order": 23
     },
     {
       "id": "conversation-sewing-an-infinity-of-phalluses-how-japanese-artist-yayoi-",
@@ -922,7 +878,7 @@
         "Kusama’s ability to transform any neurosis she may have had into liberation began with Accumulation No. 1 and continued through Fireflies on the Water (2002), Soul Under the Moon (2002), Infinity Mirror Room—Aftermath of Obliteration of Eternity (2009) and Infinity Mirrored Room—The Souls of Millions of Light Years Away (2013). The ethereal visions embodied in her psychedelic mirror rooms stand in for the mind-altering drugs that release people from the rationality of society and fuel the desire to change."
       ],
       "external": true,
-      "order": 25
+      "order": 24
     },
     {
       "id": "conversation-georgians-mark-2-years-of-pro-eu-demonstrations-defying-ca",
@@ -969,7 +925,7 @@
         "Georgian Dream understands this threat and has proposed a ban on opposition parties, closing the route that Serbia’s students used."
       ],
       "external": true,
-      "order": 26
+      "order": 25
     },
     {
       "id": "conversation-columbia-is-keeping-its-gates-closed-raising-the-question-",
@@ -1016,7 +972,7 @@
         "Some universities have been sending students out into the communities around them as one way to support their city. For example, Columbia Journalism School students are often tasked with developing a reporting project in a particular New York City neighborhood."
       ],
       "external": true,
-      "order": 27
+      "order": 26
     },
     {
       "id": "conversation-immersive-shopping-has-survived-the-demise-of-the-metavers",
@@ -1057,7 +1013,7 @@
         "Hyejune Park does not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment."
       ],
       "external": true,
-      "order": 28
+      "order": 27
     },
     {
       "id": "conversation-why-expect-holiday-traditions-to-stay-the-same-even-as-lif",
@@ -1099,6 +1055,49 @@
         "Of course, adjusting to change is not always easy, and for some, the holidays can be particularly hard . Adapting does not mean abandoning cherished traditions, directly replacing what has been lost, or feeling pressured to create new memories. It may simply mean accepting that the holidays will feel different and allowing yourself the time and space to adjust.",
         "In the desire to recreate what once was, many people may overlook the moments that could become cherished memories in the years ahead. Savor the memories of holidays past without expecting them to define how you experience the holidays today. Celebrations don’t need to remain the same to remain meaningful.",
         "Lee Ann Rawlins Williams does not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment."
+      ],
+      "external": true,
+      "order": 28
+    },
+    {
+      "id": "conversation-why-american-consumers-are-still-spending-and-powering-the",
+      "title": "Why American consumers are still spending and powering the US economy – and why this could soon fizzle",
+      "dek": "Holiday shopping season is kicking off, inundating consumers with Black Friday offers . ",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-11-25",
+      "publishedAt": "2026-11-25T13:37:40.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/why-american-consumers-are-still-spending-and-powering-the-us-economy-and-why-this-could-soon-fizzle-295810"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "Holiday shopping season is kicking off, inundating consumers with Black Friday offers . With inflation fatigue , declining real wages and stock market turbulence thrown into the mix, is the U. S. consumer on the verge of scaling back?",
+        "This question has long puzzled economists, who wonder why spending has held up even as consumer sentiment slumps. As a researcher of supply chains who has also worked for years at consumer products companies, I’ve run my own studies and have been surprised, time and again, by how spending has continued at a healthy clip even when the economy is faltering.",
+        "Most recently, in March 2026, I built a model to assess how the Iran war could affect global supply chains at three, six and nine months out. In the case of consumer behavior, the hit was less than what was expected. Even though Americans were paying substantially more at the gas pump due to the disruption in the Strait of Hormuz, as well as dealing with tariff-induced inflation and high interest rates , consumer spending held up remarkably well .",
+        "I now believe I missed two things: resilience and innovation. More specifically, Americans are continuing to work, whether in formal or gig jobs, and that’s the main factor holding up spending. And as long as consumers have income, they’ll keep finding a way.",
+        "What’s changing, though, is that this balancing act is getting harder for many people to keep up.",
+        "Resilience and innovation may sound admirable, but in practice they’re often difficult and onerous.",
+        "Under “innovation,” some traditional adjustments for consumers include buying cheaper “private label” or store brands , shopping at off-brand and discount stores , or relentlessly hunting for deals . Other adjustments include eating more meals at home rather than going out, or downsizing vacation plans .",
+        "“Resilience,” meanwhile, can mean taking on extra work. Economists call this the added worker effect , and it shows up during tough times. During the 2007-09 Great Recession, for example, more married women joined the labor force as unemployment rose among their spouses. In 2026, there’s an uptick in retirees heading back to work as well as an increase in the share of mothers with children who are staying in or reentering the workforce .",
+        "More broadly, Americans are using traditional and nontraditional means to make some extra cash.",
+        "About 1 in 3 workers has had a side hustle in 2026, according to the jobs database ZipRecruiter – whether it’s nanny jobs, side gigs on Etsy, delivering meals for DoorDash or driving customers for Uber. For many Americans, this work is a necessity, not just a way to earn extra discretionary cash. The increasing need for extra work over the past five years underscores the drop in purchasing power from the salaries many people earn.",
+        "Another form of resilience can be seen through volunteering and charitable giving. In my own neighborhood, a food bank that started during the COVID-19 pandemic has helped many in the community over the past five years. Across the country, food bank donations and charitable giving continue to rise despite economic challenges.",
+        "According to Giving USA, charitable giving rose to US$617 billion in 2025, surpassing the $600 billion mark for the first time. This increase addresses a growing need for food banks to feed Americans who can’t afford basic groceries anymore. At the same time, the actual number of donors is dropping.",
+        "Wealthier Americans are continuing to spend at a strong clip , which is why official consumer spending data suggests the economy is steady. But it’s a different picture for the rest.",
+        "One in four families are spending more than they make , as seen by rising credit delinquency and auto repossessions, according to the Atlanta Federal Reserve. Whether it’s food, healthcare, rent or cars, Americans are spending a much larger share of their income on necessities than they did 10 years ago.",
+        "For especially strapped Americans, like those facing the double whammy of a car payment and a student loan, these trade-offs are especially challenging. A good example are auto loan delinquencies, now near a 10-year high . Losing a car can mean losing a job, with devastating financial consequences . Frontline workers also miss more shifts as gas prices rise .",
+        "And this gets to a core lesson for understanding today’s economy: The bedrock for consumer spending remains employment. The stable job market we see right now – with unemployment at 4. 1% – is critical. If this healthy job market holds and interest rates and energy prices ultimately ease, the average consumer will still tread water. But if inflation continues to run hotter than the Federal Reserve would like, and rates rise , Americans’ disposable income will likely shrink – and hurt economic growth in the process.",
+        "That could lead to a domino effect: Unemployment rises, reducing the discretionary spending that had been keeping economic growth steady.",
+        "Whether it comes to this, it’s important to remember that the holiday season isn’t necessarily an accurate forward-looking indicator. Shoppers often go to great lengths to make family and friends happy. The big challenge for consumers will start in early 2027. Will the Fed hike rates? Will inflation stay high? Will gas prices come down?",
+        "Until these questions are answered, we’re in the “bend but don’t break” phase. Many consumers are facing challenging times in 2026, but their resilience has been a surprise on the upside. I’d like to be surprised again in 2027 – but that’s far from a sure thing.",
+        "Chris Gaffney has received funding from the U. S. Department of Commerce's Economic Development Administration."
       ],
       "external": true,
       "order": 29
