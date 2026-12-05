@@ -1,10 +1,458 @@
 {
-  "generatedAt": "2026-12-05T00:41:07.397Z",
-  "date": "2026-12-05",
-  "failedSources": [
-    "NASA News"
-  ],
+  "generatedAt": "2026-12-05T23:52:08.666Z",
+  "date": "2026-12-06",
+  "failedSources": [],
   "articles": [
+    {
+      "id": "scitechdaily-a-common-dietary-fat-may-hold-the-key-to-chronic-itching",
+      "title": "A Common Dietary Fat May Hold the Key to Chronic Itching",
+      "dek": "Psoriasis and eczema have different causes, yet experiments in mice suggest that blocking a shared itch signal could help relieve symptoms of both.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-05T22:16:54.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/a-common-dietary-fat-may-hold-the-key-to-chronic-itching/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "Psoriasis and eczema have different causes, yet experiments in mice suggest that blocking a shared itch signal could help relieve symptoms of both.",
+        "Persistent itching can make everyday life uncomfortable for people with skin conditions such as psoriasis and eczema. New research suggests that a breakdown product of a fat found in many commonly consumed foods may help explain what triggers this sensation. Scientists have identified a receptor on nerve cells that could offer a new way to treat chronic itch in both conditions.",
+        "The research centers on linoleic acid, a naturally occurring polyunsaturated fatty acid found in nuts, seeds, and vegetable oils. Although humans need to consume small amounts of linoleic acid, excessive intake has been associated with chronic heart disease, diabetes, and other conditions.",
+        "“We also know that certain polyunsaturated fat-derived molecules are associated with itch, and that linoleic acid is the most abundant polyunsaturated fat found in both skin and Western diets,” says Santosh Mishra, professor of molecular and biomedical sciences in North Carolina State University’s College of Veterinary Medicine and corresponding author of the study. “We wanted to explore connections between linoleic acid and itch.”",
+        "The researchers focused on a breakdown product of linoleic acid called 9-keto-12,13-epoxy octadecenoic acid (EKODE). Previous research has found high concentrations of this molecule in psoriasis lesions and shown that it can trigger itching in mice.",
+        "To understand how EKODE produces this sensation, the team examined sensory neurons in clusters of nerve cells known as dorsal root ganglia (DRG), which relay sensory information toward the spinal cord. In both humans and rodents, these neurons contain ion channels called TRPV1 and TRPA1 that help detect pain, temperature, and itch.",
+        "Using EKODE, mouse DRG, and human DRG neurons grown in the laboratory, the researchers traced a signaling pathway connecting the skin to the spinal cord. They found that EKODE binds to and activates a receptor called GPR35, prompting sensory neurons to release a small signaling molecule called BNP that drives the itch response. The team also confirmed that GPR35 was present on sensory neurons expressing TRPV1 and TRPA1 in both rodents and humans.",
+        "In a mouse model of psoriasis, animals genetically engineered to lack GPR35 experienced less itching and inflammation in response to EKODE than those with the receptor. Removing BNP produced similar reductions in both symptoms.",
+        "The researchers then tested a compound that blocks GPR35 in a mouse model of eczema, also known as atopic dermatitis. This treatment significantly reduced itching, suggesting that the two skin conditions share a common mechanism despite having different underlying causes.",
+        "Although the findings reveal a connection between a dietary fat derivative and chronic itch, they do not establish whether changing dietary habits could relieve symptoms. The researchers hope that targeting GPR35 could eventually lead to new treatments for chronic itch in both humans and animals.",
+        "“The work shows the importance of GPR35 because this receptor is connected to two totally different diseases – one autoimmune and one allergic,” Mishra says. “But in both diseases the itch pathway is using the same receptor, which means that GPR35 is a promising therapeutic target for both diseases.”",
+        "This work was funded by Startup funds to SKM from NC State University. NIAMS/NIH-AR077692 and private gift support. KS was supported by an institutional T32 AR082315. CER & GSK are supported by Intramural Program of the National Institute on Aging, NIH.",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "I’ve never heard of polyunsaturated fats in seeds and nuts causing heart disease; the opposite is true."
+      ],
+      "external": true,
+      "order": 0
+    },
+    {
+      "id": "phys-ancient-brain-region-reveals-an-evolutionary-home-for-dive",
+      "title": "Ancient brain region reveals an evolutionary home for diverse neural stem cells",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "健康",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-05T22:00:06.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-ancient-brain-region-reveals-evolutionary.html"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Basal radial glia were abundant and more morphologically diverse in the developing dentate gyrus than in the neocortex across four mammalian species. Ancestral-state reconstruction suggests that this dentate gyrus population was already abundant and diverse in their last common ancestor.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "The mammalian brain did not evolve uniformly. While the neocortex expanded in some lineages, older regions such as the hippocampal formation remained comparatively conserved. Basal radial glia (bRG), neural progenitor cells that support neocortical growth, are abundant in primates but rare in the mouse neocortex. However, whether bRG are found in other brain regions and how their abundance and diversity evolved have remained unclear.",
+        "Addressing this challenge, the research team was led by professor Takashi Namba from Fujita Health University, Japan, along with Dr. Nereo Kalebic from Human Technopole, Italy, and in collaboration with professor Kazunobu Sawamoto from Nagoya City University, Japan. The researchers investigated the hippocampal dentate gyrus (DG), an evolutionarily ancient brain region. They integrated publicly available single-cell RNA sequencing datasets from the developing human and mouse neocortex and DG, combined gene expression analyses with immunohistochemistry, and examined developing brains from four Boreoeutherian mammals: mouse, common marmoset, ferret and domestic pig.",
+        "The study is published in the journal Proceedings of the National Academy of Sciences .",
+        "The analyses identified mouse DG progenitor cells with gene expression patterns resembling human neocortical bRG. These cells expressed bRG-associated markers, including HOPX, FAM107A and TNC. Microscopy showed that HOPX-positive cells moved from the ventricular zone toward the developing DG. Around 90% of HOPX-positive cells also expressed SOX2, a neural progenitor marker, while approximately 70% of SOX2-positive cells expressed HOPX. About half of these progenitors in the granule cell layer and subgranular zone displayed radial morphology. Similar progenitors were found in all four species, with approximately 60% to 70% showing radial morphology.",
+        "The team classified bRG into four morphotypes according to their cellular processes: monopolar, bipolar, monopolar bifurcated and bipolar bifurcated. Across species, approximately 30% to 50% of DG bRG had one of the two bifurcated forms. This diversity exceeded that reported in the neocortex, where more than 95% of mouse bRG are monopolar. The DG diversity index was higher than the neocortical index in each species. Comparative transcriptomics identified 80 shared genes associated with cell morphogenesis, pointing to a common molecular program related to cell shape."
+      ],
+      "external": true,
+      "order": 1
+    },
+    {
+      "id": "phys-why-do-animals-investigate-their-dead-horse-study-suggests",
+      "title": "Why do animals investigate their dead? Horse study suggests a surprising answer",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-05T22:00:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-animals-dead-horse.html"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "In controlled experiments, 32 domestic horses showed no preference for remains of their own species and investigated real and replica horse skulls for similar durations. Horses spent more time exploring larger objects, suggesting that object size may help explain investigation of remains without ruling out species recognition.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "For centuries, accounts of animals' responses to death have captured the public imagination, from elephants investigating the bones of their own kind to primates carrying deceased infants.",
+        "These behaviors have sometimes been interpreted as evidence that animals recognize their dead or maintain emotional bonds with them. Until now, the reasons behind these responses have remained poorly understood.",
+        "A new study has found no evidence that domestic horses show a preference for the remains of their own species, raising questions about how scientists interpret animals' behavior toward the dead.",
+        "The research, published Dec. 4 as part of a special collection in Interface Focus called \"Understanding Death in the Animal World,\" is part of a growing body of work using controlled experiments and observations to investigate how animals respond to death.",
+        "The collection brings together eight contributions examining animal responses to death, reflecting a shift toward more systematic research to distinguish responses to death from reactions to other factors, such as novelty, size and the appearance of objects."
+      ],
+      "external": true,
+      "order": 2
+    },
+    {
+      "id": "phys-how-blood-stem-cells-multiply-while-preserving-their-abili",
+      "title": "How blood stem cells multiply while preserving their ability to transform into other cell types",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-05T21:00:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-blood-stem-cells-ability-cell.html"
+      },
+      "cover": "bulb",
+      "accent": "yellow",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Inhibiting glutamate dehydrogenase (GLUD1) promoted mouse hematopoietic stem cell self-renewal through JAK2–STAT signaling. Functional stem cells expanded approximately 500-fold over 30 days in culture and retained the ability to generate multiple blood cell lineages after transplantation.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Researchers at Kumamoto University have uncovered a mechanism that enables blood-forming stem cells to multiply while retaining their ability to produce all types of blood cells. By targeting a key metabolic enzyme, the team successfully expanded functional mouse blood stem cells approximately 500-fold in laboratory culture over 30 days. The findings, published in Nature Communications , could pave the way for new technologies to expand human blood stem cells for transplantation and regenerative medicine.",
+        "Hematopoietic stem cells (HSCs) are the source of all blood cells, including red blood cells, white blood cells, and platelets. They play a vital role in bone marrow transplantation, a treatment used for blood disorders such as leukemia. HSCs have two important abilities: self-renewal, which produces more stem cells, and differentiation, through which they develop into specialized blood cells. However, when grown outside the body, HSCs tend to differentiate rather than self-renew, making it difficult to produce large quantities of functional stem cells for medical use.",
+        "Led by Associate Professor Terumasa Umemoto of Kumamoto University's International Research Center for Medical Sciences (IRCMS), the research team investigated how HSCs behave during bone marrow regeneration. They discovered that HSCs actively undergoing self-renewal inside mice had unusually low levels of glutamate, an amino acid involved in cellular metabolism.",
+        "Building on this finding, the researchers inhibited glutamate dehydrogenase (Glud1), an enzyme responsible for breaking down glutamate, using a compound called R162. This intervention helped HSCs maintain their stem cell properties while continuing to divide, rather than developing into other blood cell types. The team further identified that this effect depends on strong activation of the JAK2 –STAT signaling pathway, which plays an important role in regulating cell growth and function.",
+        "Using this approach, the researchers achieved an approximately 500-fold increase in functional mouse HSCs after 30 days of culture. Importantly, the expanded cells retained their ability to generate multiple types of blood cells following transplantation into mice."
+      ],
+      "external": true,
+      "order": 3
+    },
+    {
+      "id": "phys-working-two-jobs-one-ceramic-catalyst-switches-between-con",
+      "title": "Working two jobs: One ceramic catalyst switches between converting carbon dioxide and splitting water for hydrogen",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "环境",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-05T19:00:04.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-jobs-ceramic-catalyst-carbon-dioxide.html"
+      },
+      "cover": "wave",
+      "accent": "blue",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "by The Korea Advanced Institute of Science and Technology (KAIST)",
+        "A high-entropy ceramic electrode with anchored metal nanoparticles alternated between converting CO₂ to CO and splitting steam to produce H₂. At 600 °C, it roughly halved polarization resistance during CO₂ conversion and delivered 1. 78 times the current density during steam electrolysis at 1. 3 V versus a conventional electrode. Performance remained stable over 25 switching cycles.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "What if carbon dioxide emitted by factories could be converted into valuable raw materials for chemical products rather than released into the atmosphere, and water could be split to produce hydrogen fuel when needed? A research team at the Korea Advanced Institute of Science and Technology (KAIST) has developed a catalyst capable of both functions. Its ability to operate stably while switching between reactions in response to feedstock availability or production demand opens up new possibilities for carbon utilization and hydrogen production technologies.",
+        "A research team led by Kang Taek Lee, a professor in the Department of Mechanical Engineering, in collaboration with Chuancheng Duan and his research team at the University of Utah, had developed a ceramic catalyst capable of both converting carbon dioxide into carbon monoxide, an industrial chemical feedstock, and producing hydrogen through water electrolysis. Duan is a professor at the University of Utah.",
+        "Dr. Dongyeon Kim, Mincheol Lee (M. S. ) and Ph. D. candidate Hyeonggeun Kim from the KAIST Department of Mechanical Engineering are co-first authors of the study. Ph. D. candidate Yue Bao from the University of Utah and Ph. D. candidate Seeun Oh from KAIST contributed as co-authors.",
+        "The findings are published online in Applied Catalysis B: Environment and Energy ."
+      ],
+      "external": true,
+      "order": 4
+    },
+    {
+      "id": "phys-medieval-executions-were-bloody-spectacles-but-records-sho",
+      "title": "Medieval executions were bloody spectacles—but records show many witnesses couldn't stomach them",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "文化",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-05T19:00:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-medieval-bloody-spectacles-witnesses-couldnt.html"
+      },
+      "cover": "books",
+      "accent": "yellow",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Medieval English records show varied reactions to public executions and the display of remains. Some crowds celebrated, while communities sometimes refused to display remains or petitioned for their removal. Execution and mutilation were distinct choices: authorities sometimes executed opponents but buried them intact.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Recent attempts in the United States to livestream a public execution have attracted significant worldwide scrutiny. Amnesty International noted that only Afghanistan and Iran are known to have carried out public executions in 2025. In Britain, the last execution happened in 1964 , while the last public execution, by hanging, was nearly a century earlier, in 1868 .",
+        "The absence of public executions is a recent phenomenon in world history. Public executions used to be regarded as a form of entertainment. It is not uncontroversial to say that those who lived in past societies often had a greater stomach for gruesome displays of state punishment than we do today. Yet it would be a mistake to think everyone held the same views or that they were blasé about the sight of severed heads or mutilated corpses.",
+        "In the Middle Ages, public executions were common. Defeat in war, particularly civil war, could have devastating consequences, including execution. My recent research has cautioned against seeing beheadings as inevitable; they were one of a series of options open to commanders who had choices to make.",
+        "Body parts of executed traitors in marketplaces and on city walls were a rather frequent spectacle in medieval England. On some occasions, a public execution was even a cause for celebration.",
+        "This was the case in 1470, when John Tiptoft, earl of Worcester, was executed in London for treason. The clamor to witness the moment probably tells us more about the man being executed than the innate bloodthirst of the crowd. Tiptoft had a reputation for cruelty, which led him to be nicknamed the \" Butcher of England .\" According to a London chronicler, the crowd's hatred for Tiptoft meant that \"many rejoiced\" when hearing about his impending fate."
+      ],
+      "external": true,
+      "order": 5
+    },
+    {
+      "id": "scitechdaily-scientists-are-searching-antarctica-for-some-of-the-oldest",
+      "title": "Scientists Are Searching Antarctica for Some of the Oldest Ice on Earth",
+      "dek": "Scientists searching Antarctica for clues to our planet’s climate future may find some of the oldest answers surprisingly close to the surface.",
+      "category": "环境",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-05T17:44:32.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/scientists-are-searching-antarctica-for-some-of-the-oldest-ice-on-earth/"
+      },
+      "cover": "wave",
+      "accent": "blue",
+      "paragraphs": [
+        "Scientists searching Antarctica for clues to our planet’s climate future may find some of the oldest answers surprisingly close to the surface.",
+        "Antarctica’s ice preserves a remarkable record of Earth’s climate long before humans began keeping records. Tiny air bubbles trapped within the ice contain samples of ancient atmospheres, revealing how greenhouse gas levels have changed over time, while the ice itself holds clues to past temperatures. The older the ice scientists can recover, the further back into Earth’s climate history they can explore.",
+        "In a scientific perspective published in the Proceedings of the National Academy of Sciences (PNAS), researchers from the Vrije Universiteit Brussel (VUB) highlight a largely untapped source of these ancient records. Known as Antarctic blue ice areas, these regions are places where the movement of ice and the gradual loss of surface ice can expose layers hundreds of thousands or even millions of years old.",
+        "“The search for ancient ice has traditionally focused on drilling deep into the Antarctic ice sheet,” says lead author Dr. Veronica Tollenaar, an FWO postdoctoral researcher. “Blue ice areas offer a complementary route: in the right locations, exceptionally old ice can be found at or near the surface. The challenge is knowing where to look.”",
+        "“In some locations, blue ice areas allow us to recover ice older than that retrieved through deep drilling, at a relatively low cost,” adds co-lead author Dr. Etienne Legrain, also an FWO postdoctoral researcher. “These samples offer rare snapshots of past climates. They can help us understand how the climate system responds to change and what this means for our future.”",
+        "Researchers are now putting this approach into practice through two Antarctic expeditions involving members of VUB’s glacier research group in the Department of Water and Climate. Joachim Piret is exploring blue ice areas as part of a Chilean mission at Union Glacier, while Dr. Maaike Izeboud and Zoé Bosman are heading to promising sites near the Belgian Princess Elisabeth Station. Both expeditions aim to locate and investigate potentially ancient ice.",
+        "“We combine ice-flow modeling and satellite imagery to identify promising locations, then head into the field to investigate them,” says Prof. Harry Zekollari, who leads the bglacier group. “It is exciting to bring these approaches together in the search for ice that could reveal chapters of Earth’s climate history we know little about. With these expeditions, we are building a long-term research effort and aim to play a leading role in Europe’s exploration of these remarkable archives.”",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "However, if the ancient ice is at the surface instead of being buried under high pressures, how can we be sure that the entrained gases haven’t experienced selective diffusion of the lighter isotopes, distorting the calculations? Perhaps the researchers should start with ice that overlaps in age with previously-drilled vertical cores to confirm their assumptions.",
+        "Save my name, email, and website in this browser for the next time I comment.",
+        "Type above and press Enter to search. Press Esc to cancel."
+      ],
+      "external": true,
+      "order": 6
+    },
+    {
+      "id": "scitechdaily-powerful-forces-thousands-of-miles-away-may-have-torn-baja",
+      "title": "Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico",
+      "dek": "New research suggests that the formation of the Gulf of California was influenced by powerful geological forces thousands of miles away.",
+      "category": "环境",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-05T16:33:24.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/powerful-forces-thousands-of-miles-away-may-have-torn-baja-california-from-mexico/"
+      },
+      "cover": "wave",
+      "accent": "blue",
+      "paragraphs": [
+        "New research suggests that the formation of the Gulf of California was influenced by powerful geological forces thousands of miles away.",
+        "The geological forces that helped tear Baja California away from mainland Mexico nearly 12 million years ago may have originated on the other side of the Pacific Ocean. New research suggests that tectonic activity near Japan accelerated the formation of the Gulf of California by tens of millions of years.",
+        "The study, published in Science , reveals how interactions between distant tectonic plates can influence where and how quickly continents break apart.",
+        "The researchers traced the additional forces acting on Baja California to an unusual tectonic configuration in the western Pacific known as double subduction.",
+        "“What we think happened in the western Pacific is that there was once a single subduction zone, but then a second one formed,” said Xiang He, a study co-author and graduate research assistant at the Jackson School of Geosciences’ Department of Earth and Planetary Sciences and University of Texas Institute for Geophysics (UTIG).",
+        "Subduction occurs when two tectonic plates converge and one sinks beneath the other into Earth’s mantle. When two subduction zones operate simultaneously and interact, the sinking slabs can exert additional forces across an interconnected system of tectonic plates.",
+        "Although the strongest effects of double subduction occurred near Japan, computer simulations revealed a pronounced increase in extensional stress around Baja California. This type of stress stretches Earth’s rigid outer layer, promoting thinning, fault formation, and eventually continental separation.",
+        "“What surprised us was how clearly the stress increase appeared near Baja California, so far from the subduction zones in the western Pacific. Other places do not have obvious stress changes — only Baja did,” said He, who led the study’s numerical modeling.",
+        "Preexisting weaknesses in the lithosphere had already set the Gulf of California on a path toward opening. However, the researchers estimate that the additional tectonic forces may have accelerated its formation by 30 to 80 million years.",
+        "To investigate how these forces travel across vast distances, the scientists developed a three-dimensional physics-based model using ASPECT, an open-source simulation software. The model incorporated information about the shape of subducting slabs, variations within Earth’s mantle, and the structure of the lithosphere.",
+        "By comparing single and double subduction configurations, the team calculated changes in mantle flow, tectonic plate movement, and stress within Earth’s outer shell. Their results showed that the combined pulling force of two sinking slabs substantially increased plate velocity, although the effect was not simply additive.",
+        "“It turns out that if you have two subducting slabs pulling, the trailing plate doesn’t move twice as fast, but sort of 1. 7 times that,” said Thorsten Becker, a co-author of the study and a professor at the Department of Earth and Planetary Sciences and a senior research scientist at UTIG.",
+        "The findings could help scientists better understand active continental rifts, including the East African Rift, where ongoing tectonic stretching is gradually splitting the continent and generating earthquakes and volcanic activity.",
+        "“What’s new is that we can better model such global plate interactions, which links to the evolution of subduction,” said Becker. “We have to worry about these other drivers. If Africa now were to experience additional pulls, the added umph could reorganize this rift.”"
+      ],
+      "external": true,
+      "order": 7
+    },
+    {
+      "id": "phys-gaia-unveils-2-billion-star-map-of-our-galaxy-and-beyond",
+      "title": "Gaia unveils 2-billion-star map of our galaxy and beyond",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-05T16:30:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html"
+      },
+      "cover": "bulb",
+      "accent": "yellow",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Gaia Data Release 4 comprises 1. 5 trillion observations of 2. 8 billion sources, including nearly 2 billion Milky Way stars. It identifies 23 additional dormant stellar-mass black holes and thousands of exoplanet candidates. Parallax measurements map the warped disk of the Large Magellanic Cloud in three dimensions.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "The European Space Agency's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission's 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of \"dormant\" black holes ever found lurking around other stars, and forms the most extensive survey of our galaxy and its surroundings.",
+        "There have been several intermediate Gaia data releases over the past decade, each of which has fundamentally changed our view of the Milky Way galaxy and wider cosmos. Yet despite their profound scientific impact, these were previews of the main event: Gaia Data Release 4 , the mission's first principal data release.",
+        "Released today, this dataset is what Gaia was built for. Gathered over 66 months, it contains more than 400 TB of new information about our cosmic surroundings: a colossal 1. 5 trillion observations of 2. 8 billion stars and other celestial objects in our galaxy and beyond.",
+        "\"Today we're realizing the vision ESA and its member states had decades ago when we conceived Gaia,\" says ESA's director of science, professor Carole Mundell. \"This data release will have a profound impact on astronomy. It's a remarkable demonstration of European leadership and international collaboration in space science.\"",
+        "Some of the Milky Way's black holes are \"dormant\": They do not feed on surrounding material, making them especially difficult to find. Until now, Gaia had spotted three dormant stellar-mass black holes."
+      ],
+      "external": true,
+      "order": 8
+    },
+    {
+      "id": "scitechdaily-scientists-solve-a-40-year-mystery-about-viruses-living-in",
+      "title": "Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut",
+      "dek": "A widespread group of viruses living inside the human gut has an unexpected target, offering a new perspective on the relationship between viral infections and human health.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T13:26:18.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/scientists-solve-a-40-year-mystery-about-viruses-living-in-the-human-gut/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "A widespread group of viruses living inside the human gut has an unexpected target, offering a new perspective on the relationship between viral infections and human health.",
+        "Nearly four decades ago, scientists discovered an unfamiliar virus in stool samples from people suffering from diarrhea. It appeared alongside rotavirus and norovirus, two well-known causes of gastrointestinal illness, leading researchers to suspect that it also attacked human cells. However, without a way to grow the virus in the laboratory, scientists struggled to establish exactly what it infected.",
+        "Researchers at Washington University School of Medicine in St. Louis and their collaborators have now identified an entirely different host. The viruses, known as picobirnaviruses, infect bacteria living in the human gut rather than human cells. The findings, published in Nature Microbiology , establish picobirnaviruses as only the third known family of RNA viruses that infect bacteria.",
+        "“This discovery changes our understanding of the gut ecosystem,” said David Wang, PhD, the Robert C. Packman Professor at WashU Medicine. “RNA viruses that infect bacteria in the human body were thought to be rare. But picobirnaviruses are abundant in the gut and knowing that they infect bacteria is a first step in enabling us to better understand what role they play in causing disease.”",
+        "The first clue came while Wang’s lab was studying Caenorhabditis elegans , a microscopic roundworm commonly used in genetics research. Advances in genetic sequencing allowed the researchers to unexpectedly detect traces of picobirnavirus genetic material. Since the worms feed on bacteria and the human digestive tract houses trillions of them, the researchers wondered whether bacteria had been the viruses’ hosts all along.",
+        "First author Tianyu Gan, PhD, a postdoctoral research fellow in Wang’s lab, investigated that possibility with collaborators at Cambridge University Hospitals NHS Foundation Trust, Flinders University, and San Diego State University. By introducing human stool samples into germ-free mice, the researchers established the first laboratory model in which picobirnaviruses could actively multiply.",
+        "The team then collected viruses from the mice’s guts and transferred them to laboratory dishes containing gut bacteria. The viruses continued to multiply over 20 days under oxygen-free conditions in which mammalian cells cannot survive. When the researchers killed the bacteria with antibiotics, viral replication stopped.",
+        "Using advanced molecular imaging and cell sorting techniques, the team located picobirnaviruses inside a previously unidentified gut bacterium they named Candidatus Anaerotignum faecalis .",
+        "Picobirnaviruses have been linked to acute diarrhea, graft-versus-host disease (a complication of stem cell transplants), and type 1 diabetes. Infecting bacteria could help explain how the viruses might contribute to illness without multiplying inside human cells.",
+        "If picobirnaviruses destroy beneficial gut bacteria, they could disrupt the microbial community, allowing harmful pathogens to flourish and prompting bacteria to release toxins. Human intestinal cells can also absorb viral particles and trigger inflammation, even when the viruses do not reproduce inside them.",
+        "Wang cautioned, however, that detecting high levels of picobirnaviruses in patients with these conditions does not establish that the viruses cause disease. They might instead serve as biomarkers, providing a detectable sign that something is wrong in the gut.",
+        "“The first step to understanding how a virus impacts human health is understanding what it infects,” Wang said. “Knowing that picobirnaviruses infect bacteria shifts our focus to the microbiome. It opens new opportunities to study how these viruses shape bacterial communities in the gut and how we might harness them for targeted therapies.”",
+        "This research was supported by the National Institute for Health and Care Research Biomedical Research Centre: Cambridge, grant number NIHR203312; the Stephen I. Morse Fellowship; and the National Institutes of Health (NIH), grant numbers R01AI165915, RC2DK116713 and R01AI193051.",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News ."
+      ],
+      "external": true,
+      "order": 9
+    },
+    {
+      "id": "conversation-un-finding-of-likely-israeli-war-crimes-in-lebanon-may-be-",
+      "title": "UN finding of likely Israeli war crimes in Lebanon may be non-binding – but that doesn’t mean it isn’t important",
+      "dek": "There are reasonable grounds to believe Israel committed war crimes – and potentially crimes against humanity – in southern Lebanon.",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T12:32:36.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/un-finding-of-likely-israeli-war-crimes-in-lebanon-may-be-non-binding-but-that-doesnt-mean-it-isnt-important-298121"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "There are reasonable grounds to believe Israel committed war crimes – and potentially crimes against humanity – in southern Lebanon.",
+        "That is the verdict of the United Nations High Commissioner for Human Rights in its Lebanon Assessment Report, released on Dec. 1, 2026. The report also noted potential war crimes committed by Hezbollah – the Iranian-backed militia that operates from Lebanon – in northern Israel.",
+        "The U. N. ’s assessment, which was based on evidence from experts in forensic pathology, weaponry, law, gender, child rights and digital forensics, focused on alleged violations of international law committed in Lebanon between March 2 and June 15, 2026.",
+        "It comes at a delicate time in the conflict between Israel and Hezbollah, the latest phase which began in October 2023 with tit-for-tat attacks and then escalated into a full-blown war in 2024. A shaky ceasefire brokered by the United States on April 16, 2026, looks increasingly under strain: Israel continues to bomb Lebanon and occupy over 10% of its land ; Hezbollah refuses to disarm per the ceasefire agreement – indeed the country is experiencing ongoing protests over a government crackdown on weapons transfers by the group.",
+        "As a scholar of Middle East Studies , I know that amid the febrile atmosphere in Lebanon, the U. N. ’s report might seem like another weightless document in a conflict where acting with impunity is rampant . However, I believe the findings of probable war crimes is an important step to ensuring international justice for the victims of this conflict.",
+        "Over 4,390 people have been killed by Israeli strikes in Lebanon since the beginning of the conflict in 2023, including 660 children and women. And more than 1. 2 million Lebanese have been displaced – a fifth of the country’s population.",
+        "Meanwhile, 41 Israeli soldiers and three civilians have been killed by Hezbollah.",
+        "The U. N. report emphasized that, in regard to the time period it covered, there are reasonable grounds to believe Israel conducted unlawful airstrikes with the intention to kill, collectively punish and forcibly transfer civilians out of their lands. This strategy particularly targeted members of the Shiite population of Lebanon, from which Hezbollah draws its support.",
+        "For instance, on April 8, 2026, Israel bombed more than 100 locations in less than 10 minutes, killing over 370 people, injuring 1,250 and leveling infrastructure. Half of those injured and killed were women and children.",
+        "Israel was also found to have used drone strikes against civilians, healthcare workers, first responders and journalists , and targeted sites of cultural importance .",
+        "All of these acts constitute war crimes , and they are prohibited by international law.",
+        "The report also accuses Hezbollah of likely war crimes involving targeting and spreading terror among civilians in northern Israel.",
+        "The crimes Israel and Hezbollah are accused of amount to violations of the Geneva Conventions and their Protocols . They differ from and fall short of genocide, which – according to the 1948 U. N. Genocide Convention – is an act committed with the intent to destroy, in whole or in part, a national, ethnic, racial or religious group.",
+        "While the U. N. report addresses the conduct of both parties, Israel has received much of the focus because of the volume of its attacks on Lebanon from March to June 2026, which raised the legal question of proportionality.",
+        "Lebanon Deputy Prime Minister Tarek Mitri welcomed the report and called for the international community to take it seriously. But Israel’s mission to Geneva called for the commission’s dissolution and considered the report a “misinformation campaign to demonize the state of Israel and portray its very existence as criminal.”",
+        "Israel’s ambassador to Geneva, Jonathan Peled, called the report “nothing more than an ode to Hezbollah and should disturb all democratic countries.”",
+        "The history of Lebanon-Israeli relations is full of violence . However, this is one of the rare times that a U. N. document goes beyond condemnation and calls for a ceasefire to specifically label the unlawful acts committed in this conflict as probable war crimes and crimes against humanity.",
+        "The report was particularly “significant because it is documentation and legal assessment of the impact of the hostilities,” Leila Sadat , one of the world’s leading scholars of international law and international criminal justice, told me.",
+        "“However, neither Israel nor Lebanon is a party to the International Criminal Court, so neither the commission of alleged crimes by Hezbollah nor by Israel can at this juncture come before the court, unless the Security Council makes a referral, which it can do,” Sadat added.",
+        "In other words, the report is nonbinding as it does not automatically generate legal sanctions or penalties.",
+        "But this does not mean it has no weight. In fact, this report comes at a time when international pressure is mounting against Israel for its violations of human rights and international humanitarian law in Gaza and the Occupied West Bank.",
+        "In its latest report of October 2026 , the U. N’s Independent International Commission of Inquiry on the Occupied Palestinian Territory, including East Jerusalem, and Israel concluded that Israel had committed genocide, crimes against humanity and war crimes in the Gaza Strip and war crimes in the West Bank. These findings were also emphasized in the commission’s reports of June 2026 and September 2025 .",
+        "While nonbinding, the Lebanon Assessment Report still holds great power in the international court of opinion. On that front, Israel is facing growing international opposition to its policies in the region. Calls for accountability have been reverberating in countries like the United States, traditionally considered one of Israel’s best allies .",
+        "Furthermore, in addition to its value as recorded history, the report offers a road map toward accountability and justice."
+      ],
+      "external": true,
+      "order": 10
+    },
+    {
+      "id": "scitechdaily-scientists-discover-how-to-unlock-the-hearts-dormant-heali",
+      "title": "Scientists Discover How To Unlock the Heart’s Dormant Healing Potential",
+      "dek": "The very machinery that keeps the heart beating may also prevent it from healing, and scientists have found evidence that this biological limitation can be reversed.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-05",
+      "publishedAt": "2026-12-05T12:15:43.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/scientists-discover-how-to-unlock-the-hearts-dormant-healing-potential/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "The very machinery that keeps the heart beating may also prevent it from healing, and scientists have found evidence that this biological limitation can be reversed.",
+        "When a heart attack damages the heart muscle, the body has very little ability to replace the cells it loses. Other parts of the body, such as the skin and liver, are much better equipped to repair themselves. Interestingly, the heart has a greater capacity for regeneration early in life, though much of that ability disappears shortly after birth, just as the organ takes on the increased workload of life outside the womb.",
+        "Researchers at CNIC have now found evidence that these changes may be connected. In a study published in Nature Cardiovascular Research , the team discovered that the continuous contractions of heart muscle cells, known as cardiomyocytes, actively suppress their ability to divide.",
+        "“The heart has evolved to prioritize continuous function over regeneration,” says Dr. Florian Weinberger, group leader of the Cardiac Tissue Engineering and Regenerative Therapies Laboratory at CNIC and senior author of the study. “Our findings show that cardiomyocytes face a fundamental biological trade-off: the very machinery that enables them to contract and sustain life also prevents them from dividing and replacing damaged tissue.”",
+        "To understand why, the researchers studied cardiomyocytes in several experimental systems, including heart muscle cells grown from human stem cells, engineered heart tissue, living slices of heart muscle, and animal models.",
+        "Inside each cardiomyocyte are highly organized structures called sarcomeres, which generate the force needed for the heart to contract. When the researchers temporarily inhibited contraction, these structures began to come apart. The cells then re-entered the cell cycle, the series of steps through which cells prepare to divide, and showed a significantly greater capacity for division. Once contraction resumed, the sarcomeres reassembled, and the cells stopped progressing through the cell cycle.",
+        "The change also affected how the cells produced energy. Cardiomyocytes that were no longer contracting became more reliant on glycolysis, a process that breaks down glucose to supply energy. This shift in metabolism appeared to create conditions favorable for cell division. When the cells resumed contracting, they returned to their mature metabolic state, reinforcing their inability to divide.",
+        "“For decades, scientists have tried to understand why the adult heart is so poor at repairing itself,” says Rajiven Srikantharajah, a student at CNIC funded by a fellowship from the la Caixa Foundation. “We provide evidence that contraction is not simply incompatible with cell division but actively suppresses the regenerative potential of heart muscle cells. Understanding this relationship opens exciting opportunities to develop new strategies for cardiac repair.”",
+        "The experiments suggest that the adult heart’s limited capacity for regeneration is not necessarily permanent. Instead, it may be actively maintained by the physical structures and energy demands that allow the heart to function. The challenge for researchers is finding a way to encourage heart muscle cells to divide without interfering with their essential job of pumping blood.",
+        "“While we are still a long way from regenerative therapies for patients, these findings reveal a new biological principle that could help guide future approaches to heart repair after a heart attack or in heart failure,” adds Nancy Shehata, a student at the University Medical Center Hamburg and a visiting scientist at CNIC.",
+        "“If we can learn how to temporarily unlock the proliferative capacity of cardiomyocytes without compromising heart function, we may eventually be able to stimulate the heart’s own regenerative potential,” conclude the authors.",
+        "Funding: German Centre for Cardiovascular Research, European Research Council, Horizon 2020 Framework Programme, The German Research Foundation, The European Union´s Horizon2020 FetOpen RIA, MICIU/AEI, Jung Career Advancement Award, The Instituto de Salud Carlos III (ISCIII), Ministerio de Ciencia, Innovación y Universidades, Severo Ochoa Center of Excellence, “la Caixa” Foundation, German Cardiac Society, Studienstiftung des Deutschen Volkes, Werner Otto Foundation",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News ."
+      ],
+      "external": true,
+      "order": 11
+    },
     {
       "id": "nasa-sols-5091-5096-the-little-camera-that-could",
       "title": "Sols 5091-5096: The Little Camera That Could",
@@ -35,414 +483,76 @@
         "The key to understanding the past, present or future potential for life on Mars can be found in NASA’s four…"
       ],
       "external": true,
-      "order": 0
+      "order": 12
     },
     {
-      "id": "phys-colosseum-laser-scans-suggest-lost-inscription-may-have-ho",
-      "title": "Colosseum laser scans suggest lost inscription may have honored an emperor the Senate tried to erase",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "科技",
+      "id": "nasa-news-sols-5091-5096-the-little-camera-that-could",
+      "title": "Sols 5091-5096: The Little Camera That Could",
+      "dek": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator",
+      "category": "科学",
       "tags": [
-        "Phys.org"
+        "NASA News"
       ],
       "date": "2026-12-05",
-      "publishedAt": "2026-12-05T00:20:01.000Z",
+      "publishedAt": "2026-12-05T00:20:06.000Z",
       "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-colosseum-laser-scans-lost-inscription.html"
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/"
       },
-      "cover": "bulb",
+      "cover": "star",
       "accent": "blue",
       "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "High-resolution 3D scans of fastening holes for the Colosseum’s lost inscription support an alternative reading that credits Domitian with remodeling the arena rather than Vespasian and Titus with building the amphitheater. The surviving holes fit Domitian’s name and the Latin word for “arena,” but do not establish the original wording.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "A collaboration between an ancient historian and 3D imaging specialists at the University of Warwick has produced new insight into Roman history. In the 1990s, a widely accepted reconstruction of missing letters on Rome's Colosseum suggested that the text credited the emperor Vespasian and his son Titus with building the amphitheater, paid for \"ex manubiis\"—\"from the spoils of war.\" Warwick researchers are now proposing that the text is just as likely to have celebrated the remodeling of the arena by Vespasian's younger son, the emperor Domitian. The findings are published in the Journal of Roman Archaeology .",
-        "The Warwick team used a high-resolution laser scanner to map the remnants of the amphitheater's 2,000-year-old inscription. With the metal letters themselves long since pried off the stone surface and lost to history, historians have only the complex pattern of the dowel holes left behind as clues to help piece together the original words.",
-        "When the marble block was scanned, the Warwick team found that alternative letters could be lined up with the surviving fastening holes. They proposed that \"harenam\"—\"arena\"—would be a more plausible fit, and that \"Domitianus Augustus\" also maps over all the surviving holes. If the alternative reading is right, the lost inscription may reveal that Domitian was more popular with the Roman people than the hostile successors who recorded his legacy have suggested.",
-        "Alison Cooley, professor of classics and ancient history at the University of Warwick and a leading authority on epigraphy, led the historical interpretation. \"If the inscription refers to Domitian, it offers an explanation for why the letters were later removed, as Domitian was erased from many public monuments following his assassination in A. D. 96.",
-        "\"It also gives us a glimpse of how his people may have really viewed him. Although his father Vespasian began construction of the building and his brother Titus opened it, it was Domitian who gave the Colosseum a real sense of theater. He installed passageways beneath the arena, with elevators and trapdoors to bring scenery and wild animals suddenly into view. Hollywood made good cinematic use of this trick in the film 'Gladiator' when the tigers spring out from under the arena floor!"
+        "Written by Michelle Minitti, MAHLI Deputy Principal Investigator",
+        "When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) — was tasked with creating a movie of the descent. From the time the heat shield was ejected to touchdown, MARDI provided ever-improving views of Curiosity’s future area of exploration in Gale. The camera was not intended to operate on the surface and indeed its ability to function under surface conditions had not been verified before landing. The science team, however, recognized the utility of acquiring MARDI images along the rover drive path in systematic fashion, and in turn the engineering team supported the process of approving MARDI for use on the surface.",
+        "It took trial and error, but the instrument team eventually figured out that the best time to take MARDI images was late in the day after a drive (the lighting observed in the image above). Diffuse light at twilight prevents strong shadows in the image and bright light from scattering off the dust deposited on the MARDI front lens during descent. Around Sol 300, or Martian day 300 of the Mars Science Laboratory mission, the start of our long drive from “Bradbury Landing” to the base of Mount Sharp at “Pahrump Hills,” we began acquiring MARDI after every drive. These images provide an unbiased, consistent point-of-view, and consistent scale record of the features encountered by Curiosity.",
+        "Along the way, the instrument team devised a way for MARDI to acquire images during a drive with enough overlap that they can be stitched together into a long, continuous “sidewalk” mosaic. Such sidewalk mosaics have been used to track layering trends across outcrops, the appearance (or disappearance) of veins and nodules, and the distribution of features such as polygonally-fractured terrain .",
+        "MARDI’s evolution is a microcosm of the evolution of Curiosity itself. The rover team has consistently worked to develop new abilities for the instruments and rover systems to either address challenges, increase efficiency, or enhance science return. It is this flexibility and innovation that keeps a rover — and a camera like MARDI — going for more than 5000 sols.",
+        "Mars is the fourth planet from the Sun, and the seventh largest. It’s the only planet we know of inhabited…",
+        "Explore this collection of Mars images, videos, resources, PDFs, and toolkits. Discover valuable content designed to inform, educate, and inspire,…",
+        "Each robotic explorer sent to the Red Planet has its own unique capabilities driven by science. Many attributes of a…",
+        "The key to understanding the past, present or future potential for life on Mars can be found in NASA’s four…"
       ],
       "external": true,
-      "order": 1
+      "order": 13
     },
     {
-      "id": "phys-portable-test-strip-can-detect-phosphate-pollution-in-wate",
-      "title": "Portable test strip can detect phosphate pollution in water",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "环境",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-12-05",
-      "publishedAt": "2026-12-05T00:00:01.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-portable-phosphate-pollution.html"
-      },
-      "cover": "leaf",
-      "accent": "green",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "A portable paper test strip detects phosphate in water without complex sample preparation or laboratory instruments. The strip turns yellow and fluoresces green under ultraviolet light, and its response can be measured with a smartphone camera. The color change is reversible, allowing the sensor to act as a molecular switch.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "Researchers at Clarkson University have developed a portable test strip that can rapidly detect phosphate in water without the need for expensive laboratory equipment, offering a practical tool for monitoring water quality and identifying nutrient pollution before it causes significant environmental damage.",
-        "The research, led by Silvana Andreescu, the Egon Matijević Chair in Chemistry at Clarkson, was published in and featured on the cover of ACS ES&T Engineering .",
-        "While phosphate is an essential nutrient for plant growth and agricultural production, excessive amounts entering lakes, rivers and other waterways through agricultural runoff, wastewater and other sources can fuel harmful algal blooms , deplete oxygen levels and threaten aquatic ecosystems.",
-        "Traditional methods for measuring phosphate concentrations often require specialized equipment and laboratory analysis, making frequent, on-site monitoring more difficult. The Clarkson-developed sensor offers a simpler alternative that could make water quality testing more accessible to farmers, environmental monitoring organizations, water resource managers and communities.",
-        "\"We designed a phosphate-responsive molecular probe and incorporated it into a portable test strip that works without complex sample pretreatment or expensive laboratory instruments,\" Andreescu said."
-      ],
-      "external": true,
-      "order": 2
-    },
-    {
-      "id": "phys-key-protein-helps-plant-cells-seal-off-salt-damaged-parts-",
-      "title": "Key protein helps plant cells seal off salt-damaged parts for recycling",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "科学",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-12-05",
-      "publishedAt": "2026-12-04T23:40:04.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-key-protein-cells-salt-recycling.html"
-      },
-      "cover": "orbit",
-      "accent": "lilac",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Under salt stress in Arabidopsis, CaLB1 binds ATG8 through two separate loops, enabling ALIX to form condensates that seal autophagosomes. The ATG8-binding regions of CaLB1 are conserved in rice, maize, and tomato, but whether CaLB1 affects salt tolerance in these crops remains unknown.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "Heat waves and droughts this past summer put European flora under enormous stress. In addition to experiencing heat stress and dehydration, plants growing in water-starved soils can be weakened by excess salts that may accumulate during droughts. Salty soils pose a major threat to agricultural plants in particular. Understanding how plants respond to salt stress might be the key to developing more resilient crops.",
-        "The first step in developing that understanding, says Erika Isono, professor of plant physiology and biochemistry at the University of Konstanz, is for scientists to dig down deep, not into the soil but into the molecular mechanisms underpinning plants' salt stress response. \"We have to know which factors to play with when we want to change something in crops,\" says Isono. She is also the spokesperson for the new Collaborative Research Centre (CRC) 1756, \"Cellular and Biological Principles of Cellular Trigger Responses,\" whose researchers investigate cellular responses to chemical and physical stimuli.",
-        "Isono works with an interdisciplinary team of researchers from CRC 1756 who recently began to decode the molecular mechanism behind a plant response to salt stress. Now the team has uncovered new details in that mechanism and confirmed that a key protein involved is present in many major agricultural plants. Their findings, which were published in December 2026 in the journal PNAS Nexus , suggest that the protein interactions they uncovered developed early in the evolution of flowering plants.",
-        "Isono and her collaborators investigated a process called autophagy, which means \"self-eating\" and allows cells to recycle their components. \"Autophagy is induced under many different stress conditions, from nutrient deficiency to drought—anything that causes the plant stress,\" explains Isono.",
-        "Cells use autophagy to sequester and degrade stress-damaged components—including biomolecules like proteins and organelles like mitochondria—inside compartments called autophagosomes. Once an autophagosome's double-layered lipid membrane is sealed, cells can chop up the damaged components trapped inside for disposal or reuse."
-      ],
-      "external": true,
-      "order": 3
-    },
-    {
-      "id": "phys-why-dairy-farmers-choose-to-replace-cows-early-and-what-ca",
-      "title": "Why dairy farmers choose to replace cows early, and what can be done about it",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "文化",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-12-05",
-      "publishedAt": "2026-12-04T23:40:01.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-dairy-farmers-cows-early.html"
-      },
-      "cover": "books",
-      "accent": "yellow",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "by Marianne Stein, University of Illinois at Urbana-Champaign",
-        "U. S. dairy farmers typically replace cows after three years of milk production to avoid costly unplanned replacements. An unplanned replacement costs an estimated $2,300 per cow, with higher costs on smaller farms. Breeding for health and longevity alongside milk yield and improving on-farm health management could help farmers keep cows productive longer and reduce methane emissions.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "U. S. dairy farmers typically replace their cows after three years of milk production, although a cow's lifespan is much longer. A new study from the University of Illinois Urbana-Champaign looks at the reasons for early replacement and what might be done to encourage farmers to keep cows longer.",
-        "The paper, \"Are Dairy Cows Replaced Too Early? Evidence from a Structural Model and Cow-Level Data,\" is published in the American Journal of Agricultural Economics .",
-        "\"Genetic improvements have allowed cows to live longer, but their actual lives get shorter. This matters for animal welfare purposes and for the environmental footprint. Replacing cows more frequently results in higher methane emissions,\" said study author Jared Hutchins, assistant professor in the Department of Agricultural and Consumer Economics, part of the College of Agricultural, Consumer and Environmental Sciences at U. of I.",
-        "Dairy farmers replace cows early as a preemptive move to avoid having to cull sick cows and losing production time. A cow's milk production peaks at around three years, and while the cow can continue to be highly productive for several more years, the risk of infection and disease goes up."
-      ],
-      "external": true,
-      "order": 4
-    },
-    {
-      "id": "phys-traffic-is-heating-up-your-city-new-maps-show",
-      "title": "Traffic is heating up your city, new maps show",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "环境",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-12-05",
-      "publishedAt": "2026-12-04T23:20:01.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-traffic-city.html"
-      },
-      "cover": "leaf",
-      "accent": "green",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Vulcan-AHF maps annual average heat released by human energy use across the contiguous U. S. at 1-km resolution. Road traffic is the largest single source, accounting for nearly 30% of this heat in U. S. urban areas, while buildings collectively account for about two-thirds.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "Curious which human activities cause the most heat? A new Northern Arizona University dataset maps where the heat from fuel and electricity use is released, with traffic as the largest single contributor—nearly 30% of the heat that human activities release in U. S. cities.",
-        "The dataset, Vulcan-AHF, was published recently in Scientific Data and is available for city planners, energy and transportation agencies and researchers to use to inform their work. The data, which start in 2019, map this heat on a 1-kilometer (0. 62-mile) grid across the continental United States, with totals for 3,573 census-defined urban areas and 344 city centers. Because the data are yearly averages, they show where heat comes from, not short peaks during heat waves or cold snaps.",
-        "Pawlok Dass, a research associate in NAU's School of Informatics, Computing, and Cyber Systems (SICCS); professor Kevin Gurney; and colleagues authored Vulcan-AHF. AHF is short for anthropogenic heat flux, the scientific term for heat released by human energy use.",
-        "Buildings are the largest collective source of heat, producing about two-thirds of it when residential, commercial and industrial buildings are lumped together. Taken individually, however, traffic eclipses each building heat source. Among the 10 urban areas that use the most energy, traffic's share ranges from about 20% in Houston to about 37% in Atlanta, with New York at about 22% and Los Angeles at about 35%.",
-        "Heat differs in buildings, too. In Chicago and New York, about 80% of the heat from homes comes from fuel burned in furnaces, water heaters and stoves, and only about 20% from electricity. In Phoenix, one of the country's hottest cities, about three-quarters of heat from homes comes from the use of electricity, often for air conditioning. In Miami, that figure is 96%."
-      ],
-      "external": true,
-      "order": 5
-    },
-    {
-      "id": "phys-new-tool-reveals-what-happens-when-ribosomes-lose-one-prot",
-      "title": "New tool reveals what happens when ribosomes lose one protein at a time",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "科学",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-12-05",
-      "publishedAt": "2026-12-04T23:00:01.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-tool-reveals-ribosomes-protein.html"
-      },
-      "cover": "bulb",
-      "accent": "yellow",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "dTAG rapidly removes individual ribosomal proteins with less cellular disruption than siRNA. RPL29 depletion had little effect on translation or ribosome structure, whereas RPL24 depletion halved protein synthesis and increased ribosome production and clearance. Tracking newly made RPL24 indicated that it can rejoin existing ribosomes.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "The ribosome is the unsung hero of the cell. It's a biological machine made up of more than 80 components that reads the genetic instructions carried by messenger RNA and uses them to build the thousands of different proteins that carry out the work of the body—from ferrying oxygen in your blood to fighting off infections to digesting your food.",
-        "Individual cells in the human body can contain as many as 10 million ribosomes —but despite being fundamental to life, there's still a lot we don't know about these critical organelles. What does each of the 80 individual proteins that make up the structure of a ribosome do? Are some ribosomal proteins more essential than others? Can defective ribosomes be repaired? Are ribosomes passive players, translating whichever RNAs come their way, or do they specialize in making certain proteins?",
-        "A new tool developed by a research team from Memorial Sloan Kettering Cancer Center (MSK) is helping to answer these decades-old questions. A precision approach developed in the lab of chemical biologist Heeseon An, Ph. D. , at MSK's Sloan Kettering Institute allows scientists to tag and remove individual proteins that make up a ribosome—while minimizing broader disruptions to the cell caused by current methods.",
-        "The study—led by Ersilia Barin, Ph. D. , a former graduate student in the lab now conducting research at the European Institute of Oncology in Milan—could help scientists answer fundamental questions about the ribosome and shed new light on diseases caused by defective ribosomes, as well as their role in cancer.",
-        "\"You might think that after decades of research, we would have a pretty complete picture of how ribosomes work,\" An says. \"But there are still many questions about the individual roles of the many proteins that they're made of, and about how they function. Our goal was to develop a method that could help provide some answers.\""
-      ],
-      "external": true,
-      "order": 6
-    },
-    {
-      "id": "phys-wild-chimpanzee-study-suggests-adolescence-may-have-evolve",
-      "title": "Wild chimpanzee study suggests adolescence may have evolved to help primates learn social skills",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "科学",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-12-05",
-      "publishedAt": "2026-12-04T22:40:04.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-wild-chimpanzee-adolescence-evolved-primates.html"
-      },
-      "cover": "bulb",
-      "accent": "yellow",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Wild chimpanzees’ observation of feeding peaked around weaning, while observation of grooming peaked again in mid-adolescence and was more frequent in adolescent females than males. Attention shifted from mothers to nonrelatives by adolescence. This pattern supports the hypothesis that adolescence is a distinct period for social learning.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "Adolescent chimpanzees, especially females, pay close attention to how others in their community groom one another, according to a new study led by researchers at The University of Texas at Austin. The findings suggest adolescence may have evolved as a distinct window for learning social skills.",
-        "In a new study, published in Proceedings of the Royal Society B: Biological Sciences , researchers from UT Austin and other institutions investigated a behavior called \"peering,\" or the focused observation of others, in wild chimpanzees in Ngogo, Uganda. Over a nine-year period, researchers observed more than 1,600 instances of this behavior. Until recently, peering has been relatively understudied in chimpanzees.",
-        "\"It is a pretty straightforward behavior to observe, and yet we kind of took it for granted before,\" Isabelle Clark, lead author of the study and a Ph. D. candidate in UT Austin's Department of Anthropology, said. \"It was mostly being looked at in the context of tool use because that's a behavior where we want to understand the learning process. But peering behavior does happen in other contexts too.\"",
-        "The study found that chimps most often peered at others that were feeding or grooming another individual. Instances of peering at feeding increased during infancy, peaked around weaning and continued into early adolescence. By observing older role models, younger chimps can learn what to eat and how to eat it, according to Clark.",
-        "\"Most peering-at-feeding happens around the age of weaning, which is what you would expect,\" said Clark. \"They're going from mother's milk to exclusively feeding independently. They have to learn how to process foods, what to eat, the basics. Later peering seems to focus on more difficult or less familiar foods that they haven't really encountered yet.\""
-      ],
-      "external": true,
-      "order": 7
-    },
-    {
-      "id": "scitechdaily-tiny-310-million-year-old-fossil-reveals-the-ancient-origi",
-      "title": "Tiny 310-Million-Year-Old Fossil Reveals the Ancient Origins of Modern Scorpions",
-      "dek": "The familiar pincers and venomous tails of modern scorpions have remarkably ancient origins, and a tiny fossil offers clues to how their prehistoric relatives may have hunted.",
+      "id": "scitechdaily-scientists-turn-waste-carbon-dioxide-into-protein-rich-foo",
+      "title": "Scientists Turn Waste Carbon Dioxide Into Protein-Rich Food in Just 7 Days",
+      "dek": "What if the next protein on your plate started as waste carbon dioxide?",
       "category": "校园",
       "tags": [
         "SciTechDaily"
       ],
       "date": "2026-12-05",
-      "publishedAt": "2026-12-04T22:26:15.000Z",
+      "publishedAt": "2026-12-04T23:37:24.000Z",
       "source": {
         "name": "SciTechDaily",
         "license": "Free daily tech news",
         "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/tiny-310-million-year-old-fossil-reveals-the-ancient-origins-of-modern-scorpions/"
+        "url": "https://scitechdaily.com/scientists-turn-waste-carbon-dioxide-into-protein-rich-food-in-just-7-days/"
       },
-      "cover": "leaf",
-      "accent": "green",
+      "cover": "pencil",
+      "accent": "blue",
       "paragraphs": [
-        "The familiar pincers and venomous tails of modern scorpions have remarkably ancient origins, and a tiny fossil offers clues to how their prehistoric relatives may have hunted.",
-        "A small scorpion that lived more than 310 million years ago bears a striking resemblance to species found in Australia today. Discovered in a coal deposit in Alabama, the fossil offers clues to how modern scorpions developed their familiar appearance, millions of years before dinosaurs walked the Earth.",
-        "Researchers from Flinders University, the University of Alabama, and the American Museum of Natural History examined the specimen in a study published in The Science of Nature . Its relatively small size stands out among the larger arthropods that inhabited Earth during the Carboniferous Period.",
-        "“Well before dinosaurs roamed the planet, the scorpions, millipedes, and dragonfly relatives of 315-320 million years ago were generally much larger than they are today,” says first author Genevieve (Gen) Conway, a paleontology honors student at Flinders University.",
-        "“That is why we suspect this fossil could be a juvenile, and one of the first of its kind to be examined and connected to the evolution of modern scorpions on the North American continent.”",
-        "Despite its age, the fossil shares several anatomical features with living scorpions. One subtle difference, however, suggests it belongs to an evolutionary group distantly related to modern species.",
-        "“It’s probably not completely within the modern scorpion group because one pair of eyes is slightly too far forward.”",
-        "Modern scorpions have between six and twelve eyes, including a prominent central pair and several smaller eyes on either side. Despite their abundance of eyes, these predominantly nocturnal arachnids have poor eyesight.",
-        "The fossil’s proportions also offer clues about how the prehistoric animal may have hunted and defended itself.",
-        "“This scorpion has a wide and large metasoma, or the long segment at the end of the scorpion with a venomous stinger on its tip, and small and narrow pincers.”",
-        "Among living scorpions, this combination of features is associated with species that rely heavily on venom for defense and capturing prey, often feeding on small, fast-moving insects.",
-        "“Remarkably, this species appears very similar to the characteristics of scorpions alive today, including those in Australia,” Conway says. “In fact, it probably looked really similar to Lychas, a species commonly seen by bushwalkers in Australia.”",
-        "Today, Australian scorpions inhabit gardens, forests, and even deserts, where some occupy deep, spiral-shaped burrows. The largest Australian species can reach 12 centimeters (4. 7 inches) in length, while many forest dwellers measure just 2 centimeters (0. 8 inches).",
-        "Senior author Dr. Russell Bicknell, an Australian Research Council DECRA research fellow at Flinders University’s College of Science and Engineering, says the specimen “goes way back in the fossil record, from the relatively unexplored Pottsville Formation in the southeastern state of Alabama.”"
+        "What if the next protein on your plate started as waste carbon dioxide?",
+        "Some of the food we eat in the future could be made from the same gas we are trying to keep out of the atmosphere. A new study suggests that producing nutritious food may not always require fertile soil, sprawling farmland, or even traditional crops.",
+        "Researchers at Washington University in St. Louis grew a protein-rich edible fungus in just seven days by feeding it compounds made from waste carbon dioxide. The team estimates that producing a pound of protein this way requires about one-seventh as much water as soybeans and one-hundredth as much as beef.",
+        "The fungus, Neurospora intermedia , is already used to make oncom, a traditional Indonesian fermented food. The fungal biomass produced in the study contained 48. 5% protein and also supplied beta-carotene, B vitamins, and unsaturated fats. The findings were published in the journal One Earth .",
+        "Doctoral student Wei Wei and engineering professor Joshua Yuan developed a form of artificial photosynthesis that uses electricity to turn carbon dioxide into compounds the fungus can eat. Their copper and gold catalyst helps make more of what the fungus needs to grow while limiting byproducts that slow its growth.",
+        "“Most catalysts are designed simply to make as much of the main product as possible, but this fungus is a picky eater,” Wei said. “It grows well on ethanol and acetate but is inhibited by formate, so we designed the catalyst around what the fungus needs.”",
+        "“We have already used the electro-biomanufacturing system we developed through CURB to produce plastics, biodiesel, and different chemicals with waste carbon dioxide,” said Yuan, who directs the National Science Foundation-funded Carbon Utilization Redesign for Biomanufacturing (CURB) Engineering Research Center. “We wanted to see if this system could be used to address food shortages and boost nutrition, and this study demonstrates that.”",
+        "The study used protein content figures of 36% for soy and 20. 4% for beef, compared with 48. 5% for the fungal biomass. The fungus took seven days to produce, compared with 122 days for soybeans and 645 days for beef in the study’s comparison.",
+        "The team estimated that producing one kilogram (2. 2 pounds) of fungal protein would take about 794 liters (210 gallons) of water. The corresponding estimates were nearly 5,970 liters (1,580 gallons) for soy protein and 75,600 liters (20,000 gallons) for beef protein.",
+        "The researchers reported that the system converted sunlight into edible biomass at 4. 35% efficiency, about nine times the rate for soybeans. They estimated it could produce 22 times as much protein per unit of land as soybeans and 513 times as much as beef. Yuan said the process could also have net-negative greenhouse gas emissions over its life cycle if powered by solar or wind electricity.",
+        "Yuan’s lab now plans to develop a product consumers would buy as a protein alternative. A company formed to scale up and sell it would be the center’s third startup. Its researchers have already founded one company and are launching a second.",
+        "“We want to scale up our production and commercialize the product as an affordable high-protein alternative to help address the problem of food insecurity or food deserts around the U. S. ,” Yuan said. “It could also be used for space missions in times of threats to national security and to improve public health.”",
+        "“CURB’s goals are to develop the engineering system that creates the products that will transform society,” Yuan said. “We have had excellent support from WashU, the WashU Office of Technology Management, and our other partner institutions and industries. We are excited to see this develop.”",
+        "This research was supported by the National Science Foundation Engineering Research Center for Carbon Utilization Redesign through Biomanufacturing-Empowered Decarbonization (CURB) (2330245)."
       ],
       "external": true,
-      "order": 8
-    },
-    {
-      "id": "scitechdaily-why-ice-baths-may-be-doing-your-muscles-more-harm-than-goo",
-      "title": "Why Ice Baths May Be Doing Your Muscles More Harm Than Good",
-      "dek": "An extensive review of ice baths suggests that feeling recovered sooner after exercise does not necessarily mean your body is getting more out of training.",
-      "category": "健康",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-05",
-      "publishedAt": "2026-12-04T19:14:05.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/why-ice-baths-may-be-doing-your-muscles-more-harm-than-good/"
-      },
-      "cover": "flower",
-      "accent": "pink",
-      "paragraphs": [
-        "An extensive review of ice baths suggests that feeling recovered sooner after exercise does not necessarily mean your body is getting more out of training.",
-        "An ice bath may be just what an athlete needs before another competition the following day. For someone lifting weights to build muscle, however, taking one after every workout could undermine the very results they are working toward.",
-        "Researchers at Edith Cowan University’s (ECU) School of Medical and Health Sciences examined 15 published systematic reviews and meta-analyses covering 161 studies and more than 3,200 participants. Their findings represent one of the most comprehensive examinations of cold-water immersion after exercise to date, revealing an important distinction between recovering quickly and making long-term fitness gains.",
-        "“Cold-water immersion is not a one-size-fits-all recovery tool,” said lead author and PhD candidate Erfan Berjisian. “Its benefits depend heavily on the athlete’s goals, the type of exercise completed, and when the next performance session is scheduled.”",
-        "Athletes who regularly immersed themselves in cold water after resistance training made smaller gains in strength, muscle size, and power than those who avoided the practice. The evidence suggests that repeated exposure to cold water after exercise may interfere with the body’s natural muscle-building responses.",
-        "Endurance athletes appear to face fewer drawbacks. The review found no evidence that regular ice baths impaired aerobic fitness or adaptations to endurance training.",
-        "Cold-water immersion was particularly effective at reducing muscle soreness, with benefits consistently observed for up to four days after exercise. Markers of muscle damage were also lower between 24 and 72 hours after immersion, and athletes reported feeling recovered sooner.",
-        "“Cold-water immersion appears especially useful when recovery time is limited, such as during tournaments, congested competition schedules or repeated high-intensity training sessions,” Berjisian said.",
-        "Timing can make a considerable difference in performance. Endurance improved within the first hour after an ice bath, while power and jumping ability often improved 24 to 72 hours later. In the hours immediately following immersion, however, explosive performance declined as a result of temporary muscle cooling.",
-        "“If athletes need to perform high-speed or explosive movements soon after cooling, cold-water immersion may be counterproductive unless sufficient re-warming occurs,” said senior lecturer Dr. Kristina Kendall.",
-        "The researchers also found that effective recovery does not necessarily require near-freezing water.",
-        "Immersion for 10 to 15 minutes at temperatures between 10°C and 15°C (50°F and 59°F) generally produced the best recovery results. Colder water, between 5°C and 10°C (41°F and 50°F), may offer additional benefits for restoring jumping performance and reducing muscle damage when used for the same duration.",
-        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
-        "Save my name, email, and website in this browser for the next time I comment."
-      ],
-      "external": true,
-      "order": 9
-    },
-    {
-      "id": "scitechdaily-alzheimers-risk-may-be-hiding-in-surprisingly-healthy-look",
-      "title": "Alzheimer’s Risk May Be Hiding in Surprisingly Healthy-Looking Bodies",
-      "dek": "Being thin may not tell the whole story of brain health, as researchers uncover a link between metabolic health in middle age and proteins associated with Alzheimer’s disease.",
-      "category": "健康",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-05",
-      "publishedAt": "2026-12-04T18:03:11.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/alzheimers-risk-may-be-hiding-in-surprisingly-healthy-looking-bodies/"
-      },
-      "cover": "flower",
-      "accent": "pink",
-      "paragraphs": [
-        "Being thin may not tell the whole story of brain health, as researchers uncover a link between metabolic health in middle age and proteins associated with Alzheimer’s disease.",
-        "A bathroom scale can tell you how much you weigh. It reveals little about how much muscle you carry, where your body stores fat, or how well your body regulates blood sugar. New research suggests these differences may matter when it comes to understanding the early brain changes associated with Alzheimer’s disease.",
-        "In a study of 92 adults ages 40 to 60 with normal cognitive function, researchers found that body composition and metabolic health were associated with differences in the buildup of proteins linked to Alzheimer’s. The findings, being presented at the annual meeting of the Radiological Society of North America (RSNA), could eventually help doctors identify people who may benefit from earlier preventive measures.",
-        "“Metabolic health and body composition may contain information that BMI alone misses,” said study lead author Mahsa Dolatshahi, M. D. , M. P. H. , research track radiology resident at Mallinckrodt Institute of Radiology (MIR) at Washington University School of Medicine in St. Louis. “Our study results support looking beyond BMI when studying midlife risk of Alzheimer’s disease.”",
-        "The researchers used MRI scans to measure abdominal fat, thigh muscle, and thigh fat. They combined these measurements with body mass index (BMI), cholesterol levels, and insulin resistance to identify four distinct health profiles.",
-        "Groups 2 and 3 were both leaner, with less measured fat and muscle and lower BMI. However, group 3 had a healthier metabolic profile, including higher levels of high-density lipoprotein (HDL), commonly known as “good” cholesterol.",
-        "Group 1 carried more fat around the abdominal organs (visceral fat) and beneath the skin (subcutaneous fat). Participants also had lower HDL levels and greater insulin resistance, a condition that makes blood sugar harder to regulate and increases the risk of diabetes. Group 4 had more thigh muscle, moderately high visceral fat, and less subcutaneous fat, along with higher HDL and lower insulin resistance than group 1.",
-        "Using brain PET scans, the researchers measured two proteins associated with Alzheimer’s: amyloid and tau. Amyloid plaques can accumulate outside brain cells years before symptoms appear, while tau forms tangles inside brain cells. The amount and distribution of tau are closely linked to cognitive decline.",
-        "Group 3, the lean group with better metabolic health, had the lowest tau levels. Average tau levels in the other groups were approximately 5% to 12% higher, with the largest difference occurring between groups 3 and 4.",
-        "The lowest amyloid levels, however, were found in group 2. After accounting for vascular risk factors such as small blood vessel disease in the brain, diabetes, and high blood pressure, group 1 had an average amyloid level 6. 7 points higher than group 2 on a standard measurement scale. This was the only statistically significant difference in amyloid levels between groups after full adjustment. MRI scans also revealed lower levels of brain inflammation in both leaner groups.",
-        "“Lean individuals generally had less buildup of the brain proteins linked to Alzheimer’s compared to those with metabolic issues or higher body fat,” said senior author Cyrus A. Raji, M. D. , Ph. D. , associate professor of radiology and neurology at MIR and incoming neuroradiology division chief and professor of radiology at Indiana University Health. “However, even among lean people, having a healthy metabolic profile—normal blood sugar and lipid levels—offered a distinct advantage, showing lower levels of tau protein regardless of any underlying blood vessel disease.”",
-        "The study does not establish that body composition or metabolic health causes Alzheimer’s disease or that either can predict whether someone will develop it.",
-        "“Our findings are an early signal, not proof, that changing one’s metabolic profile may alter the trajectory of amyloid and tau in the brain,” Dr. Dolatshahi said. “Understanding why the two leaner groups differed in their amyloid and tau findings may be more informative than treating weight alone as a complete measure of risk.”",
-        "Researchers plan to confirm their findings in larger, more diverse populations and investigate whether these patterns are associated with changes in cognitive function over time."
-      ],
-      "external": true,
-      "order": 10
-    },
-    {
-      "id": "scitechdaily-scientists-discover-a-microscopic-danger-awaiting-astronau",
-      "title": "Scientists Discover a Microscopic Danger Awaiting Astronauts on Mars",
-      "dek": "Some of the greatest challenges facing future astronauts on Mars may come from particles so small that they could slip deep into the human body.",
-      "category": "校园",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-05",
-      "publishedAt": "2026-12-04T16:32:02.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/scientists-discover-a-microscopic-danger-awaiting-astronauts-on-mars/"
-      },
-      "cover": "leaf",
-      "accent": "green",
-      "paragraphs": [
-        "Some of the greatest challenges facing future astronauts on Mars may come from particles so small that they could slip deep into the human body.",
-        "NASA’s Perseverance rover has no need for a spacesuit, yet tucked among its sensors, cameras, and navigation tools are small swatches of spacesuit material. Each is less than a square inch, and by examining individual specks of dust collecting on the rover, scientists are learning what future astronauts on Mars might have to contend with.",
-        "Dust proved troublesome during the Apollo missions, which were far shorter than any anticipated visit to Mars. Lunar particles scratched astronauts’ visors and degraded their spacesuits. When crews returned to the lunar module, dust clinging to their suits contaminated the air and entered their lungs, causing hay fever-like symptoms in some astronauts.",
-        "“Mars is a very dusty place,” said Scott VanBommel, a research assistant professor of earth, environmental, and planetary sciences in WashU Arts & Sciences. “Astronauts to Mars will have to be prepared.”",
-        "In a study published in the Proceedings of the National Academy of Sciences , VanBommel and his colleagues examined how Martian dust interacts with spacesuit fabrics and other materials, including Teflon. Co-authors include Abigail Knight, a staff scientist who helped conceptualize and conduct the analysis as a PhD student. Both researchers are fellows of the McDonnell Center for the Space Sciences.",
-        "After 1,645 Martian days, the spacesuit swatches showed little visible wear. A closer look at the dust offered a possible explanation. Unlike the jagged particles found on the moon, Martian dust grains were considerably smoother, suggesting they may be less likely to scratch equipment or irritate astronauts’ lungs.",
-        "“The particles in the Martian atmosphere have been blowing in the wind for potentially billions of years, so they tend to be well rounded, like pebbles in a river,” VanBommel said.",
-        "The shape of a dust particle, however, is only part of the problem. Using a method he developed to estimate the size of individual particles, VanBommel identified specks as small as 100 nanometers across, equivalent to one ten-thousandth of a millimeter.",
-        "On Earth, similarly fine particles from smoke and other forms of air pollution can penetrate deep into the lungs and enter the bloodstream. Although astronauts will not breathe the Martian atmosphere directly, keeping these microscopic particles out of their living spaces will be an important consideration when designing habitats, spacesuits, and air filters.",
-        "Keeping dust under control may also be complicated by how it interacts with different materials.",
-        "“The electrostatic properties of Martian dust are likely causing it to preferentially adhere to some surfaces,” Knight added.",
-        "The researchers could even determine what the dust was made of using Perseverance’s Planetary Instrument for X-ray Lithochemistry (PIXL). Unlike lunar dust, Martian dust contains perchlorates and other potentially toxic compounds. It is also enriched in sulfur, iron, and silica. Brief exposure may not pose a serious health threat, VanBommel noted, as much depends on the amount inhaled or otherwise encountered and the duration of exposure.",
-        "Beyond revealing the history and present-day conditions of Mars, Perseverance and its predecessors have provided opportunities to test technology and identify problems ahead of human exploration.",
-        "“We’ve been operating rovers on the surface of Mars continuously for more than 20 years at this point,” VanBommel said. “We know that dust will be a challenge, but it’s something we can prepare for and overcome.”"
-      ],
-      "external": true,
-      "order": 11
+      "order": 14
     },
     {
       "id": "nasa-nasa-italy-to-provide-update-on-moon-base-plans",
@@ -471,43 +581,36 @@
         "Camille Gallo / Elizabeth Shaw Headquarters, Washington 202-358-1600 camille. m. gallo@nasa. gov / elizabeth. a. shaw@nasa. gov"
       ],
       "external": true,
-      "order": 12
+      "order": 15
     },
     {
-      "id": "scitechdaily-nasas-hubble-peers-into-a-galactic-treasure-trove-of-undis",
-      "title": "NASA’s Hubble Peers Into a Galactic Treasure Trove of Undiscovered Worlds",
-      "dek": "The light from one star can betray the presence of a planet orbiting another, and Hubble’s latest observations could help astronomers recognize these hidden worlds.",
+      "id": "nasa-news-nasa-italy-to-provide-update-on-moon-base-plans",
+      "title": "NASA, Italy to Provide Update on Moon Base Plans",
+      "dek": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. ",
       "category": "科学",
       "tags": [
-        "SciTechDaily"
+        "NASA News"
       ],
       "date": "2026-12-04",
-      "publishedAt": "2026-12-04T15:21:47.000Z",
+      "publishedAt": "2026-12-04T15:22:27.000Z",
       "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/nasas-hubble-peers-into-a-galactic-treasure-trove-of-undiscovered-worlds/"
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/"
       },
-      "cover": "orbit",
-      "accent": "lilac",
+      "cover": "bulb",
+      "accent": "yellow",
       "paragraphs": [
-        "The light from one star can betray the presence of a planet orbiting another, and Hubble’s latest observations could help astronomers recognize these hidden worlds.",
-        "A rainbow of stars fills new images from NASA’s Hubble Space Telescope, offering a remarkable glimpse into one of the most crowded regions of the Milky Way. Hidden among these countless stars may be planets that astronomers have yet to discover. Finding them is one of the goals of NASA’s upcoming Nancy Grace Roman Space Telescope, and Hubble is already helping prepare for the search.",
-        "The images look toward the galactic bulge, a densely packed, spherical region surrounding the center of our galaxy’s disk that contains nearly a quarter of the Milky Way’s stellar mass. Astronomers can see the collective glow of similar bulges in other galaxies, where distance and crowding make it impossible to distinguish individual stars. Our own galaxy offers a much closer view, providing an opportunity to understand how galaxies form, evolve, and interact over billions of years.",
-        "Roman will search for planets beyond our solar system, known as exoplanets, by observing events called microlensing. When a closer star aligns with a more distant one from our perspective, its gravity bends and magnifies the light from the distant star. Changes in that light can reveal information about the foreground star and any planets that may orbit it.",
-        "The phenomenon operates on the same principle as the much larger gravitational lenses associated with entire galaxies and galaxy clusters, only on the scale of individual stars and planets.",
-        "By observing stars before these events occur, Hubble gives astronomers a valuable point of comparison. Months or years later, when Roman detects a microlensing event, researchers can consult Hubble’s earlier observations to better interpret what Roman sees.",
-        "The two telescopes observe the universe in slightly different kinds of light. Hubble primarily detects ultraviolet, visible, and near-infrared light, while Roman observes near-infrared and some visible light. For this survey, Hubble focused on wavelengths that both telescopes can detect, including the red end of the visible spectrum and near-infrared light.",
-        "Hubble’s sharp vision allows astronomers to study the brightness, ages, composition, and motion of stars over time. These measurements can help researchers search for exoplanets, locate black holes or dark matter, and better understand the history and environment of the Milky Way.",
-        "Hubble has spent years studying our galaxy’s crowded center. The WFC3 Galactic Bulge Treasury Program used its Wide Field Camera 3 to measure stellar brightness, precise positions, and motions. Another survey, the Sagittarius Window Eclipsing Extrasolar Planet Search (SWEEPS), examined 180,000 stars using Hubble’s Advanced Camera for Surveys.",
-        "The new observations, collected through observing program 17776 (S. Terry), extend this long record of precise stellar measurements. They will also support Roman’s upcoming survey , which will search the crowded heart of our galaxy for exoplanets, black holes, neutron stars, and more.",
-        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
-        "Once we embrace “infinity” and stop renormalizing and accept “gravity” as an omnipresent super-fundamental force… instead we try to identify more phase-states to “hyper-explain” our universe,when it’s actually governed by a more simplistic concept of “eternalist” features. Just a comment from a person with a simple high-school diploma.",
-        "Not really sure what you’re talking about Brad, but it sounds like you’ve given it a lot of thought."
+        "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners.",
+        "The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following activities during the day (all times Eastern):",
+        "This event is in person only with no streaming coverage. Media interested in attending must RSVP no later than 11 a. m. on Monday, Dec. 7, to the Embassy of Italy: stampa. washington@esteri. it . Limited one-on-one interviews are available upon request.",
+        "NASA is advancing the Moon Base, a long-term lunar exploration and infrastructure initiative designed to establish an enduring human presence and expand scientific and commercial activity on the lunar surface.",
+        "International partnerships are essential to establishing a strong, sustainable lunar presence by the end of the decade and laying the groundwork for future human missions deeper into the solar system, including Mars.",
+        "Camille Gallo / Elizabeth Shaw Headquarters, Washington 202-358-1600 camille. m. gallo@nasa. gov / elizabeth. a. shaw@nasa. gov"
       ],
       "external": true,
-      "order": 13
+      "order": 16
     },
     {
       "id": "nasa-nasa-volunteers-tracked-artemis-ii-could-help-future-missi",
@@ -541,7 +644,41 @@
         "The Artemis II tracking campaign built on a similar effort during the Artemis I mission in 2022, when 10 volunteer organizations successfully tracked an uncrewed Orion spacecraft as it journeyed beyond the Moon and back. Multiple organizations that tracked Artemis I did so again for Artemis II, improving their performance. The SCaN team will continue to evaluate a broad range of tracking capabilities as NASA works with government, commercial, academic, and international partners to expand communications and navigation support for Moon Base and other lunar missions."
       ],
       "external": true,
-      "order": 14
+      "order": 17
+    },
+    {
+      "id": "nasa-news-nasa-volunteers-tracked-artemis-ii-could-help-future-missi",
+      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+      "dek": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft…",
+      "category": "科学",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T15:01:22.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/"
+      },
+      "cover": "bulb",
+      "accent": "yellow",
+      "paragraphs": [
+        "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond low Earth orbit, offering insights that could help NASA expand tracking capabilities for Artemis IV and other lunar missions.",
+        "“This collaboration is vital to understanding external tracking capabilities, as we may be able to leverage those assets to support future Artemis and Moon Base missions,” said Jason Laing, deputy director of NASA’s Flight Dynamics Facility at the agency’s Goddard Space Flight Center in Greenbelt, Maryland.",
+        "Prior to the Artemis II launch in April, NASA selected 34 volunteer organizations to passively track the mission’s Orion spacecraft on its journey around the Moon and back. Participants included commercial service providers, international agencies, academic institutions, and amateur radio enthusiasts. All used their own equipment and submitted their tracking data to NASA after the mission.",
+        "NASA analysis shows 18 volunteer groups successfully tracked Orion at least once and 12 did so consistently – meaning at least 80% of their data matched the spacecraft’s actual trajectory. The information they generated, including more than 500 hours of accurate tracking data, demonstrates the potential for external organizations to supplement NASA’s existing tracking capabilities during future missions.",
+        "By expanding the number and geographic distribution of available tracking assets, NASA could gain additional opportunities to monitor spacecraft, improve tracking coverage, and maintain greater flexibility when planning communications and navigation support for missions beyond Earth orbit. NASA’s analysis indicates a broad range of organizations may be able to contribute to these efforts.",
+        "“Seeing commercial providers, academia, and amateur radio enthusiast groups succeed shows there’s a global community ready to support lunar exploration,” said Ben Ashman, deputy program manager for Mission and Stakeholder Engagement in the SCaN ( Space Communications and Navigation ) division at NASA Headquarters in Washington. “From small groups of students to established companies, there are people and organizations excited to be a part of Artemis and Moon Base.”",
+        "Deputy Program Manager, SCaN Mission and Stakeholder Engagement",
+        "Analysis showed that antennas as small as about 20 feet (6 meters) could consistently track the spacecraft throughout the mission, including as the crew broke the record for the farthest distance humans have ever traveled from Earth. The performance by these smaller aperture antennas exceeded NASA’s expectation, demonstrating how a breadth of instruments can support lunar missions. The Flight Dynamics Facility at NASA Goddard provided volunteer participants with detailed reports outlining their tracking results and comparing them with NASA’s official Artemis II tracking data.",
+        "While a similar volunteer tracking effort is not currently planned for Artemis III , which will focus on operations in low Earth orbit where NASA has established tracking capabilities, lessons learned from this effort could help inform the specifications and requirements for potential volunteer tracking campaigns during Artemis IV and beyond, when astronauts return to the lunar surface.",
+        "Artemis II primarily relied on NASA’s Near Space Network and Deep Space Network to provide communications and navigation support throughout the mission. However, as the agency plans more Moon missions and works toward a sustained presence on the lunar surface, demand for communications and tracking is expected to grow. The tracking capabilities volunteers demonstrated during Artemis II could help meet that demand. “This is all a part of our commercial-first approach,” said Ashman. “Through a number of solicitations, SCaN, and NASA as a whole, are embracing the broader aerospace community to integrate commercial capabilities alongside NASA’s traditional systems.”",
+        "The Artemis II tracking campaign built on a similar effort during the Artemis I mission in 2022, when 10 volunteer organizations successfully tracked an uncrewed Orion spacecraft as it journeyed beyond the Moon and back. Multiple organizations that tracked Artemis I did so again for Artemis II, improving their performance. The SCaN team will continue to evaluate a broad range of tracking capabilities as NASA works with government, commercial, academic, and international partners to expand communications and navigation support for Moon Base and other lunar missions."
+      ],
+      "external": true,
+      "order": 18
     },
     {
       "id": "conversation-portal-fantasies-that-whisk-fans-away-to-fantasy-universes",
@@ -588,7 +725,7 @@
         "Elisabeth Gruner does not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment."
       ],
       "external": true,
-      "order": 15
+      "order": 19
     },
     {
       "id": "conversation-e-scooters-may-soon-be-legal-in-pennsylvania-pittsburghs-i",
@@ -635,7 +772,7 @@
         "There are many ways to decrease injuries and deaths. Cities can build networks of protected bike lanes that connect to one another and that serve regular bikes, as well as e-bikes and scooters where local laws allow them. Separating riders from moving cars can make riding safer and more appealing. Those lanes also work best when they are clearly marked and continue through intersections instead of ending abruptly."
       ],
       "external": true,
-      "order": 16
+      "order": 20
     },
     {
       "id": "conversation-colorados-2025-domestic-violence-fatality-report-points-to",
@@ -682,7 +819,7 @@
         "If you or someone you know is affected by domestic violence or worried about their safety, help is available. The National Domestic Violence Hotline is available 24/7 at https://www. thehotline. org/ and 800-799-SAFE."
       ],
       "external": true,
-      "order": 17
+      "order": 21
     },
     {
       "id": "conversation-is-tamiflu-safe-for-kids-a-pediatrician-answers-parents-mo",
@@ -729,7 +866,7 @@
         "That study was a review of medical records and not a directly observed experiment. Those studies have their limits, so the standard label warning remains on Tamiflu, and it’s a reasonable reminder to keep a close eye on any child with the flu, whether or not they get this medication."
       ],
       "external": true,
-      "order": 18
+      "order": 22
     },
     {
       "id": "conversation-falklands-dispute-is-not-only-a-test-of-argentinean-and-br",
@@ -776,222 +913,7 @@
         "Instead, it reflects a sharp divergence of strategic interests. In 1982, that divergence was tolerable to the U. S. because the absolute priority was confronting the Soviet Union. As Kirkpatrick noted , even when the U. K. ignored U. S. interests, Atlantic discipline required unconditional mutual support."
       ],
       "external": true,
-      "order": 19
-    },
-    {
-      "id": "conversation-science-research-uses-billions-of-taxpayer-dollars-a-progr",
-      "title": "Science research uses billions of taxpayer dollars – a program evaluator explains how they ensure this funding benefits the public",
-      "dek": "Every year, billions of dollars are spent on research funding in the United States. ",
-      "category": "科学",
-      "tags": [
-        "The Conversation"
-      ],
-      "date": "2026-12-04",
-      "publishedAt": "2026-12-04T13:35:49.000Z",
-      "source": {
-        "name": "The Conversation",
-        "license": "CC BY-ND 4.0",
-        "licenseLabel": "CC BY-ND 4.0",
-        "url": "https://theconversation.com/science-research-uses-billions-of-taxpayer-dollars-a-program-evaluator-explains-how-they-ensure-this-funding-benefits-the-public-294452"
-      },
-      "cover": "star",
-      "accent": "blue",
-      "paragraphs": [
-        "Every year, billions of dollars are spent on research funding in the United States. With so much money to keep track of, how do agencies determine whether these projects are delivering meaningful results?",
-        "How agencies make these decisions depends not only on what research projects want to accomplish, but also on whether researchers can sufficiently measure and prove they’re making progress on those accomplishments. This is where program evaluators like me step in.",
-        "Program evaluators work largely behind the scenes to translate project results into evidence of research quality, public benefit and responsible use of taxpayer dollars. As federal research funding faces heightened scrutiny and greater pressure to demonstrate clear, measurable impact, our role in assessing science has become increasingly important.",
-        "Since the second Trump administration began cutting science funding in 2025 , U. S. federal research funding has been experiencing significant volatility , tightening budgets and shifting funding priorities .",
-        "Public investment in research supports groundbreaking discoveries , sustains public services and advances the skilled workforce that businesses rely on to improve the lives of millions of Americans.",
-        "Reducing research investment can weaken the innovation pipeline and lower economic power. A 2025 study estimated that a 25% cut in research and development could decrease the country’s total market value by approximately 4. 3% annually – comparable to the decline in gross domestic product the U. S. experienced during the Great Recession. The Trump administration’s research and development budget for fiscal year 2026 proposed major budget cuts to leading science agencies – a 60% cut to the National Science Foundation and a 37% cut to the National Institutes of Health . Congress ultimately rejected these proposed cuts, instead increasing funding to these organizations.",
-        "For the 2027 fiscal year, the Trump administration once again proposed reducing the NSF’s funding by nearly 55% and NIH’s funding by close to 14% . The final budget remains subject to congressional approval. Meanwhile, federal grants are facing unprecedented disruptions from funding freezes or terminations.",
-        "NIH grant terminations have disrupted clinical trials, affecting the care of over 74,000 patients . Social, behavioral, economic, health and climate sciences are especially vulnerable as the current administration aims to reset its research spending priorities by increasing spending on defense and homeland security.",
-        "The increased uncertainty that research and public health programs are facing has wide-ranging consequences, including the brain drain of scientists leaving the U. S. and slowdowns in drug development .",
-        "These funding cuts can severely damage the nation’s ability to remain globally competitive in science and technology .",
-        "Program evaluators bring an independent perspective to help determine whether federal funding is producing meaningful, measurable results. They are critical to helping communities and organizations understand how research projects are carried out and whether they are meeting goals.",
-        "In my role as a research analyst and program evaluator , I draw on my training in social psychology and statistics to design studies that analyze the quality and progress of research programs in various fields. My expertise is particularly useful for examining how motivation , bias , institutional climate, collaboration and belonging can affect program outcomes.",
-        "Program evaluators can come from diverse backgrounds, holding degrees in education, social work, sociology and psychology, among others. In the U. S. , evaluators are not required to have professional licensing. Many prepare for this career through coursework in research methodology and advanced statistics, as well as internships and mentored projects in evaluation.",
-        "Other areas program evaluators are trained in include ethics, project management and cultural competence.",
-        "Program evaluators provide researchers guidance in study design and statistical analyses as well as actionable feedback throughout the grant lifecycle . Their involvement with a research project can extend from the development of the proposal to the final report and future funding plans.",
-        "Program evaluators are particularly valuable for assessing progress and outcomes in complex studies that require researchers to account for changes over time, similarities among participants within the same group, and potential biases from missing data or participant dropout.",
-        "Evaluators help researchers select appropriate statistical methods as well as cautiously interpret and communicate their findings.",
-        "Program evaluators can have a significant impact on funding decisions that benefit the public.",
-        "In 2017, for example, the Centers for Medicare and Medicaid Services introduced its Accountable Health Communities Model . This program screened Medicare and Medicaid beneficiaries for unmet needs – such as food insecurity and housing instability – and connected them with community services. In 2026, an independent evaluation found that the model reduced hospital stays and emergency department visits, with more than $200 million in net savings .",
-        "Evaluators also identified important uncertainties. Further examination revealed that, rather than referrals alone driving improved results, the navigators making the referrals may have also improved health outcomes. Navigators built trust by helping beneficiaries manage their appointments and access care. They also provided more support to certain groups, including people with chronic conditions. These findings helped clarify how navigation could produce benefits even when needs are only partially met.",
-        "Another example of how program evaluators helped improve key federal programs is Head Start , a federal program that promotes school readiness among infants from low-income families by providing educational, health, nutritional and family support services. A 2016 independent evaluation focused on a system used to determine whether Head Start grantees – such as school districts or community agencies – may receive another five years of funding without competing with other local agencies.",
-        "One of the criteria for renewal was teacher-child interactions . Evaluators scored classrooms on how organized they were, how emotionally supported the children were and whether they received extra help when they needed it. By linking funding eligibility to these scores, the renewal system provided a direct incentive to improve classroom interactions.",
-        "These findings played a crucial role in the Department of Health and Human Services’ decision to revise its funding rules in 2020 . This update included requiring that grantees compete for funding, as well as improving support for programs with low scores to help strengthen early learning environments.",
-        "In addition to program evaluators, there are federal safeguards to help protect taxpayer investments in science and public programs. These measures help put research into practice and provide independent oversight. However, their effectiveness depends on enough funding, reliable data, consistent enforcement and willingness to act on findings."
-      ],
-      "external": true,
-      "order": 20
-    },
-    {
-      "id": "conversation-why-conspiracy-theories-thrive-during-uncertainty-and-how-",
-      "title": "Why conspiracy theories thrive during uncertainty – and how social media turns suspicion into collective belief",
-      "dek": "In November 2026, technology failures disrupted major American institutions. ",
-      "category": "社会",
-      "tags": [
-        "The Conversation"
-      ],
-      "date": "2026-12-04",
-      "publishedAt": "2026-12-04T13:35:31.000Z",
-      "source": {
-        "name": "The Conversation",
-        "license": "CC BY-ND 4.0",
-        "licenseLabel": "CC BY-ND 4.0",
-        "url": "https://theconversation.com/why-conspiracy-theories-thrive-during-uncertainty-and-how-social-media-turns-suspicion-into-collective-belief-296920"
-      },
-      "cover": "cup",
-      "accent": "orange",
-      "paragraphs": [
-        "In November 2026, technology failures disrupted major American institutions. Microsoft services went dark , an air traffic control outage grounded flights , JPMorgan Chase experienced transaction disruptions , and United Airlines temporarily halted departures . Apple services and a National Security Agency communications network also experienced outages.",
-        "The failures prompted speculation that they were somehow linked. As The Washington Post reported, even lawmakers questioned whether the public was getting the full story . Yet officials found no evidence connecting the incidents or suggesting coordinated cyberattacks.",
-        "Two days later, The Washington Post reported that some Americans, fearing infrastructure collapse, were stocking up on emergency supplies . For some, uncertainty was beginning to shape their behavior.",
-        "Adding to the uncertainty, The New York Times reported that White House National Cyber Director Sean Cairncross had stepped down , although there was no reported connection to the outages.",
-        "As unusual events accumulate, a single explanation can feel increasingly compelling, even without evidence connecting the events. As an information science researcher at the Collaboration for Social Media and Online Behavioral Studies Research Center at the University of Arkansas at Little Rock, I examine how narratives emerge, spread and evolve through social networks.",
-        "Conspiracy theories are not simply products of irrational thinking. Their emergence and persistence reflect three interacting forces: psychology, social network dynamics and algorithmically curated content.",
-        "Why do people feel compelled to explain events, even when evidence is limited?",
-        "In the “Hidden Brain” podcast episode “ The Story of Stories ,” host Shankar Vedantam explores this question with Princeton psychologist Tania Lombrozo . Coming up with a cause for an event may give someone the satisfaction of solving a tough problem, but that desire for certainty can sometimes outweigh the evidence.",
-        "Just because there’s an unusual pattern of events doesn’t mean they share a cause or are otherwise directly connected. A pattern like the one seen in the outages invites inquiry, but linking them requires evidence.",
-        "Conspiracy beliefs can flourish during crises, when information is incomplete. Psychologists Karen Douglas , Robbie Sutton and Aleksandra Cichocka have found that people who fall into this line of thinking typically have one or more of three motivations . Some want to understand what’s going on. Some seek to regain their sense of control, and conspiracy theories offer a seemingly coherent story that transforms uncertainty into certainty. For others, conspiracy beliefs can also provide people with a sense of identity or belonging with a larger group.",
-        "But psychology alone cannot explain why some claims disappear while others attract large communities.",
-        "Conspiracy theories evolve as people share, reinterpret and reinforce claims. Imagine someone posting that several technology outages seem suspicious. Another suggests an AI experiment gone wrong. Others introduce screenshots or supposed evidence. Gradually, disconnected observations become a larger story.",
-        "Research that my colleagues and I conducted on these types of stories examines how narratives spread, evolve and connect communities across digital platforms.",
-        "Some users introduce claims, others amplify them, while influential participants connect separate communities. Stories travel faster or farther when the users spreading them seem credible, when the communities they spread in are tightly linked, and when users see these messages repeatedly.",
-        "As narratives circulate, repetition increases familiarity, while social endorsement creates an impression of credibility. Shared beliefs may become markers of community membership, making contradictory evidence harder to accept. Individual speculation can gradually become collective identity.",
-        "Social media recommendation algorithms influence what users encounter, how frequently they encounter particular content or themes, and what they’re likely to see next. These systems use behavioral signals such as viewing time, clicks and engagement to recommend content. Someone watching a video questioning a technology outage might receive recommendations presenting increasingly elaborate interpretations.",
-        "In our research on the network dynamics of YouTube recommendations, we examined how tightly connected clusters of thematically similar content form. We call this dynamic persuasive content traps , meaning how users can be trapped in cycles of similar content.",
-        "These environments can increase exposure to similar narratives while limiting alternative perspectives. Algorithms do not necessarily manufacture conspiracy theories; however, engagement-driven systems may amplify sensational content . Human curiosity drives engagement, while algorithmic curation shapes subsequent exposure, creating a potential feedback loop.",
-        "Long-standing conspiracy narratives, such as QAnon or claims about secret chemical spraying through aircraft contrails, develop recognizable symbols, communities and elaborate belief systems.",
-        "These narratives provide frameworks through which followers interpret new events. Followers may incorporate contradictory evidence into the narrative rather than seeing the evidence as a rejection of the narrative.",
-        "Some conspiracy narratives fade as reliable information emerges. Others persist by connecting to existing suspicions about institutions or technology. Followers may eventually incorporate conspiracies sparked by events into their conspiratorial worldviews.",
-        "Conspiracy theories often emerge from people simply trying to make sense of a scary and uncertain event. Sometimes, groups intentionally work to exploit these fears, amplifying and capitalizing on these narratives without having to invent them themselves.",
-        "Our research on misinformation campaigns examines how motivated reasoning – how people’s beliefs influence how they consider new information – and information manipulation contribute to deceptive online communication. Coordinated individuals may amplify claims, exploit influential network connections or introduce misleading interpretations across communities. Spreading competing narratives can itself generate confusion and distrust.",
-        "Correcting false claims remains essential, but fact-checking alone cannot address the psychological and social mechanisms sustaining conspiracy beliefs. To be effective, responses need to reduce gaps in the information that people have about a subject, communicate uncertainty transparently and strengthen people’s ability to evaluate evidence."
-      ],
-      "external": true,
-      "order": 21
-    },
-    {
-      "id": "conversation-how-the-tragic-triangle-shirtwaist-fire-inspired-newspaper",
-      "title": "How the tragic Triangle Shirtwaist fire inspired newspapers to raise money for the poor",
-      "dek": "What was The New York Times trying to accomplish when it launched its “Neediest Cases Fund” in December 1912?",
-      "category": "社会",
-      "tags": [
-        "The Conversation"
-      ],
-      "date": "2026-12-04",
-      "publishedAt": "2026-12-04T13:34:16.000Z",
-      "source": {
-        "name": "The Conversation",
-        "license": "CC BY-ND 4.0",
-        "licenseLabel": "CC BY-ND 4.0",
-        "url": "https://theconversation.com/how-the-tragic-triangle-shirtwaist-fire-inspired-newspapers-to-raise-money-for-the-poor-291522"
-      },
-      "cover": "cup",
-      "accent": "orange",
-      "paragraphs": [
-        "What was The New York Times trying to accomplish when it launched its “Neediest Cases Fund” in December 1912?",
-        "The goal was not simply to support charities that helped the city’s most impoverished residents, American University historian David Conrad-Perez argues in “ Fire in the Heart of the City ,” published in September 2026.",
-        "Conrad-Perez instead casts the campaign as emblematic of charity appeals that let donors feel like they’re doing something for people facing economic hardship without addressing the structural factors that perpetuate poverty, such as low wages and weak labor rights.",
-        "To support this argument, he points out that the organizations that stood to gain from the Times’ campaign often patronized or even disparaged the people they were supposed to help.",
-        "“The Neediest Cases Fund” originated after one of the darkest events in New York City’s history: the 1911 fire at the Triangle Shirtwaist Company factory. It killed 146 garment workers, most of whom were young women who had recently emigrated to the U. S. from Italy and Eastern Europe. Unable to escape the flames through doors that were padlocked shut, many of the workers died after jumping from the factory’s windows, shocking the public.",
-        "Conrad-Perez sees this episode as “the most formative moment in the history of modern charity in America.” It empowered elite-backed organizations that took a supposedly “scientific” approach to helping the poor, rather than unions and other groups that addressed the political and legal problems which led to a tragedy like the Triangle Shirtwaist fire.",
-        "The partnership between The New York Times and those Conrad-Perez calls “charity bosses,” he argues, was meant to assure the public that with enough donations and expertise, “the city’s new charities would be able to fix the social and economic conditions responsible for the fire and other inequities” of the times.",
-        "While Americans may no longer be confident of that ever happening, Conrad-Perez adds that they still “uncritically turn toward charity at the sight of uncomfortable news” instead of labor leaders and government reformers.",
-        "Confined, as it is, to the Triangle Shirtwaist Company fire and its aftermath, Conrad-Perez’s account cannot back up such a generalization about today’s charities, which devote a considerable amount of their efforts to advocating for policy changes. He also overlooks the continuing value of fundraising drives like the Neediest Cases Fund, which has been called the Communities Fund since a 2023 rebrand.",
-        "Even in his account of the Triangle Shirtwaist Factory’s aftermath, Conrad-Perez is on shaky ground when he asserts that The New York Times started its charity drive to divert attention from the dangerous sweatshop conditions in which many recent immigrants were working.",
-        "To be sure, Adolph S. Ochs , the newspaper’s publisher, was indebted to the financial backing of New York’s leading financiers, merchants and garment factory owners. But, as Conrad-Perez explains in a lengthy footnote, hardly any evidence about Ochs’ reasons for creating the Neediest Cases Fund exists, other than the recollection by his daughter of the publisher’s encounter with a “penniless orphan” around Christmas Day in 1911.",
-        "Conrad-Perez infers that Ochs was really trying to give his readers “a way for them to feel like they were doing something without having to relinquish or significantly change their everyday lives.” That requires downplaying a successful, earlier effort by the Times to assist the fire’s victims, as well as the pleas of manufacturers and charities asking the newspaper to provide more coverage of those in need and to create a more regular vehicle for donations, which Conrad-Perez also recounts in his book.",
-        "In addition, he fails to mention that collective fundraising drives, such as the United Way and community foundations, were being established in Cleveland and elsewhere at the same time. Indeed, the early 20th century saw so much growth in such campaigns, societies and service organizations that that period is often thought of as a high point in civic life in the United States.",
-        "If The New York Times and its financial backers were trying to use charitable giving to block new factory laws and regulations, they clearly failed.",
-        "The New York State Legislature created a Factory Investigating Commission in the aftermath of the Triangle Shirtwaist fire. By Conrad-Perez’s own account, it initiated almost 40 new laws and compiled 13 volumes of recommendations, reports and testimony. That commission did more for worker safety in four years, he writes, “than the totality of state government had accomplished in its entire history.”",
-        "The Factory Investigating Commission’s chief investigator was, notably, Frances Perkins. She had witnessed the fire and carried her crusade for workplace reforms into Franklin D. Roosevelt’s administration.",
-        "Perkins, the first woman to serve in a presidential cabinet, was FDR’s secretary of labor for the length of his long tenure in office. She played a pivotal role in establishing the Social Security, unemployment compensation and workers’ compensation systems, the federal minimum wage and a ban on child labor.",
-        "Conrad-Perez is right that the organizations that benefited from the Neediest Cases Fund – the Charity Organization Society, the State Charities Aid Association and the Association for Improving the Condition of the Poor – were at the forefront of the “modern charity” movement.",
-        "Like many others, they espoused replacing older ways of dispensing aid with a more “scientific” approach, centered around providing healthcare and social services, job training – and more than a little “tough love” to make the poor healthier and more financially stable.",
-        "Such an outlook, which could sometimes seem cold or heartless, often led charities to portray the people they helped as deviant and disreputable. More than a few of their leaders, as Conrad-Perez shows, embraced the pseudoscientific theory of eugenics , which implied that the immigrant workers who perished in the Triangle Shirtwaist fire were of inferior racial stock and should never have been allowed in the U. S. in the first place.",
-        "In the 1920s, influenced by such thinking, the nation sharply curtailed immigration from Southern and Eastern Europe .",
-        "Even so, Conrad-Perez notes, the money contributed to the drive was “nothing short of extraordinary.” And in 1926, the Neediest Cases campaign earned The New York Times a Pulitzer Prize for editorial writing .",
-        "As of December 2026, the campaign has raised a total of over US$365 million since its establishment for a variety of “local, national, and global nonprofits that help people improve their life circumstances.” It has inspired similar drives conducted over the years by countless other newspapers, including The Washington Post , the Chicago Tribune and The Seattle Times.",
-        "By focusing on cases of individual and family hardship, the annual holiday-season fundraising drives run by The New York Times and other newspapers provide an unforgettable reminder of who the people who need help are and what they need."
-      ],
-      "external": true,
-      "order": 22
-    },
-    {
-      "id": "scitechdaily-newly-discovered-wasp-could-help-farmers-break-their-depen",
-      "title": "Newly Discovered Wasp Could Help Farmers Break Their Dependence on Pesticides",
-      "dek": "A newly discovered parasitic wasp could help farmers combat disease-spreading insects while reducing their reliance on chemical pesticides.",
-      "category": "科学",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-04",
-      "publishedAt": "2026-12-04T12:14:29.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/newly-discovered-wasp-could-help-farmers-break-their-dependence-on-pesticides/"
-      },
-      "cover": "bulb",
-      "accent": "yellow",
-      "paragraphs": [
-        "A newly discovered parasitic wasp could help farmers combat disease-spreading insects while reducing their reliance on chemical pesticides.",
-        "Some of the leafhoppers that scientists have been studying in Québec carry an unusual passenger. A small sac attached to their bodies is a telltale sign that a parasitic wasp larva is developing on them. For farmers, these tiny wasps could eventually become valuable allies in the fight against plant diseases.",
-        "Researchers at Université Laval have identified one of these wasps as a previously unknown species, naming it Gonatopus quebecensis . It develops on the leafhopper Macrosteles quadrilineatus , which spreads phytoplasmas, bacteria-like organisms responsible for diseases such as aster yellows. The disease can cause substantial crop losses in canola and carrots, and the insect is also the dominant leafhopper in the Québec strawberry fields studied by the team.",
-        "The researchers have been investigating leafhopper ecology in Québec since 2021. Their discovery belongs to a group of insects known as dryinids, or pincer wasps, whose females use specialized claws on their front legs to grab their prey.",
-        "“These observations sparked our curiosity about the natural enemies of these important agricultural insects,” said Dr. Edel Pérez-López, corresponding author of the study. “Québec’s efforts to reduce insecticide use were another important motivation. We wanted to understand whether these naturally occurring parasitoids could contribute to sustainable pest management.”",
-        "In July 2025, the researchers collected parasitized leafhoppers from highbush blueberry fields in Québec’s Mauricie region. Raising the insects in the laboratory allowed them to obtain adult wasps and establish colonies under controlled conditions.",
-        "Identifying the new species presented an unusual challenge. The females are wingless and measure just three millimeters (about 0. 12 inches), while the males have wings and look so different that they can be difficult to recognize as members of the same species.",
-        "“Rearing was especially important because Gonatopus males and females look remarkably different,” said Dr. Pérez-López. “Reproducing these wasps under controlled conditions allowed us to obtain both sexes and establish their association with much greater confidence.”",
-        "By examining their anatomy and comparing short sections of DNA, a technique known as DNA barcoding, the researchers determined that the wasp is most closely related to Gonatopus pedestris , a species found across Europe and Asia, but is a distinct species. Its DNA also matched a previously unidentified larva collected in Ontario, suggesting that the wasp inhabits at least two Canadian provinces. The discovery brings the number of recorded Gonatopus species in the Nearctic region, which encompasses most of North America, to 55.",
-        "Published in the open-access journal ZooKeys , the study was led by Thomas Vinatier and Edel Pérez-López. It involved researchers from Université Laval’s Department of Plant Science, Faculty of Agricultural and Food Sciences, Center for Plant Research and Innovation, Institute of Integrative and Systems Biology, and EDS Institute.",
-        "The primary specimen used to describe the species and one additional reference specimen are preserved in the Canadian National Collection of Insects, Arachnids, and Nematodes in Ottawa. The remaining specimens are housed at Université Laval.",
-        "“Discovering a parasitoid that attacks this insect opens an exciting avenue for research into biological control,” said Dr. Pérez-López.",
-        "Whether the wasp could offer meaningful protection to crops remains uncertain. Scientists do not yet know how frequently it parasitizes leafhoppers in nature or whether it attacks other species.",
-        "“We still need to establish how effectively Gonatopus quebecensis suppresses leafhopper populations and whether that translates into reduced disease transmission,” said Dr. Pérez-López. “This discovery gives us a foundation for investigating those questions.”"
-      ],
-      "external": true,
       "order": 23
-    },
-    {
-      "id": "scitechdaily-a-deadly-toxin-has-exposed-a-hidden-weakness-in-bacteria",
-      "title": "A Deadly Toxin Has Exposed a Hidden Weakness in Bacteria",
-      "dek": "The same protein that helps bacteria feed also lets an antibiotic inside, offering scientists a potential way to turn bacterial survival mechanisms against them.",
-      "category": "校园",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-04",
-      "publishedAt": "2026-12-04T11:03:28.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/a-deadly-toxin-has-exposed-a-hidden-weakness-in-bacteria/"
-      },
-      "cover": "pencil",
-      "accent": "blue",
-      "paragraphs": [
-        "The same protein that helps bacteria feed also lets an antibiotic inside, offering scientists a potential way to turn bacterial survival mechanisms against them.",
-        "An environmental toxin has helped scientists uncover a hidden vulnerability in bacteria that could offer new ways to fight infections. Researchers at Umeå University discovered that arsenate, a toxic form of arsenic, enters bacterial cells through the same molecular gateway they use to obtain nutrients. Their findings were published in Science Advances .",
-        "Cells rely on proteins called transporters to move nutrients across their membranes. These gateways, however, are not always selective about what they let through. Arsenate closely resembles phosphate, an essential nutrient, and has long been known to enter cells through phosphate transporters. The researchers identified another entry route through a protein called GlpT, which normally helps bacteria absorb a nutrient known as glycerol-3-phosphate.",
-        "In experiments with Vibrio cholerae , the bacterium that causes cholera, removing GlpT reduced arsenate accumulation inside cells by around 100-fold. Producing more of the protein made the bacteria highly sensitive to the toxin. The same principle appears to apply to many other bacterial species.",
-        "“The central discovery is that a transporter that bacteria use to feed themselves can also become a major weakness. The same gateway that supports growth can expose the cell to toxic compounds,” says Felipe Cava, Professor at the Department of Molecular Biology at Umeå University and leader of the study.",
-        "How much GlpT bacteria produce depends partly on nutrient availability and population density. When bacteria grow in crowded populations, they produce less GlpT, allowing less arsenate to enter and increasing their resistance.",
-        "“Resistance emerged not only from specialized arsenic-defense systems, but also from an everyday decision about when to feed. Bacteria must continually balance access to nutrients against the danger of what may enter with them,” says Emilio Bueno, first author of the study.",
-        "GlpT also serves as a major entry route for fosfomycin, an antibiotic used to treat bacterial infections. Understanding what controls these gateways could help researchers find better ways to exploit them, although further research is needed.",
-        "“Bacteria cannot simply close these gateways without paying a price, because they depend on them for nutrients. If we learn when these transporters are active and what can pass through them, we may be able to turn the bacterial need to feed into a therapeutic opportunity,” says Felipe Cava.",
-        "This work was supported by the Swedish Research Council VR2023-02263 and the Knut and Alice Wallenbergs Stiftelse KAW2023. 0346 to F. C. Proteomics analyses were supported by the Kempe Foundation (Kempestiftelserna) JCK3126 to A. M. This work was also supported by Kempe Foundation (Kempestiftelserna) JCSMK23-0106 and SMK21-0077 to E. Bu. , and a Wenner-Gren postdoctoral fellowship to D. R.",
-        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
-        "EVERYONE NEEDS SALVATION HERE ARE THE WORDS OF SALVATION PLEASE FORGIVE ME JESUS IM A SINNER COME INTO MY HEART AND SAVE ME FROM MY SIN I NO THAT YOU ARE THE SAVIOR AND I NO THAT YOU DIED FOR ME ON CALVARY AND I NO THAT GOD RAISE YOU FROM THE DEAD AND YOU ARE ALIVE AND I THANKYOU FOR YOUR SALVATION IN JESUS HOLY NAME AMEN AND ITS IMPORTANT TO ALWAYS ASK FOR FORGIVENESS EVERY NIGHT AND HOPE SOMEONE GETS SAVED ITS IMPORTANT",
-        "Save my name, email, and website in this browser for the next time I comment.",
-        "Type above and press Enter to search. Press Esc to cancel."
-      ],
-      "external": true,
-      "order": 24
     },
     {
       "id": "nasa-major-storm-soaks-southern-california",
@@ -1005,6 +927,37 @@
       "publishedAt": "2026-12-04T05:01:00.000Z",
       "source": {
         "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/"
+      },
+      "cover": "wave",
+      "accent": "blue",
+      "paragraphs": [
+        "To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video",
+        "A powerful storm lashed Southern California on December 1, 2026, with torrential rains, high winds, and thunderstorms. The weather system was remarkable for its extremely moist air mass, exceptionally low pressure, and high rain rates. The storm affected coastal areas from Santa Barbara south through Los Angeles and San Diego to northern Baja California, and effects extended inland to mountain and desert regions. Some locations saw months’ worth of rainfall in a matter of hours, and dangerous flooding and debris flows were widespread.",
+        "This animation shows the total precipitable water vapor in the atmosphere leading up to and during the height of the storm, from 00:30 Universal Time on November 29 to 02:30 Universal Time on December 2 (4:30 p. m. Pacific Time on November 28 to 6:30 p. m. Pacific Time on December 1). Precipitable water vapor represents the amount of water contained in a column of air, assuming all the water vapor condensed into liquid. The animation is derived from NASA’s GEOS (Goddard Earth Observing System), which uses satellite data and models of physical processes to approximate what is happening in the atmosphere.",
+        "At the start of the animation, an atmospheric river appears as a band of moisture-laden air reaching the Northern California coast. On the heels of the atmospheric river, the jet stream dipped south and steered a low-pressure system that was developing over the Pacific toward Southern California. Nearing the coast, the low intensified as it interacted with remnant moisture from the atmospheric river and record-warm sea surface temperatures .",
+        "The National Weather Service (NWS) forecast that sea-level pressure in Southern California would approach or fall below record lows for early December, an indication of the storm’s strength. Precipitable water vapor was also exceptionally high for the time of year. The extremely moist, unstable air contributed to very high rain rates —1 to 2 inches (2. 5 to 5 centimeters) per hour, and even more in places.",
+        "Rainfall totals were also substantial and, in some cases, record-breaking. The highest total for the storm, 10. 37 inches (26. 34 centimeters), was reported in Thousand Oaks in Ventura County. Many locations shattered December 1 rainfall records, according to NWS observations , and a couple saw new all-time daily records : Long Beach with 4. 06 inches (10. 3 centimeters) and Lancaster, on the edge of the Mojave Desert, with 4. 67 inches (11. 9 centimeters). Death Valley had its third-wettest day on record and received nearly 80% of its normal annual precipitation during the storm.",
+        "Effects from the storm were widespread and included rapidly rising rivers, submerged roads, rock and mud slides, and downed trees. The treacherous conditions prompted water rescues, school closures, and flight cancellations across the region, according to news reports .",
+        "By the morning of December 2, rain was subsiding, and NWS had lifted the flash flood and severe weather warnings for Southern California. The system then moved over the desert Southwest , bringing rain and flooding to southern Nevada and Arizona ."
+      ],
+      "external": true,
+      "order": 24
+    },
+    {
+      "id": "nasa-news-major-storm-soaks-southern-california",
+      "title": "Major Storm Soaks Southern California",
+      "dek": "To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video",
+      "category": "环境",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-04T05:01:00.000Z",
+      "source": {
+        "name": "NASA News",
         "license": "Public Domain",
         "licenseLabel": "公有领域",
         "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/"
@@ -1058,6 +1011,39 @@
       "order": 26
     },
     {
+      "id": "nasa-news-nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-",
+      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+      "dek": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. ",
+      "category": "科学",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2026-12-04",
+      "publishedAt": "2026-12-03T21:14:28.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years.",
+        "Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA returned Americans to the lunar environment during Artemis II, established a Moon Base Program, and marked more than 25 years of continuous human presence on the International Space Station. NASA work done under her leadership has advanced humanity’s capabilities to live and work in deep space as the agency prepares for crewed missions to the lunar surface and eventually Mars.",
+        "During her tenure as associate administrator for HSMD, Glaze also oversaw an organization realignment to bring NASA’s human spaceflight programs under one mission directorate, among many other accomplishments. Previously, she served as associate administrator for the Exploration Systems Development Mission Directorate and served in key leadership positions in NASA’s Science Mission Directorate.",
+        "“Dr. Lori Glaze concludes an outstanding career at NASA, spanning planetary science to human exploration. In the last year alone, she oversaw the successful Artemis II mission as America returned to the lunar environment, accelerated Artemis III, initiated the Moon Base effort, consolidated operations and exploration into a single Mission Directorate, and prepared the largest team at NASA for the exciting road ahead,” said NASA Administrator Jared Isaacman. “We are grateful for her years of service and dedication, for the history she helped make, and for all the history soon to be made thanks to her leadership.”",
+        "During her six-year tenure as the director of the Planetary Science Division within the Science Mission Directorate, Glaze led NASA’s extensive portfolio of missions to study the solar system through formulation, development, and operations. Under her leadership, NASA launched and landed InSight; conducted Perseverance rover sample operations and Ingenuity’s powered flights on Mars; successfully tested asteroid deflection with DART (Double Asteroid Redirection Test); launched Lucy and Psyche; and returned an asteroid sample to Earth with the OSIRIS-REx (Origins, Spectral Interpretation, Resource Identification, and Security-Regolith Explorer) mission.",
+        "“There are no words to fully describe how proud I am of all the teams I have had the honor to work with throughout my career in this agency,” said Glaze. “Thank you all for allowing me to join you in doing our part in enriching the human experience by delivering historic missions of science and exploration through NASA. It is your effort, energy, and passion that I will carry with me always.”",
+        "Before joining NASA Headquarters, Glaze also led several science-focused organizations at the agency’s Goddard Space Flight Center in Greenbelt, Maryland.",
+        "As a science researcher, her work focused on physical processes in terrestrial and planetary volcanology, atmospheric transport and diffusion processes, and geologic mass movements. She also contributed to many NASA-sponsored Venus mission concept-formulation studies, serving as principal investigator for the DAVINCI (Deep Atmosphere Venus Investigation of Noble gases, Chemistry, and Imaging) mission until her move to headquarters.",
+        "NASA has named Joel Montalbano as acting associate administrator for HSMD, effective Friday, Jan. 1, 2027. Currently, Montalbano serves as the deputy associate administrator for the mission directorate.",
+        "George Alderman / Rachel Kraft Headquarters, Washington 202-358-1600 george. c. alderman@nasa. gov / rachel. c. kraft@nasa. gov"
+      ],
+      "external": true,
+      "order": 27
+    },
+    {
       "id": "nasa-pixels-parcels-managing-new-mexicos-water-with-landsat",
       "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
       "dek": "When water is scarce, knowing exactly how it’s been used can make all the difference. In New Mexico, one of the driest states in the U. ",
@@ -1085,73 +1071,34 @@
         "Collection of Earth science videos explaining a variety of concepts and activities performed by NASA’s Earth Science Division."
       ],
       "external": true,
-      "order": 27
-    },
-    {
-      "id": "nasa-first-portion-of-nasa-hybrid-jet-engine-project-yields-suc",
-      "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
-      "dek": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. ",
-      "category": "科学",
-      "tags": [
-        "NASA"
-      ],
-      "date": "2026-12-04",
-      "publishedAt": "2026-12-03T18:00:00.000Z",
-      "source": {
-        "name": "NASA",
-        "license": "Public Domain",
-        "licenseLabel": "公有领域",
-        "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/"
-      },
-      "cover": "orbit",
-      "accent": "lilac",
-      "paragraphs": [
-        "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible.",
-        "When it launched roughly five years ago, NASA’s Hybrid Thermally Efficient Core ( HyTEC ) project reflected the agency’s goal of working at the cutting-edge of aviation research to solve technological challenges that industry might not take on without a partner, integrating new technologies into American aerospace as fast as possible.",
-        "For HyTEC, the agency teamed up with commercial partners Pratt and Whitney and GE Aerospace. The arrangement allowed NASA to combine its expertise and world-class test facilities with its private partners’ innovative approaches and resources to make the next generation of airliner engines more fuel efficient, durable, and compact.",
-        "“We have a really great base of people here in terms of expertise,” said Laura Evans, sub-project manager for HyTEC at NASA’s Glenn Research Center in Cleveland. “We were able to complete Phase 1 successfully. It’s a very neat opportunity to be able to see both industry’s advances and NASA’s advances.”",
-        "Together, teams rigorously tested the technologies in industry and university labs as well as NASA facilities , refining designs as they worked to meet aggressive performance metrics. The efforts from HyTEC drove improvements in a range of jet engine technologies, including advanced materials that tolerate extreme temperatures, compressors and turbines, and hybrid electric components .",
-        "Following testing, a NASA simulation using test data estimated how well the new technologies would work together in a future engine. It showed the designs offer significant benefits. Having met its goals for the first half of the project, NASA is on track to its overall objective by the second: testing a hybrid electric engine core that integrates these innovations.",
-        "For instance, NASA aims to achieve a 5% to 10% fuel burn reduction at completion of the core demonstration: an aggressive target that could save the airline industry millions over time. The model predicted that an engine using these new technologies would burn 6. 23% less fuel compared to current systems.",
-        "As the work moves into its new phase, it also will take on a new name. Research that had been under HyTEC will continue into the future under NASA’s Subsonic Vehicle Technologies (SVT) project within the Research and Technology Mission Directorate.",
-        "“Phase 1 of the former HyTEC project was extremely successful, maturing multiple technologies using NASA expertise and capability in partnership with industry,” said Tony Nerone, project manager for SVT at NASA Glenn. “The progress made gives us confidence that the ultimate goals of an engine core demonstration will be met by the conclusion of the second phase.”"
-      ],
-      "external": true,
       "order": 28
     },
     {
-      "id": "nasa-i-am-artemis-patricia-ortiz",
-      "title": "I Am Artemis: Patricia Ortiz",
-      "dek": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. ",
-      "category": "健康",
+      "id": "nasa-news-pixels-parcels-managing-new-mexicos-water-with-landsat",
+      "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
+      "dek": "When water is scarce, knowing exactly how it’s been used can make all the difference. In New Mexico, one of the driest states in the U. ",
+      "category": "环境",
       "tags": [
-        "NASA"
+        "NASA News"
       ],
       "date": "2026-12-04",
-      "publishedAt": "2026-12-03T17:00:00.000Z",
+      "publishedAt": "2026-12-03T19:27:00.000Z",
       "source": {
-        "name": "NASA",
+        "name": "NASA News",
         "license": "Public Domain",
         "licenseLabel": "公有领域",
-        "url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/"
+        "url": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/"
       },
-      "cover": "flower",
-      "accent": "pink",
+      "cover": "wave",
+      "accent": "blue",
       "paragraphs": [
-        "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield. Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve astronaut safety for future missions.",
-        "Ortiz is acting chief of Space Projects and Partnerships at NASA’s Armstrong Flight Research Center in Edwards, California. Armstrong is the historic site of more than 50 space shuttle landings and where components of Orion’s capsule and launch abort system were tested.",
-        "Today, she helps ensure Orion’s heat shield is ready for Artemis IV and V, missions that will support NASA’s long-term exploration goals at the Moon.",
-        "“When you saw Orion returning through the atmosphere and appearing as a ball of fire, that’s when our system was collecting its most valuable data,” Ortiz said. “Temperatures reached about 5,500 degrees Fahrenheit. We needed that information to validate our models and improve the heat shield for future missions.”",
-        "A native of Los Angeles, Ortiz earned a bachelor’s degree in aerospace engineering from the University of California San Diego in La Jolla, California, where she also competed in cross-country and track and field.",
-        "“The leadership skills I use today come from my experience in team sports,” Ortiz said. “NASA accomplishes so much because we work well as a team. The larger the team, the greater the success. We just flew to the Moon and back. That required thousands of engineers, scientists, and technicians across the Artemis team working together.”",
-        "NASA Armstrong Acting Chief of Space Projects and Partnerships",
-        "Ortiz knew she wanted to become an aerospace engineer at age 7, when she began dreaming about a career in human space exploration.",
-        "“When I was 7, I watched an episode of ‘Punky Brewster’ featuring Buzz Aldrin as a special guest,” Ortiz said. “Punky wore bright colors, and she was raised by a single parent, just like me. I immediately identified with her. When I saw Buzz talking about space exploration, I was hooked. I didn’t know how I would get there, but I knew I would find a way.”",
-        "Ortiz works closely with NASA’s Johnson Space Center in Houston, where her team developed and released NASA’s standard for dust mitigation on spacecraft operating on the Moon and Mars. Before that, she managed NASA’s Crew Health and Performance Exploration Analog, or CHAPEA, a 3D-printed Mars habitat at Johnson.",
-        "“We don’t yet have a food system capable of supporting a three-year mission, such as one to Mars,” Ortiz said. “We want astronauts to stay healthy and avoid food fatigue, so our team researched ways to provide fresh food during these long-duration missions.”",
-        "Ortiz continues to contribute to NASA’s return to the Moon and is excited to see new technologies transition from development to flight.",
-        "“The next Artemis missions are not only an opportunity for humans to return to the Moon, but also to establish the foundation for a sustained presence there,” Ortiz said. “The idea that NASA will help lead humanity’s long-term presence on the Moon is incredible to me. I can’t wait to support those future operations.”",
-        "Through the Artemis program, NASA will send astronauts on increasingly complex missions to explore more of the lunar surface for scientific discovery, economic opportunity, and to establish a long-term human presence at the Moon while preparing for future crewed missions to Mars."
+        "When water is scarce, knowing exactly how it’s been used can make all the difference. In New Mexico, one of the driest states in the U. S. , the state’s Office of the State Engineer partnered with NASA to bring a half-century of Landsat satellite data to bear on that challenge — building the Water ET Reporting Tool: a system that lets water managers pull up any parcel of land and see exactly how much water was used, month by month, going back to the 1980s. What once took weeks of detective work now takes a fraction of the time — helping protect agriculture, reduce wildfire risk, and ensure that in a place where every drop counts, decisions are made with the best possible information.",
+        "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain,…",
+        "The rectangular grid that covers portions of the U. S. Great Plains region is partly the…",
+        "Explore how NASA studies our home planet and how its discoveries and data help communities manage resources, prepare for hazards,…",
+        "NASA’s Earth Observatory brings you the Earth, every day: images, stories, and discoveries about the environment, Earth systems, and climate.",
+        "NASA Earth Science helps Americans respond to challenges and societal needs — such as wildland fires, hurricanes, and water supplies…",
+        "Collection of Earth science videos explaining a variety of concepts and activities performed by NASA’s Earth Science Division."
       ],
       "external": true,
       "order": 29
