@@ -1,63 +1,73 @@
 {
-  "generatedAt": "2026-12-05T23:52:08.666Z",
-  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T23:57:50.951Z",
+  "date": "2026-12-07",
   "failedSources": [],
   "articles": [
     {
-      "id": "scitechdaily-a-common-dietary-fat-may-hold-the-key-to-chronic-itching",
-      "title": "A Common Dietary Fat May Hold the Key to Chronic Itching",
-      "dek": "Psoriasis and eczema have different causes, yet experiments in mice suggest that blocking a shared itch signal could help relieve symptoms of both.",
-      "category": "健康",
+      "id": "conversation-israel-looks-set-for-a-new-prime-minister-but-the-big-elec",
+      "title": "Israel looks set for a new prime minister — but the big election story is still the sidelining of Arabs",
+      "dek": "More than a month after Israel’s first elections since the outbreak of war in Gaza in 2023, drawn-out coalition talks have finally produced a breakthrough – and a likely new…",
+      "category": "社会",
       "tags": [
-        "SciTechDaily"
+        "The Conversation"
       ],
-      "date": "2026-12-06",
-      "publishedAt": "2026-12-05T22:16:54.000Z",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-06T23:03:16.000Z",
       "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/a-common-dietary-fat-may-hold-the-key-to-chronic-itching/"
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/israel-looks-set-for-a-new-prime-minister-but-the-big-election-story-is-still-the-sidelining-of-arabs-298099"
       },
-      "cover": "flower",
-      "accent": "pink",
+      "cover": "books",
+      "accent": "blue",
       "paragraphs": [
-        "Psoriasis and eczema have different causes, yet experiments in mice suggest that blocking a shared itch signal could help relieve symptoms of both.",
-        "Persistent itching can make everyday life uncomfortable for people with skin conditions such as psoriasis and eczema. New research suggests that a breakdown product of a fat found in many commonly consumed foods may help explain what triggers this sensation. Scientists have identified a receptor on nerve cells that could offer a new way to treat chronic itch in both conditions.",
-        "The research centers on linoleic acid, a naturally occurring polyunsaturated fatty acid found in nuts, seeds, and vegetable oils. Although humans need to consume small amounts of linoleic acid, excessive intake has been associated with chronic heart disease, diabetes, and other conditions.",
-        "“We also know that certain polyunsaturated fat-derived molecules are associated with itch, and that linoleic acid is the most abundant polyunsaturated fat found in both skin and Western diets,” says Santosh Mishra, professor of molecular and biomedical sciences in North Carolina State University’s College of Veterinary Medicine and corresponding author of the study. “We wanted to explore connections between linoleic acid and itch.”",
-        "The researchers focused on a breakdown product of linoleic acid called 9-keto-12,13-epoxy octadecenoic acid (EKODE). Previous research has found high concentrations of this molecule in psoriasis lesions and shown that it can trigger itching in mice.",
-        "To understand how EKODE produces this sensation, the team examined sensory neurons in clusters of nerve cells known as dorsal root ganglia (DRG), which relay sensory information toward the spinal cord. In both humans and rodents, these neurons contain ion channels called TRPV1 and TRPA1 that help detect pain, temperature, and itch.",
-        "Using EKODE, mouse DRG, and human DRG neurons grown in the laboratory, the researchers traced a signaling pathway connecting the skin to the spinal cord. They found that EKODE binds to and activates a receptor called GPR35, prompting sensory neurons to release a small signaling molecule called BNP that drives the itch response. The team also confirmed that GPR35 was present on sensory neurons expressing TRPV1 and TRPA1 in both rodents and humans.",
-        "In a mouse model of psoriasis, animals genetically engineered to lack GPR35 experienced less itching and inflammation in response to EKODE than those with the receptor. Removing BNP produced similar reductions in both symptoms.",
-        "The researchers then tested a compound that blocks GPR35 in a mouse model of eczema, also known as atopic dermatitis. This treatment significantly reduced itching, suggesting that the two skin conditions share a common mechanism despite having different underlying causes.",
-        "Although the findings reveal a connection between a dietary fat derivative and chronic itch, they do not establish whether changing dietary habits could relieve symptoms. The researchers hope that targeting GPR35 could eventually lead to new treatments for chronic itch in both humans and animals.",
-        "“The work shows the importance of GPR35 because this receptor is connected to two totally different diseases – one autoimmune and one allergic,” Mishra says. “But in both diseases the itch pathway is using the same receptor, which means that GPR35 is a promising therapeutic target for both diseases.”",
-        "This work was funded by Startup funds to SKM from NC State University. NIAMS/NIH-AR077692 and private gift support. KS was supported by an institutional T32 AR082315. CER & GSK are supported by Intramural Program of the National Institute on Aging, NIH.",
-        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
-        "I’ve never heard of polyunsaturated fats in seeds and nuts causing heart disease; the opposite is true."
+        "More than a month after Israel’s first elections since the outbreak of war in Gaza in 2023, drawn-out coalition talks have finally produced a breakthrough – and a likely new prime minister.",
+        "On Dec. 6, Gadi Eisenkot announced that he has put together a coalition, which, pending parliamentary approval, will form a minority government. The center-right politician’s bloc holds just 47 of the 120 seats in the Knesset, Israel’s Parliament, so the new government will only be able to survive a confidence vote if two Arab-led parties vote for it or abstain .",
+        "The elections of Oct. 27, 2026, were historic for multiple reasons. Israelis, boosted by thousands of expats who traveled to Israel to vote, ousted a government led by Likud’s Benjamin Netanyahu, who has dominated politics in the country for two decades.",
+        "Voters were, in part, motivated by a belief that Netanyahu’s right-wing coalition was unable or unwilling to solve the ongoing humanitarian and security crisis in the Gaza Strip and the West Bank, and that it may continue an illiberal and anti-democratic lurch through other domestic policies.",
+        "Nonetheless, as someone who has studied Israeli politics for more than 25 years , I believe that the most crucial aspect of these elections lay elsewhere: The election saw near-record numbers of Palestinian citizens of Israel queuing up to vote, and historic gains for Arab-led parties. Yet almost all Jewish parties have refused to see them as potential partners, something that made the process of government formation all the more difficult.",
+        "That reflects how sharply the Hamas attacks of Oct. 7, 2023, the subsequent Israeli war in Gaza and Netanyahu’s policies have narrowed the boundaries of political legitimacy in the country .",
+        "The elections in October broke Netanyahu’s majority without clarifying what comes next. While Israel’s longest-serving prime minister fell short of the threshold required to form a government on his own, his unexpectedly strong showing saw his bloc win 53 of the 120 seats in the Knesset.",
+        "Meanwhile, the four Jewish opposition parties that formed a coalition under the leadership of Eisenkot received 48 seats. The two Arab parties, Ra'am and the Joint List, held 19 seats between them.",
+        "That number is crucial. The turnout of Arabs in Israel – who represent 21% of the nation’s 10. 2 million people – rose to around 77%, compared with about 53% in 2022. It helped best their previous record of 15 seats.",
+        "The vote tally increase was strongest where the state’s presence has been felt most harshly. In the unrecognized Bedouin villages of the Negev, turnout climbed from about 38% to 74%. Researchers at the Israel Democracy Institute attributed this mobilization to four years of policies and rhetoric that have deepened the sense of exclusion among Arab citizens, as well as to the decision to use the ballot to defend their civic standing.",
+        "In short, an alienated minority did exactly what democratic theory expects: It went to vote.",
+        "Yet from the outset, the exclusion of Arab voters and parties became a dominant narrative.",
+        "On election day, half of Netanyahu’s social media posts were devoted to questioning voter turnout in Arab cities . Within days, he was declaring a stolen election , while National Security Minister Itamar Ben-Gvir called for the arrest of Arab party leaders. Subsequent investigations found no credibility to the conspiracy theories, which opposition leader Yair Lapid said had amounted to an “attempted coup.”",
+        "Not less consequential, however, was that the anti-Netanyahu bloc, while not promoting similar conspiratorial narratives, still treated the electoral power of Palestinian citizens of Israel as illegitimate.",
+        "In his efforts to form a governing coalition, Eisenkot signed agreements with Yisrael Beiteinu, the Democrats, and Lapid’s B'Yachad party, giving him 47 seats, 14 short of the number required to reach a majority in the Knesset. Even if talks with the religious conservative party United Torah Judaism – in which the main issue of contention is the issue of conscription for the ultra-Orthodox – are successful, the most likely outcome is still a minority government that survives only on the votes, or the abstention, of the Arab-led parties .",
+        "Tellingly, the only Ra'am lawmaker reportedly slated for a government post, deputy minister of public security, is Yoav Segalovitz – the party’s Jewish number two.",
+        "Eisenkot’s own line has been to accept Arab votes while setting terms for partnership that only one Arab party can meet. His conditions for coalition partners include declaring Hamas a terrorist organization that must be destroyed. Ra'am’s Mansour Abbas has accepted them , and Eisenkot has courted Ra'am as a possible partner. The Joint List has not, and it figures in Eisenkot’s plans only as a silent safety net. Avigdor Lieberman, the leader of Yisrael Beiteinu, a secular right-wing party, ruled out any arrangement dependent on Arab parties , even one in which they support the government from outside.",
+        "The arrangement nearly unraveled on Dec. 2, when former Prime Minister Naftali Bennett, who had governed with Ra'am in 2021, announced that he would not support a government that “relies on Joint List members who hate Israel.” By the next morning, six of his own lawmakers had broken with him to negotiate with Eisenkot independently.",
+        "Efforts to exclude Arab parties has a long history in Israeli politics, but the boundary of legitimacy has shifted.",
+        "In 2021, Bennett himself formed a government that included Ra'am . Before the recent elections, however, the question was whether Arab parties should be allowed to run at all.",
+        "In September, the Central Elections Committee voted on motions from the ruling Likud and the far-right Otzma Yehudit party to disqualify both Arab lists . The Supreme Court unanimously overturned those bans , but Sami Abou Shahadeh, chairman of left-wing Palestinian nationalist party Balad, withdrew his candidacy after being told that a majority of justices would exclude him over an article he published the day after the Hamas attack.",
+        "It follows the bloodiest year on record for Arab communities in Israel, with 252 killed in 2025 , as well as a survey finding that only 13% of Palestinian citizens of Israel said they could express themselves freely on social media.",
+        "Palestinian citizens of Israel voted, in large part, to protest their increasing marginalization in Israeli society and the efforts of the Israeli far right to delegitimize their access to civic rights.",
+        "While Oct. 7 and the political climate it facilitated did not invent the delegitimization of Arab citizens, I believe it supplied the vocabulary and the emotional legitimization that transformed long-standing distrust into something approaching a consensus. That, moreover, made it possible to brand “Arab votes” as fraudulent without evidence, as well as exclude them from the government-formation process."
       ],
       "external": true,
       "order": 0
     },
     {
-      "id": "phys-ancient-brain-region-reveals-an-evolutionary-home-for-dive",
-      "title": "Ancient brain region reveals an evolutionary home for diverse neural stem cells",
+      "id": "phys-elephant-seal-tracking-suggests-birds-are-more-likely-to-c",
+      "title": "Elephant seal tracking suggests birds are more likely to carry bird flu between seal colonies",
       "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "健康",
+      "category": "科学",
       "tags": [
         "Phys.org"
       ],
-      "date": "2026-12-06",
-      "publishedAt": "2026-12-05T22:00:06.000Z",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-06T22:20:01.000Z",
       "source": {
         "name": "Phys.org",
         "license": "Free daily science news",
         "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-ancient-brain-region-reveals-evolutionary.html"
+        "url": "https://phys.org/news/2026-12-elephant-tracking-birds-bird-flu.html"
       },
-      "cover": "flower",
-      "accent": "pink",
+      "cover": "bulb",
+      "accent": "yellow",
       "paragraphs": [
         "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
         "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
@@ -66,35 +76,35 @@
         "Phys. org can't send alerts until you allow them in your browser.",
         "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
         "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Basal radial glia were abundant and more morphologically diverse in the developing dentate gyrus than in the neocortex across four mammalian species. Ancestral-state reconstruction suggests that this dentate gyrus population was already abundant and diverse in their last common ancestor.",
+        "Satellite tracks from 791 southern elephant seals showed only one possible encounter at sea between seals from different colonies. Transmission at sea remains possible, but movements between haul-out sites were unlikely to carry H5N1 to Macquarie Island. Birds remain the most likely carriers of H5N1 between distant colonies.",
         "This summary was automatically generated using AI. Full disclaimer",
-        "The mammalian brain did not evolve uniformly. While the neocortex expanded in some lineages, older regions such as the hippocampal formation remained comparatively conserved. Basal radial glia (bRG), neural progenitor cells that support neocortical growth, are abundant in primates but rare in the mouse neocortex. However, whether bRG are found in other brain regions and how their abundance and diversity evolved have remained unclear.",
-        "Addressing this challenge, the research team was led by professor Takashi Namba from Fujita Health University, Japan, along with Dr. Nereo Kalebic from Human Technopole, Italy, and in collaboration with professor Kazunobu Sawamoto from Nagoya City University, Japan. The researchers investigated the hippocampal dentate gyrus (DG), an evolutionarily ancient brain region. They integrated publicly available single-cell RNA sequencing datasets from the developing human and mouse neocortex and DG, combined gene expression analyses with immunohistochemistry, and examined developing brains from four Boreoeutherian mammals: mouse, common marmoset, ferret and domestic pig.",
-        "The study is published in the journal Proceedings of the National Academy of Sciences .",
-        "The analyses identified mouse DG progenitor cells with gene expression patterns resembling human neocortical bRG. These cells expressed bRG-associated markers, including HOPX, FAM107A and TNC. Microscopy showed that HOPX-positive cells moved from the ventricular zone toward the developing DG. Around 90% of HOPX-positive cells also expressed SOX2, a neural progenitor marker, while approximately 70% of SOX2-positive cells expressed HOPX. About half of these progenitors in the granule cell layer and subgranular zone displayed radial morphology. Similar progenitors were found in all four species, with approximately 60% to 70% showing radial morphology.",
-        "The team classified bRG into four morphotypes according to their cellular processes: monopolar, bipolar, monopolar bifurcated and bipolar bifurcated. Across species, approximately 30% to 50% of DG bRG had one of the two bifurcated forms. This diversity exceeded that reported in the neocortex, where more than 95% of mouse bRG are monopolar. The DG diversity index was higher than the neocortical index in each species. Comparative transcriptomics identified 80 shared genes associated with cell morphogenesis, pointing to a common molecular program related to cell shape."
+        "A new study published in Movement Ecology has drawn on one of the Southern Ocean's longest-running time series to investigate whether southern elephant seals could carry highly pathogenic H5N1 bird flu between breeding colonies. The findings suggest that seals could pass the virus to one another at sea, but that birds remain the most likely carriers over long distances.",
+        "The study was led by Dr. Clive McMahon of the Sydney Institute of Marine Science (SIMS) and Professor Mark Hindell of the University of Tasmania's Institute for Marine and Antarctic Studies. The researchers analyzed satellite tracks from 791 seals tagged at Marion Island, the Kerguelen Islands and Macquarie Island through an international observing effort that began in 2004. Australia's Integrated Marine Observing System (IMOS) has sustained Australia's contribution to seal-borne ocean observing for two decades.",
+        "Seals from different colonies used some of the same waters during their winter-feeding trips, but the tracks showed just one possible encounter between seals from different colonies at the same time. The team also assessed whether seals could carry the virus to Macquarie Island via a chain of sites where they come ashore to rest or molt and found that route unlikely. Whether infected seals stay mobile and infectious long enough to pass on the virus remains an open question.",
+        "\"When we started tagging elephant seals more than two decades ago, we wanted to understand where they went and what they could tell us about the Southern Ocean. Today, those same records are helping us ask how a disease might move between colonies thousands of kilometers apart,\" said McMahon.",
+        "Australia confirmed its first H5N1 detection on the mainland in June 2026. Today, the national tally has reached more than 700 confirmed wildlife events . The Australian government is investing more than $67 million to help protect Australia's most at-risk native species from the disease."
       ],
       "external": true,
       "order": 1
     },
     {
-      "id": "phys-why-do-animals-investigate-their-dead-horse-study-suggests",
-      "title": "Why do animals investigate their dead? Horse study suggests a surprising answer",
+      "id": "phys-gaia-observes-the-movements-of-galaxies-millions-of-light-",
+      "title": "Gaia observes the movements of galaxies—millions of light-years away",
       "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
       "category": "科学",
       "tags": [
         "Phys.org"
       ],
-      "date": "2026-12-06",
-      "publishedAt": "2026-12-05T22:00:01.000Z",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-06T21:20:01.000Z",
       "source": {
         "name": "Phys.org",
         "license": "Free daily science news",
         "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-animals-dead-horse.html"
+        "url": "https://phys.org/news/2026-12-gaia-movements-galaxies-millions-years.html"
       },
-      "cover": "star",
-      "accent": "blue",
+      "cover": "orbit",
+      "accent": "lilac",
       "paragraphs": [
         "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
         "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
@@ -103,72 +113,70 @@
         "Phys. org can't send alerts until you allow them in your browser.",
         "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
         "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "In controlled experiments, 32 domestic horses showed no preference for remains of their own species and investigated real and replica horse skulls for similar durations. Horses spent more time exploring larger objects, suggesting that object size may help explain investigation of remains without ruling out species recognition.",
+        "Gaia’s fourth data release provides precise measurements of the positions, distances and motions of about 2 billion stars. These data trace outward stellar motion in the Small Magellanic Cloud, confirm a warp in the Large Magellanic Cloud’s disk and yield stellar rotation curves for Andromeda and Triangulum.",
         "This summary was automatically generated using AI. Full disclaimer",
-        "For centuries, accounts of animals' responses to death have captured the public imagination, from elephants investigating the bones of their own kind to primates carrying deceased infants.",
-        "These behaviors have sometimes been interpreted as evidence that animals recognize their dead or maintain emotional bonds with them. Until now, the reasons behind these responses have remained poorly understood.",
-        "A new study has found no evidence that domestic horses show a preference for the remains of their own species, raising questions about how scientists interpret animals' behavior toward the dead.",
-        "The research, published Dec. 4 as part of a special collection in Interface Focus called \"Understanding Death in the Animal World,\" is part of a growing body of work using controlled experiments and observations to investigate how animals respond to death.",
-        "The collection brings together eight contributions examining animal responses to death, reflecting a shift toward more systematic research to distinguish responses to death from reactions to other factors, such as novelty, size and the appearance of objects."
+        "Two billion stars. Hidden black holes and thousands of new exoplanets. Now the European Space Agency (ESA) is releasing the most detailed map of the Milky Way to date. The measurements even make it possible to study the movements of stars in galaxies millions of light-years away. Behind this mapping effort is Gaia, a European space telescope that, since its launch in 2013, has swept across the sky, measuring the positions, distances and motions of billions of stars.",
+        "With the publication of the fourth data release, Gaia Data Release 4 (DR4), a large portion of the data is now freely available. Never before have astronomers had access to such precise measurements of stars' positions, distances and motions.",
+        "In total, the survey covers 2 billion stars. Among the new discoveries are previously unknown companions to stars, including thousands of exoplanets and 23 dormant black holes.",
+        "But Gaia doesn't just look into our own galaxy. One of the scientific studies , led by Óscar Jiménez-Arranz, an astronomy researcher at Lund University, examines the motions of stars in four nearby galaxies: the Large and Small Magellanic Clouds, as well as the spiral galaxies Andromeda and Triangulum.",
+        "\"It's striking that, with these new measurements, we can observe the rotation of the Andromeda Galaxy and the Triangulum Galaxy even though they are millions of light-years away. This opens up entirely new possibilities for studying how stars move in other galaxies,\" says Jiménez-Arranz."
       ],
       "external": true,
       "order": 2
     },
     {
-      "id": "phys-how-blood-stem-cells-multiply-while-preserving-their-abili",
-      "title": "How blood stem cells multiply while preserving their ability to transform into other cell types",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "科学",
+      "id": "scitechdaily-scientists-have-created-an-exceptionally-detailed-3d-map-o",
+      "title": "Scientists Have Created an Exceptionally Detailed 3D Map of One of the Human Brain’s Least Understood Regions",
+      "dek": "Researchers have mapped 180 anatomical structures and 77 nerve fiber pathways deep within the human brain, producing an exceptionally detailed view of regions that have long…",
+      "category": "健康",
       "tags": [
-        "Phys.org"
+        "SciTechDaily"
       ],
-      "date": "2026-12-06",
-      "publishedAt": "2026-12-05T21:00:01.000Z",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-06T20:38:06.000Z",
       "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-blood-stem-cells-ability-cell.html"
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/scientists-have-created-an-exceptionally-detailed-3d-map-of-one-of-the-human-brains-least-understood-regions/"
       },
-      "cover": "bulb",
-      "accent": "yellow",
+      "cover": "flower",
+      "accent": "pink",
       "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Inhibiting glutamate dehydrogenase (GLUD1) promoted mouse hematopoietic stem cell self-renewal through JAK2–STAT signaling. Functional stem cells expanded approximately 500-fold over 30 days in culture and retained the ability to generate multiple blood cell lineages after transplantation.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "Researchers at Kumamoto University have uncovered a mechanism that enables blood-forming stem cells to multiply while retaining their ability to produce all types of blood cells. By targeting a key metabolic enzyme, the team successfully expanded functional mouse blood stem cells approximately 500-fold in laboratory culture over 30 days. The findings, published in Nature Communications , could pave the way for new technologies to expand human blood stem cells for transplantation and regenerative medicine.",
-        "Hematopoietic stem cells (HSCs) are the source of all blood cells, including red blood cells, white blood cells, and platelets. They play a vital role in bone marrow transplantation, a treatment used for blood disorders such as leukemia. HSCs have two important abilities: self-renewal, which produces more stem cells, and differentiation, through which they develop into specialized blood cells. However, when grown outside the body, HSCs tend to differentiate rather than self-renew, making it difficult to produce large quantities of functional stem cells for medical use.",
-        "Led by Associate Professor Terumasa Umemoto of Kumamoto University's International Research Center for Medical Sciences (IRCMS), the research team investigated how HSCs behave during bone marrow regeneration. They discovered that HSCs actively undergoing self-renewal inside mice had unusually low levels of glutamate, an amino acid involved in cellular metabolism.",
-        "Building on this finding, the researchers inhibited glutamate dehydrogenase (Glud1), an enzyme responsible for breaking down glutamate, using a compound called R162. This intervention helped HSCs maintain their stem cell properties while continuing to divide, rather than developing into other blood cell types. The team further identified that this effect depends on strong activation of the JAK2 –STAT signaling pathway, which plays an important role in regulating cell growth and function.",
-        "Using this approach, the researchers achieved an approximately 500-fold increase in functional mouse HSCs after 30 days of culture. Importantly, the expanded cells retained their ability to generate multiple types of blood cells following transplantation into mice."
+        "Researchers have mapped 180 anatomical structures and 77 nerve fiber pathways deep within the human brain, producing an exceptionally detailed view of regions that have long remained difficult to explore. The new three-dimensional atlas, called FOCUS, achieves a resolution of just one-tenth of a millimeter (0. 004 inches) and could help guide procedures ranging from brain stimulation to targeted gene therapies.",
+        "Developed by Helen Friedrich, Professor Andreas Horn, and an international team of researchers, the atlas focuses on the human subcortex, a collection of densely packed brain structures beneath the cerebral cortex. The research was published in the journal Neuron.",
+        "Sometimes described as the “deep sea” region of the brain, the subcortex contains numerous small, interconnected structures crowded into a limited space. Many are nearly impossible to distinguish using standard MRI scans, and only seven percent are mapped in standard neuroimaging atlases. These limitations have earned the subcortex another nickname: the “terra incognita” of the human brain.",
+        "“This is a crucial gap, as subcortical structures play an increasingly important role in anatomically targeted medical procedures, such as deep brain stimulation (DBS), gene therapies, and neurosurgery, including modern, non-invasive procedures like MRI-guided focused ultrasound therapy or Gamma Knife surgery,” explains Professor Dr. Andreas Horn, who is leading the study.",
+        "To construct the atlas, researchers combined high-resolution MRI scans with microscopic tissue sections, anatomical specimens, and other scientific resources. Central to their work was an exceptionally detailed MRI dataset from Massachusetts General Hospital in Boston (USA), capable of resolving features at a scale of 100 micrometers.",
+        "“Thanks to the exceptional level of detail and contrast in this data, we were able to bring together centuries of accumulated anatomical knowledge in a single resource and make it accessible for modern brain imaging,” explains Helen Friedrich, the study’s first author.",
+        "The team also developed methods for adapting the atlas to individual patients’ brain scans, allowing researchers and clinicians to locate structures that would otherwise be difficult to identify using conventional MRI.",
+        "“An important prerequisite for practical application is that the atlas can be adapted to individual MRI scans. To achieve this, we developed dedicated methods. This makes the atlas’s anatomical detail accessible even in clinical imaging, which has a considerably lower resolution and in which many of the structures shown would otherwise be difficult to distinguish.”",
+        "The FOCUS atlas is freely available to the scientific community, with plans to expand and refine it through continued international collaboration.",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "Save my name, email, and website in this browser for the next time I comment.",
+        "Type above and press Enter to search. Press Esc to cancel."
       ],
       "external": true,
       "order": 3
     },
     {
-      "id": "phys-working-two-jobs-one-ceramic-catalyst-switches-between-con",
-      "title": "Working two jobs: One ceramic catalyst switches between converting carbon dioxide and splitting water for hydrogen",
+      "id": "phys-ai-can-be-new-beginning-for-science-say-nobel-medicine-lau",
+      "title": "AI can be new beginning for science, say Nobel medicine laureates",
       "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "环境",
+      "category": "健康",
       "tags": [
         "Phys.org"
       ],
-      "date": "2026-12-06",
-      "publishedAt": "2026-12-05T19:00:04.000Z",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-06T20:29:48.000Z",
       "source": {
         "name": "Phys.org",
         "license": "Free daily science news",
         "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-jobs-ceramic-catalyst-carbon-dioxide.html"
+        "url": "https://phys.org/news/2026-12-ai-science-nobel-medicine-laureates.html"
       },
-      "cover": "wave",
-      "accent": "blue",
+      "cover": "flower",
+      "accent": "pink",
       "paragraphs": [
         "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
         "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
@@ -177,143 +185,72 @@
         "Phys. org can't send alerts until you allow them in your browser.",
         "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
         "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "by The Korea Advanced Institute of Science and Technology (KAIST)",
-        "A high-entropy ceramic electrode with anchored metal nanoparticles alternated between converting CO₂ to CO and splitting steam to produce H₂. At 600 °C, it roughly halved polarization resistance during CO₂ conversion and delivered 1. 78 times the current density during steam electrolysis at 1. 3 V versus a conventional electrode. Performance remained stable over 25 switching cycles.",
+        "AI can help scientists identify new avenues for inquiry, but its outputs require human verification and independent interpretation. Optogenetics uses light to control neural activity and examine how specific cell types contribute to behavior.",
         "This summary was automatically generated using AI. Full disclaimer",
-        "What if carbon dioxide emitted by factories could be converted into valuable raw materials for chemical products rather than released into the atmosphere, and water could be split to produce hydrogen fuel when needed? A research team at the Korea Advanced Institute of Science and Technology (KAIST) has developed a catalyst capable of both functions. Its ability to operate stably while switching between reactions in response to feedstock availability or production demand opens up new possibilities for carbon utilization and hydrogen production technologies.",
-        "A research team led by Kang Taek Lee, a professor in the Department of Mechanical Engineering, in collaboration with Chuancheng Duan and his research team at the University of Utah, had developed a ceramic catalyst capable of both converting carbon dioxide into carbon monoxide, an industrial chemical feedstock, and producing hydrogen through water electrolysis. Duan is a professor at the University of Utah.",
-        "Dr. Dongyeon Kim, Mincheol Lee (M. S. ) and Ph. D. candidate Hyeonggeun Kim from the KAIST Department of Mechanical Engineering are co-first authors of the study. Ph. D. candidate Yue Bao from the University of Utah and Ph. D. candidate Seeun Oh from KAIST contributed as co-authors.",
-        "The findings are published online in Applied Catalysis B: Environment and Energy ."
+        "Artificial intelligence can represent a new beginning for science and unlock discoveries, provided researchers use it as a tool rather than relying on it entirely, two winners of the 2026 Nobel Prize in medicine said Sunday.",
+        "\"It's helping us to see what can be done and what methods of reasoning and inquiry in principle are capable of,\" said U. S. scientist Karl Deisseroth, who was honored for his work on the mysteries of the brain.",
+        "\"Once we know that something is understandable, then we can take some time to understand it, and it opens up a path forward.\"",
+        "Germany's Georg Nagel, one of his co-laureates, stressed that answers generated by AI still require human scrutiny.",
+        "\"We have to interpret it, we have to check if this is really true,\" he said. \"It's just a new beginning.\""
       ],
       "external": true,
       "order": 4
     },
     {
-      "id": "phys-medieval-executions-were-bloody-spectacles-but-records-sho",
-      "title": "Medieval executions were bloody spectacles—but records show many witnesses couldn't stomach them",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "文化",
+      "id": "scitechdaily-one-of-earths-toughest-animals-could-survive-on-mars-for-m",
+      "title": "One of Earth’s Toughest Animals Could Survive on Mars for More Than 1,000 Years",
+      "dek": "Tardigrades are renowned for their extraordinary resilience, but new research suggests even these microscopic animals have limits on Mars.",
+      "category": "环境",
       "tags": [
-        "Phys.org"
+        "SciTechDaily"
       ],
-      "date": "2026-12-06",
-      "publishedAt": "2026-12-05T19:00:01.000Z",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-06T20:03:22.000Z",
       "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-medieval-bloody-spectacles-witnesses-couldnt.html"
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/one-of-earths-toughest-animals-could-survive-on-mars-for-more-than-1000-years/"
       },
-      "cover": "books",
-      "accent": "yellow",
+      "cover": "leaf",
+      "accent": "green",
       "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Medieval English records show varied reactions to public executions and the display of remains. Some crowds celebrated, while communities sometimes refused to display remains or petitioned for their removal. Execution and mutilation were distinct choices: authorities sometimes executed opponents but buried them intact.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "Recent attempts in the United States to livestream a public execution have attracted significant worldwide scrutiny. Amnesty International noted that only Afghanistan and Iran are known to have carried out public executions in 2025. In Britain, the last execution happened in 1964 , while the last public execution, by hanging, was nearly a century earlier, in 1868 .",
-        "The absence of public executions is a recent phenomenon in world history. Public executions used to be regarded as a form of entertainment. It is not uncontroversial to say that those who lived in past societies often had a greater stomach for gruesome displays of state punishment than we do today. Yet it would be a mistake to think everyone held the same views or that they were blasé about the sight of severed heads or mutilated corpses.",
-        "In the Middle Ages, public executions were common. Defeat in war, particularly civil war, could have devastating consequences, including execution. My recent research has cautioned against seeing beheadings as inevitable; they were one of a series of options open to commanders who had choices to make.",
-        "Body parts of executed traitors in marketplaces and on city walls were a rather frequent spectacle in medieval England. On some occasions, a public execution was even a cause for celebration.",
-        "This was the case in 1470, when John Tiptoft, earl of Worcester, was executed in London for treason. The clamor to witness the moment probably tells us more about the man being executed than the innate bloodthirst of the crowd. Tiptoft had a reputation for cruelty, which led him to be nicknamed the \" Butcher of England .\" According to a London chronicler, the crowd's hatred for Tiptoft meant that \"many rejoiced\" when hearing about his impending fate."
+        "Tardigrades are renowned for their extraordinary resilience, but new research suggests even these microscopic animals have limits on Mars.",
+        "One of Earth’s toughest animals could potentially survive on Mars for more than 1,000 years, provided it has enough protection from the planet’s harsh surface conditions. New research suggests that dormant tardigrades can withstand the Martian atmosphere remarkably well, but radiation and potentially toxic minerals pose much greater threats to their survival.",
+        "The international study, co-led by scientists at Penn State Altoona and published in the journal Astrobiology , helps establish the limits of terrestrial life on Mars and could inform future efforts to protect humans and other organisms beyond Earth.",
+        "“Tardigrades are so good at surviving extreme conditions that it gives us, as researchers, an endpoint of survival for terrestrial life,” said Corien Bakermans, professor of microbiology at Penn State Altoona and author on the study. “If we can understand how the hardiest organisms survive in these extreme conditions, like those on Mars, it gives us a framework for how less hardy organisms, including humans, might or might not survive. It also helps us understand how terrestrial organisms might impact extraterrestrial spaces.”",
+        "Commonly known as water bears, tardigrades are microscopic animals capable of enduring extreme temperatures, prolonged starvation, and even the vacuum of space. Much of their resilience comes from their ability to enter a dormant condition known as a tun state. During this process, they lose water, contract their bodies, and dramatically reduce their metabolic activity.",
+        "“Tardigrades trundle along in the normal environment like little bears, but when the environment starts to dry up, they will curl into these little balls,” Bakermans said. “Called a tun, this state is very, very hardy. It allows a tardigrade to survive extreme conditions for a long time; it’s one of the very coolest things about tardigrades. But no one had looked at whether they could survive this combination of extreme conditions, such as those found on Mars, in this state.”",
+        "The researchers exposed nearly 6,000 dehydrated tardigrades to various combinations of simulated Martian surface material, ultraviolet radiation, and an atmosphere composed primarily of carbon dioxide. Tardigrades kept in Earth soil under normal atmospheric conditions served as a control group. After 28 days of exposure, the animals were rehydrated and monitored for activity over 24 hours.",
+        "Surprisingly, the simulated Martian atmosphere caused no significant decline in survival. Bakermans suggested that the scarcity of oxygen may actually help preserve tardigrades during dormancy by limiting oxidative damage.",
+        "“Tardigrades, in their dormant state, could survive in the Martian atmospheric conditions for a very long time,” Bakermans said. “We saw no decrease in survival over four weeks.”",
+        "Radiation proved far more damaging. In radiation tolerance experiments, survival declined as exposure increased, with only a few tardigrades remaining active after receiving the maximum tested dose of 6,000 grays (600,000 rads). According to Bakermans, Mars would take approximately 39,000 years to accumulate even half that radiation dose.",
+        "The composition of the Martian surface presented another challenge. In earlier research , the team discovered that simulated Martian regolith, the loose mineral material covering the planet’s surface, impaired tardigrade activity. Washing the material with water improved survival, a finding reinforced by the new experiments.",
+        "The lowest survival rates occurred when tardigrades were exposed to both radiation and unwashed simulated regolith, suggesting that certain properties of the surface material can intensify radiation damage.",
+        "“The only significant synergy identified was exacerbation of radiation sensitivity by regolith type and the result is that tuns in unwashed MGS-1 were more sensitive to radiation,” Bakermans said.",
+        "Using a statistical model based on their experimental results, the researchers estimated how long dormant tardigrades might persist under Martian conditions. Their findings suggest that adequate shielding from ultraviolet radiation could allow the animals to remain viable for more than a millennium, although returning to an active state could expose them to harmful minerals."
       ],
       "external": true,
       "order": 5
     },
     {
-      "id": "scitechdaily-scientists-are-searching-antarctica-for-some-of-the-oldest",
-      "title": "Scientists Are Searching Antarctica for Some of the Oldest Ice on Earth",
-      "dek": "Scientists searching Antarctica for clues to our planet’s climate future may find some of the oldest answers surprisingly close to the surface.",
-      "category": "环境",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-06",
-      "publishedAt": "2026-12-05T17:44:32.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/scientists-are-searching-antarctica-for-some-of-the-oldest-ice-on-earth/"
-      },
-      "cover": "wave",
-      "accent": "blue",
-      "paragraphs": [
-        "Scientists searching Antarctica for clues to our planet’s climate future may find some of the oldest answers surprisingly close to the surface.",
-        "Antarctica’s ice preserves a remarkable record of Earth’s climate long before humans began keeping records. Tiny air bubbles trapped within the ice contain samples of ancient atmospheres, revealing how greenhouse gas levels have changed over time, while the ice itself holds clues to past temperatures. The older the ice scientists can recover, the further back into Earth’s climate history they can explore.",
-        "In a scientific perspective published in the Proceedings of the National Academy of Sciences (PNAS), researchers from the Vrije Universiteit Brussel (VUB) highlight a largely untapped source of these ancient records. Known as Antarctic blue ice areas, these regions are places where the movement of ice and the gradual loss of surface ice can expose layers hundreds of thousands or even millions of years old.",
-        "“The search for ancient ice has traditionally focused on drilling deep into the Antarctic ice sheet,” says lead author Dr. Veronica Tollenaar, an FWO postdoctoral researcher. “Blue ice areas offer a complementary route: in the right locations, exceptionally old ice can be found at or near the surface. The challenge is knowing where to look.”",
-        "“In some locations, blue ice areas allow us to recover ice older than that retrieved through deep drilling, at a relatively low cost,” adds co-lead author Dr. Etienne Legrain, also an FWO postdoctoral researcher. “These samples offer rare snapshots of past climates. They can help us understand how the climate system responds to change and what this means for our future.”",
-        "Researchers are now putting this approach into practice through two Antarctic expeditions involving members of VUB’s glacier research group in the Department of Water and Climate. Joachim Piret is exploring blue ice areas as part of a Chilean mission at Union Glacier, while Dr. Maaike Izeboud and Zoé Bosman are heading to promising sites near the Belgian Princess Elisabeth Station. Both expeditions aim to locate and investigate potentially ancient ice.",
-        "“We combine ice-flow modeling and satellite imagery to identify promising locations, then head into the field to investigate them,” says Prof. Harry Zekollari, who leads the bglacier group. “It is exciting to bring these approaches together in the search for ice that could reveal chapters of Earth’s climate history we know little about. With these expeditions, we are building a long-term research effort and aim to play a leading role in Europe’s exploration of these remarkable archives.”",
-        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
-        "However, if the ancient ice is at the surface instead of being buried under high pressures, how can we be sure that the entrained gases haven’t experienced selective diffusion of the lighter isotopes, distorting the calculations? Perhaps the researchers should start with ice that overlaps in age with previously-drilled vertical cores to confirm their assumptions.",
-        "Save my name, email, and website in this browser for the next time I comment.",
-        "Type above and press Enter to search. Press Esc to cancel."
-      ],
-      "external": true,
-      "order": 6
-    },
-    {
-      "id": "scitechdaily-powerful-forces-thousands-of-miles-away-may-have-torn-baja",
-      "title": "Powerful Forces Thousands of Miles Away May Have Torn Baja California From Mexico",
-      "dek": "New research suggests that the formation of the Gulf of California was influenced by powerful geological forces thousands of miles away.",
-      "category": "环境",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-06",
-      "publishedAt": "2026-12-05T16:33:24.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/powerful-forces-thousands-of-miles-away-may-have-torn-baja-california-from-mexico/"
-      },
-      "cover": "wave",
-      "accent": "blue",
-      "paragraphs": [
-        "New research suggests that the formation of the Gulf of California was influenced by powerful geological forces thousands of miles away.",
-        "The geological forces that helped tear Baja California away from mainland Mexico nearly 12 million years ago may have originated on the other side of the Pacific Ocean. New research suggests that tectonic activity near Japan accelerated the formation of the Gulf of California by tens of millions of years.",
-        "The study, published in Science , reveals how interactions between distant tectonic plates can influence where and how quickly continents break apart.",
-        "The researchers traced the additional forces acting on Baja California to an unusual tectonic configuration in the western Pacific known as double subduction.",
-        "“What we think happened in the western Pacific is that there was once a single subduction zone, but then a second one formed,” said Xiang He, a study co-author and graduate research assistant at the Jackson School of Geosciences’ Department of Earth and Planetary Sciences and University of Texas Institute for Geophysics (UTIG).",
-        "Subduction occurs when two tectonic plates converge and one sinks beneath the other into Earth’s mantle. When two subduction zones operate simultaneously and interact, the sinking slabs can exert additional forces across an interconnected system of tectonic plates.",
-        "Although the strongest effects of double subduction occurred near Japan, computer simulations revealed a pronounced increase in extensional stress around Baja California. This type of stress stretches Earth’s rigid outer layer, promoting thinning, fault formation, and eventually continental separation.",
-        "“What surprised us was how clearly the stress increase appeared near Baja California, so far from the subduction zones in the western Pacific. Other places do not have obvious stress changes — only Baja did,” said He, who led the study’s numerical modeling.",
-        "Preexisting weaknesses in the lithosphere had already set the Gulf of California on a path toward opening. However, the researchers estimate that the additional tectonic forces may have accelerated its formation by 30 to 80 million years.",
-        "To investigate how these forces travel across vast distances, the scientists developed a three-dimensional physics-based model using ASPECT, an open-source simulation software. The model incorporated information about the shape of subducting slabs, variations within Earth’s mantle, and the structure of the lithosphere.",
-        "By comparing single and double subduction configurations, the team calculated changes in mantle flow, tectonic plate movement, and stress within Earth’s outer shell. Their results showed that the combined pulling force of two sinking slabs substantially increased plate velocity, although the effect was not simply additive.",
-        "“It turns out that if you have two subducting slabs pulling, the trailing plate doesn’t move twice as fast, but sort of 1. 7 times that,” said Thorsten Becker, a co-author of the study and a professor at the Department of Earth and Planetary Sciences and a senior research scientist at UTIG.",
-        "The findings could help scientists better understand active continental rifts, including the East African Rift, where ongoing tectonic stretching is gradually splitting the continent and generating earthquakes and volcanic activity.",
-        "“What’s new is that we can better model such global plate interactions, which links to the evolution of subduction,” said Becker. “We have to worry about these other drivers. If Africa now were to experience additional pulls, the added umph could reorganize this rift.”"
-      ],
-      "external": true,
-      "order": 7
-    },
-    {
-      "id": "phys-gaia-unveils-2-billion-star-map-of-our-galaxy-and-beyond",
-      "title": "Gaia unveils 2-billion-star map of our galaxy and beyond",
+      "id": "phys-how-nickel-water-splitting-electrodes-work-active-layers-s",
+      "title": "How nickel water‑splitting electrodes work: Active layers seen in real time",
       "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "科学",
+      "category": "环境",
       "tags": [
         "Phys.org"
       ],
-      "date": "2026-12-06",
-      "publishedAt": "2026-12-05T16:30:01.000Z",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-06T20:00:02.000Z",
       "source": {
         "name": "Phys.org",
         "license": "Free daily science news",
         "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-gaia-unveils-billion-star-galaxy.html"
+        "url": "https://phys.org/news/2026-12-nickel-watersplitting-electrodes-layers-real.html"
       },
-      "cover": "bulb",
-      "accent": "yellow",
+      "cover": "leaf",
+      "accent": "green",
       "paragraphs": [
         "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
         "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
@@ -322,53 +259,237 @@
         "Phys. org can't send alerts until you allow them in your browser.",
         "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
         "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Gaia Data Release 4 comprises 1. 5 trillion observations of 2. 8 billion sources, including nearly 2 billion Milky Way stars. It identifies 23 additional dormant stellar-mass black holes and thousands of exoplanet candidates. Parallax measurements map the warped disk of the Large Magellanic Cloud in three dimensions.",
+        "Operando X-ray diffraction showed that an ordered β-Ni(OH)₂ layer on nickel electrodes converted to β-NiOOH as the voltage approached oxygen evolution. Higher oxygen evolution activity correlated with NiOOH-like domains that retained regular layer spacing despite slight rotations and shifts.",
         "This summary was automatically generated using AI. Full disclaimer",
-        "The European Space Agency's Milky Way-mapper, Gaia, has released an extraordinary goldmine of cosmic data: half the observations gathered over the mission's 11-year lifetime. It reveals thousands of new possible exoplanets and the greatest number of \"dormant\" black holes ever found lurking around other stars, and forms the most extensive survey of our galaxy and its surroundings.",
-        "There have been several intermediate Gaia data releases over the past decade, each of which has fundamentally changed our view of the Milky Way galaxy and wider cosmos. Yet despite their profound scientific impact, these were previews of the main event: Gaia Data Release 4 , the mission's first principal data release.",
-        "Released today, this dataset is what Gaia was built for. Gathered over 66 months, it contains more than 400 TB of new information about our cosmic surroundings: a colossal 1. 5 trillion observations of 2. 8 billion stars and other celestial objects in our galaxy and beyond.",
-        "\"Today we're realizing the vision ESA and its member states had decades ago when we conceived Gaia,\" says ESA's director of science, professor Carole Mundell. \"This data release will have a profound impact on astronomy. It's a remarkable demonstration of European leadership and international collaboration in space science.\"",
-        "Some of the Milky Way's black holes are \"dormant\": They do not feed on surrounding material, making them especially difficult to find. Until now, Gaia had spotted three dormant stellar-mass black holes."
+        "Researchers from the Interface Science Department at the Fritz Haber Institute of the Max Planck Society watched nickel electrodes in action during water splitting and identified which surface layers form during the activation and are present when oxygen is generated.",
+        "Using a powerful X‑ray technique while the reaction was running, they tracked how nickel hydroxide turns into nickel oxyhydroxide and how slight \"patchwork\" within the layers improves performance. The results can guide the design of efficient, low‑cost electrodes for green hydrogen production driven by renewable electricity. The study is published in the journal Nature Communications .",
+        "Splitting water into hydrogen and oxygen helps store renewable electricity as green hydrogen. A key bottleneck is the oxygen evolution reaction (OER), the step that releases oxygen at the anode and is slower than the hydrogen‑forming step.",
+        "While the most active OER catalysts in acidic systems often use scarce, costly metals like iridium and ruthenium, nickel‑based materials work in alkaline solutions and are far more abundant. What has been missing is a clear picture of which nickel surface structures are actually formed and active under operating conditions.",
+        "Further work is still required to stabilize such \"frustrated phases\" and ensure long-term operation under the much harsher industrial conditions."
+      ],
+      "external": true,
+      "order": 6
+    },
+    {
+      "id": "phys-how-mega-earthquakes-alter-the-seafloor-in-the-pacific-nor",
+      "title": "How mega-earthquakes alter the seafloor in the Pacific Northwest",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "环境",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-06T18:00:02.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-mega-earthquakes-seafloor-pacific-northwest.html"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "High-resolution seismic imaging and seafloor maps link the deeper Cascadia megathrust to fault scarps and deformed sediments along its shallow frontal thrust. These features record recent earthquake-related deformation and can help constrain estimates of seafloor displacement and tsunami hazards.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Extending from Northern California through Oregon and Washington to British Columbia, the Cascadia Subduction Zone has a history of producing large earthquakes. A team of USGS and MBARI researchers combined ship-based, high-resolution seismic imaging with detailed seafloor maps from MBARI's autonomous robots to reveal the geological signs of recent earthquake-related deformation on the seafloor. Understanding the region's seismic history is critical to monitoring future geohazards like tsunamis for coastal communities in the Pacific Northwest. The team recently published its findings in the journal AGU Advances .",
+        "Along the Cascadia Subduction Zone, the Juan de Fuca, Gorda and Explorer tectonic plates are being pushed beneath the North American Plate. These plates meet offshore, approximately 3,000 meters (9,800 feet) underwater along a sediment-filled trench. As the plates converge, stress can build along a megathrust fault system until it is released during an earthquake. Large subduction zone earthquakes can cause significant movement of the seafloor, potentially displacing enormous volumes of water and generating destructive tsunamis .",
+        "Since 2020, researchers in MBARI's Continental Margin Processes Team and Seafloor Mapping Lab have been collaborating with the USGS to study the geological history of this region.",
+        "The Cascadia Subduction Zone hosts an extensive geologic record of large earthquakes and tsunamis, suggesting that megathrust earthquakes occur approximately every 500 years. Understanding how shallow parts of subduction zone faults behave during large earthquakes is key to estimating how much the seafloor might shift in future earthquakes and how big a tsunami might be. However, studying rapid earthquake-related fault movement in the offshore portions of subduction zones has remained challenging.",
+        "USGS research geophysicist Janet Watt led a team of researchers from MBARI, the USGS Pacific Coastal and Marine Science Center, and the USGS Woods Hole Coastal and Marine Science Center to investigate the geological evidence of earthquake deformation in offshore environments."
+      ],
+      "external": true,
+      "order": 7
+    },
+    {
+      "id": "phys-researchers-gain-rare-access-near-area-51-to-search-for-ea",
+      "title": "Researchers gain rare access near Area 51 to search for Earth's earliest animals",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "环境",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-06T17:30:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-gain-rare-access-area-earth.html"
+      },
+      "cover": "wave",
+      "accent": "blue",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Reconnaissance at the Nevada National Security Site identified Cambrian sponge reefs and dense networks of animal burrows, evidence of an active seafloor ecosystem. A planned expedition will examine 550–520-million-year-old rocks to better understand how early animals diversified.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "University of Missouri scientists and collaborators have secured rare access to one of the nation's most restricted landscapes, where they will search for fossil evidence of some of Earth's earliest animals. For nearly 80 years, military operations and weapons testing have limited scientific access to the Nevada National Security Site (NNSS).",
+        "Now, the Mizzou-led team has permission to explore parts of the area in search of clues about how early animal life evolved. During the two-week expedition, Jim Schiffbauer and Tara Selly from Mizzou's College of Arts and Science will work alongside colleagues from Missouri State University and Michigan State University.",
+        "\"There aren't many places left where scientists can explore rocks this old that have been essentially untouched by paleontological research for nearly a century,\" Schiffbauer, the Marie M. & Harry L. Smith endowed professor of geological sciences, said.",
+        "\"That's what makes this project so exciting. The last geological exploration of this region was before scientists even recognized the Ediacaran Period, let alone understood fossils of this antiquity.\"",
+        "Although the area is located just along the western edge of Area 51, the group will not visit the highly classified U. S. Air Force facility."
       ],
       "external": true,
       "order": 8
     },
     {
-      "id": "scitechdaily-scientists-solve-a-40-year-mystery-about-viruses-living-in",
-      "title": "Scientists Solve a 40-Year Mystery About Viruses Living in the Human Gut",
-      "dek": "A widespread group of viruses living inside the human gut has an unexpected target, offering a new perspective on the relationship between viral infections and human health.",
+      "id": "scitechdaily-scientists-capture-a-remarkable-new-view-inside-the-human-",
+      "title": "Scientists Capture a Remarkable New View Inside the Human Kidney",
+      "dek": "By the time a kidney starts to fail, damage may already be hiding in blood vessels unseen by normal ultrasounds.",
       "category": "健康",
       "tags": [
         "SciTechDaily"
       ],
-      "date": "2026-12-05",
-      "publishedAt": "2026-12-05T13:26:18.000Z",
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-06T16:56:15.000Z",
       "source": {
         "name": "SciTechDaily",
         "license": "Free daily tech news",
         "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/scientists-solve-a-40-year-mystery-about-viruses-living-in-the-human-gut/"
+        "url": "https://scitechdaily.com/scientists-capture-a-remarkable-new-view-inside-the-human-kidney/"
       },
       "cover": "flower",
       "accent": "pink",
       "paragraphs": [
-        "A widespread group of viruses living inside the human gut has an unexpected target, offering a new perspective on the relationship between viral infections and human health.",
-        "Nearly four decades ago, scientists discovered an unfamiliar virus in stool samples from people suffering from diarrhea. It appeared alongside rotavirus and norovirus, two well-known causes of gastrointestinal illness, leading researchers to suspect that it also attacked human cells. However, without a way to grow the virus in the laboratory, scientists struggled to establish exactly what it infected.",
-        "Researchers at Washington University School of Medicine in St. Louis and their collaborators have now identified an entirely different host. The viruses, known as picobirnaviruses, infect bacteria living in the human gut rather than human cells. The findings, published in Nature Microbiology , establish picobirnaviruses as only the third known family of RNA viruses that infect bacteria.",
-        "“This discovery changes our understanding of the gut ecosystem,” said David Wang, PhD, the Robert C. Packman Professor at WashU Medicine. “RNA viruses that infect bacteria in the human body were thought to be rare. But picobirnaviruses are abundant in the gut and knowing that they infect bacteria is a first step in enabling us to better understand what role they play in causing disease.”",
-        "The first clue came while Wang’s lab was studying Caenorhabditis elegans , a microscopic roundworm commonly used in genetics research. Advances in genetic sequencing allowed the researchers to unexpectedly detect traces of picobirnavirus genetic material. Since the worms feed on bacteria and the human digestive tract houses trillions of them, the researchers wondered whether bacteria had been the viruses’ hosts all along.",
-        "First author Tianyu Gan, PhD, a postdoctoral research fellow in Wang’s lab, investigated that possibility with collaborators at Cambridge University Hospitals NHS Foundation Trust, Flinders University, and San Diego State University. By introducing human stool samples into germ-free mice, the researchers established the first laboratory model in which picobirnaviruses could actively multiply.",
-        "The team then collected viruses from the mice’s guts and transferred them to laboratory dishes containing gut bacteria. The viruses continued to multiply over 20 days under oxygen-free conditions in which mammalian cells cannot survive. When the researchers killed the bacteria with antibiotics, viral replication stopped.",
-        "Using advanced molecular imaging and cell sorting techniques, the team located picobirnaviruses inside a previously unidentified gut bacterium they named Candidatus Anaerotignum faecalis .",
-        "Picobirnaviruses have been linked to acute diarrhea, graft-versus-host disease (a complication of stem cell transplants), and type 1 diabetes. Infecting bacteria could help explain how the viruses might contribute to illness without multiplying inside human cells.",
-        "If picobirnaviruses destroy beneficial gut bacteria, they could disrupt the microbial community, allowing harmful pathogens to flourish and prompting bacteria to release toxins. Human intestinal cells can also absorb viral particles and trigger inflammation, even when the viruses do not reproduce inside them.",
-        "Wang cautioned, however, that detecting high levels of picobirnaviruses in patients with these conditions does not establish that the viruses cause disease. They might instead serve as biomarkers, providing a detectable sign that something is wrong in the gut.",
-        "“The first step to understanding how a virus impacts human health is understanding what it infects,” Wang said. “Knowing that picobirnaviruses infect bacteria shifts our focus to the microbiome. It opens new opportunities to study how these viruses shape bacterial communities in the gut and how we might harness them for targeted therapies.”",
-        "This research was supported by the National Institute for Health and Care Research Biomedical Research Centre: Cambridge, grant number NIHR203312; the Stephen I. Morse Fellowship; and the National Institutes of Health (NIH), grant numbers R01AI165915, RC2DK116713 and R01AI193051.",
-        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News ."
+        "By the time a kidney starts to fail, damage may already be hiding in blood vessels unseen by normal ultrasounds.",
+        "A new ultrasound technique developed by researchers in Paris has mapped blood flow through an entire human kidney in 3D for the first time. After testing the technique in animals, the team showed it could track blood in real time through vessels as narrow as a fine hair, beyond what a normal ultrasound can see.",
+        "The findings, published in The Lancet Medical Imaging & Theranostics , give researchers a way to study how damage to these tiny vessels weakens the kidney’s ability to filter blood.",
+        "To see where the blood went, the researchers followed tiny bubbles injected into the bloodstream. As the bubbles passed through the kidney, a larger ultrasound probe with lenses that focus sound waves captured images in rapid succession. Tracking the bubbles from one image to the next showed which vessels they traveled through and how fast they moved.",
+        "The scan picked up vessels as narrow as 50 micrometers (about 0. 002 inches), compared with about 1 to 2 millimeters (about 0. 04 to 0. 08 inches) for a normal ultrasound. The team could also examine individual regions of the kidney and follow blood flow through arteries and veins separately.",
+        "High blood pressure and diabetes can gradually damage the kidney’s small arteries and their narrower branches, called arterioles. As that damage builds, the kidney loses some of its ability to filter blood. In severe cases, patients can develop kidney failure and need dialysis.",
+        "“Currently, there is no specific biomarker that can directly detect these vascular abnormalities and monitor their progression. And the imaging techniques currently used cannot visualize the affected arterioles, whether it be conventional ultrasound (which lacks sufficient resolution) or MRI and CT scans,” said Clément Papadacci, an Inserm research fellow and team leader at the Institute of Physics for Medicine (Inserm/ESPCI Paris-PSL/CNRS).",
+        "“Beyond its technological capabilities, this new generation of ultrasound technology could lead to significant advances in research and medicine. In the case of hypertensive nephrosclerosis in particular, our device could help us not only better understand the condition but also, likely, identify early biomarkers to improve diagnosis,” said Hannah Plath, a doctoral student at the Institute of Physics for Medicine (Inserm/ESPCI Paris-PSL/CNRS) and the study’s first author.",
+        "The team plans to monitor blood flow in the kidneys, brain, and heart of patients with atherosclerosis who are candidates for complex surgery.",
+        "“This surgical procedure alters blood flow and can compromise these organs. The clinical study aims to predict potential risks for patients,” said Papadacci, who led the research.",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "Save my name, email, and website in this browser for the next time I comment.",
+        "Type above and press Enter to search. Press Esc to cancel."
       ],
       "external": true,
       "order": 9
+    },
+    {
+      "id": "scitechdaily-common-cancer-drug-linked-to-a-rare-and-unexpected-skin-re",
+      "title": "Common Cancer Drug Linked to a Rare and Unexpected Skin Reaction",
+      "dek": "A rare skin reaction in a patient undergoing cancer treatment has revealed an unexpected link between a commonly used chemotherapy drug and eruptive keratoacanthoma.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-07",
+      "publishedAt": "2026-12-06T16:21:18.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/common-cancer-drug-linked-to-a-rare-and-unexpected-skin-reaction/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "A rare skin reaction in a patient undergoing cancer treatment has revealed an unexpected link between a commonly used chemotherapy drug and eruptive keratoacanthoma.",
+        "A 75-year-old woman undergoing chemotherapy for advanced colon cancer developed an unexpected side effect. Within just two months, her face and neck became covered in skin growths, some of which resembled skin cancer.",
+        "Doctors traced the reaction to capecitabine, a widely used cancer drug. Surprisingly, the medication is converted inside the body into a substance commonly used to treat the very skin condition the woman had developed.",
+        "The woman, whose colon cancer had spread to her bones, was diagnosed with eruptive keratoacanthoma (KA), a condition that causes multiple skin growths to appear suddenly. Her symptoms included densely packed, flesh-colored and reddish bumps, some covered with small, bloody crusts.",
+        "Capecitabine works by converting into an anticancer drug called 5-fluorouracil (5-FU). Because this substance is also used to treat keratoacanthomas, doctors rarely consider capecitabine a possible cause of the condition.",
+        "Genetic testing also revealed mutations in a gene called MTOR, which helps regulate how cells grow and multiply. Whether these genetic changes contributed to the skin reaction remains unclear.",
+        "Under a microscope, the woman’s skin growths shared several features with squamous cell carcinoma, a common form of skin cancer. However, the abnormal cells showed relatively mild changes and pushed against surrounding tissue rather than invading it.",
+        "The researchers warn that examining tissue samples alone could easily lead to an incorrect cancer diagnosis. Doctors must also consider how quickly the growths appeared, their distribution across the skin, and the patient’s medical history and medications.",
+        "Scientists still do not fully understand what causes eruptive keratoacanthoma. Possible triggers include ultraviolet radiation, immune system problems, viral infections, skin injuries, and certain medications.",
+        "There is no standard treatment for the condition. Doctors have tried various creams, injections, and oral medications, with mixed results.",
+        "The authors recommend that doctors consider this unusual drug reaction when patients with advanced cancer develop widespread skin growths while taking capecitabine, even if they have not received medications that suppress the immune system.",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "Save my name, email, and website in this browser for the next time I comment.",
+        "Type above and press Enter to search. Press Esc to cancel."
+      ],
+      "external": true,
+      "order": 10
+    },
+    {
+      "id": "scitechdaily-fish-chicken-or-beef-eating-this-type-of-meat-is-linked-to",
+      "title": "Fish, Chicken, or Beef? Eating This Type of Meat Is Linked to a 17% Lower Risk of Depression",
+      "dek": "The type of meat you eat may be linked to your risk of depression and anxiety, according to a new scientific review. ",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T15:46:44.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/fish-chicken-or-beef-eating-this-type-of-meat-is-linked-to-a-17-lower-risk-of-depression/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "The type of meat you eat may be linked to your risk of depression and anxiety, according to a new scientific review. Fish showed the most consistent associations with better mental health, while the findings for red and processed meats were considerably more complicated.",
+        "Researchers at George Mason University’s College of Public Health examined 22 previous studies investigating the relationship between meat consumption and mental health. One analysis associated higher fish consumption with a 17% lower risk of depression. Studies examining poultry generally reported fewer symptoms of depression or anxiety or found no significant relationship.",
+        "Evidence surrounding red meat was more contradictory. Some studies linked higher consumption of red and processed meats to poorer mental health outcomes, while others examining meat consumption more broadly reported neutral or potentially beneficial associations.",
+        "Meat contains several nutrients essential for healthy brain function, including protein, iron, zinc, and vitamin B12. Fish also provides omega-3 fatty acids, which may help regulate inflammation and support brain function.",
+        "However, the potential effects of meat may depend partly on how it is processed and prepared. Some research suggests that processed meats and cooking methods such as frying may promote inflammation and other biological processes associated with depression and anxiety.",
+        "Determining whether dietary habits directly influence mental health remains a major scientific challenge. Much of the available research cannot establish whether people’s eating habits influence their psychological well-being or whether existing mental health conditions shape their food choices.",
+        "“Many studies capture diet and mental health at just one point in time, so they can’t tell which came first,” said Esther Park, the review’s lead author and an associate professor in George Mason University’s School of Nursing.",
+        "Researchers also frequently rely on participants to accurately remember what they eat, while some studies fail to distinguish between different types of meat or cooking methods. Income, physical activity, and overall diet quality can further complicate efforts to isolate the effects of individual foods.",
+        "Despite the relatively consistent findings for fish, researchers caution that the available evidence is insufficient to establish dietary recommendations specifically for depression or anxiety.",
+        "“For now, the evidence does not support eating more meat or cutting it out for the sake of mental health,” said Park.",
+        "The research team recommends longer-term studies and controlled experiments that distinguish between meat varieties, consumption levels, and preparation methods. These investigations could help establish whether the observed associations arise from the foods themselves or from broader dietary and lifestyle differences.",
+        "Until stronger evidence emerges, eating fish should not be regarded as a proven way to prevent depression or anxiety, and dietary changes should not replace professional mental health care.",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "EVERYONE NEEDS SALVATION HERE ARE THE WORDS OF SALVATION PLEASE FORGIVE ME JESUS IM A SINNER COME INTO MY HEART AND SAVE ME FROM MY SIN I NO THAT YOU ARE THE SAVIOR AND I NO THAT YOU DIED FOR ME ON CALVARY AND I NO THAT GOD RAISE YOU FROM THE DEAD AND YOU ARE ALIVE AND I THANKYOU FOR YOUR SALVATION IN JESUS HOLY NAME AMEN AND ITS IMPORTANT TO ALWAYS ASK FOR FORGIVENESS EVERY NIGHT AND HOPE SOMEONE GETS SAVED ITS IMPORTANT"
+      ],
+      "external": true,
+      "order": 11
+    },
+    {
+      "id": "scitechdaily-james-webb-telescope-uncovers-a-stars-dramatic-transformat",
+      "title": "James Webb Telescope Uncovers a Star’s Dramatic Transformation Just Before It Exploded",
+      "dek": "In the debris of an exploded star, the James Webb Space Telescope found clues to a dramatic change that may have begun just hours before the blast.",
+      "category": "科学",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-06",
+      "publishedAt": "2026-12-06T12:33:17.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/james-webb-telescope-uncovers-a-stars-dramatic-transformation-just-before-it-exploded/"
+      },
+      "cover": "bulb",
+      "accent": "yellow",
+      "paragraphs": [
+        "In the debris of an exploded star, the James Webb Space Telescope found clues to a dramatic change that may have begun just hours before the blast.",
+        "In a study published in The Astrophysical Journal Letters , astronomers used NASA’s James Webb Space Telescope to map the chemistry of individual dust clumps across the Cassiopeia A (Cas A) supernova remnant.",
+        "Signs of mixing appeared across much of the map, suggesting that layers deep inside the star may have merged before it exploded. The same approach could help astronomers reconstruct the interiors of other exploded stars from the dust they left behind.",
+        "A star begins to form when gravity draws together gas and dust. As the collapsing material heats up, it forms a protostar. Once nuclear fusion begins in its core, the star enters the longest stage of its life.",
+        "When that stage ends in a massive star, the core contracts and heats up enough to fuse helium. Later stages of fusion produce progressively heavier elements (eventually stopping at iron). Lighter elements continue to fuse in nested shells around the core.",
+        "“Material within these shells churns and circulates, which can cause the shells to merge shortly before the supernova explosion,” said Tea Temim, the study’s lead author and a research scientist at Columbia University in New York. “So, for example, the oxygen- and carbon-burning shells in a star merge together and change the structure of the star significantly. And that would then change the chemical abundances that you would see after a supernova explosion in the ejecta of a supernova remnant.”",
+        "When a massive star explodes, some of the material it throws into space cools and condenses into dust grains that can gather in clumps. Earlier observations from NASA’s retired Spitzer Space Telescope helped the team select three regions for Webb to examine in finer detail.",
+        "Two of those regions lie where a reverse shock travels back through the expanding debris. Webb found mostly silica dust in one and mostly carbon dust in the other.",
+        "The third region, the “ Green Monster ,” is rich in complex magnesium silicates. Webb first discovered the structure, which formed from material the star shed before the explosion.",
+        "Webb’s dust map builds on earlier X-ray observations from NASA’s Chandra X-ray Observatory and the JAXA-led XRISM mission. Together, the observations suggest that the merger was underway shortly before the star exploded. Mapping dust clump by clump could also help astronomers reconstruct the interiors of other stars from the debris they left behind.",
+        "“With Webb, the vast improvement in being able to resolve at the individual clump level helps us do more sophisticated dust chemistry,” said Dan Milisavljevic, a study co-author and associate professor at Purdue University in West Lafayette, Indiana. “As a result, we can tie the explosion back to the makeup of the progenitor star hundreds of years afterward. It’s telling us about what was happening, we think, in the hours leading up to core collapse. Understanding this process is essential to explaining which elements the supernova explosion will release into the galaxy and how those elements enrich future generations of stars and planets.”",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "Save my name, email, and website in this browser for the next time I comment.",
+        "Type above and press Enter to search. Press Esc to cancel."
+      ],
+      "external": true,
+      "order": 12
     },
     {
       "id": "conversation-un-finding-of-likely-israeli-war-crimes-in-lebanon-may-be-",
@@ -415,43 +536,7 @@
         "Furthermore, in addition to its value as recorded history, the report offers a road map toward accountability and justice."
       ],
       "external": true,
-      "order": 10
-    },
-    {
-      "id": "scitechdaily-scientists-discover-how-to-unlock-the-hearts-dormant-heali",
-      "title": "Scientists Discover How To Unlock the Heart’s Dormant Healing Potential",
-      "dek": "The very machinery that keeps the heart beating may also prevent it from healing, and scientists have found evidence that this biological limitation can be reversed.",
-      "category": "健康",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-05",
-      "publishedAt": "2026-12-05T12:15:43.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/scientists-discover-how-to-unlock-the-hearts-dormant-healing-potential/"
-      },
-      "cover": "flower",
-      "accent": "pink",
-      "paragraphs": [
-        "The very machinery that keeps the heart beating may also prevent it from healing, and scientists have found evidence that this biological limitation can be reversed.",
-        "When a heart attack damages the heart muscle, the body has very little ability to replace the cells it loses. Other parts of the body, such as the skin and liver, are much better equipped to repair themselves. Interestingly, the heart has a greater capacity for regeneration early in life, though much of that ability disappears shortly after birth, just as the organ takes on the increased workload of life outside the womb.",
-        "Researchers at CNIC have now found evidence that these changes may be connected. In a study published in Nature Cardiovascular Research , the team discovered that the continuous contractions of heart muscle cells, known as cardiomyocytes, actively suppress their ability to divide.",
-        "“The heart has evolved to prioritize continuous function over regeneration,” says Dr. Florian Weinberger, group leader of the Cardiac Tissue Engineering and Regenerative Therapies Laboratory at CNIC and senior author of the study. “Our findings show that cardiomyocytes face a fundamental biological trade-off: the very machinery that enables them to contract and sustain life also prevents them from dividing and replacing damaged tissue.”",
-        "To understand why, the researchers studied cardiomyocytes in several experimental systems, including heart muscle cells grown from human stem cells, engineered heart tissue, living slices of heart muscle, and animal models.",
-        "Inside each cardiomyocyte are highly organized structures called sarcomeres, which generate the force needed for the heart to contract. When the researchers temporarily inhibited contraction, these structures began to come apart. The cells then re-entered the cell cycle, the series of steps through which cells prepare to divide, and showed a significantly greater capacity for division. Once contraction resumed, the sarcomeres reassembled, and the cells stopped progressing through the cell cycle.",
-        "The change also affected how the cells produced energy. Cardiomyocytes that were no longer contracting became more reliant on glycolysis, a process that breaks down glucose to supply energy. This shift in metabolism appeared to create conditions favorable for cell division. When the cells resumed contracting, they returned to their mature metabolic state, reinforcing their inability to divide.",
-        "“For decades, scientists have tried to understand why the adult heart is so poor at repairing itself,” says Rajiven Srikantharajah, a student at CNIC funded by a fellowship from the la Caixa Foundation. “We provide evidence that contraction is not simply incompatible with cell division but actively suppresses the regenerative potential of heart muscle cells. Understanding this relationship opens exciting opportunities to develop new strategies for cardiac repair.”",
-        "The experiments suggest that the adult heart’s limited capacity for regeneration is not necessarily permanent. Instead, it may be actively maintained by the physical structures and energy demands that allow the heart to function. The challenge for researchers is finding a way to encourage heart muscle cells to divide without interfering with their essential job of pumping blood.",
-        "“While we are still a long way from regenerative therapies for patients, these findings reveal a new biological principle that could help guide future approaches to heart repair after a heart attack or in heart failure,” adds Nancy Shehata, a student at the University Medical Center Hamburg and a visiting scientist at CNIC.",
-        "“If we can learn how to temporarily unlock the proliferative capacity of cardiomyocytes without compromising heart function, we may eventually be able to stimulate the heart’s own regenerative potential,” conclude the authors.",
-        "Funding: German Centre for Cardiovascular Research, European Research Council, Horizon 2020 Framework Programme, The German Research Foundation, The European Union´s Horizon2020 FetOpen RIA, MICIU/AEI, Jung Career Advancement Award, The Instituto de Salud Carlos III (ISCIII), Ministerio de Ciencia, Innovación y Universidades, Severo Ochoa Center of Excellence, “la Caixa” Foundation, German Cardiac Society, Studienstiftung des Deutschen Volkes, Werner Otto Foundation",
-        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News ."
-      ],
-      "external": true,
-      "order": 11
+      "order": 13
     },
     {
       "id": "nasa-sols-5091-5096-the-little-camera-that-could",
@@ -483,7 +568,7 @@
         "The key to understanding the past, present or future potential for life on Mars can be found in NASA’s four…"
       ],
       "external": true,
-      "order": 12
+      "order": 14
     },
     {
       "id": "nasa-news-sols-5091-5096-the-little-camera-that-could",
@@ -515,44 +600,7 @@
         "The key to understanding the past, present or future potential for life on Mars can be found in NASA’s four…"
       ],
       "external": true,
-      "order": 13
-    },
-    {
-      "id": "scitechdaily-scientists-turn-waste-carbon-dioxide-into-protein-rich-foo",
-      "title": "Scientists Turn Waste Carbon Dioxide Into Protein-Rich Food in Just 7 Days",
-      "dek": "What if the next protein on your plate started as waste carbon dioxide?",
-      "category": "校园",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-05",
-      "publishedAt": "2026-12-04T23:37:24.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/scientists-turn-waste-carbon-dioxide-into-protein-rich-food-in-just-7-days/"
-      },
-      "cover": "pencil",
-      "accent": "blue",
-      "paragraphs": [
-        "What if the next protein on your plate started as waste carbon dioxide?",
-        "Some of the food we eat in the future could be made from the same gas we are trying to keep out of the atmosphere. A new study suggests that producing nutritious food may not always require fertile soil, sprawling farmland, or even traditional crops.",
-        "Researchers at Washington University in St. Louis grew a protein-rich edible fungus in just seven days by feeding it compounds made from waste carbon dioxide. The team estimates that producing a pound of protein this way requires about one-seventh as much water as soybeans and one-hundredth as much as beef.",
-        "The fungus, Neurospora intermedia , is already used to make oncom, a traditional Indonesian fermented food. The fungal biomass produced in the study contained 48. 5% protein and also supplied beta-carotene, B vitamins, and unsaturated fats. The findings were published in the journal One Earth .",
-        "Doctoral student Wei Wei and engineering professor Joshua Yuan developed a form of artificial photosynthesis that uses electricity to turn carbon dioxide into compounds the fungus can eat. Their copper and gold catalyst helps make more of what the fungus needs to grow while limiting byproducts that slow its growth.",
-        "“Most catalysts are designed simply to make as much of the main product as possible, but this fungus is a picky eater,” Wei said. “It grows well on ethanol and acetate but is inhibited by formate, so we designed the catalyst around what the fungus needs.”",
-        "“We have already used the electro-biomanufacturing system we developed through CURB to produce plastics, biodiesel, and different chemicals with waste carbon dioxide,” said Yuan, who directs the National Science Foundation-funded Carbon Utilization Redesign for Biomanufacturing (CURB) Engineering Research Center. “We wanted to see if this system could be used to address food shortages and boost nutrition, and this study demonstrates that.”",
-        "The study used protein content figures of 36% for soy and 20. 4% for beef, compared with 48. 5% for the fungal biomass. The fungus took seven days to produce, compared with 122 days for soybeans and 645 days for beef in the study’s comparison.",
-        "The team estimated that producing one kilogram (2. 2 pounds) of fungal protein would take about 794 liters (210 gallons) of water. The corresponding estimates were nearly 5,970 liters (1,580 gallons) for soy protein and 75,600 liters (20,000 gallons) for beef protein.",
-        "The researchers reported that the system converted sunlight into edible biomass at 4. 35% efficiency, about nine times the rate for soybeans. They estimated it could produce 22 times as much protein per unit of land as soybeans and 513 times as much as beef. Yuan said the process could also have net-negative greenhouse gas emissions over its life cycle if powered by solar or wind electricity.",
-        "Yuan’s lab now plans to develop a product consumers would buy as a protein alternative. A company formed to scale up and sell it would be the center’s third startup. Its researchers have already founded one company and are launching a second.",
-        "“We want to scale up our production and commercialize the product as an affordable high-protein alternative to help address the problem of food insecurity or food deserts around the U. S. ,” Yuan said. “It could also be used for space missions in times of threats to national security and to improve public health.”",
-        "“CURB’s goals are to develop the engineering system that creates the products that will transform society,” Yuan said. “We have had excellent support from WashU, the WashU Office of Technology Management, and our other partner institutions and industries. We are excited to see this develop.”",
-        "This research was supported by the National Science Foundation Engineering Research Center for Carbon Utilization Redesign through Biomanufacturing-Empowered Decarbonization (CURB) (2330245)."
-      ],
-      "external": true,
-      "order": 14
+      "order": 15
     },
     {
       "id": "nasa-nasa-italy-to-provide-update-on-moon-base-plans",
@@ -581,7 +629,7 @@
         "Camille Gallo / Elizabeth Shaw Headquarters, Washington 202-358-1600 camille. m. gallo@nasa. gov / elizabeth. a. shaw@nasa. gov"
       ],
       "external": true,
-      "order": 15
+      "order": 16
     },
     {
       "id": "nasa-news-nasa-italy-to-provide-update-on-moon-base-plans",
@@ -610,7 +658,7 @@
         "Camille Gallo / Elizabeth Shaw Headquarters, Washington 202-358-1600 camille. m. gallo@nasa. gov / elizabeth. a. shaw@nasa. gov"
       ],
       "external": true,
-      "order": 16
+      "order": 17
     },
     {
       "id": "nasa-nasa-volunteers-tracked-artemis-ii-could-help-future-missi",
@@ -644,7 +692,7 @@
         "The Artemis II tracking campaign built on a similar effort during the Artemis I mission in 2022, when 10 volunteer organizations successfully tracked an uncrewed Orion spacecraft as it journeyed beyond the Moon and back. Multiple organizations that tracked Artemis I did so again for Artemis II, improving their performance. The SCaN team will continue to evaluate a broad range of tracking capabilities as NASA works with government, commercial, academic, and international partners to expand communications and navigation support for Moon Base and other lunar missions."
       ],
       "external": true,
-      "order": 17
+      "order": 18
     },
     {
       "id": "nasa-news-nasa-volunteers-tracked-artemis-ii-could-help-future-missi",
@@ -678,7 +726,7 @@
         "The Artemis II tracking campaign built on a similar effort during the Artemis I mission in 2022, when 10 volunteer organizations successfully tracked an uncrewed Orion spacecraft as it journeyed beyond the Moon and back. Multiple organizations that tracked Artemis I did so again for Artemis II, improving their performance. The SCaN team will continue to evaluate a broad range of tracking capabilities as NASA works with government, commercial, academic, and international partners to expand communications and navigation support for Moon Base and other lunar missions."
       ],
       "external": true,
-      "order": 18
+      "order": 19
     },
     {
       "id": "conversation-portal-fantasies-that-whisk-fans-away-to-fantasy-universes",
@@ -725,7 +773,7 @@
         "Elisabeth Gruner does not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment."
       ],
       "external": true,
-      "order": 19
+      "order": 20
     },
     {
       "id": "conversation-e-scooters-may-soon-be-legal-in-pennsylvania-pittsburghs-i",
@@ -772,7 +820,7 @@
         "There are many ways to decrease injuries and deaths. Cities can build networks of protected bike lanes that connect to one another and that serve regular bikes, as well as e-bikes and scooters where local laws allow them. Separating riders from moving cars can make riding safer and more appealing. Those lanes also work best when they are clearly marked and continue through intersections instead of ending abruptly."
       ],
       "external": true,
-      "order": 20
+      "order": 21
     },
     {
       "id": "conversation-colorados-2025-domestic-violence-fatality-report-points-to",
@@ -819,7 +867,7 @@
         "If you or someone you know is affected by domestic violence or worried about their safety, help is available. The National Domestic Violence Hotline is available 24/7 at https://www. thehotline. org/ and 800-799-SAFE."
       ],
       "external": true,
-      "order": 21
+      "order": 22
     },
     {
       "id": "conversation-is-tamiflu-safe-for-kids-a-pediatrician-answers-parents-mo",
@@ -864,53 +912,6 @@
         "A 2025 study followed nearly 700,000 kids and compared kids with the flu who got Tamiflu versus those who did not, as well as kids who didn’t have the flu. Notably, the risk of serious brain and behavior problems like seizures or hallucinations was highest in kids who had the flu and didn’t get Tamiflu .",
         "Kids taking Tamiflu were about half as likely to have symptoms like unusual behavior or seizures. So the medicine may actually help protect against these problems.",
         "That study was a review of medical records and not a directly observed experiment. Those studies have their limits, so the standard label warning remains on Tamiflu, and it’s a reasonable reminder to keep a close eye on any child with the flu, whether or not they get this medication."
-      ],
-      "external": true,
-      "order": 22
-    },
-    {
-      "id": "conversation-falklands-dispute-is-not-only-a-test-of-argentinean-and-br",
-      "title": "Falklands dispute is not only a test of Argentinean and British resolve – it is a barometer of Anglo-American relations, too",
-      "dek": "President Donald Trump recently announced that he was reviewing the U. ",
-      "category": "社会",
-      "tags": [
-        "The Conversation"
-      ],
-      "date": "2026-12-04",
-      "publishedAt": "2026-12-04T13:36:07.000Z",
-      "source": {
-        "name": "The Conversation",
-        "license": "CC BY-ND 4.0",
-        "licenseLabel": "CC BY-ND 4.0",
-        "url": "https://theconversation.com/falklands-dispute-is-not-only-a-test-of-argentinean-and-british-resolve-it-is-a-barometer-of-anglo-american-relations-too-293180"
-      },
-      "cover": "books",
-      "accent": "blue",
-      "paragraphs": [
-        "President Donald Trump recently announced that he was reviewing the U. S. position on the Falkland Islands – the disputed South Atlantic archipelago claimed by both the United Kingdom and Argentina, where they are known as the Malvinas.",
-        "Since then, Argentina has been making its case on the international stage. Argentine President Javier Milei has been working his close relationship with Trump and doubling down on his country’s claims to sovereignty over the islands in the face of a U. N. -backed tribunal’s rejection of his bid to halt a joint U. K. -Israeli oil drilling project in the area.",
-        "The Trump administration has not formally commented on the tribunal’s denial of Milei’s attempt to stop the project. But in an interview with a British TV news channel in September 2026, Trump said he might not help the U. K. in the event that Argentina moved to seize the islands, as it did in 1982 during a 10-week war that resulted in over 1,000 casualties . The Reagan administration at that time publicly declared a neutral stance while aligning with Prime Minister Margaret Thatcher behind the scenes.",
-        "Although Washington has maintained formal neutrality regarding the archipelago since the mid-20th century, its strategic behavior has never been neutral. Instead, it has varied according to U. S. perceptions of the usefulness, reliability and reciprocity of the U. K. as an ally.",
-        "As a scholar of Latin America and international security, I believe the dispute over the Falkland Islands is not just an isolated, bilateral foreign policy issue between Argentina and the U. K. , but also a thermometer that measures the temperature of the Anglo-American relationship.",
-        "With regard to the Falklands dispute, it is worth comparing the second Trump administration to the first Reagan administration. At both times, the U. K. faced strategic challenges that led it to prioritize its own objectives, while the U. S. had to decide how much its alliance with the U. K. was truly worth.",
-        "However, international conditions and U. S. priorities were radically different.",
-        "In 1982, the logic of the Cold War meant that the U. K. was a particularly vital ally for Washington and an indispensable pillar of trans-Atlantic relations. For Reagan, the “ special relationship ” between the U. S. and U. K. ultimately took precedence over U. S. support for Argentina, despite the fact that the governing military junta in Buenos Aires hoped that its value as an anti-communist ally in the Western Hemisphere would determine Washington’s stance.",
-        "In the Trump era, by contrast, the global landscape is marked by competition with China, war in the Middle East and an abiding skepticism of the post-World War II alliance structure. This geopolitical rebalancing has called the “special relationship” into question.",
-        "Meanwhile, the Trump administration has revived the politics of the “ big stick ” and open military interventionism in Latin America, citing “ narcoterrorism ” as among the most pressing national security threats.",
-        "Together, these factors combine to reduce the relative weight of London in the calculations of many U. S. national security officials.",
-        "The Reagan-Trump comparison reveals a deeper pattern: When the strategic value of the U. K. is high, U. S. policy toward the Falklands aligns with British interests; when that value declines, however, Washington’s formal neutrality takes on a different meaning – more ambiguous and less conditioned by Atlantic solidarity.",
-        "Britain’s presence in the Falklands dates back to the 17th century, and its current claims rest on the right to self-determination of the population, which largely identifies as British.",
-        "U. S. involvement in the South Atlantic conflict began with diplomatic efforts aimed at preventing an armed confrontation. Between March 30 and April 1, 1982, intense discussions took place among Washington, Buenos Aires and London. Thatcher pleaded for Reagan’s intervention with Leopoldo Fortunato Galtieri, Argentina’s then military leader, to stop the Argentine naval from landing on the islands, which launched the war on April 2.",
-        "Direct communication between Reagan and Galtieri conveyed the British position and warned of the consequences of escalation. The Rattenbach Report , Argentina’s postmortem analysis of the conflict, confirms that before hostilities began, the Argentine government had received a clear warning about the support the U. S. would provide to the U. K. if an armed conflict occurred.",
-        "Although the U. S. initially attempted to play a mediating role, Secretary of State Alexander Haig’s mission quickly failed. Mediation was constrained by Washington’s global strategic priorities and the British urgency to recover the Falkland and South Georgia islands following Argentina’s invasion. The Reagan administration’s room for maneuver was limited because any weakening of the British position could be interpreted as a sign of fragility within the Western bloc at a time of intensifying hostilities with the Soviet Union.",
-        "Although U. S. Ambassador to the United Nations Jeane Kirkpatrick disapproved of Argentina’s actions , she questioned the British decision to resort to war. Kirkpatrick noted that despite close cooperation at the U. N. , the U. K. prioritized its ties with the European Economic Community and the Commonwealth over U. S. interests. She even stated that “our historic best friend frequently ignored our opinions, and, more serious, our interests, and then did not consult with us until after decisions had been made – at which point we were not consulted but informed.”",
-        "For Kirkpatrick, mediation should have prioritized neutrality to preserve U. S. standing in Latin America. She highlighted regional support for Argentina’s claims and emphasized the potential for an anti-U. S. backlash over perceived support for the British position. These warnings proved prescient, especially after the sinking of the Argentine ship ARA General Belgrano on May 2, 1982, resulting in 368 deaths. Global perceptions of U. S. alignment with perceived British neocolonialism undermined Washington’s prestige and credibility in Latin America.",
-        "But, in my view, U. S. actions must be understood within the broader framework of East–West relations. In 1982, Washington’s central priority was preserving Western cohesion against the Soviet Union. The U. K. occupied an indispensable place in NATO’s defensive architecture, and its political and military strength was considered essential for maintaining global strategic balance.",
-        "For this reason, once mediation options were exhausted, the Reagan administration prioritized Atlantic solidarity over commitments to allies in South America.",
-        "Reports of Trump’s comments regarding the Falklands first emerged in April 2026, just two weeks before King Charles III’s visit to Washington. At first, leaked internal documents suggested that the White House was looking for ways – including over the Falklands – to express its displeasure with Britain and NATO’s perceived lack of support in the war against Iran.",
-        "The Trump administration saw revisiting its approach to Argentina’s sovereignty claim as a potential means of skewering the Europeans’ “ sense of entitlement .” Days later, the U. S. Congress welcomed the British monarch with a standing ovation, celebrating a partnership born out of dispute, but no less strong for it ,“ in a speech marking the 250th anniversary of U. S. independence.",
-        "The scene reveals a familiar tension: The Anglo-American relationship is deep, but not immune to strategic disagreements. Trump’s frustration over the U. K. ’s lack of support for recent actions involving Iran does not reflect genuine interest in intervening in the sovereignty dispute in the South Atlantic.",
-        "Instead, it reflects a sharp divergence of strategic interests. In 1982, that divergence was tolerable to the U. S. because the absolute priority was confronting the Soviet Union. As Kirkpatrick noted , even when the U. K. ignored U. S. interests, Atlantic discipline required unconditional mutual support."
       ],
       "external": true,
       "order": 23
