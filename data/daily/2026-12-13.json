@@ -1,0 +1,1129 @@
+{
+  "generatedAt": "2026-12-13T07:21:03.307Z",
+  "date": "2026-12-13",
+  "failedSources": [
+    "NASA News"
+  ],
+  "articles": [
+    {
+      "id": "scitechdaily-velociraptor-was-hiding-a-secret-that-scientists-missed-fo",
+      "title": "Velociraptor Was Hiding a Secret That Scientists Missed for Decades",
+      "dek": "Fossils long attributed to Velociraptor suggest that efforts to avoid naming too many dinosaur species may have led scientists to overlook some altogether.",
+      "category": "科技",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-13T02:19:14.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/velociraptor-was-hiding-a-secret-that-scientists-missed-for-decades/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "Fossils long attributed to Velociraptor suggest that efforts to avoid naming too many dinosaur species may have led scientists to overlook some altogether.",
+        "When most people hear the name Velociraptor , they probably picture a meat-eating dinosaur with sharp teeth and fearsome claws. For decades, paleontologists have grouped a large collection of fossils from Mongolia under the species name Velociraptor mongoliensis . Scientists now believe those fossils represent four distinct species, including one that does not belong to the genus Velociraptor at all.",
+        "The discovery comes from research led by scientists at the American Museum of Natural History and Stony Brook University, who developed a statistical method for distinguishing fossil species. Published in the journal Proceedings of the National Academy of Sciences , the study examined fossils that were mostly recovered during joint expeditions by the American Museum of Natural History and the Mongolian Academy of Sciences in the Gobi Desert in the 1990s.",
+        "Three species were identified in addition to Velociraptor mongoliensis , each with a name inspired by its anatomy, geographic origins, or mythology.",
+        "Some of the most famous Velociraptor fossils retain their original classification. These include the holotype, the original specimen that defines the species, which remains in the American Museum of Natural History’s scientific collection. A cast is permanently displayed in the museum’s Hall of Saurischian Dinosaurs.",
+        "The famous “Fighting Dinosaurs” fossil, which preserves a Protoceratops andrewsi and a Velociraptor locked in combat, also retains its original classification. It is housed in the Mongolian Dinosaur Museum in Ulaanbaatar.",
+        "“ Velociraptor has been known to science for over a century and was of major importance in understanding the dinosaur-bird connection,” said study co-author Alexander Ruebenstahl, who was a graduate student at Yale University when the study began and is now a postdoctoral researcher at Stony Brook. “But despite its importance, the results of our new method show that fundamental nature of the material assigned to the species was misunderstood.”",
+        "One of the difficulties in identifying dinosaurs is that members of the same species do not necessarily look alike. Differences in their skeletons can reflect age, sex, or natural variation between individuals rather than distinct evolutionary lineages.",
+        "“Historically, paleontologists have had to draw species boundaries subjectively, often disagreeing on which anatomical differences were significant and which reflected variation within a single species,” said the study’s lead author James Napoli, a paleontologist at Stony Brook, research associate in the Museum’s Division of Paleontology, and a graduate of the Museum’s Richard Gilder Graduate School Comparative Biology Ph. D. program. “This is complicated by the fact that animal skeletons can change dramatically during growth, causing juveniles and adults of the same species to look very different.”",
+        "Until the early 20th century, paleontologists commonly assigned a new species name to nearly every fossil they discovered, sometimes with little evidence to justify the distinction. Scientists gradually adopted stricter standards and became more inclined to attribute anatomical differences to growth or individual variation. The researchers suspect that this caution may have gone too far.",
+        "In research published earlier this year in Paleobiology , Napoli identified a way around the problem by focusing on skeletal features that form early in life. These include the positions of nerves and blood vessels in the skull and the ways individual skull bones connect. Such features are typically established before birth or hatching, remain stable as an animal grows, and vary relatively little among members of the same species.",
+        "Using patterns of anatomical variation observed in modern animals, the team developed a statistical algorithm that automatically identifies boundaries between fossil species.",
+        "“Our results suggest that as paleontologists have tried to avoid naming new species based on flimsy evidence, we’ve overcorrected and have been mistakenly interpreting species-defining differences as within-species variation,” Napoli said. “In the process, it’s likely that we’ve made identification errors as significant as thinking that lions, tigers, and leopards were all the same species of big cat. Closely related species are often very difficult to tell apart from skeletal remains—but our new algorithm offers a way for paleontologists to move forward and refine our understanding of dinosaur species diversity.”",
+        "The researchers next plan to examine other dinosaurs using the same method and expand their studies of modern animals to improve the algorithm."
+      ],
+      "external": true,
+      "order": 0
+    },
+    {
+      "id": "phys-disinformation-is-delaying-climate-action-how-can-universi",
+      "title": "Disinformation is delaying climate action. How can universities help fight back?",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "环境",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-13T01:30:03.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-disinformation-delaying-climate-action-universities.html"
+      },
+      "cover": "wave",
+      "accent": "blue",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "by Maria Armoudian, Lucy Richardson, Maxwell Boykoff, The Conversation",
+        "Climate misinformation can erode trust in science and delay emissions cuts. Coordinated monitoring and response testing can help counter misleading claims. Teaching people to recognize misleading tactics before encountering them, opening access to environmental data, and independently verifying emissions claims can strengthen public understanding.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Last month's COP31 conference will be remembered for its dismaying 13th-hour breakdown, leaving nations with no new overarching political pact to combat climate change.",
+        "What might be forgotten, though, is the high volume of climate misinformation and disinformation —misleading content spread either unwittingly or deliberately—that circulated ahead of the global summit .",
+        "Research released during COP31 found more than 8 in 10 people surveyed in several major cities regularly encountered suspected climate misinformation.",
+        "This ranged from suggestions that extreme heat is no worse than in previous generations to arguments that climate policies threaten personal freedoms or that it's too late to act."
+      ],
+      "external": true,
+      "order": 1
+    },
+    {
+      "id": "phys-doppelga-nger-frogs-reveal-separate-evolutionary-origins",
+      "title": "Doppelgänger frogs reveal separate evolutionary origins",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-13T00:30:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-doppelgnger-frogs-reveal-evolutionary.html"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Genetic analysis showed that tree frogs once grouped in Oreophryne belong to two distinct genera: Oreophryne and the newly described Auparoparo. Despite looking nearly identical, the two lineages independently evolved tree-dwelling lifestyles, illustrating how appearance alone can obscure evolutionary diversity.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Researchers at the University of Hawaiʻi at Mānoa School of Life Sciences have discovered a new genus (a taxonomic group of closely related species) of tree-dwelling frogs. The finding reveals a previously unrecognized branch of evolutionary history and shows how much biodiversity can be overlooked when different animal groups look nearly identical. The study was published in the Biological Journal of the Linnean Society in November 2026.",
+        "The new genus name, Auparoparo, meaning \"tree frog,\" comes from Motu, an Indigenous language of Papua New Guinea. The naming also supports a growing effort to incorporate Indigenous languages into scientific names, recognizing the cultural and linguistic heritage of the places where species are found.",
+        "The discovery was made in collaboration with the Bishop Museum and Papua New Guinea National Museum and Art Gallery.",
+        "For more than 130 years, tree-dwelling frogs in this group were thought to belong to one large genus, Oreophryne, found across parts of Southeast Asia and the Pacific. Using genetic analysis, researchers discovered that the frogs actually belong to two separate evolutionary groups that independently developed the ability to live in trees. Researchers estimated that Oreophryne originated about 18 million years ago and Auparoparo about 16 million years ago.",
+        "Despite their separate evolutionary histories, the frogs look nearly identical and share the same tree-dwelling lifestyle, making them evolutionary \"doppelgängers.\" They are an example of what scientists call cryptic diversity: distinct evolutionary groups that are difficult or impossible to tell apart by appearance alone. The finding is unusual because it reveals not just an overlooked species, but an entirely separate genus."
+      ],
+      "external": true,
+      "order": 2
+    },
+    {
+      "id": "phys-new-biosensor-could-save-millions-of-birds-and-halt-the-an",
+      "title": "New biosensor could save millions of birds and halt the animal-to-human spread of avian influenza",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科技",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-12T23:30:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-biosensor-millions-birds-halt-animal.html"
+      },
+      "cover": "bulb",
+      "accent": "blue",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "An electrochemical biosensor detects H5N1 RNA in airborne particles. A graphene oxide–conductive polymer coating reduces fouling and improves sensor stability. Planned poultry farm trials will assess its performance as an early warning system.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Zoonotic pathogens, which can spread from animals to humans, are a constant threat to public health. This spring, the ongoing risk of such pathogens filled headlines worldwide as a deadly hantavirus hopped from rodent droppings in South America to cruise ship passengers in transit.",
+        "In that case, the virus took its time to cause symptoms in cruise ship passengers, leaving even more opportunity for transmission. But what if that ship had been equipped with an early warning system that could detect pathogens in the air before they spread? New research from Washington University in St. Louis published in the journal npj Biosensing brings that idea one big step closer to reality.",
+        "In the last few years, researchers in Rajan Chakrabarty's Aerosol Interdisciplinary Research (AIR) lab at the McKelvey School of Engineering developed a device that pulls in airborne particles and can run diagnostics for airborne viruses and bacteria. It took years of work for the team to optimize the minute surface of electrochemical biosensors to detect the RNA of H5N1, the highly pathogenic avian influenza virus currently spreading on chicken and dairy farms in the United States. Now they have further refined that technology to distinguish pathogens in the sea of dirty air at animal markets and farms.",
+        "\"Biofouling\" is the term for what happens when unwanted particles and molecules collect on the sensor surface, potentially causing false positives and shortening the lifespan of the device. Poultry farms are especially difficult places, with air packed with pesticide residues, pathogens, feather and skin fragments, fecal matter and other contaminants. Chakrabarty's team developed a way to mitigate that biofouling with antifouling polymer coatings.",
+        "Taking a piece of technology from the lab to the real world is often the most difficult part of a scientific endeavor, requiring coordination among a variety of partners, the pooling of resources and some amount of luck."
+      ],
+      "external": true,
+      "order": 3
+    },
+    {
+      "id": "scitechdaily-scientists-uncover-a-potential-brain-health-advantage-of-e",
+      "title": "Scientists Uncover a Potential Brain Health Advantage of Eating Red Meat",
+      "dek": "Judging a diet by whether it includes meat may overlook nutritional trade-offs, a New Zealand trial suggests, including differences in an omega-3 fatty acid linked to brain health.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-12T23:08:46.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/scientists-uncover-a-potential-brain-health-advantage-of-eating-red-meat/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "Judging a diet by whether it includes meat may overlook nutritional trade-offs, a New Zealand trial suggests, including differences in an omega-3 fatty acid linked to brain health.",
+        "Young adults who ate about three servings of pasture-raised beef or lamb each week had similar cholesterol, blood pressure, blood glucose, and insulin levels to vegetarians in a 10-week study. One nutritional difference stood out, however. Meat eaters maintained levels of an omega-3 fatty acid that declined among participants following a vegetarian diet.",
+        "The trial involved 78 healthy adults aged 18 to 35 and was conducted by researchers at Waipapa Taumata Rau, University of Auckland. Participants followed either a vegetarian diet or a mostly plant-based diet that included beef or lamb. Researchers found no meaningful differences between the groups in the health measures they examined.",
+        "The difference emerged in docosapentaenoic acid (DPA), an omega-3 fatty acid associated with brain health and other important functions. Associate Professor Andrea Braakhuis, Head of Discipline for Nutrition at the University of Auckland, says DPA may offer several benefits.",
+        "“DPA is good for cognition and brain health,” Braakhuis says. “The anti-inflammatory effects are significant, including on the skin, brain and gastrointestinal tract. And New Zealanders typically have very low intakes of omega-3s.”",
+        "For Braakhuis, the findings highlight why judging a diet simply by whether it includes meat can be misleading. What matters is the overall combination of foods people eat.",
+        "“I think we need to think about whole diets rather than whether it’s a vegetarian or a red meat diet. There are unhealthy vegetarian diets, and there are healthy red meat diets. This is essentially what we showed.”",
+        "The researchers also identified changes in several other naturally occurring substances in the bloodstream. Some compounds found in foods such as fish, eggs, and red meat remained steady among participants eating red meat but declined in the vegetarian group. Their functions in the body are still being investigated.",
+        "“We identified some interesting compounds that may have potential benefits. Some were more common among participants eating red meat, and we’re now exploring their effects in greater detail.”",
+        "The findings have also prompted further research into the role of omega-3 fatty acids in human health.",
+        "This research was funded by the New Zealand Ministry of Business, Innovation, and Employment, National Science Challenge High Value Nutrition, the Meat Industry Association Innovation Limited (a subsidiary of the New Zealand Meat Industry Association), and Beef and Lamb New Zealand Limited.",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "funded by: …. the Meat Industry Association Innovation Limited (a subsidiary of the New Zealand Meat Industry Association), and Beef and Lamb New Zealand Limited. Nuf said. Could we, for once, get some totally un-biased reseach on the topic??",
+        "Save my name, email, and website in this browser for the next time I comment."
+      ],
+      "external": true,
+      "order": 4
+    },
+    {
+      "id": "conversation-trumps-g20-arrives-with-notable-absences-and-low-expectati",
+      "title": "Trump’s G20 arrives with notable absences and low expectations – but it could signal a future of smaller, more focused summits",
+      "dek": "Leaders of the world’s largest economies will gather in Miami on Dec. 14, 2026 for the start of a two-day summit that has sparked controversy before it has even kicked off.",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-12T22:03:18.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/trumps-g20-arrives-with-notable-absences-and-low-expectations-but-it-could-signal-a-future-of-smaller-more-focused-summits-298808"
+      },
+      "cover": "books",
+      "accent": "blue",
+      "paragraphs": [
+        "Leaders of the world’s largest economies will gather in Miami on Dec. 14, 2026 for the start of a two-day summit that has sparked controversy before it has even kicked off.",
+        "The G20 summit in Florida marks the end of the U. S. rotating presidency of the G20 group of nations – and Washington has pointedly left some notable figures off the invite list. South Africa’s Cyril Ramaphosa has been left out in the cold despite being president of the nation that last hosted the G20, breaking a “troika” practice in which the past, present and incoming leaders work to ensure continuity in the group.",
+        "There is also no room for the heads of international organizations that are typically invited, including the World Bank, International Monetary Fund and the United Nations . The U. S. has also shut down most of the working groups that were part of previous G20s, and plans a much narrower agenda than recent G20 summits.",
+        "As an expert on global governance and international financial institutions , I see this as another example of the Trump administration’s efforts to sideline multilateralism , even as the world is struggling with ongoing conflicts and other major challenges.",
+        "But regardless of intent, the outcome will unlikely be a fatal blow for the G20. While the U. S. may have pulled the G20 back too far in an effort to move “back to basics ,” it has opened the door to rethinking the scope of the group’s work, which many believe has become too broad.",
+        "The G20 is what we call “ a club ” in international relations – it is an informal group of nations that meets regularly but has no formal structure or secretariat.",
+        "This club, which is actually 19 nations plus the European Union and, since 2023, the African Union , was created in 1999. The first meeting took place in Berlin, Germany, and it was initially for finance ministers and central bank chiefs to discuss the pressing global economic issues of the day.",
+        "The first G20 leaders’ summit took place in 2008 amid the financial crisis sparked by collapse of the U. S. subprime loan market, and since then the leaders have met annually.",
+        "The initial idea was to provide a platform for the heads of the world’s largest economies to converse freely, in part to get around the bureaucratic restrictions of formal organizations. The leaders could build relationships, discuss pressing economic and other issues, forge agreements and coordinate responses.",
+        "But because clubs like the G20 and G7 have no formal rules, they have always faced questions over inclusion and exclusion. Spain, for example, has a larger economy than several G20 members but has only been a permanent nonmember guest .",
+        "Since Russia’s annexation of Crimea in 2014, there has been pressure on G20 organizers to kick out Russia , which is the world’s eighth-largest economy. This intensified after Russia’s invasion of Ukraine in 2022.",
+        "Russia has not been forced out of the G20, although President Vladimir Putin has not attended a G20 in person since 2019 – and is not expected in Florida. Instead, Foreign Minister Sergey Lavrov will lead the Russian delegation.",
+        "U. K. Prime Minister Andy Burnham has already said Putin, who faces an outstanding arrest warrant from the International Criminal Court , will not be invited to the 2027 summit in Manchester, England.",
+        "Whoever holds the presidency of the G20, which rotates annually, is responsible for the invites, and it is up to the current holder to open the meetings up to nonmembers and international bodies as they choose. The U. S. , for example, did not invite South Africa after President Donald Trump made baseless accusations that the South African government allowed “ white genocide ” to take place. The U. S. administration then invited Poland and supports its inclusion in the group.",
+        "Given that it is taking place amid a time of disunity among many of the members, it will be interesting to see whether the G20 can produce a communique at the end of the event. It usually does, but that can’t be taken for granted. The communique is a nonbinding record of what the leaders agreed on and committed to do.",
+        "The Miami summit’s agenda is focused on deregulation to boost economic growth, energy abundance – which is a move away from previous summits’ focus on climate change – and innovation, emphasizing AI. Dropped was any discussion of inequality and debt sustainability, among other issues addressed in recent summits. A meeting on the sidelines between Trump and Chinese President Xi Jinping is expected.",
+        "There are some countries that are already viewing 2026 as a year of not much happening with the G20 summit , with the expectation that the U. K. will move the agenda forward next year when it assumes the presidency. The British are already working on their agenda and have consulted with the 2028 host, South Korea.",
+        "But there may be some positive impacts from the Florida summit. While the G20 is not a formal organization, it has suffered from mission creep over the years. In addition to the various working groups, the summits have also addressed a growing number of issues. There are also a number of so-called engagement groups on the sidelines, from business (the B20) to youth (the Y20). These are not part of the official G20, but they bring together a wide variety of other stakeholders to engage with G20 members.",
+        "The U. S. wants to narrow the G20’s work for ideological reasons – Trump and some other members of the administration are no fans of multilateralism. But by narrowing the scope of the summit dramatically, U. S. actions have prompted thinking over what the proper balance is between broad and narrow G20 agendas. The British have signaled that they are thinking about making the G20 less unwieldy without going as far as the U. S. has.",
+        "The heads of the IMF and the World Bank, which since the end of World War II have been at the heart of Western-led global financial governance, have been present at the G20 summits since their inception in the late 1990s.",
+        "Not inviting them to the Florida gathering is more a matter of signaling than substance. That said, the World Bank and IMF have been actively involved in some of the major working groups, and the G20 over the years has asked them and other international organizations, such as the OECD, to brief leaders, provide analysis and carry out some decisions.",
+        "Snubbing them at the G20 follows U. S. Treasury Secretary Scott Bessent’s decision not to attend the IMF and World Bank annual meetings in Thailand in October, which surprised many.",
+        "Under Trump, the U. S. has also pulled out of some United Nations bodies and refused to pay dues to others, and is lukewarm toward its NATO membership .",
+        "Most countries in the world see the value of cooperation, and are finding other ways to cooperate, as U. S. actions have weakened international bodies. They are strategizing their responses to U. S. actions: Do they agree with U. S. strategies, sit quietly and wait for change, push back, or find other ways to work together? Many nations are pursuing more than one of these approaches. For example, we are seeing an increase in U. S. trade partners signing deals with each other, in part as a means to diversify away from the United States. Canada and the EU recently concluded negotiations on a digital trade agreement ."
+      ],
+      "external": true,
+      "order": 5
+    },
+    {
+      "id": "phys-inside-the-dark-fandom-collecting-parts-of-criminals-bodie",
+      "title": "Inside the dark fandom collecting parts of criminals' bodies",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-12T22:00:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-dark-fandom-criminals-bodies.html"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Historically, some people used executed criminals’ remains as protective talismans. Today, some true-crime collectors treat killers’ remains and associated objects as relics, using them to explore mortality, seek perceived spiritual contact, and express subcultural identity. Commercializing these objects can cause distress to victims’ families.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Warning: This article contains an image of human remains.",
+        "Criminals' bodies have long been considered by some to be magical, healing and glamorous. For these people, the conviction has sometimes been strong enough to lead them to begin collecting their remains.",
+        "In 18th-century Europe, this belief led to the creation of talismans (objects of protection), which could be ingested or used to ward off sickness . For instance, scrapings of moss from a felon's skull, months after death, could be applied to an item such as a knife and positioned by the bed of a sickly person .",
+        "Hands of glory were the severed and partially mummified hands of dead criminals, which sometimes held a candle made from their rendered fat. These objects were believed to alert the owner to danger. Even the dirt from the gallows where criminals were executed was believed to stave off illness and protect the owner from harm.",
+        "Today, in response to the steady flow of true crime on streaming platforms, podcasts and social media, a booming industry of fan-owned murderabilia (collectible objects related to murders) outlets has opened up once more. In these spaces you can buy things like a painting by the \"clown killer\" or a cooking-themed T-shirt featuring Jeffrey Dahmer . The people who collect these things are known as \"dark fans.\""
+      ],
+      "external": true,
+      "order": 6
+    },
+    {
+      "id": "scitechdaily-researchers-discover-a-hidden-way-exercise-protects-the-br",
+      "title": "Researchers Discover a Hidden Way Exercise Protects the Brain From Memory Loss",
+      "dek": "Scientists have uncovered a previously unknown mechanism through which exercise may protect memory and support brain health.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-12T21:57:44.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/researchers-discover-a-hidden-way-exercise-protects-the-brain-from-memory-loss/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "Scientists have uncovered a previously unknown mechanism through which exercise may protect memory and support brain health.",
+        "Scientists have found that tiny particles released into the bloodstream during exercise can help protect the brain against memory loss. In mouse models of Alzheimer’s disease, just four injections of these particles, collected from physically active animals, prevented memory deficits.",
+        "The particles, known as extracellular vesicles, transport proteins and other molecules between cells and tissues. Researchers found that exercise enriches these vesicles with irisin, a protein produced by muscles that has previously been linked to protection against Alzheimer’s disease. However, circulating irisin alone appears insufficient to deliver the same benefits.",
+        "The study, published in Nature Aging , involved the D’Or Institute for Research and Education (IDOR), Pioneer Science , the Federal University of Rio de Janeiro (UFRJ), and Queen’s University in Canada.",
+        "Rather than necessarily increasing the number of extracellular vesicles in circulation, exercise changes their molecular cargo. Researchers discovered that vesicles collected from physically active animals contained higher concentrations of irisin.",
+        "When administered to aged mice, these vesicles improved memory performance and increased the expression of brain-derived neurotrophic factor, or BDNF, in the frontal cortex. BDNF supports the maintenance and adaptability of connections between neurons, both of which are essential for learning and memory.",
+        "Removing extracellular vesicles from blood plasma eliminated the protective benefits observed in the experiments, even when irisin remained present in the bloodstream.",
+        "“Irisin is very important. It is responsible for the beneficial effects [in the brain]. But vesicles are essential to this process. This is the first time we have been able to show that irisin-enriched vesicles mediate these beneficial effects on memory,” explains Dr. Fernanda De Felice, the study’s coordinator and a researcher at IDOR, Pioneer Science , UFRJ, and Queen’s University.",
+        "To establish whether irisin was responsible for these effects, the researchers studied genetically modified mice incapable of producing FNDC5, the precursor protein from which irisin is generated. Even after exercise, vesicles collected from these animals failed to improve memory or increase BDNF expression in the frontal cortex.",
+        "Researchers also detected irisin inside extracellular vesicles isolated from the cerebrospinal fluid of 11 cynomolgus monkeys. This fluid surrounds and protects the brain and spinal cord.",
+        "According to De Felice, extracellular vesicles can travel throughout the body and cross the blood-brain barrier, a protective boundary that restricts the passage of substances into the brain. This ability could provide a route through which irisin reaches the central nervous system.",
+        "The researchers also examined 14 young adults who completed six weeks of high-intensity interval training (HIIT). Blood samples revealed a significant increase in the amount of irisin carried by extracellular vesicles following the exercise program, despite no change in the overall number of circulating vesicles.",
+        "Participants with higher levels of vesicle-associated irisin also had higher circulating levels of BDNF. However, the trial did not assess memory performance, leaving it unclear whether the cognitive benefits observed in mice extend to humans.",
+        "Earlier research led by De Felice, Sergio T. Ferreira (IDOR, Pioneer Science , and UFRJ), and Mychael V. Lourenço (UFRJ) demonstrated irisin’s potential to reverse Alzheimer’s-related memory impairments and counteract disruptions in brain insulin signaling in experimental models."
+      ],
+      "external": true,
+      "order": 7
+    },
+    {
+      "id": "phys-how-cells-use-protein-levels-to-control-genes",
+      "title": "How cells use protein levels to control genes",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-12T21:00:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-cells-protein-genes.html"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "In early fruit fly embryos, DNA-bound Bicoid levels closely tracked free nuclear Bicoid concentrations along the anterior-to-posterior gradient, even in the presence of nucleosomes. This relationship is consistent with Bicoid and nucleosomes competing for DNA binding.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Gene regulation is essential to life. It determines when and where genes are activated, guiding cells as they develop and take on specialized functions.",
+        "Understanding how cells interpret these signals could help researchers develop more effective ways to control cellular behavior, including stem cell differentiation .",
+        "Stem cell therapy holds significant promise in medicine, offering the potential to regenerate tissues and replace lost or damaged cell types. However, directing stem cells to develop into specific cell types remains a challenge.",
+        "In a recent paper published in Nature Communications , Dr. Gregory Reeves, associate professor of chemical engineering at Texas A&M University, and his research team studied how cells interpret protein levels to regulate gene activity.",
+        "The researchers focused on fruit fly embryos that were 1–3 hours old, examining a transcription factor called Bicoid (Bcd). Transcription factors are proteins that help control when and where genes are activated during development."
+      ],
+      "external": true,
+      "order": 8
+    },
+    {
+      "id": "phys-pikas-could-disappear-from-rocky-mountain-national-park-th",
+      "title": "Pikas could disappear from Rocky Mountain National Park this century",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-12T20:30:02.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-pikas-rocky-mountain-national-century.html"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "At Niwot Ridge, Colorado, the share of juvenile American pikas fell from nearly 60% in 1981 to under 30% in 2020 and was lower in warmer summers. Territory losses were greatest at lower elevations, especially on south-facing slopes. Surveys found little evidence of a park-wide decline in Rocky Mountain National Park from 2010 to 2025.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "High in the Colorado Rockies, a population of American pikas appears to be aging even faster than America's human population. The ratio of juvenile to adult pikas dropped from almost 3 to 1 to less than 1 to 2 in just 40 years—from 1981 to 2020—in a long-studied population on Niwot Ridge in Boulder County, Colorado.",
+        "The findings were published in Arctic, Antarctic, and Alpine Research .",
+        "The potato-size American pika, with ears like two pennies, is closely related to rabbits and hares but more adapted to cold climates . As a scientist with the University of Colorado's Institute of Arctic and Alpine Research , I study the American pika as a sentinel of climate change.",
+        "My colleagues and I use several methods to figure out where and when pika populations might change. One method is to show how climate explains where pikas live now so that we can predict where they will live in the future. Our predictions suggest that the American pika's range will soon shrink .",
+        "One of our predictions, published in 2016, was that climate change could cause the complete loss of pikas from Rocky Mountain National Park by the end of this century."
+      ],
+      "external": true,
+      "order": 9
+    },
+    {
+      "id": "phys-very-few-hourly-workers-in-philly-or-pa-earn-the-7-25-mini",
+      "title": "Very few hourly workers in Philly or Pa. earn the $7.25 minimum wage, but 1 in 5 would benefit from raising it",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-12T19:00:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-hourly-workers-philly-pa-minimum.html"
+      },
+      "cover": "bulb",
+      "accent": "yellow",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Fewer than 2% of Pennsylvania’s hourly workers earn $7. 25 an hour or less, but a $15 minimum wage could benefit about 1 in 5. Women account for 81% of workers earning $7. 25 or less and two-thirds of those earning $7. 26 to $12. Evidence from other states suggests minimum wage increases have had little effect on unemployment.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Gov. Josh Shapiro says he expects to see a bill to raise Pennsylvania's minimum wage to $15 per hour cross his desk as soon as the new Democratic-controlled state legislature convenes in January 2027.",
+        "Pennsylvania's current minimum wage is the same as the federal minimum wage: $7. 25 per hour . That rate has stayed the same since 2009, despite prices rising 57% over the same period. The minimum wage in nearby New Jersey, New York and Delaware is $15 per hour or higher.",
+        "Earlier attempts to raise the minimum wage have been stalled by the Pennsylvania Senate, which was previously controlled by Republicans. Pennsylvania law does not allow its cities, including Philadelphia, to set their own minimum wage, even though Philadelphia's cost of living is significantly higher than the state average.",
+        "I teach and research labor economics and the role of women in the economy at Villanova University outside Philadelphia. While relatively few workers across the state earn the minimum wage, the proposed increase would affect more than just minimum-wage workers, as those earning just above the current minimum wage would also see their wages increase. Such an increase could directly benefit 1 in 5 hourly Pennsylvania workers—the vast majority of them women.",
+        "Less than 2% of hourly workers in Pennsylvania earn the current minimum wage—or even less—according to the March 2026 Minimum Wage Report from the state's Department of Labor and Industry. That's roughly 43,000 workers. Workers who earn less than the minimum wage include some tipped and youth wage workers and some seasonal workers who are legally exempt."
+      ],
+      "external": true,
+      "order": 10
+    },
+    {
+      "id": "scitechdaily-what-makes-human-skin-human-scientists-uncover-a-surprisin",
+      "title": "What Makes Human Skin “Human”? Scientists Uncover a Surprising Answer",
+      "dek": "Scientists have uncovered a molecular mechanism that helps skin maintain its normal thickness while keeping inflammation under control.",
+      "category": "科学",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-12T17:24:38.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/what-makes-human-skin-human-scientists-uncover-a-surprising-answer/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "Scientists have uncovered a molecular mechanism that helps skin maintain its normal thickness while keeping inflammation under control.",
+        "Skin has a remarkable ability to renew itself without growing excessively. Now, researchers at the University of California San Diego School of Medicine have identified a molecular mechanism that helps determine when skin stops growing while preventing excessive inflammation.",
+        "At the center of the discovery is a protein called KDM1A/LSD1, which acts as a molecular “brake” on skin growth. Disrupting this mechanism causes excessive cell division and tissue expansion, producing changes resembling those seen in psoriasis.",
+        "KDM1A belongs to a class of proteins known as epigenetic regulators, which control gene activity without altering the underlying DNA sequence. It suppresses genes that promote cell division by removing a chemical mark from histones, the proteins around which DNA is packaged.",
+        "When KDM1A is lost, these growth-promoting genes become active, causing skin cells to multiply excessively. The researchers found that this process begins before immune cells accumulate in the tissue, suggesting that abnormal skin growth can develop independently of inflammation.",
+        "The researchers also discovered striking differences in how KDM1A is distributed across species. In mice, the protein is abundant in the basal layer of the skin, where new skin cells are generated. In humans, it is primarily found in the upper layers, where cells have already matured.",
+        "When scientists artificially introduced KDM1A into the basal layer of laboratory-grown human skin, cell proliferation slowed, and the tissue became thinner. The results suggest that the location of this molecular brake helps determine skin thickness and may partly explain differences in skin architecture between species.",
+        "Drugs targeting epigenetic regulators are a relatively new and rapidly expanding category of therapies. Understanding how these proteins govern tissue growth and inflammation could help researchers develop new treatments for psoriasis and other inflammatory skin disorders.",
+        "“This work shows how an epigenetic brake helps keep skin size and inflammation under control, and why loss of that brake can drive psoriasis-like growth,” said George L. Sen, PhD, professor of dermatology and cellular and molecular medicine at UC San Diego School of Medicine. “More broadly, it helps us understand why human skin grows the way it does, which can help us better understand how to treat diseases that impact skin growth.”",
+        "The study was funded by the National Institutes of Health.",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "Save my name, email, and website in this browser for the next time I comment.",
+        "Type above and press Enter to search. Press Esc to cancel."
+      ],
+      "external": true,
+      "order": 11
+    },
+    {
+      "id": "scitechdaily-scientists-discover-bizarre-eight-eyed-spider-that-disguis",
+      "title": "Scientists Discover Bizarre Eight-Eyed Spider That Disguises Itself As Dirt",
+      "dek": "Scientists collected an unusual group of spiders in Thailand in 2018, unaware that a closer look inside their tiny bodies would eventually reveal a new species.",
+      "category": "科学",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-12T16:13:36.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/scientists-discover-bizarre-eight-eyed-spider-that-disguises-itself-as-dirt/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "Scientists collected an unusual group of spiders in Thailand in 2018, unaware that a closer look inside their tiny bodies would eventually reveal a new species.",
+        "A spider discovered in the forests of Thailand covers itself in such a thick coat of mud that researchers named it after a ghost from Japanese folklore. The newly described species, Cryptothele dorotabo , belongs to a group known as walking mud spiders, which camouflage themselves with mud, sand, and other soil particles. Exactly how they get the dirt to stick to their bodies remains a mystery.",
+        "The discovery began in 2018 during a survey of ground-dwelling spiders in Thailand. Researchers sifted through leaf litter and used Winkler traps, which collect small animals from soil and forest debris, on the island of Phuket and in Doi Inthanon National Park in Chiang Mai. They collected 34 specimens on Phuket.",
+        "“What immediately caught my eye was their bizarre appearance,” said Dr. Francisco Andres Rivera-Quiroz, corresponding author of the study. “Although this is not the only spider known to attach soil debris to their body, I had never personally seen these spiders live.”",
+        "It took several years for the researchers to recognize that they had discovered something new. The realization came when they began examining the spiders with micro-CT scanning, a technique that uses X-rays to produce detailed, three-dimensional images of internal structures.",
+        "“While studying their internal anatomy using micro-CT scanning, we figured out we actually had a new species in our hands,” he said.",
+        "The species most closely resembles Cryptothele alluaudi , a spider from the Seychelles, although it has a heavier coating of mud and distinct differences in the reproductive organs of both males and females. Females measured about 7. 9 millimeters (0. 31 inches) in length, while males measured about 5. 1 millimeters (0. 20 inches).",
+        "Its name comes from the Dorotabō, a one-eyed creature from Japanese folklore whose body is made of mud. The spider, in contrast, has eight eyes.",
+        "“Presumably, they do this throughout their lives, since we found adults and juveniles at different instars that are wearing their soil camouflage,” said Dr. Rivera-Quiroz. “However, the precise mechanism through which they attach the soil to their body is still not known. This is why I decided to call this species after the muddy appearance, and after doing some research across different folklore and mythological creatures, we decided to go with the Japanese Dorotabo.”",
+        "Walking mud spiders are notoriously difficult to study because they are well concealed and sparsely distributed. With the addition of C. dorotabo , the genus now contains eight recognized species found on islands across the Indian Ocean, Southeast Asia, and parts of the Pacific.",
+        "An unidentified member of the genus had previously been reported in Thailand’s Chanthaburi province, but the new study, published in the open-access journal ZooKeys , represents the first formal record of the genus in the country.",
+        "For now, Phuket is the only confirmed location of the new species. The three juvenile spiders collected in Chiang Mai lacked the physical features necessary for species identification, and researchers did not conduct genetic analyses on them.",
+        "The newly described spider will now contribute to a broader investigation into the evolution of the spider family Zodariidae, to which walking mud spiders belong.",
+        "“My students and I are currently conducting some analyses of the internal anatomy and trait evolution across the Zodariidae,” said Dr. Rivera-Quiroz. “This species will be pivotal for that study.”"
+      ],
+      "external": true,
+      "order": 12
+    },
+    {
+      "id": "scitechdaily-dont-miss-up-to-50-shooting-stars-an-hour-could-light-up-t",
+      "title": "Don’t Miss: Up to 50 Shooting Stars an Hour Could Light Up the Sky This Weekend",
+      "dek": "The year’s strongest meteor shower peaks on December 13–14, promising a dazzling display of shooting stars under nearly ideal viewing conditions.",
+      "category": "科学",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T13:30:14.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/dont-miss-up-to-50-shooting-stars-an-hour-could-light-up-the-sky-this-weekend/"
+      },
+      "cover": "bulb",
+      "accent": "yellow",
+      "paragraphs": [
+        "The year’s strongest meteor shower peaks on December 13–14, promising a dazzling display of shooting stars under nearly ideal viewing conditions.",
+        "Behind the spectacle lies an unsolved cosmic mystery involving a strange asteroid and debris that has been orbiting the Sun for thousands of years.",
+        "Watching a meteor shower sometimes means waking up before dawn, traveling far from city lights, and hoping the Moon does not wash out the display. The Geminids, however, are much easier to enjoy. Meteors begin appearing relatively early in the evening and continue streaking across the sky until sunrise. All you need is a clear view of the night sky.",
+        "The strongest annual meteor shower will reach its peak on the night of December 13 into the morning of December 14, 2026. Viewing conditions should be especially favorable this year, as the waxing crescent Moon will set around 9 p. m. on Sunday, leaving the sky free of moonlight during the most active hours.",
+        "The number of meteors you can expect to see depends largely on local light pollution. Artificial lighting in suburban areas can make fainter meteors difficult to spot, while observers in brightly illuminated cities may see only the most brilliant streaks. Under exceptionally dark skies, viewers could witness nearly one meteor every minute during peak activity.",
+        "The Geminids will also be visible on the nights immediately before and after the peak, although considerably fewer meteors will appear. The shower has been active since December 4 and will continue through December 17.",
+        "Because the particles responsible for a meteor shower follow similar orbital paths, their bright streaks appear to originate from a common point in the sky. Astronomers call this point the radiant. For the Geminids, it lies within the constellation Gemini, also known as the Twins.",
+        "However, Gemini is not the actual source of these meteors. It simply marks the direction from which they appear to arrive. Watching only that constellation could cause you to miss much of the display, so try to keep as much of the sky in view as possible.",
+        "When you see a meteor, mentally extend its path backward across the sky. If it leads toward Gemini, you have likely spotted a Geminid.",
+        "Most meteor showers originate from comets, but the Geminids have a remarkably different source.",
+        "Comets are icy, dusty objects that originate in distant regions of the solar system. As they approach the Sun, their ice turns into gas, releasing dust particles that accumulate along their orbital paths. A meteor shower occurs when Earth passes through one of these trails of debris.",
+        "The Geminids, by contrast, originate from an asteroid known as 3200 Phaethon. Its name comes from the Greek myth of Phaethon, who drove his father’s fiery chariot across the heavens. The name is particularly fitting given the asteroid’s unusual orbit, which takes it remarkably close to the Sun, much like a comet.",
+        "Phaethon, however, is a dense body of rock and metal measuring more than three miles across. Without surface ice to vaporize and release dust in the same way as a comet, how did this unusual asteroid produce enough debris to create such a spectacular meteor shower?",
+        "One possibility is that Phaethon gradually loses material during each close passage around the Sun, gradually supplying debris to the Geminid meteor stream."
+      ],
+      "external": true,
+      "order": 13
+    },
+    {
+      "id": "scitechdaily-ancient-dead-galaxy-raises-new-questions-about-the-early-u",
+      "title": "Ancient “Dead” Galaxy Raises New Questions About the Early Universe",
+      "dek": "Astronomers have discovered a remarkably ancient galaxy group containing a galaxy that stopped forming stars surprisingly early in cosmic history.",
+      "category": "科学",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T12:56:04.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/ancient-dead-galaxy-raises-new-questions-about-the-early-universe/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "Astronomers have discovered a remarkably ancient galaxy group containing a galaxy that stopped forming stars surprisingly early in cosmic history.",
+        "Just 1. 3 billion years after the Big Bang, a galaxy had already stopped producing new stars while several of its neighbors remained active stellar factories. Astronomers have now confirmed that these galaxies formed the earliest known small-scale galaxy group containing a “quiescent galaxy,” raising questions about how a galaxy’s surroundings influence its evolution.",
+        "An international research team led by Takumi Kakimoto (a 5th-year Ph. D. student at The Graduate University for Advanced Studies, SOKENDAI) investigated the ancient galaxy, known as COSMOS-1047519, using ground-based telescopes. Follow-up observations with the Subaru Telescope confirmed the presence of a galaxy group that existed approximately 12. 5 billion years ago.",
+        "By analyzing observations from multiple telescopes, including Subaru, the researchers found that quiescent galaxies were more likely to inhabit densely populated regions of the universe. One possible explanation is that gravitational interactions between neighboring galaxies trigger intense bursts of star formation, accelerating the consumption of available gas. These encounters may also stimulate activity in supermassive black holes, which can disrupt the supply of gas needed to produce new stars.",
+        "Kakimoto explains: “Galactic collisions and/or mergers frequently occur in regions where galaxies are concentrated, such as galaxy groups. These processes might enhance the star formation activity and the activity of supermassive black holes located at the centers of galaxies, and eventually stop a galaxy’s future star formation activity. This research shows important insights in the formation and evolution of massive elliptical galaxies in the present Universe.”",
+        "Although the findings suggest that galactic environments can influence the decline of star formation, astronomers have yet to establish when this relationship first became widespread. Finding additional quiescent galaxies from the earliest periods of cosmic history could help distinguish environmental influences from processes occurring within individual galaxies.",
+        "Kakimoto adds, “However, our results did not show strong evidence that the quiescent galaxies are more common in galaxy group regions around 12. 5 billion years ago (the same age as the confirmed galaxy group with COSMOS-1047519). To further investigate how galaxies are distributed, we require more systems in that era that contain quiescent galaxies. We hope future observations with the Subaru Telescope will answer this question.”",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "Discovering a mature, quenched galaxy group just 1. 3 billion years after the Big Bang strongly points toward a holographic universe—where cosmic structure is not built slowly within a smooth continuum, but emerges rapidly from discrete boundary information.",
+        "This aligns directly with Theory ℤ (Fairy Monk Framework) (DOI: 10. 5281/zenodo. 25036320), which achieves the complete unification of all four fundamental interactions from the internal gauge holonomy and external geometric elasticity of a single discrete Eisenstein lattice ℤ[ω].",
+        "The mathematical blueprint is already published, and the formal race to an invincible “No Goals” (Q. E. D. ) in Lean 4 is now wide open. Who will step forward as the modern Eddington to verify it?",
+        "Save my name, email, and website in this browser for the next time I comment.",
+        "Type above and press Enter to search. Press Esc to cancel."
+      ],
+      "external": true,
+      "order": 14
+    },
+    {
+      "id": "scitechdaily-nasas-roman-space-telescope-reveals-what-has-been-hiding-i",
+      "title": "NASA’s Roman Space Telescope Reveals What Has Been Hiding Inside the Orion Nebula",
+      "dek": "NASA’s Roman Space Telescope has unveiled a breathtaking new view of the Orion Nebula, exposing hidden wonders inside a vast cosmic factory where stars and planets are born. ",
+      "category": "科学",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-12T11:45:08.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/nasas-roman-space-telescope-reveals-what-has-been-hiding-inside-the-orion-nebula/"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "NASA’s Roman Space Telescope has unveiled a breathtaking new view of the Orion Nebula, exposing hidden wonders inside a vast cosmic factory where stars and planets are born. An unexpected gap in the commissioning schedule for NASA’s Nancy Grace Roman Space Telescope provided astronomers with an opportunity to capture a spectacular new view of the Orion Nebula. Although observing Orion had not been part of the original plan following Roman’s launch in August, the team quickly took advantage of the opening. The resulting panorama is one of seven new images unveiled Monday.",
+        "“During commissioning, the timeline of activities can change rapidly, and suddenly we had a gap of time we were able to fill with a bonus activity,” said Christina Hedges, an astrophysicist working on the Roman commissioning team at NASA’s Goddard Space Flight Center in Greenbelt, Maryland. “We chose to observe Orion to help with calibration activities, practice building mosaics, and to enable the study of the young star cluster in the heart of the nebula, which has lots of interesting features we’d like to understand better. We also knew it would make a beautiful image.”",
+        "Located only about 1,500 light-years from Earth, the Orion Nebula is close and luminous enough to be seen without a telescope. The ancient Maya of Mesoamerica regarded this region of the sky as the cosmic fire of creation, a remarkably fitting interpretation. Orion is an enormous stellar nursery where new generations of stars are coming to life.",
+        "More than three decades ago, NASA’s Hubble Space Telescope assembled an extensive mosaic of Orion’s brightest region, identifying planet-forming disks surrounding several young stars. Roman’s first portrait of the nebula covers a considerably larger area, offering astronomers a fresh perspective on the dusty environments where planetary systems begin to develop.",
+        "“I was really excited to see what Roman would reveal in the area of early-stage star formation just beyond where Hubble mapped,” said Robert Hurt, an astronomer working on the Roman commissioning team at Caltech/IPAC in Pasadena, California. “In visible light this area is mostly dark, hidden behind dust clouds. But in near-infrared light that starts to melt away, revealing a remarkable region of star formation with deep red protostars shrouded in dust, wild, twisted cavities hollowed out by jets, all revealed at the exquisite resolution made possible by Roman.”",
+        "Few objects in the Milky Way have received as much scientific attention as the Orion Nebula. Astronomers have examined it for centuries, and modern observatories have explored it using nearly every part of the electromagnetic spectrum. However, no previous observatory has combined such extensive coverage of the nebula with this level of image detail.",
+        "Roman allows researchers to move beyond the relatively small regions captured in sharp detail by earlier telescopes and examine the broader environment in which stars develop. Astronomers can search the panorama for additional proplyds, or young planetary disks, as well as brown dwarfs, sometimes called failed stars, and energetic jets produced by newly forming stars.",
+        "“The outflow from a forming star is invisible until it slams into the surrounding dust and gas,” Hurt said. “That lights up molecular hydrogen and gives us a super clear tracer of these flows coming out of protostars.”",
+        "Roman needed just 10 hours of observation to photograph eight separate fields spanning approximately 1,800 square light-years. Achieving comparable image resolution, depth, and coverage with previous telescopes could have required several weeks. NASA expects Roman to begin full science operations by January 1, 2027.",
+        "“We observed Orion in several filters because each captures slightly different features,” Hedges said. “Some of the filters show gas that’s opaque, while in the infrared we see through it. And when you zoom into this image, you can see so many incredible things, like stars in the foreground, stars embedded in gas and dust, and even galaxies sitting far behind Orion. You can just zoom and zoom, and it just keeps going and going.”",
+        "The sheer size of the image is remarkable. If reproduced at the resolution typically used in magazines, the panorama would measure approximately 15 feet in both height and width. Processing the vast amounts of information collected by Roman requires supercomputers."
+      ],
+      "external": true,
+      "order": 15
+    },
+    {
+      "id": "nasa-basic-object-motion",
+      "title": "Basic Object Motion",
+      "dek": "We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. ",
+      "category": "科学",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-11T17:05:34.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location , from one point to another. And an object rotates, or changes its attitude . In general, the motion of any object involves both translation and rotation. The translations are in direct response to external forces. The rotations are in direct response to external torques or moments (twisting forces).",
+        "The motion of an aircraft is particularly complex because the rotations and translations are coupled together; a rotation affects the magnitude and direction of the aerodynamic forces which affects the translation. To understand and describe the motion of an aircraft, we usually try to break down the complex problem into a series of easier problems. We can, for instance, assume that the aircraft translates from one point to another as if all the mass of the aircraft were collected into a single point called the center of gravity.",
+        "We can describe the motion of the center of gravity by using Newton’s laws of motion. There are four forces acting on the aircraft; the lift, drag, thrust, and weight. Depending on the relative magnitudes and directions of these forces, the aircraft climbs (increases in altitude), dives (decreases in altitude), or banks (rolls to one side and turns). The magnitude of the aerodynamic forces depends on the attitude of the aircraft during the translations. The attitude depends on the rotations about the center of gravity. A rotation is caused by a force being applied, at some distance from the center of gravity.",
+        "When the aircraft is trimmed, rotations caused by several forces are balanced and the aircraft does not rotate."
+      ],
+      "external": true,
+      "order": 16
+    },
+    {
+      "id": "nasa-motion-of-free-falling-object",
+      "title": "Motion of Free Falling Object",
+      "dek": "An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. ",
+      "category": "科学",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-11T17:04:57.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of motion. With algebra we can solve for the acceleration of a free falling object. The acceleration is constant and equal to the gravitational acceleration g which is 9. 8 meters per square second at sea level on the Earth. The weight, size, and shape of the object are not a factor in describing a free fall. In a vacuum, a beach ball falls with the same acceleration as an airliner.",
+        "Knowing the acceleration, we can determine the velocity and location of any free falling object at any time using the following equations.",
+        "where a is the acceleration, V is the velocity, and X is the displacement from an initial location. If the object falls through the atmosphere, there is an additional drag force acting on the object and the physics involved with describing the motion of the object is more complex.",
+        "Here is a table of calculated acceleration (meters per second squared), velocity (meters per second), and displacement (meters) at 1 second intervals.",
+        "Notice that the acceleration is a constant, the velocity increases linearly, and the location increases quadratically.",
+        "The remarkable observation that all free falling objects fall at the same rate was first proposed by Galileo, nearly 400 years ago. Galileo conducted experiments using a ball on an inclined plane to determine the relationship between the time and distance traveled. He found that the distance depended on the square of the time and that the velocity increased as the ball moved down the incline. The relationship was the same regardless of the mass of the ball used in the experiment. The story that Galileo demonstrated his findings by dropping two cannon balls off the Leaning Tower of Pisa is just a legend. However, if the experiment had been attempted, he would have observed that one ball hit before the other!",
+        "Falling cannon balls are not actually free falling – they are subject to air resistance and would fall at different terminal velocities."
+      ],
+      "external": true,
+      "order": 17
+    },
+    {
+      "id": "nasa-free-fall-without-air-resistance",
+      "title": "Free Fall without Air Resistance",
+      "dek": "An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. ",
+      "category": "科学",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-11T17:04:40.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/"
+      },
+      "cover": "bulb",
+      "accent": "yellow",
+      "paragraphs": [
+        "An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g :",
+        "the value of g is 9. 8 meters per square second on the surface of the earth. The gravitational acceleration g decreases with the square of the distance from the center of the earth. But for many practical problems, we can assume this factor to be a constant. An object that moves because of the action of gravity alone is said to be free falling . If the object falls through the atmosphere, there is an additional drag force acting on the object and the physics involved with the motion of the object is more complex.",
+        "The motion of any moving object is described by Newton’s second law of motion, force F equals mass m times acceleration a :",
+        "We can do a little algebra and solve for the acceleration of the object in terms of the net external force and the mass of the object:",
+        "For a free falling object, the net external force is just the weight of the object:",
+        "The acceleration of the object equals the gravitational acceleration. The mass, size, and shape of the object are not a factor in describing the motion of the object. So all objects, regardless of size or shape or weight, free fall with the same acceleration. In a vacuum, a beach ball falls at the same rate as an airliner. Knowing the acceleration, we can determine the velocity and location of any free falling object at any time.",
+        "The remarkable observation that all free falling objects fall with the same acceleration was first proposed by Galileo Galilei nearly 400 years ago. Galileo conducted experiments using a ball on an inclined plane to determine the relationship between the time and distance traveled. He found that the distance depended on the square of the time and that the velocity increased as the ball moved down the incline. The relationship was the same regardless of the mass of the ball used in the experiment. The experiment was successful because he was using a ball for the falling object and the friction between the ball and the plane was much smaller than the gravitational force.",
+        "He also used a very shallow incline, so the velocity was small and the drag on the ball was very small compared to the gravitational force. (The story that Galileo demonstrated his findings by dropping two cannon balls off the Leaning Tower of Pisa is just a legend. )"
+      ],
+      "external": true,
+      "order": 18
+    },
+    {
+      "id": "nasa-falling-object-with-air-resistance",
+      "title": "Falling Object with Air Resistance",
+      "dek": "An object that is falling through the atmosphere is subjected to two external forces. ",
+      "category": "科学",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-11T17:04:24.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the gravitational acceleration g :",
+        "The value of g is 9. 8 meters per square second on the surface of the earth. The gravitational acceleration decreases with the square of the distance from the center of the earth. But for most practical problems in the atmosphere, we can assume this factor is constant. If the object were falling in a vacuum, this would be the only force acting on the object. But in the atmosphere, the motion of a falling object is opposed by the aerodynamic drag. The drag equation tells us that drag D is equal to a drag coefficient Cd times one half the air density rho (ρ) times the velocity V squared times a reference area A on which the drag coefficient is based:",
+        "On the figure at the top, and in the equation below, the density is expressed by the Greek symbol “rho”. The symbol looks like a script “p”. This is the standard symbol used by aeronautical engineers.",
+        "The motion of any moving object can be described by Newton’s second law of motion, force F equals mass m times acceleration a :",
+        "We can do a little algebra and solve for the acceleration of the object in terms of the net external force and the mass of the object:",
+        "Weight and drag are forces which are vector quantities. The net external force is then equal to the difference of the weight and the drag forces:",
+        "The drag force depends on the square of the velocity. So as the body accelerates its velocity and the drag increase. It quickly reaches a point where the drag is exactly equal to the weight. When drag is equal to weight, there is no net external force on the object, and the acceleration becomes zero. The object then falls at a constant velocity as described by Newton’s first law of motion. The constant velocity is called the terminal velocity."
+      ],
+      "external": true,
+      "order": 19
+    },
+    {
+      "id": "nasa-aircraft-motion-newtons-first-law",
+      "title": "Aircraft Motion – Newton’s first law",
+      "dek": "Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at…",
+      "category": "科技",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-11T17:03:30.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/"
+      },
+      "cover": "pencil",
+      "accent": "orange",
+      "paragraphs": [
+        "Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the action of an external force. This is normally taken as the definition of inertia . The key point here is that if there is no net force resulting from unbalanced forces acting on an object (if all the external forces cancel each other out), then the object maintains a constant velocity. If that velocity is zero, then the object remains at rest. And if an additional external force is applied, the velocity changes because of the force.",
+        "An aircraft in flight is a particularly good example of the first law of motion. There are four major forces acting on an aircraft; lift, weight, thrust, and drag. If we consider the motion of an aircraft at a constant altitude, we can neglect the lift and weight. A cruising aircraft flies at a constant airspeed and the thrust exactly balances the drag of the aircraft. This is the first part cited in Newton’s first law; there is no net force on the airplane and it travels at a constant velocity in a straight line.",
+        "Now if the pilot changes the thrust of the engine, the thrust and drag are no longer in balance. If the thrust is increased, the aircraft accelerates and the velocity increases. This is the second part sited in Newton’s first law; a net external force changes the velocity of the object. The drag of the aircraft depends on the square of the velocity. So the drag increases with increased velocity. Eventually, the new drag equals the new thrust level and at that point, the forces again balance out, and the acceleration stops. The airplane continues to fly at a new constant velocity that is higher than the initial velocity.",
+        "We are again back to the first part of the law with the aircraft traveling at a constant velocity.",
+        "Remember, in this simple example, that we are only considering the motion of the aircraft in a horizontal direction; we are neglecting any effects of the thrust on weight or on lift. On real aircraft, increasing the throttle setting increases the fuel usage and decreases the weight, and the increase in velocity increases the lift as well as the drag. Each of these changes affect the vertical motion of the aircraft, but to simplify our understanding of Newton’s laws, we are neglecting these effects in this example.",
+        "It’s important to point out the role of engine thrust in this example. Thrust is used to accelerate the aircraft, to change its velocity, and thrust is used to balance the drag when the aircraft is cruising at a constant velocity. We normally think of only the first role – acceleration. For fighter planes high thrust is desirable. But some aircraft, like jet airliners, spend most of their existence in cruising flight balancing the drag. In that role engine efficiency (low fuel usage) is desirable. Depending on the mission of the aircraft, different types of engines are designed to provide high thrust or high efficiency."
+      ],
+      "external": true,
+      "order": 20
+    },
+    {
+      "id": "nasa-aircraft-translations",
+      "title": "Aircraft Translations",
+      "dek": "We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. ",
+      "category": "科技",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-11T17:03:11.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate , or change location , from one point to another. And an object can rotate, or change its attitude . In general, the motion of an object involves both translation and rotation. The motion of an aircraft is particularly complex because the rotations and translations are coupled together; a rotation affects the magnitude and direction of the forces which affect translations.",
+        "On this page we will consider only the translation of an aircraft within our domain. We can specify the location of our aircraft at any time t by specifying three coordinates x, y, and z on an orthogonal coordinate system. An orthogonal coordinate system has each of its coordinate directions perpendicular to all other coordinate directions. Initially, our aircraft is at point “0”, with coordinates x 0 , y 0 , and z 0 at time t 0 . In general, the aircraft moves through the domain until at some later time t1 the aircraft is at point “1” with coordinates x 1 , y 1 , and z 1 . We can specify the displacement – d in each coordinate direction by the difference in coordinate from point “0” to point “1”.",
+        "The x-displacement equals \\((x_1 – x_0\\)), the y-displacement equals \\((y_1 – y_0\\)), and the z-displacement equals \\((z_1 – z_0\\)). For simplicity on the slide we are only going to consider the x coordinate.",
+        "The total displacement is a vector quantity, which means that the displacement has a size and a direction associated with it. The direction is from point “0” to point “1”. The individual x-, y-, and z- displacements are the components of the displacement vector in the coordinate directions. All of the quantities derived from the displacement are also vector quantities.",
+        "The velocity -V of the aircraft through the domain is the change of the location with respect to time. In the X – direction, the average velocity is the displacement divided by the time interval:",
+        "This is an average velocity and the aircraft could speed up and slow down between points “0” and “1”. At any instant, the aircraft could have a velocity that is different than the average. If we shrink the time difference down to a very small (differential) size, we can define the instantaneous velocity to be the differential change in position divided by the differential change in time;",
+        "where the symbol d / dt is the differential from calculus. So when we initially specified the location of our aircraft with x 0 , y 0 , z 0 , and t 0 coordinates, we could also specify an initial instantaneous velocity V 0 . Likewise at the final position x 1 , y 1 , z 1 , and t 1 , the velocity changes to a velocity V 1 . Again, for simplicity, we are considering only the x-component of the velocity. In reality, the aircraft velocity changes in all three directions. Velocity is a vector quantity and has both a magnitude and a direction.",
+        "It’s important to point out the role of engine thrust in this example. Thrust is used to accelerate the aircraft, to change its velocity, and thrust is used to balance the drag when the aircraft is cruising at a constant velocity. We normally think of only the first role – acceleration. For fighter planes high thrust is desirable. But some aircraft, like jet airliners, spend most of their existence in cruising flight balancing the drag. In that role engine efficiency (low fuel usage) is desirable. Depending on the mission of the aircraft, different types of engines are designed to provide high thrust or high efficiency.",
+        "The acceleration (a) of the aircraft through the domain is the change of the velocity with respect to time. In the X – direction, the average acceleration is the change in velocity divided by the time interval:"
+      ],
+      "external": true,
+      "order": 21
+    },
+    {
+      "id": "nasa-airplane-parts-and-function",
+      "title": "Airplane Parts and Function",
+      "dek": "This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. ",
+      "category": "科学",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-11T17:02:03.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which has been chosen as a representative aircraft.",
+        "For any airplane to fly, one must lift the weight of the airplane itself, the fuel, the passengers, and the cargo. The wings generate most of the lift to hold the plane in the air. To generate lift, the airplane must be pushed through the air. The air resists the motion in the form of aerodynamic drag. Modern airliners use winglets on the tips of the wings to reduce drag. The turbine engines, which are located beneath the wings, provide the thrust to overcome drag and push the airplane forward through the air. Smaller, low-speed airplanes use propellers for the propulsion system instead of turbine engines.",
+        "To control and maneuver the aircraft, smaller wings are located at the tail of the plane. The tail usually has a fixed horizontal piece, called the horizontal stabilizer, and a fixed vertical piece, called the vertical stabilizer. The stabilizers’ job is to provide stability for the aircraft, to keep it flying straight. The vertical stabilizer keeps the nose of the plane from swinging from side to side, which is called yaw. The horizontal stabilizer prevents an up-and-down motion of the nose, which is called pitch. (On the Wright brother’s first aircraft, the horizontal stabilizer was placed in front of the wings. Such a configuration is called a canard after the French word for “duck”).",
+        "At the rear of the wings and stabilizers are small moving sections that are attached to the fixed sections by hinges. In the figure, these moving sections are colored brown. Changing the rear portion of a wing will change the amount of force that the wing produces. The ability to change forces gives us a means of controlling and maneuvering the airplane. The hinged part of the vertical stabilizer is called the rudder; it is used to deflect the tail to the left and right as viewed from the front of the fuselage. The hinged part of the horizontal stabilizer is called the elevator; it is used to deflect the tail up and down.",
+        "The outboard hinged part of the wing is called the aileron; it is used to roll the wings from side to side. Most airliners can also be rolled from side to side by using the spoilers. Spoilers are small plates that are used to disrupt the flow over the wing and to change the amount of force by decreasing the lift when the spoiler is deployed.",
+        "The wings have additional hinged, rear sections near the body that are called flaps. Flaps are deployed downward on takeoff and landing to increase the amount of force produced by the wing. On some aircraft, the front part of the wing will also deflect. Slats are used at takeoff and landing to produce additional force. The spoilers are also used during landing to slow the plane down and to counteract the flaps when the aircraft is on the ground. The next time you fly on an airplane, notice how the wing shape changes during takeoff and landing.",
+        "The fuselage or body of the airplane, holds all the pieces together. The pilots sit in the cockpit at the front of the fuselage. Passengers and cargo are carried in the rear of the fuselage. Some aircraft carry fuel in the fuselage; others carry the fuel in the wings.",
+        "As mentioned above, the aircraft configuration in the figure was chosen only as an example. Individual aircraft may be configured quite differently from this airliner. The Wright Brothers 1903 Flyer had pusher propellers and the elevators at the front of the aircraft. Fighter aircraft often have the jet engines buried inside the fuselage instead of in pods hung beneath the wings. Many fighter aircraft also combine the horizontal stabilizer and elevator into a single stabilator surface. There are many possible aircraft configurations, but any configuration must provide for the four forces needed for flight."
+      ],
+      "external": true,
+      "order": 22
+    },
+    {
+      "id": "conversation-the-ai-policy-of-the-conversation-u-s",
+      "title": "The AI Policy of The Conversation U.S.",
+      "dek": "At The Conversation U. S. , our work is always a human-centered collaboration between editors and researchers. ",
+      "category": "科技",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T14:01:32.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/the-ai-policy-of-the-conversation-u-s-299032"
+      },
+      "cover": "bulb",
+      "accent": "blue",
+      "paragraphs": [
+        "At The Conversation U. S. , our work is always a human-centered collaboration between editors and researchers. We do not use AI to create editorial content, and we enforce the following guidelines across our workflow:",
+        "Drafting and Editing: We prohibit authors and editors from using AI to write or edit drafts.",
+        "Research and Ideation: We permit editors to use LLMs as support tools for background research, finding experts, data analysis and headline brainstorming – always with human judgment and oversight.",
+        "Author Disclosure: We ask that authors disclose any use of AI tools for research or other support tasks, such as finding links to primary material or brainstorming. We also ask authors to rigorously fact-check the result of these tools. All AI-assisted work is subject to editorial approval. Headlines: Editors may use AI-assisted tools to workshop potential headline ideas or phrases, but these always must be reviewed and edited by the editor before publication.",
+        "Translations: We allow AI tools to assist with initial translations, provided every draft undergoes full review and verification by a qualified human translator.",
+        "Photography and Illustration: We prioritize visuals created by real people. When synthetic or AI-supplemented imagery is occasionally used, it must be vetted by managers and explicitly labeled.",
+        "Audio and Video Production: We do not use AI to produce scripts, images, audio or videos, although we may use AI on occasion to match human-produced imagery with human-written video scripts.",
+        "Technology changes regularly, and so we regularly review these policies and reserve the right to change them. Any modifications will be clearly communicated."
+      ],
+      "external": true,
+      "order": 23
+    },
+    {
+      "id": "conversation-why-blaming-unvaccinated-rural-communities-for-the-measles",
+      "title": "Why blaming unvaccinated rural communities for the measles outbreak misses the problem – and maybe even the solution",
+      "dek": "The United States is experiencing its largest measles outbreak since 1991, with 6,943 confirmed cases as of Dec. 3, 2026. The U. ",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T13:27:15.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/why-blaming-unvaccinated-rural-communities-for-the-measles-outbreak-misses-the-problem-and-maybe-even-the-solution-298125"
+      },
+      "cover": "books",
+      "accent": "blue",
+      "paragraphs": [
+        "The United States is experiencing its largest measles outbreak since 1991, with 6,943 confirmed cases as of Dec. 3, 2026. The U. S. has also experienced 17 measles deaths this year, although this number itself has been controversial .",
+        "Where did all of these cases come from, and how did this situation get so bad?",
+        "Federal health officials have blamed the rise of measles on specific segments of the U. S. population. Dr. Erica Schwartz, who became the director of the Centers for Disease Control and Prevention in August 2026, said in a public lecture on Dec. 5 that what’s fueling the epidemic is communities “ that have not traditionally gotten vaccinated, period .”",
+        "The communities Schwartz refers to include many of my patients. I am a primary care provider practicing in rural New York state, in Amish and Plain Anabaptist communities, which are among those most misunderstood in the context of this measles outbreak. I’m also a public health researcher who studies how communication and trust shape health outcomes among rural populations.",
+        "It is true that a huge proportion of cases in the current national outbreak comes from these Amish and Plain Anabaptist communities . But ascribing this fact to a blanket refusal to vaccinate is an oversimplification that obscures the many reasons – such as misinformation and disinformation and lack of access to healthcare, transportation and other services – that may lead people in these communities to forgo vaccines.",
+        "In my view, the steps required to effectively engage with Amish and Plain Anabaptist families are exactly the ones that could revive a sense of trust in public health more broadly.",
+        "Pennsylvania, Wisconsin, Ohio, Indiana, Minnesota and New York are among the states with the highest number of confirmed measles cases in the country. Pennsylvania has been hit the hardest, with 1,864 cases and nine deaths as of Dec. 9.",
+        "All of these states, most notably Pennsylvania, have large Amish and Plain Anabaptist populations .",
+        "“Plain” communities are a subset of Anabaptist faith groups that live “plainly” – that is, largely without modern conveniences such as electricity, indoor plumbing and motor vehicles. Anabaptism is a Protestant Christian denomination, centered on the core tenants of forgiveness and adult baptism , that originated in Europe in the 16th century. The Amish are Anabaptists, as are Mennonites and Hutterites .",
+        "Popular culture’s fascination with these groups has generated some misconceptions around their cultural practices, particularly relating to health beliefs. There’s no sweeping dictum forbidding modern healthcare. In reality, each individual Amish and Plain Anabaptist community creates its own set of rules , called an Ordnung, that governs everything from whether pants can have zippers to whether and when children can get vaccines. These rules can differ widely.",
+        "In fact, while vaccination rates in some Amish and Plain Anabaptist communities are much lower than in the general population , others readily vaccinate when presented with the opportunity.",
+        "This variability in vaccination rates is not unique to Amish and Plain Anabaptists. It is present in rural communities across the country overall.",
+        "Vaccination rates with the measles, mumps and rubella, or MMR, vaccine have been steadily declining over the past six to seven years in the wake of the COVID-19 pandemic – a phenomenon widely blamed on rising mistrust around public health interventions. But in fact, vaccination rates across the U. S. were already variable , with some of the lowest uptake in rural and underserved areas.",
+        "Here, too, the assumption that, overall, people in rural areas simply don’t want to be vaccinated does not hold up. The number of people in rural communities who report feeling hesitant to vaccinate or skeptical of vaccines is only slightly larger than in urban communities.",
+        "This suggests that what’s keeping vaccine rates low in rural communities and, by extension, in Amish and Plain Anabaptist communities isn’t so much disinterest but rather a relative lack of access to vaccines. For example, driving an hour, one way, to get a vaccine from a stranger, at a strange facility, presents significant barriers that amplify baseline skepticism.",
+        "I believe this discrepancy offers an opportunity for innovation and improvement.",
+        "Based on my experience caring for rural people, particularly Amish and Plain Anabaptist people, trust makes the difference in someone choosing whether to accept an intervention – especially vaccination.",
+        "I’m not referring to an abstract trust in the principles of science and medicine, but a more intimate kind of trust, built through interpersonal connection and collaboration . Establishing that trust requires cultivating relationships , one on one, with members of a given community.",
+        "In my clinical practice, I deliver primary care in families’ homes. It takes months to build a relationship with each person. My work starts from the moment I drive down the back roads to a farmhouse. Children walking home from school know my car, sawyers wave from the mill, and I am typically greeted by no less than three generations of a family before I reach the front door. The strength of these relationships directly determines how seriously these people consider my counsel.",
+        "When parts or all of these communities are choosing not to vaccinate, it is often because they don’t feel a rapport with clinicians, public health representatives or anyone who is trying to tell them what to do without getting to know them first.",
+        "That’s a process that takes time and resources, and that harks back to a more traditional “shoeleather” approach to public health – based not on modern media campaigns, electronic surveys or even phone calls but on understanding a community’s worldview and directly engaging with it.",
+        "In public health parlance, practitioners like me who have established close relationships within communities that tend to be closed to outsiders are often called “ trust brokers .” This group also includes neighbors, drivers, contractors and even people who have gotten to know their Plain Anabaptist neighbors at the local farm stand by shopping there every week.",
+        "Being accepted as a presence within the community allows such people to share health information, watch for outbreaks and bring in interventions like vaccines.",
+        "It’s easy to imagine that the Amish and Plain Anabaptist communities that broadly opt out of modern life require a specific, meticulously crafted approach. But though these communities can seem foreign to most Americans from the outside, in reality the interpersonal connections they seek are no different than those sought by any other community."
+      ],
+      "external": true,
+      "order": 24
+    },
+    {
+      "id": "conversation-domestic-violence-survivors-need-housing-and-legal-support",
+      "title": "Domestic violence survivors need housing and legal support, yet popular family justice centers rely heavily on police involvement that can backfire",
+      "dek": "The holidays are not joyful for every family. For many survivors of intimate partner violence, the holidays can be more dangerous because of financial and family pressures,…",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T13:18:28.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/domestic-violence-survivors-need-housing-and-legal-support-yet-popular-family-justice-centers-rely-heavily-on-police-involvement-that-can-backfire-297351"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "The holidays are not joyful for every family. For many survivors of intimate partner violence, the holidays can be more dangerous because of financial and family pressures, as well as simply more time with their abuser.",
+        "Holidays are therefore a time when survivors seek help. But the help on offer is not always the help that is needed.",
+        "That includes the sites known as family justice centers.",
+        "With a promise of making it easier for survivors of intimate partner violence to get the broad range of services they need in one place, the first family justice center opened its doors in 2002 in San Diego .",
+        "Family justice centers are not the traditional shelters open to victims of intimate partner violence. Those shelters are typically privately run and provide emergency housing as well as other services, including counseling, support groups, children’s programs and help with navigating legal and welfare systems.",
+        "Unlike traditional shelters, the family justice center model offers the services of staff from both private and public agencies, including representatives from police departments and prosecutor’s offices.",
+        "The model has quickly gained popularity, assisted by grants from the U. S. Department of Justice’s Office on Violence Against Women , among other government institutions and private foundations.",
+        "Congress named family justice centers a funding priority in 2005 . There are now more than 150 of them across the United States and 300 worldwide.",
+        "I am a lawyer and advocate with more than a decade of experience representing survivors of intimate partner violence. I also direct the Gender Justice Workshop at the University of Arizona , where I supervise law students in representing survivors and conducting research on best practices for supporting those experiencing intimate partner violence.",
+        "I understand the appeal of the family justice center model. But there are few studies that rigorously analyze its effectiveness .",
+        "It may actually worsen the situation that survivors face.",
+        "Survivors need a safe and welcoming place to live, with their children if they have them, that allows them to be in charge of their own decisions . They also need a way to pay for daily needs, such as food, housing and utilities.",
+        "Many need a lawyer to get a protection order, custody or a divorce, and many need medical care and counseling to recover and plan for their safety.",
+        "Just as important, survivors need to be in charge of their own decisions.",
+        "Nearly all centers have a law enforcement partner on-site, such as the Guilford County Family Justice Center in Greensboro, North Carolina, or the Spokane Family Justice Center in Washington State. A 2018 federal review of 52 centers found that only 12 had no law enforcement or district attorney partner there.",
+        "But adding law enforcement to the mix at the centers may be counterproductive.",
+        "The most widely cited writing on the effectiveness of the centers comes from their founders and the organization that promotes them , and it relies mostly on anecdotes and client testimony.",
+        "But there is rigorous, peer-reviewed research on the centers that shows that simply locating law enforcement on the premises with other services is likely to cause a chilling effect for survivors.",
+        "In other words, many survivors will choose not to go to a center because of the presence of law enforcement.",
+        "This is particularly true for survivors who may be undecided about or unwilling to engage with the criminal legal system . This group includes survivors of color; immigrants, particularly if undocumented; members of the LGBTQ+ community; survivors whose abusive partners are in law enforcement, the military, or veterans; survivors who use illegal substances, struggle with addiction or face outstanding arrest warrants; and survivors who have experienced police brutality or come from communities that have experienced it.",
+        "Another issue is that survivors who visit a family justice center without understanding the risks of law enforcement involvement may unexpectedly face consequences that jeopardize their well-being, safety and economic stability.",
+        "This includes financial hardship when the abuser is incarcerated or placed in deportation proceedings, or eviction from a home after police involvement. It also includes the possibility of a child protection case being brought against the survivor, potentially resulting in the removal of their children from their custody on the grounds of “failure to protect.”",
+        "This is because many professionals at these centers, including police, prosecutors and medical providers, must report suspected abuse of children or exposure of children to domestic violence to child welfare agencies or the police .",
+        "Legal scholar Jane Stoever warns that low-income women and women of color face the greatest risk, because they have the greatest need for shelter, financial support and counseling services. They are also most often affected by laws that punish a parent for what state workers see as a failure to protect their child or children."
+      ],
+      "external": true,
+      "order": 25
+    },
+    {
+      "id": "conversation-why-your-holiday-memories-keep-changing-and-how-misremembe",
+      "title": "Why your holiday memories keep changing – and how misremembering together can be a gift",
+      "dek": "The roast is carved, the green beans are making their way around the table, and your brother, with a mouthful of mashed potatoes, says, “Remember the year the yams caught fire?”",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T13:16:35.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/why-your-holiday-memories-keep-changing-and-how-misremembering-together-can-be-a-gift-296119"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "The roast is carved, the green beans are making their way around the table, and your brother, with a mouthful of mashed potatoes, says, “Remember the year the yams caught fire?”",
+        "The fire alarm wailing. Mom shouting in one breath, “Don’t open the door!” and “My good pan!” Grandma shooing away the smoke with a dish towel. Dad rushing over with the fire blanket and tripping over the dog. Your brother filming the entire fiasco on his phone. Dinner literally went up in flames.",
+        "But then Mom pipes up. She says it wasn’t the yams, it was the rolls. Your brother says he didn’t even have a phone back then. Dad insists he never, in his life, tripped over anything. And Grandma very gently reminds you that you weren’t at the holiday meal that year. You were upstairs with the flu.",
+        "But you can see it. The thick smoke. The checkered towel. Your dad on the floor with Buddy licking his ego. It doesn’t feel like a story you heard but rather an experience you lived. What’s going on with your memory?",
+        "People like to think of their holiday memories as snapshots they can pull out of storage and revisit. As an experimental psychologist who studies memory , I can tell you that memory doesn’t work that way. The human mind doesn’t make static records of the past that can be accessed and replayed.",
+        "Each time you remember, you reconstruct that memory anew . Your brain pieces together the fragments of experience that remain and unconsciously fills in the gaps with what you know about how things usually go, details you’ve picked up elsewhere, and your current state of mind, mood and goals. You build a story that feels like a single, seamless memory.",
+        "Because each of these factors is always changing, today you’ll remember the past differently – if ever so slightly – from how you remembered it yesterday, and differently from how you’ll remember it tomorrow.",
+        "Holiday memories can feel made for sharing. But to tell others, you need to transform the raw sensory sights and sounds and smells of your holidays into words – and words can capture only so much. So, people downsize. This pruning step has consequences for memory. People later remember their own spoken descriptions better than the original experience. Psychologists call this phenomenon verbal overshadowing .",
+        "The warm cinnamon notes mingled with a hint of clove in your aunt’s homemade apple pie and the after-dinner debate about whether kindergartners should have the right to vote gets retold in the office as: “The holidays were nice. The family came in. We argued about politics and ate too much pie.” Later that week when the boss asks about your holiday, the exact taste of the filling and the details of the debate are gone. All that remains to tell is the stripped-down version.",
+        "People also shape their holiday stories to fit their audience. In his retelling to friends, Cousin Eddy may take a good deal of creative liberty describing the New Year’s Eve he “borrowed” his dad’s ’67 Chevelle to pick up some eggnog and got pulled over for driving the wrong way down a one-way street. He wants to keep his audience entertained.",
+        "These tunings, however, have implications for what Cousin Eddy will later remember. Anytime people revamp the past, they’re more likely to later remember things in line with the revised versions rather than the original. Psychologists call this phenomenon the saying-is-believing effect . The more someone shares an amendment, the more likely they are to believe their own distortions.",
+        "It’s why Grandpa, after years of telling everyone the fire department came the year the yams caught fire, now believes it. People don’t just tell the stories they remember. They remember the stories they tell .",
+        "Retellings can even manufacture new memories of holidays you missed.",
+        "Each time your family tells the burned yams story, you picture the details in your head. Each retelling makes these images more vivid. The people and places in the story activate real memories of them that start to become associated with the scenario you’re imagining. The real melds with the imagined , and you come to believe you were there.",
+        "This glitch is called a source error: The memory feels experienced, so your brain labels it as experienced. The memory is real, but the source is wrong .",
+        "And reminiscing about the holidays is not a solo act. When people retell shared experiences with others, the group negotiates a collective version of the past. Consequently, individual memories are revised to become progressively more alike among group members.",
+        "You think you were there for the yams. But everyone else says no, you were out cold, under the covers. Yes, you slowly start to remember waking up to the fire alarm, feeling like you were hit by a bus.",
+        "And now – no matter what really happened – this is the story you’ll tell next time you reminisce about that holiday.",
+        "Last year at the holiday gathering when cousin Aya brought her new boyfriend, Remi, she gushed about how he was all the things she wanted in a partner: emotionally mature, financially stable, physically fit and someone who loved to travel.",
+        "This year Aya showed up solo. She said she knew from the beginning that she and Remi never had a chance. How could they? He’s an emotionally immature, penniless, out-of-shape homebody.",
+        "Was this the same Remi? Yes. Had Aya lost touch with reality? No. Her memory was a victim of a change bias. People retrospectively distort the past based on their own current knowledge, feelings and beliefs. These rewrites say more about how someone feels now than about what happened then .",
+        "If all this sounds like bad news, hear me out. Memory would not serve you well if it were a perfect archive.",
+        "Memory has bigger jobs , like connecting you to other people and helping you protect your psychological well-being. I’d argue that the real gauge of successful remembering is not accuracy but rather things such as the extent to which it’s nurtured your relationships or met your emotional needs.",
+        "When a family settles on one version of the yam fire, they aren’t failing at accuracy. They’re building a shared history that bonds everyone closer to one another."
+      ],
+      "external": true,
+      "order": 26
+    },
+    {
+      "id": "conversation-gen-z-has-its-own-age-divide-heres-why-it-matters-for-empl",
+      "title": "Gen Z has its own age divide – here’s why it matters for employers",
+      "dek": "Employers have been trying to figure out what Gen Z wants for years, and the answers given are often the same: flexibility, purpose, better communication from managers and…",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T13:16:21.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/gen-z-has-its-own-age-divide-heres-why-it-matters-for-employers-296450"
+      },
+      "cover": "books",
+      "accent": "blue",
+      "paragraphs": [
+        "Employers have been trying to figure out what Gen Z wants for years, and the answers given are often the same: flexibility, purpose, better communication from managers and space to grow.",
+        "The catch: Many members of Gen Z aren’t that young anymore. Roughly speaking, the term applies to people born between 1997 and 2012, which means the eldest are approaching their 30s. And now that they’ve been in the workforce a few years, some are already graduating to supervisory roles.",
+        "At the other end are young Gen Zers who are just starting their careers or finishing their studies. Despite being part of the same generation, they grew up in very different times. As a scholar of workplace culture and communication , I believe these two groups can have a hard time relating to each other.",
+        "A case in point is an older member of the Gen Z generation I recently spoke with. He has taken on a supervisory role at a midsize financial services company, with several younger workers reporting to him. When I asked him which generation he relates to most at work, his response didn’t surprise me.",
+        "“I probably relate more to the millennials,” he said. “Some of the younger Gen Z employees I supervise just had a very different experience growing up.”",
+        "One of his younger subordinates saw it a little differently.",
+        "“I relate to him a lot more than I thought I would,” he told me. “But I don’t think he can completely relate to what COVID-19 and some of the other things that happened during those years were like for us. Those were formative years for me.”",
+        "To further understand this divide, I surveyed hundreds of members of Gen Z across the age range in an online poll, posing two questions.",
+        "First, did they feel like they knew their own generation’s workplace preferences? About 60% answered no. Another 7% answered that they weren’t sure.",
+        "Second, did they feel like they knew their generation in general? I got roughly the same results, with 55% answering no, and just 2% saying that they weren’t sure.",
+        "There’s some independent research that suggests this disconnect may extend beyond my small poll. A 2026 Polish study of Gen X parents and their Gen Z adult children found that the latter’s descriptions of themselves differed notably from the broad generalizations applied to their generation. Similarly, a 2025 workplace study examining the broad stereotypes about Gen Z found that these perceptions can undermine relationships between Gen Z employees and members of other generations.",
+        "The first question to resolve is what is meant by the term “Gen Z.”",
+        "Generational delineations aren’t precise , and members of one generation shouldn’t be assumed to have the same experiences or values. The same applies to Gen Z.",
+        "Take those two employees, ages 29 and 21. When COVID-19 hit in 2020, the 29-year-old was around 23. He probably would have been graduating college or starting his career. The 21-year-old was 14 or 15. His high school years no doubt would have included distance learning, canceled extracurricular activities and friendships mainly maintained through screens.",
+        "They both experienced the same historic event, but at very different stages of life.",
+        "Younger Gen Zers are also entering a very different, and tougher, job market. The unemployment rate among recent college graduates, while still relatively low at 5. 2%, is higher and has risen faster than the rate for all college graduates or workers in general, according to a recent report by the Federal Reserve Bank of New York. What’s more, 42. 5% of recent college grads reported they were underemployed, up from around 39% in late 2022 – meaning they were working in jobs that typically don’t require a college degree.",
+        "These facts matter when people talk about what younger Gen Zers expect from work. Someone struggling to land a first professional job may approach stability, advancement, pay or even the value of a college degree differently from an older Gen Zer who entered the workforce several years earlier.",
+        "Another factor is technology. Older Gen Zers grew up watching smartphones and social media evolve. Younger Gen Zers came of age in a world already populated by them. Younger Gen Zers might now be experiencing artificial intelligence before ever hitting the professional world. Older Gen Zers are learning how to integrate AI into jobs that they’ve already been doing.",
+        "I see older Gen Zers as people straddling a generational borderland, like “Generation Jones” described younger baby boomers who had different formative experiences than the older members of their generation.",
+        "But as someone who has written before about the supposed split within Gen Z , based on nearly a decade of teaching members of the generation, I’ve noticed a lot more values in common than differences.",
+        "As one example, for 10 years I’ve had students rank the values they want in a leader. No matter what has changed in the world, attributes like kindness, communication skills and knowledge have remained important. My studies on Gen Z have shown similar consistency .",
+        "So I don’t think there’s enough evidence to support splitting all of Gen Z into two separate cohorts. But I believe the same traits show up differently, depending on where someone is in life and at what age.",
+        "First, employers need to understand that what they consider Gen Z traits might be something completely different. This tracks with guidance from the National Academies of Sciences, Engineering, and Medicine, which suggests that separating generational impact from age, life stage and historic context is extremely difficult . Other studies have also questioned how much attributing differences to generations can really tell employers about their employees.",
+        "Practically speaking, what might seem like a Gen Z trait might just be what it’s like to be 22 right now."
+      ],
+      "external": true,
+      "order": 27
+    },
+    {
+      "id": "conversation-open-floor-plans-are-on-the-outs-new-research-explains-why",
+      "title": "Open floor plans are on the outs – new research explains why that’s a good thing",
+      "dek": "In the 1940s, pioneering kidney disease researcher Edith Farnsworth commissioned renowned modernist architect Ludwig Mies van der Rohe to design her Plano, Illinois, home. ",
+      "category": "科学",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T13:16:06.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/open-floor-plans-are-on-the-outs-new-research-explains-why-thats-a-good-thing-293421"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "In the 1940s, pioneering kidney disease researcher Edith Farnsworth commissioned renowned modernist architect Ludwig Mies van der Rohe to design her Plano, Illinois, home. Mies ended up building one large, undivided living space with floor-to-ceiling windows, rather than a conventional house with separate rooms. Farnsworth was so distraught with the final product – she called it “ almost totally unworkable ” – that she became embroiled in a yearslong legal dispute with the architect.",
+        "For decades, open floor plans promised a better way to live and work , and the concept reached peak popularity in the late 1990s and early 2000s. Tearing down walls, the thinking went, would bring families closer together, encourage collaboration among colleagues and make spaces feel larger and more inviting.",
+        "But as open floor plans became more commonplace, so did grumblings about their drawbacks, like the distractions and lack of privacy that come with these layouts . And just as the sheen of large, open – and noisy – co-working spaces was starting to lose its luster, the COVID-19 pandemic put entire families under one roof all hours of the day.",
+        "All of a sudden, some extra walls started looking like a requirement.",
+        "Given that Americans spend approximately 90% of their time indoors , architectural decisions matter far beyond aesthetics: They shape how people think, see, learn and grow.",
+        "As an architect, cognitive psychologist and neuroscientist , I often think about how to build places that support human flourishing. My recent research points to one approach: putting curiosity at the heart of architectural design.",
+        "I’ve found that the displeasure with open floor plans runs deeper than privacy. There’s actually something rewarding about not being able to see everything at once. That being said, spaces with too many walls can still risk feeling cloistered and confusing.",
+        "Think about what happens when you receive money or a delicious treat. It feels good, in part, because our brains release dopamine as part of the brain’s internal reward system.",
+        "Curiosity also triggers these dopamine pathways . Your brain rewards you because information has always been important for survival. Our ancestors needed to learn where they could obtain food and which areas were populated with predators so they could avoid them. In this way, curiosity supports learning and memory .",
+        "Despite what you may think, curiosity is not simply something that some people have and others don’t. Everyone has experienced being more interested in some subjects than others, or being captivated by a problem that they want to solve.",
+        "This is called “ state curiosity ,” and it’s a more transient form of curiosity. A stranger on the subway might catch your eye, and you start wondering where they’re going. Or a news segment might grab your attention and compel you to turn up the volume.",
+        "The same can be true of places. A museum might entice you to explore its galleries by designing thoughtful sight lines and inviting transitions, and buildings with mazelike hallways might draw you deeper inside, making you wonder what lies around the next corner.",
+        "When anything – whether it’s a painting, a movie or a playground – offers the right combination of novelty, complexity and uncertainty, it can spark curiosity .",
+        "In my study, I wanted to explore how buildings designed in ways that elicited curiosity affected people’s emotions and memory.",
+        "I designed three virtual environments in which almost everything was the same: function, number of rooms, lighting, colors, textures. The main difference involved what architects call “ spatial enclosure ,” or simply how open or closed a space is.",
+        "On one end of the spectrum was a fully compartmentalized environment, with all rooms separated by walls and doors. Then I created a space that was almost completely open, similar to many modern open-floor-plan homes, without any walls or doors separating the kitchen, dining room and living room. The third environment fell somewhere in between. It did not have the same number of walls and doors as the enclosed environment, but it included visual and physical barriers that prevented people from seeing everything at once.",
+        "Next, I created virtual reality versions of the spaces. My study’s participants wore virtual reality headsets and navigated the spaces using controllers and joysticks. As they explored, I collected several measures associated with exploratory behavior and curiosity , including changes in head direction, pupil dilation and eye-gaze direction; how much time participants spent exploring each environment; and the paths they took through the spaces.",
+        "These measures pointed to the same general pattern: The in-between environment was the one that generated the most curiosity and interest in exploring.",
+        "I also interviewed the participants about their experiences. Most of them said that in the open, minimally enclosed environment, they could see almost everything from the entrance. Some felt as though they had already seen it all and did not need to explore. It struck them as boring.",
+        "The maximally enclosed environment created a different problem. Participants could not see enough of what lay ahead. Some felt confused or lost and became less interested in continuing to explore.",
+        "The in-between environment seemed to offer a sweet spot. It provided enough mystery to encourage curiosity and exploration, while maintaining enough coherence and flow to keep people from feeling lost. Participants also felt significantly more positive in this environment than in the closed environment. And they formed significantly better memories of it.",
+        "Previous studies in our lab have shown that open environments can reduce cognitive load , making them easier to remember.",
+        "Yet in my study, participants remembered the intermediate environment just as well as the fully open one, despite its more complex spatial configuration. One possible explanation is that their curiosity helped compensate for the extra complexity, in that it encouraged them to explore, notice and learn.",
+        "Furthermore, even if a fully open floor plan is easy to remember, such a design is not always feasible or desirable."
+      ],
+      "external": true,
+      "order": 28
+    },
+    {
+      "id": "conversation-why-is-christmas-celebrated-on-dec-25",
+      "title": "Why is Christmas celebrated on Dec. 25?",
+      "dek": "Many Christians celebrate Christmas on Dec. 25, although the Bible does not identify the date as Jesus’ birthday, and some denominations observe the holiday in January . ",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T13:15:44.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/why-is-christmas-celebrated-on-dec-25-294428"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "Many Christians celebrate Christmas on Dec. 25, although the Bible does not identify the date as Jesus’ birthday, and some denominations observe the holiday in January . Only two of the four biblical gospels even mention the birth of Jesus at all.",
+        "So why did Dec. 25 become the date when Christmas is celebrated in most of the world?",
+        "I study ancient Judaism through the time of Jesus as well as the development of early Christianity.",
+        "Some 12th-century scholars were the first to make the case that early Christians may have adopted Dec. 25 as the date of Jesus’ birth in order to compete with – or more likely replace – two pagan celebrations. Contemporary scholars have continued to explore possible connections between the date of Jesus’ birth and these earlier festivals.",
+        "The first festival, Saturnalia , was a celebration of the Roman god of agriculture that lasted for several days , although it was probably not actually celebrated on Dec. 25. It was likely celebrated around Dec. 17.",
+        "The festival was observed at a time when farmers would have finished their winter planting, as the first-century Roman writer Columella attested to in his work “On Agriculture .”",
+        "Saturnalia itself predated Christianity, with references to its celebrations dating to at least as far back as 217 B. C. E. , according to the ancient Roman historian Livy . Early Christians would have been familiar with festivals such as Saturnalia and may have sought ways to replace it.",
+        "Indeed, Tertullian, an early Church writer who lived less than 200 years after Jesus, was already criticizing Christians for participating in the Saturnalia festival. His criticism suggests that some Christians not only sought to distance themselves from pagan festivals, but to replace them.",
+        "Similarly, the first Christians likely celebrated Christmas as a feast day as well. The Calendar of Philocalus , an ancient calendar compiled in 354 C. E. , provides the earliest mention of the celebration of Jesus’ birth as a feast day. There is no evidence that the first Christians celebrated Christmas by going to a church; that practice came later.",
+        "The second festival, called Sol Invictus , meaning “the invincible Sun,” celebrated the birthday of the Roman Sun god, who was believed to be the chief god and the “light” of the world, as the early Christian author Arnobius recorded in his writings approximately 250 years after the birth of Christianity.",
+        "Scholars have wondered whether this celebration served as the basis for Christmas due to the date of the holiday, which was possibly celebrated on Dec. 25, as well as the festival’s link to the birth of the Sun god.",
+        "It is possible that the birth of Jesus was similarly meant to represent a Christian “renewal” in some manner. Jesus represented the rebirth and the new light of the world, as a verse in John’s Gospel clearly indicated.",
+        "According to some scholars, the Roman Emperor Aurelian instituted the holiday around 274 C. E. , some 200 years after Christianity’s inception, while the religion was still in a formative state. There was no formalized set of Christian scriptures at this time either.",
+        "It is possible, then, that prevailing views at the time regarding Dec. 25 were still connected to both pagan and current Christian concepts. An early Christian writer, Ambrose , argued in the late 300s that Jesus replaced the Roman Sun god and was the true “light” of the world, possibly further supporting the idea that Christianity supplanted the Sol Invictus festival through its own emerging beliefs about Jesus.",
+        "The alternative view, supported by many modern scholars, is that the Dec. 25 date of Jesus’ birth is instead connected to early Christian calculations related to his conception date .",
+        "Many Christians believe that Jesus was born as a result of the Holy Spirit coming upon the Virgin Mary , and became human flesh , and that is the true meaning of Christmas. The holiday is thus unrelated to any specific pagan birthday celebration or festival.",
+        "In fact, the early church seemed to advocate against celebrating birthdays at all. Origen, a third-century Christian writer, notes in his commentary on the Gospel of Matthew: “The worthless man who loves things connected with birth keeps birthday festivals; and we, taking this suggestion from him, find in no Scripture that a birthday was kept by a righteous man .” In other words, birthdays were not important enough to be celebrated as holidays.",
+        "That may have served as a reason why early Christians were not concerned with observing the birth date of Jesus as any sort of holiday. That also may serve as a reason why the Dec. 25 date was never referenced in the Christian scriptures.",
+        "A few early Christian writers, including Tertullian , seemed to suggest that Jesus was conceived on March 25, during the Jewish holiday of Passover; it was the same date as his suffering and death on the cross.",
+        "Tertullian arrived at March 25 by calculating the date of Passover based upon a reconciliation of the Roman solar and the Jewish lunar calendars. In addition, it was common in the ancient world to believe that great figures both died and were conceived on the same day. Using the Gospel of John, Tertullian calculated that Jesus had died on the 14th of Nissan on the Jewish calendar – March 25 today. If one were to jump ahead exactly nine months, the exact date for Jesus’ birth would indeed be Dec. 25.",
+        "Although there are a few other early Christian references to Jesus’ birth being on Dec. 25, such as a work by Hippolytus a late second to early third century Christian writer, actual calculations of this birth date are sparse.",
+        "Dates for Jesus’ birth had been suggested, though, by other early Christian writers, including Clement , a contemporary of Origen, who provided a myriad of possible dates. These included what would today be May 20 or possibly Nov. 18.",
+        "It seems, then, that for at least 200-300 years after Jesus’ death, the majority of Christians did not understand there to be a firm date to honor his birth.",
+        "However, this would change by the mid-300s, with the first reference from the Calendar of Philocalus in which Christmas is listed as a public feast and celebration on the same day as Sol Invictus. Christian writers like Hippolytus and Tertullian had seemingly calculated the date a century or so earlier, but not as a public feast day. The calendar lists Dec. 25 as the day “natus Christus in Betleem Iudeae” – “Christ was born in Bethlehem of Judea.”"
+      ],
+      "external": true,
+      "order": 29
+    }
+  ]
+}
