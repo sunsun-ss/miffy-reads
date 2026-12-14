@@ -1,0 +1,1083 @@
+{
+  "generatedAt": "2026-12-14T07:24:57.472Z",
+  "date": "2026-12-14",
+  "failedSources": [],
+  "articles": [
+    {
+      "id": "nasa-record-heat-in-californias-coastal-waters",
+      "title": "Record Heat in California’s Coastal Waters",
+      "dek": "The waters off the coast of California are running hot. The effects of a strengthening El Niño, stacked on top of an existing marine heat wave and long-term ocean warming,…",
+      "category": "环境",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T05:01:00.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/"
+      },
+      "cover": "wave",
+      "accent": "blue",
+      "paragraphs": [
+        "The waters off the coast of California are running hot. The effects of a strengthening El Niño, stacked on top of an existing marine heat wave and long-term ocean warming, pushed sea surface temperatures into record-breaking territory in autumn 2026. What’s more, the thermal expansion of water has led to significant temporary rises in sea level along the coast, and the prolonged stretch of unusual ocean heat is disrupting fisheries and marine ecosystems.",
+        "This map shows sea surface temperature anomalies on December 9, 2026, when many areas were more than 9 degrees Fahrenheit (5 degrees Celsius) warmer than average (darkest red). The map is based on data from the Multiscale Ultrahigh Resolution Sea Surface Temperature ( MUR SST ) project, a Jet Propulsion Laboratory effort that blends measurements of sea surface temperatures from multiple NASA, NOAA, and international satellites, as well as ship and buoy observations.",
+        "Since December 2025, scientists have been monitoring a marine heat wave —defined as a period of five or more days when sea surface temperatures are warmer than 90% of previous observations for the time of year— off Southern California’s coast . In spring 2026, before the arrival of El Niño, the event was setting sea surface temperature records. “This event was unusual on its own—we don’t often see heat waves of this magnitude off Southern California at that time of year,” said Andrew Leising, a research oceanographer at NOAA’s Southwest Fisheries Science Center. “This pre-existing heat wave made the heating effects of El Niño that much greater when it did arrive locally.”",
+        "With El Niño’s onset and strengthening since June , the area of unusually warm surface waters expanded northward and intensified. During an El Niño, trade winds over the equatorial Pacific weaken, which causes warm surface waters that are normally piled up to the west to “slosh” back toward the east. The sloshing occurs in pulses, during which a thickened warm surface layer propagates eastward —a phenomenon known as a Kelvin wave . This thickened top layer can heat up further from contact with the atmosphere and because it suppresses the upwelling of cool waters from below.",
+        "“The Kelvin wave pulses this year have been very strong, causing record-breaking warming not only at the surface but throughout the water column,” Leising said. “To me, the depth of the heating is the most remarkable aspect of this El Niño-driven heat wave.”",
+        "Analysis of satellite observations and data collected at monitoring stations along the California coast illustrates the scale and intensity of the marine heat throughout 2026. Sites off Southern California saw record-high sea surface temperatures on more than 100 days, as of early December, with more northerly locations seeing dozens of new daily highs. Temperatures were up to 7ºF (4ºC) above average on many days, and sometimes more.",
+        "The ocean heat is having various effects on coastal zones. Thermal expansion of ocean water is producing temporary rises in sea level , exacerbating risks of coastal flooding and erosion, especially when combined with high tides or storm surge. And the unusually warm water has the potential to fuel severe weather, as was the case with the storm that drenched Southern California on December 1.",
+        "Marine ecosystems are feeling the effects, as well. Tropical species are turning up farther north than they are typically seen, while species accustomed to cooler water are migrating northward and deeper. El Niño conditions can also suppress upwelling of the cool, nutrient-rich waters that form the foundation of the region’s fisheries , and higher bottom temperatures affect many fish, shellfish, and squid species.",
+        "As of early December, NOAA forecasts indicate the marine heat wave off the California coast is highly likely to extend through early 2027. Temperatures at depth are predicted to remain warmer than average with less upwelling going into the winter."
+      ],
+      "external": true,
+      "order": 0
+    },
+    {
+      "id": "nasa-news-record-heat-in-californias-coastal-waters",
+      "title": "Record Heat in California’s Coastal Waters",
+      "dek": "The waters off the coast of California are running hot. The effects of a strengthening El Niño, stacked on top of an existing marine heat wave and long-term ocean warming,…",
+      "category": "环境",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T05:01:00.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/"
+      },
+      "cover": "wave",
+      "accent": "blue",
+      "paragraphs": [
+        "The waters off the coast of California are running hot. The effects of a strengthening El Niño, stacked on top of an existing marine heat wave and long-term ocean warming, pushed sea surface temperatures into record-breaking territory in autumn 2026. What’s more, the thermal expansion of water has led to significant temporary rises in sea level along the coast, and the prolonged stretch of unusual ocean heat is disrupting fisheries and marine ecosystems.",
+        "This map shows sea surface temperature anomalies on December 9, 2026, when many areas were more than 9 degrees Fahrenheit (5 degrees Celsius) warmer than average (darkest red). The map is based on data from the Multiscale Ultrahigh Resolution Sea Surface Temperature ( MUR SST ) project, a Jet Propulsion Laboratory effort that blends measurements of sea surface temperatures from multiple NASA, NOAA, and international satellites, as well as ship and buoy observations.",
+        "Since December 2025, scientists have been monitoring a marine heat wave —defined as a period of five or more days when sea surface temperatures are warmer than 90% of previous observations for the time of year— off Southern California’s coast . In spring 2026, before the arrival of El Niño, the event was setting sea surface temperature records. “This event was unusual on its own—we don’t often see heat waves of this magnitude off Southern California at that time of year,” said Andrew Leising, a research oceanographer at NOAA’s Southwest Fisheries Science Center. “This pre-existing heat wave made the heating effects of El Niño that much greater when it did arrive locally.”",
+        "With El Niño’s onset and strengthening since June , the area of unusually warm surface waters expanded northward and intensified. During an El Niño, trade winds over the equatorial Pacific weaken, which causes warm surface waters that are normally piled up to the west to “slosh” back toward the east. The sloshing occurs in pulses, during which a thickened warm surface layer propagates eastward —a phenomenon known as a Kelvin wave . This thickened top layer can heat up further from contact with the atmosphere and because it suppresses the upwelling of cool waters from below.",
+        "“The Kelvin wave pulses this year have been very strong, causing record-breaking warming not only at the surface but throughout the water column,” Leising said. “To me, the depth of the heating is the most remarkable aspect of this El Niño-driven heat wave.”",
+        "Analysis of satellite observations and data collected at monitoring stations along the California coast illustrates the scale and intensity of the marine heat throughout 2026. Sites off Southern California saw record-high sea surface temperatures on more than 100 days, as of early December, with more northerly locations seeing dozens of new daily highs. Temperatures were up to 7ºF (4ºC) above average on many days, and sometimes more.",
+        "The ocean heat is having various effects on coastal zones. Thermal expansion of ocean water is producing temporary rises in sea level , exacerbating risks of coastal flooding and erosion, especially when combined with high tides or storm surge. And the unusually warm water has the potential to fuel severe weather, as was the case with the storm that drenched Southern California on December 1.",
+        "Marine ecosystems are feeling the effects, as well. Tropical species are turning up farther north than they are typically seen, while species accustomed to cooler water are migrating northward and deeper. El Niño conditions can also suppress upwelling of the cool, nutrient-rich waters that form the foundation of the region’s fisheries , and higher bottom temperatures affect many fish, shellfish, and squid species.",
+        "As of early December, NOAA forecasts indicate the marine heat wave off the California coast is highly likely to extend through early 2027. Temperatures at depth are predicted to remain warmer than average with less upwelling going into the winter."
+      ],
+      "external": true,
+      "order": 1
+    },
+    {
+      "id": "phys-study-connects-dog-and-human-longevity-patterns",
+      "title": "Study connects dog and human longevity patterns",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T01:30:04.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-dog-human-longevity-patterns.html"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Among over 41,000 companion dogs, states with higher canine mortality tended to have higher human mortality after adjustment for canine size, breed background, and sex. Owner-reported barking, squirrel chasing, and grass eating were associated with longer survival. The observational analysis did not establish causation or identify shared exposures.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Barking at delivery drivers, chasing squirrels and snacking on grass may test a dog owner's patience. But a new study from the Texas A&M College of Veterinary Medicine and Biomedical Sciences (VMBS) found that dogs whose owners reported these behaviors tended to live longer.",
+        "That doesn't mean the habits themselves extend a dog's life. Instead, they may offer clues about a dog's health, curiosity and surroundings—part of a larger effort to understand why some dogs live longer than others.",
+        "In an analysis of more than 41,000 companion dogs, researchers also found that states with higher canine mortality tended to have higher human mortality. The relationship remained after accounting for differences in dogs' size, breed background and sex—traits already known to influence canine life span—raising questions about the conditions that could influence aging in both populations.",
+        "The study , published in GeroScience , provides a foundation for investigating those questions through the Dog Aging Project , a nationwide research effort following companion dogs throughout their lives.",
+        "\"We drink the same water, breathe the same air and share the same home environment,\" said Dr. Weihsueh Chiu, the study's first author and a professor in the VMBS' Department of Veterinary Physiology and Pharmacology. \"When we take our dogs on a walk, we're exposed to many of the same things. These shared experiences give us an opportunity to better understand how our surroundings may influence health and longevity in both people and dogs.\""
+      ],
+      "external": true,
+      "order": 2
+    },
+    {
+      "id": "scitechdaily-scientists-have-a-clever-new-idea-for-how-aliens-might-con",
+      "title": "Scientists Have a Clever New Idea for How Aliens Might Contact Earth",
+      "dek": "Rather than targeting individual stars, scientists searching for extraterrestrial intelligence are tracking a moving point in the sky that distant civilizations could…",
+      "category": "环境",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-14T00:45:44.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/scientists-have-a-clever-new-idea-for-how-aliens-might-contact-earth/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "Rather than targeting individual stars, scientists searching for extraterrestrial intelligence are tracking a moving point in the sky that distant civilizations could independently recognize.",
+        "An extraterrestrial civilization could know exactly where Earth is and still struggle to get our attention. Rather than waste energy broadcasting radio signals in every direction, it might send a targeted message when humans are most likely to be listening. Without any previous contact, however, neither civilization would know when the other was ready.",
+        "Researchers at the SETI Institute believe Earth’s orbit could offer a solution. Their approach draws on game theory, a field of mathematics widely used in economics to understand how decisions depend on the choices of others.",
+        "Using the Allen Telescope Array (ATA) at the Hat Creek Radio Observatory in Northern California, the scientists have launched a multiyear search based on a concept known as a Schelling point .",
+        "Imagine two people planning to meet in New York City without agreeing on a time or location. Both might independently choose noon at Grand Central Terminal because it is a recognizable meeting place. Game theorists call such a choice a Schelling point.",
+        "Earth’s orbit could provide a similar reference for civilizations separated by light-years. From certain locations in the galaxy, astronomers could observe Earth passing in front of the Sun, an event known as a transit. These observations could reveal Earth’s existence, its orbital characteristics, and its location within the Sun’s habitable zone.",
+        "At the midpoint of the transit, Earth would lie directly between the distant observer and the Sun. From our perspective, the observer would appear in the direction opposite the Sun, known as the anti-solar point (ASP). Both civilizations could calculate when this alignment occurs without ever exchanging a message.",
+        "“The challenge in SETI isn’t simply deciding where to point a telescope,” said Dr. Sofia Sheikh, SETI Institute Research Scientist and co-lead author of the paper. “It’s figuring out where and when another civilization might choose to transmit. The anti-solar point gives us a way to think about that problem from the perspective of a potential sender, rather than just the receiver.”",
+        "The researchers put this decades-old proposal to its first observational test over three nights in the summer of 2023. Using 20 antennas of the ATA, which was designed specifically for radio SETI research, they collected approximately 17 hours of observations and generated 32 terabytes of data.",
+        "Their initial analysis yielded roughly 1. 9 million radio signal detections. None provided evidence of extraterrestrial technology. Every detection could be explained by interference from human sources.",
+        "Satellites and communication systems are among the complications of searching for extraterrestrial radio transmissions. To distinguish potentially interesting signals from human interference, the researchers developed an automated process that identifies signals occupying narrow frequency ranges, tracks how their frequencies change over time, and compares observations from different directions in the sky.",
+        "“Recent development of the Allen Telescope Survey Agnostic Technosignature (ATSAT) system, SETI’s efficient narrowband drifting signal search pipeline, has made finding and analyzing potential technosignatures very effective in such large radio datasets like the ASP survey,” said Isabel Gerrard, Technosignature Researcher with Breakthrough Listen at the University of Oxford and co-author.",
+        "Observing two slightly different regions of the sky helps researchers determine whether a signal comes from a particular direction. Those that survive the filtering process can be examined individually and investigated through follow-up observations.",
+        "“Using the ATA’s beamforming capability to compare signals from the ASP to a different point in the sky helps us filter out hundreds of millions of signals from human interference,” said Ananya Kalapatapu, a student at Cupertino High School and SETI Institute volunteer. “Then, our researchers only have to review a compact, manageable set of the most interesting signals, helping us focus on signals with properties that are more likely to be consistent with extraterrestrial intelligence.”"
+      ],
+      "external": true,
+      "order": 3
+    },
+    {
+      "id": "phys-arctic-saw-record-greening-worsening-ocean-acidification-i",
+      "title": "Arctic saw record greening, worsening ocean acidification in 2026, with first extensively corrosive ocean basin",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "环境",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-13T23:30:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-arctic-greening-worsening-ocean-acidification.html"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "by Rick Thoman, Matthew L. Druckenmiller, Twila A. Moon, The Conversation",
+        "In 2026, the Pacific Arctic became the first ocean basin with widespread conditions corrosive to shell-building organisms, as acidification proceeded two to four times faster than the global ocean average. Arctic tundra greenness reached a record high, winter sea ice extent peaked at a record low, and Greenland lost ice for the 30th consecutive year.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "The pace of Earth's warming has increased in recent years, and there's no mystery about the cause. People burning vast amounts of fossil fuels have increased the amount of heat-trapping greenhouse gas pollution in the atmosphere to levels not seen in more than a million years .",
+        "The Arctic, along with its ice, snow and permafrost , is warming at about three times the global average rate . And that has profound implications for people, wildlife and the planet.",
+        "In the 2026 Arctic Report Card , an annual assessment that we edited and that was published on Dec. 8, 2026, scientists from around the world shine a spotlight on new and concerning transformations underway, from the expansion of ocean acidification to the greening of the tundra, along with rising temperatures and disappearing ice.",
+        "The Arctic's Pacific basin, which includes the Bering, Chukchi and Beaufort seas, is acidifying two to four times faster than the global ocean average. It is now the first ocean basin with extensive corrosive conditions as the ocean's chemistry becomes more acidic."
+      ],
+      "external": true,
+      "order": 4
+    },
+    {
+      "id": "phys-scientists-capture-the-first-moments-of-electron-motion-in",
+      "title": "Scientists capture the first moments of electron motion in liquids",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-13T22:40:02.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-scientists-capture-moments-electron-motion.html"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Two high-harmonic interferometry methods measured laser-driven electron return times in liquids with attosecond precision. Return times increased by about 124 attoseconds per electronvolt in water and 208 in ethanol. The water measurements agreed with quantum simulations, indicating that emission timing mainly reflects how long electrons travel before recombining.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Water is central to chemistry and life, yet how electrons move through it in the first moments after being released by light remains a fundamental scientific challenge. Now, an international research team has found a way to track electrons moving through water and other liquids on a timescale of just a few billionths of a billionth of a second. The breakthrough offers a new way to investigate the earliest stages of chemical and biological processes, which often begin with electrons in motion.",
+        "The international team, involving researchers from ETH Zurich, the Technion—Israel Institute of Technology, the Max Planck Institute for the Structure and Dynamics of Matter (MPSD), the Center for Free-Electron Laser Science (CFEL), Ruhr University Bochum, the University of Cambridge, Kansas State University and Tohoku University, measured electron motion in water, ethanol and salt solutions with attosecond precision. Their findings were published in Nature .",
+        "Many processes in chemistry and biology begin with an electron on the move: when light hits a molecule, when radiation damages tissue, or when energy passes from one molecule to the next in solution. These first steps take only attoseconds—billionths of a billionth of a second. While attosecond spectroscopy has transformed our understanding of electron dynamics in gases and solids, studying the earliest stages of electron motion in liquids remains particularly challenging. In liquids, molecules are densely packed and constantly moving, and an electron that is set free runs into its neighbors almost immediately.",
+        "The team used a technique called high-harmonic spectroscopy . An intense, ultrashort laser pulse briefly pulls an electron away from a molecule, accelerates it and then drives it back. When the electron returns, it releases its energy as a flash of light at many multiples of the laser frequency, reaching the extreme ultraviolet range. Each color of this light comes from electrons that spent a slightly different time away from their molecule, so the light carries a built-in stopwatch.",
+        "In earlier work, the same core team demonstrated that electrons follow trajectories dictated by the laser and showed that the maximum energy of the emitted light in liquids depends on how far electrons can travel before being scattered by surrounding molecules. The new study goes one step further by revealing how long these electrons spend on their journeys."
+      ],
+      "external": true,
+      "order": 5
+    },
+    {
+      "id": "scitechdaily-six-million-gamers-help-scientists-uncover-new-clues-to-gu",
+      "title": "Six Million Gamers Help Scientists Uncover New Clues To Gut Disease",
+      "dek": "Video game puzzles are helping scientists investigate gut bacteria that may hold clues to future treatments for inflammatory bowel disease.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-13T22:22:11.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/six-million-gamers-help-scientists-uncover-new-clues-to-gut-disease/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "Video game puzzles are helping scientists investigate gut bacteria that may hold clues to future treatments for inflammatory bowel disease.",
+        "Since 2020, more than six million people have helped scientists study the microbes living in the human gut simply by playing a video game. Now, a research team led by McGill University has used artificial intelligence (AI) to build on the gamers’ work, identifying two groups of bacteria associated with inflammatory bowel disease (IBD).",
+        "The contributions come from Borderlands Science , a puzzle game built into the commercial video game Borderlands 3 . Its players help tackle a challenging task in biology known as genetic sequence alignment. Genetic sequences can be represented as strings of letters, and finding the best way to line them up allows scientists to identify similarities and differences between organisms. By solving puzzles, gamers help researchers better understand how the countless microorganisms that make up the human gut microbiome are related.",
+        "The project has become one of the largest citizen science efforts ever undertaken.",
+        "For the new study, researchers used data generated by approximately 20,000 gamers to train an AI system. Instead of replacing human participation, the technology learned from the problem-solving strategies developed by players and applied them to complex microbiome datasets. Combining human intuition with machine learning allowed the team to analyze biological data on a scale that would otherwise be difficult to achieve, revealing microbial signatures associated with a range of health conditions.",
+        "“These findings show how gamers can improve science at a massive scale,” said Jérôme Waldispühl, principal investigator and senior author of the study.",
+        "“By solving puzzles in a computer game, they can build resources that let us solve the puzzle of how our gut microbes contribute to disease,” said Waldispühl, professor and Canada Research Chair (CIHR Tier 1) in Biomedical Citizen Science at the McGill School of Computer Science.",
+        "Among the bacteria associated with inflammatory bowel disease was a group known as Alistipes . Scientists have previously linked these bacteria to inflammatory conditions, although studies have produced conflicting results. Some suggest that Alistipes may have protective effects, while others indicate that the bacteria may promote inflammation. The gamers’ contributions allowed researchers to investigate this relationship on a substantially larger scale than most previous microbiome studies.",
+        "The researchers also identified an association between Pseudoruminococcus and IBD, along with other inflammatory conditions affecting the gut. Pseudoruminococcus is a relatively recently described genus of bacteria. Its members were previously classified under different names, which may explain why their potential involvement in inflammatory disease escaped notice in earlier studies.",
+        "The findings do not establish whether either group of bacteria contributes directly to IBD, leaving researchers to investigate what role these microorganisms might play in the disease.",
+        "“They add to our understanding of which gut bacteria are associated with inflammatory bowel disease, and suggest follow-up experiments in mice and people that could confirm mechanisms and one day lead to new therapeutic strategies,” said Rob Knight, professor at the University of California San Diego and a co-author of the study.",
+        "The research grew out of a long-standing collaboration among academic researchers, including those at the University of California San Diego, video game developer Gearbox Entertainment, and MMOS, a Swiss company specializing in bringing citizen science into video games.",
+        "“These findings are the culmination of years of work by millions of players,” said Attila Szantner, founder and CEO of MMOS and study co-author. “They show how the qualities that make a capable gamer can be readily channeled into valuable scientific research, while keeping the experience fun and engaging and enriching the game itself.”",
+        "This research was supported by the DNA to RNA (D2R) Initiative at McGill University. Funding was provided through D2R’s Research in Motion program, which supports innovative interdisciplinary research, as well as by Genome Canada, Génome Québec and the Canada Research Chairs program."
+      ],
+      "external": true,
+      "order": 6
+    },
+    {
+      "id": "phys-nasas-roman-captures-oddball-stars-blinking-in-large-magel",
+      "title": "NASA's Roman captures oddball stars blinking in Large Magellanic Cloud",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-13T22:00:04.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-nasa-roman-captures-oddball-stars.html"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "The Roman Space Telescope repeatedly imaged the Large Magellanic Cloud’s stellar bar in near-infrared light, resolving more than 10 million stars and tracking brightness changes in eclipsing binaries and RR Lyrae stars. These stars, together with Cepheids in the same galaxy, help calibrate the cosmic distance ladder.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "More than 10 million tangerine stars light up the night like so many fireflies in a new image from NASA's Nancy Grace Roman Space Telescope. It centers on the \"bar\" of stars offset from the middle of the Large Magellanic Cloud, or LMC—a dwarf galaxy caught in orbit around our Milky Way galaxy. Roman's LMC observation, seen for the first time Monday in a new image, showcases how the mission will unveil the dynamic universe.",
+        "\"We've never had such a large, fully connected view of the LMC at this resolution,\" said Rachael Beaton, an astronomer on Roman's commissioning team at the Space Telescope Science Institute. \"You'd never be able to get enough observation time with other telescopes that can capture similar resolution, so prior to Roman we just had patchy high-resolution windows. And they were just snapshots, so they couldn't see things changing the way Roman's repeated observations have.\"",
+        "Easily visible to the naked eye from the Southern Hemisphere, the Large Magellanic Cloud is a peculiar galaxy. Though it's the largest of the Milky Way's satellites, the LMC is only about 10% the size of our galaxy and classified as irregular due to its odd shape.",
+        "\"The LMC is like a mom with multiple kids pulling her in different directions,\" Beaton said. \"It's close enough that the Milky Way is tugging on it, and it also has a satellite of its own called the Small Magellanic Cloud, or SMC. Both the Milky Way and SMC pull at the LMC's stars, gas and dust.\"",
+        "Much of the LMC's gas has leaked out and now nearly encircles our galaxy in a feature called the Magellanic Stream . And the densest collection of stars forming the bar, which is usually right in the center of a galaxy, is noticeably cockeyed."
+      ],
+      "external": true,
+      "order": 7
+    },
+    {
+      "id": "phys-first-images-from-nasas-roman-telescope-show-the-distant-c",
+      "title": "First images from NASA's Roman telescope show the distant cosmos as we've never seen it before",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-13T22:00:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-images-nasa-roman-telescope-distant.html"
+      },
+      "cover": "bulb",
+      "accent": "yellow",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "The Roman Space Telescope’s first images show nebulae, galaxies and dense star fields at Hubble-like resolution over a much wider field. Its surveys will map dark matter and search for exoplanets, including free-floating planets. An initial coronagraph test suppressed starlight, a step toward directly imaging exoplanets.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Newly released images from NASA's Nancy Grace Roman Space Telescope give us the best-ever wide-angle photography of the distant universe.",
+        "The telescope—named for the first chief of astronomy at NASA —began life as a spare mirror from a spy satellite. It was given to NASA by the National Reconnaissance Office in 2012 to be repurposed as a civilian telescope.",
+        "With its uniquely wide field of view for looking down at Earth, it was a good match for surveying the skies at a broader angle than any tool we've had to date. The idea was to take images with the same resolution as the Hubble Space Telescope but covering more than 100 times as much of the sky.",
+        "The mission nearly didn't get off the ground. The Trump administration tried to cancel it twice, and both times it was saved by Congress (and concerted lobbying by many astronomers, myself among them).",
+        "The most spectacular new releases are from the telescope's wide-field camera."
+      ],
+      "external": true,
+      "order": 8
+    },
+    {
+      "id": "scitechdaily-study-finds-that-dietary-fiber-is-key-to-lowering-blood-pr",
+      "title": "Study Finds That Dietary Fiber Is Key to Lowering Blood Pressure",
+      "dek": "Eating more fiber may help keep blood pressure in check by calming inflammation, according to new preclinical research.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-13T21:47:01.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/study-finds-that-dietary-fiber-is-key-to-lowering-blood-pressure/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "Eating more fiber may help keep blood pressure in check by calming inflammation, according to new preclinical research.",
+        "When gut bacteria break down the fiber we eat, they make the large intestine more acidic. It turns out that this ordinary part of digestion may help prevent the kind of inflammation that drives up blood pressure.",
+        "In a preclinical study published in Nature Cardiovascular Research , researchers found that just one week on a high-fiber diet was enough to produce a measurable shift in gut acidity.",
+        "“We tend to think of acidity in the gut as a by-product of digestion. What we’ve found is that the body is listening to it,” said Professor Francine Marques of Monash University and the Victorian Heart Institute, who led the research.",
+        "Marques and her colleagues had previously traced some of fiber’s benefits for the heart to molecules that gut bacteria produce as they digest it. These molecules act as chemical messengers. In their latest research, the team found that acidity itself can carry a message.",
+        "Among the cells that pick up that message are killer T cells, best known for fighting viruses and tumors. They carry a receptor called GPR65 that senses changes in acidity and helps regulate how much inflammation the cells produce.",
+        "“Inflammation is a primary concern for high blood pressure,” Professor Marques said. “What surprised us is that these immune cells are taking their cue from the gut. They can tell how acidic the large intestine is, and they act on it.”",
+        "In preclinical models lacking GPR65, blood pressure rose without any other trigger. Over time, the heart and kidneys grew larger and developed scar tissue. Even a diet rich in fiber offered considerably less protection.",
+        "“What struck us was how much went wrong without this single sensor,” Professor Marques said.",
+        "The researchers still needed to establish whether the killer T cells were driving blood pressure up or reacting to an increase that was already underway. They transferred killer T cells lacking GPR65 into preclinical models with no immune cells of their own. The transfer alone was enough to raise blood pressure.",
+        "Earlier this year, Marques’ team reported in a clinical study that people with high blood pressure had a less acidic gut. Large-scale genetic analyses have also linked GPR65 to high blood pressure, heart enlargement, and heart failure, as well as immune disorders such as inflammatory bowel disease and asthma . Whether targeting the receptor could lower blood pressure in people remains to be tested in clinical trials.",
+        "High blood pressure affects one in three Australian adults and is the leading risk factor for death worldwide. One way to help reduce that risk is to get more fiber from everyday foods such as beans, lentils, oats, whole grains, fruits, and vegetables.",
+        "“Fiber is cheap, safe and already on the supermarket shelf, and this is one more reason to eat more of it,” Professor Marques said. “Longer term, this sensor could become a target for new therapies, especially considering fewer than one in five Australians eat enough fiber in their diet.”",
+        "This study was supported by a National Heart Foundation Vanguard Grant (102927) and a National Health and Medical Research Council of Australia (NHMRC) Ideas Grant (GTN2017382)."
+      ],
+      "external": true,
+      "order": 9
+    },
+    {
+      "id": "scitechdaily-this-popular-type-of-ultraprocessed-food-may-be-aging-you-",
+      "title": "This Popular Type of Ultraprocessed Food May Be Aging You Faster",
+      "dek": "Of nine categories of ultraprocessed foods, one stood out for its consistent link to faster biological aging in a study of nearly 1,800 adults.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-13T21:12:04.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/this-popular-type-of-ultraprocessed-food-may-be-aging-you-faster/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "Of nine categories of ultraprocessed foods, one stood out for its consistent link to faster biological aging in a study of nearly 1,800 adults.",
+        "A cup of yogurt and a hot dog can both qualify as ultraprocessed foods. Yet when Virginia Tech researchers looked for signs of aging in people’s DNA, the two food categories showed very different patterns.",
+        "People who ate more ultraprocessed animal products, savory snacks, or sugary beverages showed signs of faster biological aging. Among those who ate more ultraprocessed yogurt, the researchers found an association with slower aging.",
+        "More than half of all food purchased in the U. S. falls under the broad label of ultraprocessed foods. These products are made in industrial settings and often contain artificial ingredients and preservatives. For researchers studying how diet relates to aging, grouping all those foods together can obscure some of the differences between them.",
+        "“The biggest takeaway is that although overall intake of ultraprocessed foods is linked to higher epigenetic aging in this study, not all ultraprocessed foods may be alike,” said Marrium Mansoor, the study’s first author.",
+        "Mansoor and her colleagues examined blood samples and dietary questionnaires from 1,769 middle-aged and older adults who participated in the University of Michigan’s Health and Retirement Study. To estimate how quickly their bodies were aging, the team used five tools known as epigenetic clocks. Each measures chemical changes to DNA that reflect different aspects of biological aging. These changes occur naturally over time, although diet, exercise, and stress can also influence them.",
+        "By the clocks’ estimates, “someone aged 35 years could have a biological age of 40, or vice versa,” said Mansoor, who earned her Ph. D. in human development and family science from Virginia Tech in 2026 and is now a researcher at Albert Einstein College of Medicine.",
+        "Of the nine categories of ultraprocessed foods the researchers examined, animal products showed the most consistent association with faster aging. Four of the five clocks picked up the link, more than for any other food category. The findings appear in the Journal of the Academy of Nutrition and Dietetics .",
+        "“If you want to pick an ultraprocessed product that is most risky, it’s this one,” said study co-author Benjamin Katz, an associate professor of human development and family science at Virginia Tech, with whom Mansoor studied as a doctoral student.",
+        "Yogurt is often low in fat and high in protein. Whether anything about the yogurt itself accounts for the slower pace of aging, however, is difficult to tell from the study.",
+        "“It may be that people who consume more yogurt are also more likely to do other things that are healthy because it’s perceived as a health food,” Katz said. “It doesn’t mean that yogurt is necessarily super amazing and we should eat yogurt all the time, but it also suggests it likely isn’t as problematic as processed meat products.”",
+        "Mansoor cautioned that the findings are preliminary. The study couldn’t establish whether any of the foods caused people to age faster or slower, and researchers have yet to explain why the associations varied from one food category to another. Previous research has linked ultraprocessed foods to health problems such as obesity. One possibility the researchers are considering is that changes in the body, including shifts in the bacteria living in the gut, may show up in the chemical changes to DNA that the clocks measure.",
+        "“It tentatively suggests that there may be a link worth exploring further and that is something that future research can build on,” Mansoor said.",
+        "Some of the same foods have come up in Katz’s earlier research on brain health. In a previous study , he and fellow co-author Brenda Davy, a professor of human nutrition, foods, and exercise at Virginia Tech, found that people who consumed more ultraprocessed meats and sugary beverages were more likely to have poor memory and other cognitive difficulties."
+      ],
+      "external": true,
+      "order": 10
+    },
+    {
+      "id": "phys-how-the-slave-trade-turned-human-skin-into-paperwork-and-h",
+      "title": "How the slave trade turned human skin into paperwork—and how Africans defied it",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "文化",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-13T20:30:02.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-slave-human-skin-paperwork-africans.html"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "In the Portuguese Atlantic slave trade, brands linked enslaved Africans’ bodies to records of ownership, taxation, and baptism. Africans challenged the authority of these marks through protest, escape, and legal petitions. Brands did not erase the meanings of African body markings tied to kinship and belonging.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "In 1767, Mariana da Glória Moniz Barreto, a wealthy woman in Salvador, Brazil, invested in a slave-trading voyage to the West African coast. She requested young Africans and gave precise instructions on how to mark their bodies.",
+        "The same brand was to be burned into their skin three times with a hot iron: twice on the right calf—once on each side—and once on the inside of the left calf, distinguishing her purchase from those of other investors.",
+        "Branding was a widespread practice, and Africans denounced this violence from the start. In 1526, King Afonso I of Kongo (in today's Angola) complained to King João III of Portugal that free people seized by traders were, once in white men's hands, \" immediately branded and marked with fire .\"",
+        "Portugal pioneered the Atlantic slave trade in the 15th century. Its traders and those based in Brazil, which gained independence from Portugal in 1822, carried the largest share of the more than 12. 5 million Africans forced aboard slave ships.",
+        "I'm a historian with a particular focus on the African diaspora in colonial Brazil. In my research , recently published in Anais do Museu Paulista: História e Cultura Material and based on 18th-century manuscripts in Portuguese, Brazilian and Angolan archives, I asked what these marks communicated, and to whom."
+      ],
+      "external": true,
+      "order": 11
+    },
+    {
+      "id": "scitechdaily-researchers-uncover-a-mysterious-new-bat-species-in-brazil",
+      "title": "Researchers Uncover a Mysterious New Bat Species in Brazil’s Vanishing Forests",
+      "dek": "A newly recognized dog-faced bat species lives mainly in one of Brazil’s most heavily deforested biomes, yet scientists know remarkably little about its life.",
+      "category": "科学",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-13T17:38:22.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/researchers-uncover-a-mysterious-new-bat-species-in-brazils-vanishing-forests/"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "A newly recognized dog-faced bat species lives mainly in one of Brazil’s most heavily deforested biomes, yet scientists know remarkably little about its life.",
+        "A small, cinnamon-brown bat from southern South America has finally been recognized as a separate species from its darker-furred relatives in the Amazon. For decades, the bats were classified under the same scientific name, despite differences in their appearance and the vast distance separating their populations.",
+        "As early as 1987, Argentine researcher Rubén Barquez proposed recognizing the southern bats as a distinct subspecies, Molossops neglectus olrogi , in his doctoral thesis. The name never gained formal recognition because the proposal was not published in a work that met international zoological naming rules.",
+        "Nearly four decades later, Barquez is a co-author of a study published in Zoosystematics and Evolution that establishes the bat as a species in its own right. Named Molossops olrogi in honor of Swedish-Argentine zoologist Claes Christian Olrog, it brings the number of known species in the exclusively South American genus Molossops , popularly known as dog-faced bats, from three to four.",
+        "The reclassification also changes what scientists know about the geographical distribution of these animals. Molossops neglectus is now restricted to the Amazon, while M. olrogi is found mainly in the Atlantic Forest, with records in southern and southeastern Brazil and northeastern Argentina.",
+        "To determine whether the two populations belonged to separate species, biologist Renato Gregorin of the Federal University of Lavras (UFLA) and his colleagues examined 54 bat specimens held in scientific collections across Brazil, the United States, Canada, and Argentina. Of these, 22 came from the northern portion of the previously recognized species’ range and 32 from the south.",
+        "The researchers compared two genes from mitochondrial DNA, which is inherited through the maternal line, to reconstruct the bats’ evolutionary relationships and assess whether their genetic differences supported recognizing separate species. They also measured skulls, teeth, and forearms, analyzing males and females separately to account for differences in size between the sexes.",
+        "Alongside the genetic differences, M. olrogi proved generally smaller, with lighter, cinnamon-brown fur rather than the dark, reddish fur covering the backs of its Amazonian relatives. Other distinguishing features included a narrowing of the skull around the eyes, the shape of the rear edge of the roof of the mouth, and differences in the premolar teeth.",
+        "Recognizing M. olrogi as a separate species also raises conservation concerns. Its known range is considerably smaller, encompassing the Atlantic Forest, one of Brazil’s most heavily deforested and fragmented biomes.",
+        "“Because it is newly described and initially restricted to the Atlantic Forest, M. olrogi draws our attention to conservation issues, but we don’t yet know enough about its habits to classify it [by conservation status],” says Gregorin.",
+        "Scientists still know little about where these bats roost or their reproductive cycle. They belong to the free-tailed bat family (Molossidae), whose members typically fly high and cover long distances at night. Feeding primarily on moths and beetles, these insect-eating bats may help control agricultural pests.",
+        "Their high-altitude flights, however, can bring them into contact with wind turbines, where collisions with blades or sudden changes in air pressure can be fatal.",
+        "“It is important to know the migration routes or movements of birds and bats, for example, before deciding where to install wind farms,” says the researcher.",
+        "The team plans to examine more specimens and use genomics to analyze millions of DNA bases rather than just a handful of genes. Combining genetic identification of bats found at wind farms with acoustic recordings could help researchers better understand the diversity of insect-eating bats, trace their flight paths, and identify which species are affected by wind energy projects."
+      ],
+      "external": true,
+      "order": 12
+    },
+    {
+      "id": "scitechdaily-wallabies-were-the-first-known-animals-humans-carried-acro",
+      "title": "Wallabies Were the First Known Animals Humans Carried Across the Sea 42,000 Years Ago",
+      "dek": "Ancient wallaby remains suggest that Ice Age seafarers were already bringing animals with them to make remote, resource-poor islands habitable.",
+      "category": "校园",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-13T17:03:01.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/wallabies-were-the-first-known-animals-humans-carried-across-the-sea-42000-years-ago/"
+      },
+      "cover": "pencil",
+      "accent": "blue",
+      "paragraphs": [
+        "Ancient wallaby remains suggest that Ice Age seafarers were already bringing animals with them to make remote, resource-poor islands habitable.",
+        "Around 42,000 years ago, prehistoric humans appear to have carried live wallabies across more than 100 kilometers (62 miles) of open ocean to islands in what is now eastern Indonesia. Researchers believe enough animals were transported to establish breeding populations of two species, an ambitious undertaking given the watercraft available at the time.",
+        "The discovery pushes back the earliest known evidence of humans transporting animals by sea by about 20,000 years. Until now, the oldest known example involved the common cuscus, a relative of the brush-tailed possum that people brought to New Ireland in Papua New Guinea.",
+        "An international research team led by the Australian National University (ANU) uncovered the remains of an agile wallaby ( Notamacropus agilis ) and a pademelon ( Thylogale ) at Elivavan rock shelter on Fordata Island in the Tanimbar Islands. The remains were found in archaeological layers dating to the island’s earliest known human occupation.",
+        "“We did not expect to find wallabies at Elivavan. There are no modern or historical records of them on the island,” said lead author Dr. Hendri Kaharudin, a research fellow at the ANU College of Asia and the Pacific. “It was a real surprise to find them in our dig, and then incredibly exciting to realize that Tanimbar once had wallabies, and that we had evidence of people moving them so early.”",
+        "During the Ice Age, present-day Australia, New Guinea, and the Aru Islands formed a large landmass known as Sahul. Tanimbar remained separated from its western edge by deep ocean waters that wallabies would have been unable to navigate on their own.",
+        "“Wallabies are poor swimmers and could not have crossed the deep water separating Tanimbar from Sahul by over 100km on their own,” said co-author Professor Kris Helgen of the Australian Museum and Bernice Pauahi Bishop Museum in Hawai’i. “The most likely scenario is that they were transported by people.”",
+        "“Wallabies are such an iconic part of the Australian landscape that we tend to think of them as belonging to the continent,” said co-author Dr. Shimona Kealy, a postdoctoral researcher at the ANU College of Asia and the Pacific and the Australian Museum. “But 42,000 years ago, people were already carrying them beyond Sahul and into the islands of eastern Indonesia.”",
+        "For early settlers, bringing animals to a new island may have been part of a broader strategy for survival. The discovery adds to growing evidence that people settling Wallacea, the island region between Asia and Sahul, brought resources with them to make small islands with limited natural resources more habitable.",
+        "“You don’t carry live animals across 100 kilometers of open sea by accident. This was a deliberate strategy for making a new island home,” said co-author Dr. Ceri Shipton of the ANU College of Asia and the Pacific.",
+        "Research into prehistoric migration in this region has traditionally focused on people traveling east toward Australia and New Guinea. The wallaby remains suggest that people were also making substantial journeys westward.",
+        "“We can’t yet say exactly who made these journeys, or whether the wallabies arrived with Tanimbar’s very first settlers,” said co-author Professor Sue O’Connor of the ANU College of Asia and the Pacific. “But they show that people were moving between New Guinea and the islands of eastern Indonesia in both directions.”",
+        "The wallabies survived on Tanimbar for thousands of years before becoming extinct, probably sometime between the 17th and 19th centuries.",
+        "“This revelation highlights the deep maritime heritage of the Indonesian archipelago,” said co-author Dr. Marlon Ririmasse of Indonesia’s National Research and Innovation Agency (BRIN). “It places Tanimbar within a much older story of human ingenuity and movement and shows how much these islands can tell us about humanity’s deep past.”"
+      ],
+      "external": true,
+      "order": 13
+    },
+    {
+      "id": "nasa-kazakhstan-joins-artemis-accords-as-nasa-reaches-record-si",
+      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+      "dek": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to…",
+      "category": "社会",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-13T16:59:26.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year.",
+        "Kazakhstan Deputy Prime Minister and Minister of Artificial Intelligence and Digital Development Zhaslan Madiyev signed the accords in Miami Beach on the sidelines of the Group of 20 Leaders’ Summit. NASA Administrator Jared Isaacman and State Department Assistant Secretary for South and Central Asian Affairs S. Paul Kapur were also present.",
+        "“Kazakhstan has been at the center of humanity’s journey into space from the very beginning, and today we are proud to welcome them to the Artemis Accords and the growing coalition helping shape the future of exploration,” said Isaacman. “As we return astronauts to the Moon, establish an enduring presence there, and prepare for Mars, we have an extraordinary opportunity to build upon that legacy. It is fitting that a nation with such a remarkable place in the history of human spaceflight will now help write its next great chapter.”",
+        "The signing was an official G20 deliverable for the United States and Kazakhstan, underscoring their shared efforts to promote safer, more transparent, and better-coordinated activities in space. It took place prior to a meeting between Kazakhstan President Kassym-Jomart Tokayev and Isaacman, with the historic accession formally announced in President Tokayev’s presence at the outset of the meeting.",
+        "“Kazakhstan’s accession to the Artemis Accords reflects our commitment to the peaceful, safe, and responsible exploration of space for the benefit of all humanity,” said Madiyev. “We look forward to working with NASA and the other signatories to turn this step into tangible, practical cooperation and to take space cooperation between Kazakhstan and the United States to a new level.”",
+        "Discussions about Kazakhstan joining the Artemis Accords and other opportunities for cooperation began earlier this year when Isaacman visited the Baikonur Cosmodrome to witness the Soyuz MS-29 launch to the International Space Station, which carried NASA astronaut Anil Menon and two Roscosmos cosmonauts.",
+        "NASA’s ties to Kazakhstan began more than 30 years ago with the March 1995 launch of NASA astronaut Norm Thagard from the Baikonur Cosmodrome. Since then, Baikonur has served as the departure point for numerous NASA astronauts and other international crew members traveling aboard Russian spacecraft, supporting International Space Station operations, and helping sustain more than 26 years of continuous human presence aboard the station.",
+        "The United States, led by NASA and the U. S. Department of State, and seven other nations launched the Artemis Accords in 2020 to guide growing global interest in lunar activity. The Artemis Accords established the first set of practical principles to enhance safety and coordination as nations explore the Moon, Mars, and beyond.",
+        "More nations are expected to join the Artemis Accords in the months and years ahead as NASA continues working with partners worldwide to secure a safe, peaceful, and prosperous future in space.",
+        "Camille Gallo / Elizabeth Shaw Headquarters, Washington 202-358-1600 camille. m. gallo@nasa. gov / elizabeth. a. shaw@nasa. gov"
+      ],
+      "external": true,
+      "order": 14
+    },
+    {
+      "id": "nasa-news-kazakhstan-joins-artemis-accords-as-nasa-reaches-record-si",
+      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+      "dek": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to…",
+      "category": "社会",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2026-12-14",
+      "publishedAt": "2026-12-13T16:59:26.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year.",
+        "Kazakhstan Deputy Prime Minister and Minister of Artificial Intelligence and Digital Development Zhaslan Madiyev signed the accords in Miami Beach on the sidelines of the Group of 20 Leaders’ Summit. NASA Administrator Jared Isaacman and State Department Assistant Secretary for South and Central Asian Affairs S. Paul Kapur were also present.",
+        "“Kazakhstan has been at the center of humanity’s journey into space from the very beginning, and today we are proud to welcome them to the Artemis Accords and the growing coalition helping shape the future of exploration,” said Isaacman. “As we return astronauts to the Moon, establish an enduring presence there, and prepare for Mars, we have an extraordinary opportunity to build upon that legacy. It is fitting that a nation with such a remarkable place in the history of human spaceflight will now help write its next great chapter.”",
+        "The signing was an official G20 deliverable for the United States and Kazakhstan, underscoring their shared efforts to promote safer, more transparent, and better-coordinated activities in space. It took place prior to a meeting between Kazakhstan President Kassym-Jomart Tokayev and Isaacman, with the historic accession formally announced in President Tokayev’s presence at the outset of the meeting.",
+        "“Kazakhstan’s accession to the Artemis Accords reflects our commitment to the peaceful, safe, and responsible exploration of space for the benefit of all humanity,” said Madiyev. “We look forward to working with NASA and the other signatories to turn this step into tangible, practical cooperation and to take space cooperation between Kazakhstan and the United States to a new level.”",
+        "Discussions about Kazakhstan joining the Artemis Accords and other opportunities for cooperation began earlier this year when Isaacman visited the Baikonur Cosmodrome to witness the Soyuz MS-29 launch to the International Space Station, which carried NASA astronaut Anil Menon and two Roscosmos cosmonauts.",
+        "NASA’s ties to Kazakhstan began more than 30 years ago with the March 1995 launch of NASA astronaut Norm Thagard from the Baikonur Cosmodrome. Since then, Baikonur has served as the departure point for numerous NASA astronauts and other international crew members traveling aboard Russian spacecraft, supporting International Space Station operations, and helping sustain more than 26 years of continuous human presence aboard the station.",
+        "The United States, led by NASA and the U. S. Department of State, and seven other nations launched the Artemis Accords in 2020 to guide growing global interest in lunar activity. The Artemis Accords established the first set of practical principles to enhance safety and coordination as nations explore the Moon, Mars, and beyond.",
+        "More nations are expected to join the Artemis Accords in the months and years ahead as NASA continues working with partners worldwide to secure a safe, peaceful, and prosperous future in space.",
+        "Camille Gallo / Elizabeth Shaw Headquarters, Washington 202-358-1600 camille. m. gallo@nasa. gov / elizabeth. a. shaw@nasa. gov"
+      ],
+      "external": true,
+      "order": 15
+    },
+    {
+      "id": "conversation-trumps-g20-arrives-with-notable-absences-and-low-expectati",
+      "title": "Trump’s G20 arrives with notable absences and low expectations – but it could signal a future of smaller, more focused summits",
+      "dek": "Leaders of the world’s largest economies will gather in Miami on Dec. 14, 2026 for the start of a two-day summit that has sparked controversy before it has even kicked off.",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-13",
+      "publishedAt": "2026-12-12T22:03:18.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/trumps-g20-arrives-with-notable-absences-and-low-expectations-but-it-could-signal-a-future-of-smaller-more-focused-summits-298808"
+      },
+      "cover": "books",
+      "accent": "blue",
+      "paragraphs": [
+        "Leaders of the world’s largest economies will gather in Miami on Dec. 14, 2026 for the start of a two-day summit that has sparked controversy before it has even kicked off.",
+        "The G20 summit in Florida marks the end of the U. S. rotating presidency of the G20 group of nations – and Washington has pointedly left some notable figures off the invite list. South Africa’s Cyril Ramaphosa has been left out in the cold despite being president of the nation that last hosted the G20, breaking a “troika” practice in which the past, present and incoming leaders work to ensure continuity in the group.",
+        "There is also no room for the heads of international organizations that are typically invited, including the World Bank, International Monetary Fund and the United Nations . The U. S. has also shut down most of the working groups that were part of previous G20s, and plans a much narrower agenda than recent G20 summits.",
+        "As an expert on global governance and international financial institutions , I see this as another example of the Trump administration’s efforts to sideline multilateralism , even as the world is struggling with ongoing conflicts and other major challenges.",
+        "But regardless of intent, the outcome will unlikely be a fatal blow for the G20. While the U. S. may have pulled the G20 back too far in an effort to move “back to basics ,” it has opened the door to rethinking the scope of the group’s work, which many believe has become too broad.",
+        "The G20 is what we call “ a club ” in international relations – it is an informal group of nations that meets regularly but has no formal structure or secretariat.",
+        "This club, which is actually 19 nations plus the European Union and, since 2023, the African Union , was created in 1999. The first meeting took place in Berlin, Germany, and it was initially for finance ministers and central bank chiefs to discuss the pressing global economic issues of the day.",
+        "The first G20 leaders’ summit took place in 2008 amid the financial crisis sparked by collapse of the U. S. subprime loan market, and since then the leaders have met annually.",
+        "The initial idea was to provide a platform for the heads of the world’s largest economies to converse freely, in part to get around the bureaucratic restrictions of formal organizations. The leaders could build relationships, discuss pressing economic and other issues, forge agreements and coordinate responses.",
+        "But because clubs like the G20 and G7 have no formal rules, they have always faced questions over inclusion and exclusion. Spain, for example, has a larger economy than several G20 members but has only been a permanent nonmember guest .",
+        "Since Russia’s annexation of Crimea in 2014, there has been pressure on G20 organizers to kick out Russia , which is the world’s eighth-largest economy. This intensified after Russia’s invasion of Ukraine in 2022.",
+        "Russia has not been forced out of the G20, although President Vladimir Putin has not attended a G20 in person since 2019 – and is not expected in Florida. Instead, Foreign Minister Sergey Lavrov will lead the Russian delegation.",
+        "U. K. Prime Minister Andy Burnham has already said Putin, who faces an outstanding arrest warrant from the International Criminal Court , will not be invited to the 2027 summit in Manchester, England.",
+        "Whoever holds the presidency of the G20, which rotates annually, is responsible for the invites, and it is up to the current holder to open the meetings up to nonmembers and international bodies as they choose. The U. S. , for example, did not invite South Africa after President Donald Trump made baseless accusations that the South African government allowed “ white genocide ” to take place. The U. S. administration then invited Poland and supports its inclusion in the group.",
+        "Given that it is taking place amid a time of disunity among many of the members, it will be interesting to see whether the G20 can produce a communique at the end of the event. It usually does, but that can’t be taken for granted. The communique is a nonbinding record of what the leaders agreed on and committed to do.",
+        "The Miami summit’s agenda is focused on deregulation to boost economic growth, energy abundance – which is a move away from previous summits’ focus on climate change – and innovation, emphasizing AI. Dropped was any discussion of inequality and debt sustainability, among other issues addressed in recent summits. A meeting on the sidelines between Trump and Chinese President Xi Jinping is expected.",
+        "There are some countries that are already viewing 2026 as a year of not much happening with the G20 summit , with the expectation that the U. K. will move the agenda forward next year when it assumes the presidency. The British are already working on their agenda and have consulted with the 2028 host, South Korea.",
+        "But there may be some positive impacts from the Florida summit. While the G20 is not a formal organization, it has suffered from mission creep over the years. In addition to the various working groups, the summits have also addressed a growing number of issues. There are also a number of so-called engagement groups on the sidelines, from business (the B20) to youth (the Y20). These are not part of the official G20, but they bring together a wide variety of other stakeholders to engage with G20 members.",
+        "The U. S. wants to narrow the G20’s work for ideological reasons – Trump and some other members of the administration are no fans of multilateralism. But by narrowing the scope of the summit dramatically, U. S. actions have prompted thinking over what the proper balance is between broad and narrow G20 agendas. The British have signaled that they are thinking about making the G20 less unwieldy without going as far as the U. S. has.",
+        "The heads of the IMF and the World Bank, which since the end of World War II have been at the heart of Western-led global financial governance, have been present at the G20 summits since their inception in the late 1990s.",
+        "Not inviting them to the Florida gathering is more a matter of signaling than substance. That said, the World Bank and IMF have been actively involved in some of the major working groups, and the G20 over the years has asked them and other international organizations, such as the OECD, to brief leaders, provide analysis and carry out some decisions.",
+        "Snubbing them at the G20 follows U. S. Treasury Secretary Scott Bessent’s decision not to attend the IMF and World Bank annual meetings in Thailand in October, which surprised many.",
+        "Under Trump, the U. S. has also pulled out of some United Nations bodies and refused to pay dues to others, and is lukewarm toward its NATO membership .",
+        "Most countries in the world see the value of cooperation, and are finding other ways to cooperate, as U. S. actions have weakened international bodies. They are strategizing their responses to U. S. actions: Do they agree with U. S. strategies, sit quietly and wait for change, push back, or find other ways to work together? Many nations are pursuing more than one of these approaches. For example, we are seeing an increase in U. S. trade partners signing deals with each other, in part as a means to diversify away from the United States. Canada and the EU recently concluded negotiations on a digital trade agreement ."
+      ],
+      "external": true,
+      "order": 16
+    },
+    {
+      "id": "nasa-basic-object-motion",
+      "title": "Basic Object Motion",
+      "dek": "We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. ",
+      "category": "科学",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-11T17:05:34.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location , from one point to another. And an object rotates, or changes its attitude . In general, the motion of any object involves both translation and rotation. The translations are in direct response to external forces. The rotations are in direct response to external torques or moments (twisting forces).",
+        "The motion of an aircraft is particularly complex because the rotations and translations are coupled together; a rotation affects the magnitude and direction of the aerodynamic forces which affects the translation. To understand and describe the motion of an aircraft, we usually try to break down the complex problem into a series of easier problems. We can, for instance, assume that the aircraft translates from one point to another as if all the mass of the aircraft were collected into a single point called the center of gravity.",
+        "We can describe the motion of the center of gravity by using Newton’s laws of motion. There are four forces acting on the aircraft; the lift, drag, thrust, and weight. Depending on the relative magnitudes and directions of these forces, the aircraft climbs (increases in altitude), dives (decreases in altitude), or banks (rolls to one side and turns). The magnitude of the aerodynamic forces depends on the attitude of the aircraft during the translations. The attitude depends on the rotations about the center of gravity. A rotation is caused by a force being applied, at some distance from the center of gravity.",
+        "When the aircraft is trimmed, rotations caused by several forces are balanced and the aircraft does not rotate."
+      ],
+      "external": true,
+      "order": 17
+    },
+    {
+      "id": "nasa-news-basic-object-motion",
+      "title": "Basic Object Motion",
+      "dek": "We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. ",
+      "category": "科学",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-11T17:05:34.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location , from one point to another. And an object rotates, or changes its attitude . In general, the motion of any object involves both translation and rotation. The translations are in direct response to external forces. The rotations are in direct response to external torques or moments (twisting forces).",
+        "The motion of an aircraft is particularly complex because the rotations and translations are coupled together; a rotation affects the magnitude and direction of the aerodynamic forces which affects the translation. To understand and describe the motion of an aircraft, we usually try to break down the complex problem into a series of easier problems. We can, for instance, assume that the aircraft translates from one point to another as if all the mass of the aircraft were collected into a single point called the center of gravity.",
+        "We can describe the motion of the center of gravity by using Newton’s laws of motion. There are four forces acting on the aircraft; the lift, drag, thrust, and weight. Depending on the relative magnitudes and directions of these forces, the aircraft climbs (increases in altitude), dives (decreases in altitude), or banks (rolls to one side and turns). The magnitude of the aerodynamic forces depends on the attitude of the aircraft during the translations. The attitude depends on the rotations about the center of gravity. A rotation is caused by a force being applied, at some distance from the center of gravity.",
+        "When the aircraft is trimmed, rotations caused by several forces are balanced and the aircraft does not rotate."
+      ],
+      "external": true,
+      "order": 18
+    },
+    {
+      "id": "nasa-motion-of-free-falling-object",
+      "title": "Motion of Free Falling Object",
+      "dek": "An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. ",
+      "category": "科学",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-11T17:04:57.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of motion. With algebra we can solve for the acceleration of a free falling object. The acceleration is constant and equal to the gravitational acceleration g which is 9. 8 meters per square second at sea level on the Earth. The weight, size, and shape of the object are not a factor in describing a free fall. In a vacuum, a beach ball falls with the same acceleration as an airliner.",
+        "Knowing the acceleration, we can determine the velocity and location of any free falling object at any time using the following equations.",
+        "where a is the acceleration, V is the velocity, and X is the displacement from an initial location. If the object falls through the atmosphere, there is an additional drag force acting on the object and the physics involved with describing the motion of the object is more complex.",
+        "Here is a table of calculated acceleration (meters per second squared), velocity (meters per second), and displacement (meters) at 1 second intervals.",
+        "Notice that the acceleration is a constant, the velocity increases linearly, and the location increases quadratically.",
+        "The remarkable observation that all free falling objects fall at the same rate was first proposed by Galileo, nearly 400 years ago. Galileo conducted experiments using a ball on an inclined plane to determine the relationship between the time and distance traveled. He found that the distance depended on the square of the time and that the velocity increased as the ball moved down the incline. The relationship was the same regardless of the mass of the ball used in the experiment. The story that Galileo demonstrated his findings by dropping two cannon balls off the Leaning Tower of Pisa is just a legend. However, if the experiment had been attempted, he would have observed that one ball hit before the other!",
+        "Falling cannon balls are not actually free falling – they are subject to air resistance and would fall at different terminal velocities."
+      ],
+      "external": true,
+      "order": 19
+    },
+    {
+      "id": "nasa-news-motion-of-free-falling-object",
+      "title": "Motion of Free Falling Object",
+      "dek": "An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. ",
+      "category": "科学",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-11T17:04:57.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its motion is described by Newton’s second law of motion. With algebra we can solve for the acceleration of a free falling object. The acceleration is constant and equal to the gravitational acceleration g which is 9. 8 meters per square second at sea level on the Earth. The weight, size, and shape of the object are not a factor in describing a free fall. In a vacuum, a beach ball falls with the same acceleration as an airliner.",
+        "Knowing the acceleration, we can determine the velocity and location of any free falling object at any time using the following equations.",
+        "where a is the acceleration, V is the velocity, and X is the displacement from an initial location. If the object falls through the atmosphere, there is an additional drag force acting on the object and the physics involved with describing the motion of the object is more complex.",
+        "Here is a table of calculated acceleration (meters per second squared), velocity (meters per second), and displacement (meters) at 1 second intervals.",
+        "Notice that the acceleration is a constant, the velocity increases linearly, and the location increases quadratically.",
+        "The remarkable observation that all free falling objects fall at the same rate was first proposed by Galileo, nearly 400 years ago. Galileo conducted experiments using a ball on an inclined plane to determine the relationship between the time and distance traveled. He found that the distance depended on the square of the time and that the velocity increased as the ball moved down the incline. The relationship was the same regardless of the mass of the ball used in the experiment. The story that Galileo demonstrated his findings by dropping two cannon balls off the Leaning Tower of Pisa is just a legend. However, if the experiment had been attempted, he would have observed that one ball hit before the other!",
+        "Falling cannon balls are not actually free falling – they are subject to air resistance and would fall at different terminal velocities."
+      ],
+      "external": true,
+      "order": 20
+    },
+    {
+      "id": "nasa-free-fall-without-air-resistance",
+      "title": "Free Fall without Air Resistance",
+      "dek": "An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. ",
+      "category": "科学",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-11T17:04:40.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/"
+      },
+      "cover": "bulb",
+      "accent": "yellow",
+      "paragraphs": [
+        "An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g :",
+        "the value of g is 9. 8 meters per square second on the surface of the earth. The gravitational acceleration g decreases with the square of the distance from the center of the earth. But for many practical problems, we can assume this factor to be a constant. An object that moves because of the action of gravity alone is said to be free falling . If the object falls through the atmosphere, there is an additional drag force acting on the object and the physics involved with the motion of the object is more complex.",
+        "The motion of any moving object is described by Newton’s second law of motion, force F equals mass m times acceleration a :",
+        "We can do a little algebra and solve for the acceleration of the object in terms of the net external force and the mass of the object:",
+        "For a free falling object, the net external force is just the weight of the object:",
+        "The acceleration of the object equals the gravitational acceleration. The mass, size, and shape of the object are not a factor in describing the motion of the object. So all objects, regardless of size or shape or weight, free fall with the same acceleration. In a vacuum, a beach ball falls at the same rate as an airliner. Knowing the acceleration, we can determine the velocity and location of any free falling object at any time.",
+        "The remarkable observation that all free falling objects fall with the same acceleration was first proposed by Galileo Galilei nearly 400 years ago. Galileo conducted experiments using a ball on an inclined plane to determine the relationship between the time and distance traveled. He found that the distance depended on the square of the time and that the velocity increased as the ball moved down the incline. The relationship was the same regardless of the mass of the ball used in the experiment. The experiment was successful because he was using a ball for the falling object and the friction between the ball and the plane was much smaller than the gravitational force.",
+        "He also used a very shallow incline, so the velocity was small and the drag on the ball was very small compared to the gravitational force. (The story that Galileo demonstrated his findings by dropping two cannon balls off the Leaning Tower of Pisa is just a legend. )"
+      ],
+      "external": true,
+      "order": 21
+    },
+    {
+      "id": "nasa-news-free-fall-without-air-resistance",
+      "title": "Free Fall without Air Resistance",
+      "dek": "An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. ",
+      "category": "科学",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-11T17:04:40.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/"
+      },
+      "cover": "bulb",
+      "accent": "yellow",
+      "paragraphs": [
+        "An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravitational acceleration g :",
+        "the value of g is 9. 8 meters per square second on the surface of the earth. The gravitational acceleration g decreases with the square of the distance from the center of the earth. But for many practical problems, we can assume this factor to be a constant. An object that moves because of the action of gravity alone is said to be free falling . If the object falls through the atmosphere, there is an additional drag force acting on the object and the physics involved with the motion of the object is more complex.",
+        "The motion of any moving object is described by Newton’s second law of motion, force F equals mass m times acceleration a :",
+        "We can do a little algebra and solve for the acceleration of the object in terms of the net external force and the mass of the object:",
+        "For a free falling object, the net external force is just the weight of the object:",
+        "The acceleration of the object equals the gravitational acceleration. The mass, size, and shape of the object are not a factor in describing the motion of the object. So all objects, regardless of size or shape or weight, free fall with the same acceleration. In a vacuum, a beach ball falls at the same rate as an airliner. Knowing the acceleration, we can determine the velocity and location of any free falling object at any time.",
+        "The remarkable observation that all free falling objects fall with the same acceleration was first proposed by Galileo Galilei nearly 400 years ago. Galileo conducted experiments using a ball on an inclined plane to determine the relationship between the time and distance traveled. He found that the distance depended on the square of the time and that the velocity increased as the ball moved down the incline. The relationship was the same regardless of the mass of the ball used in the experiment. The experiment was successful because he was using a ball for the falling object and the friction between the ball and the plane was much smaller than the gravitational force.",
+        "He also used a very shallow incline, so the velocity was small and the drag on the ball was very small compared to the gravitational force. (The story that Galileo demonstrated his findings by dropping two cannon balls off the Leaning Tower of Pisa is just a legend. )"
+      ],
+      "external": true,
+      "order": 22
+    },
+    {
+      "id": "nasa-falling-object-with-air-resistance",
+      "title": "Falling Object with Air Resistance",
+      "dek": "An object that is falling through the atmosphere is subjected to two external forces. ",
+      "category": "科学",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-11T17:04:24.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the gravitational acceleration g :",
+        "The value of g is 9. 8 meters per square second on the surface of the earth. The gravitational acceleration decreases with the square of the distance from the center of the earth. But for most practical problems in the atmosphere, we can assume this factor is constant. If the object were falling in a vacuum, this would be the only force acting on the object. But in the atmosphere, the motion of a falling object is opposed by the aerodynamic drag. The drag equation tells us that drag D is equal to a drag coefficient Cd times one half the air density rho (ρ) times the velocity V squared times a reference area A on which the drag coefficient is based:",
+        "On the figure at the top, and in the equation below, the density is expressed by the Greek symbol “rho”. The symbol looks like a script “p”. This is the standard symbol used by aeronautical engineers.",
+        "The motion of any moving object can be described by Newton’s second law of motion, force F equals mass m times acceleration a :",
+        "We can do a little algebra and solve for the acceleration of the object in terms of the net external force and the mass of the object:",
+        "Weight and drag are forces which are vector quantities. The net external force is then equal to the difference of the weight and the drag forces:",
+        "The drag force depends on the square of the velocity. So as the body accelerates its velocity and the drag increase. It quickly reaches a point where the drag is exactly equal to the weight. When drag is equal to weight, there is no net external force on the object, and the acceleration becomes zero. The object then falls at a constant velocity as described by Newton’s first law of motion. The constant velocity is called the terminal velocity."
+      ],
+      "external": true,
+      "order": 23
+    },
+    {
+      "id": "nasa-news-falling-object-with-air-resistance",
+      "title": "Falling Object with Air Resistance",
+      "dek": "An object that is falling through the atmosphere is subjected to two external forces. ",
+      "category": "科学",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2026-12-12",
+      "publishedAt": "2026-12-11T17:04:24.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weight W to be equal to the mass m of the object times the gravitational acceleration g :",
+        "The value of g is 9. 8 meters per square second on the surface of the earth. The gravitational acceleration decreases with the square of the distance from the center of the earth. But for most practical problems in the atmosphere, we can assume this factor is constant. If the object were falling in a vacuum, this would be the only force acting on the object. But in the atmosphere, the motion of a falling object is opposed by the aerodynamic drag. The drag equation tells us that drag D is equal to a drag coefficient Cd times one half the air density rho (ρ) times the velocity V squared times a reference area A on which the drag coefficient is based:",
+        "On the figure at the top, and in the equation below, the density is expressed by the Greek symbol “rho”. The symbol looks like a script “p”. This is the standard symbol used by aeronautical engineers.",
+        "The motion of any moving object can be described by Newton’s second law of motion, force F equals mass m times acceleration a :",
+        "We can do a little algebra and solve for the acceleration of the object in terms of the net external force and the mass of the object:",
+        "Weight and drag are forces which are vector quantities. The net external force is then equal to the difference of the weight and the drag forces:",
+        "The drag force depends on the square of the velocity. So as the body accelerates its velocity and the drag increase. It quickly reaches a point where the drag is exactly equal to the weight. When drag is equal to weight, there is no net external force on the object, and the acceleration becomes zero. The object then falls at a constant velocity as described by Newton’s first law of motion. The constant velocity is called the terminal velocity."
+      ],
+      "external": true,
+      "order": 24
+    },
+    {
+      "id": "conversation-the-ai-policy-of-the-conversation-u-s",
+      "title": "The AI Policy of The Conversation U.S.",
+      "dek": "At The Conversation U. S. , our work is always a human-centered collaboration between editors and researchers. ",
+      "category": "科技",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T14:01:32.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/the-ai-policy-of-the-conversation-u-s-299032"
+      },
+      "cover": "bulb",
+      "accent": "blue",
+      "paragraphs": [
+        "At The Conversation U. S. , our work is always a human-centered collaboration between editors and researchers. We do not use AI to create editorial content, and we enforce the following guidelines across our workflow:",
+        "Drafting and Editing: We prohibit authors and editors from using AI to write or edit drafts.",
+        "Research and Ideation: We permit editors to use LLMs as support tools for background research, finding experts, data analysis and headline brainstorming – always with human judgment and oversight.",
+        "Author Disclosure: We ask that authors disclose any use of AI tools for research or other support tasks, such as finding links to primary material or brainstorming. We also ask authors to rigorously fact-check the result of these tools. All AI-assisted work is subject to editorial approval. Headlines: Editors may use AI-assisted tools to workshop potential headline ideas or phrases, but these always must be reviewed and edited by the editor before publication.",
+        "Translations: We allow AI tools to assist with initial translations, provided every draft undergoes full review and verification by a qualified human translator.",
+        "Photography and Illustration: We prioritize visuals created by real people. When synthetic or AI-supplemented imagery is occasionally used, it must be vetted by managers and explicitly labeled.",
+        "Audio and Video Production: We do not use AI to produce scripts, images, audio or videos, although we may use AI on occasion to match human-produced imagery with human-written video scripts.",
+        "Technology changes regularly, and so we regularly review these policies and reserve the right to change them. Any modifications will be clearly communicated."
+      ],
+      "external": true,
+      "order": 25
+    },
+    {
+      "id": "conversation-why-blaming-unvaccinated-rural-communities-for-the-measles",
+      "title": "Why blaming unvaccinated rural communities for the measles outbreak misses the problem – and maybe even the solution",
+      "dek": "The United States is experiencing its largest measles outbreak since 1991, with 6,943 confirmed cases as of Dec. 3, 2026. The U. ",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T13:27:15.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/why-blaming-unvaccinated-rural-communities-for-the-measles-outbreak-misses-the-problem-and-maybe-even-the-solution-298125"
+      },
+      "cover": "books",
+      "accent": "blue",
+      "paragraphs": [
+        "The United States is experiencing its largest measles outbreak since 1991, with 6,943 confirmed cases as of Dec. 3, 2026. The U. S. has also experienced 17 measles deaths this year, although this number itself has been controversial .",
+        "Where did all of these cases come from, and how did this situation get so bad?",
+        "Federal health officials have blamed the rise of measles on specific segments of the U. S. population. Dr. Erica Schwartz, who became the director of the Centers for Disease Control and Prevention in August 2026, said in a public lecture on Dec. 5 that what’s fueling the epidemic is communities “ that have not traditionally gotten vaccinated, period .”",
+        "The communities Schwartz refers to include many of my patients. I am a primary care provider practicing in rural New York state, in Amish and Plain Anabaptist communities, which are among those most misunderstood in the context of this measles outbreak. I’m also a public health researcher who studies how communication and trust shape health outcomes among rural populations.",
+        "It is true that a huge proportion of cases in the current national outbreak comes from these Amish and Plain Anabaptist communities . But ascribing this fact to a blanket refusal to vaccinate is an oversimplification that obscures the many reasons – such as misinformation and disinformation and lack of access to healthcare, transportation and other services – that may lead people in these communities to forgo vaccines.",
+        "In my view, the steps required to effectively engage with Amish and Plain Anabaptist families are exactly the ones that could revive a sense of trust in public health more broadly.",
+        "Pennsylvania, Wisconsin, Ohio, Indiana, Minnesota and New York are among the states with the highest number of confirmed measles cases in the country. Pennsylvania has been hit the hardest, with 1,864 cases and nine deaths as of Dec. 9.",
+        "All of these states, most notably Pennsylvania, have large Amish and Plain Anabaptist populations .",
+        "“Plain” communities are a subset of Anabaptist faith groups that live “plainly” – that is, largely without modern conveniences such as electricity, indoor plumbing and motor vehicles. Anabaptism is a Protestant Christian denomination, centered on the core tenants of forgiveness and adult baptism , that originated in Europe in the 16th century. The Amish are Anabaptists, as are Mennonites and Hutterites .",
+        "Popular culture’s fascination with these groups has generated some misconceptions around their cultural practices, particularly relating to health beliefs. There’s no sweeping dictum forbidding modern healthcare. In reality, each individual Amish and Plain Anabaptist community creates its own set of rules , called an Ordnung, that governs everything from whether pants can have zippers to whether and when children can get vaccines. These rules can differ widely.",
+        "In fact, while vaccination rates in some Amish and Plain Anabaptist communities are much lower than in the general population , others readily vaccinate when presented with the opportunity.",
+        "This variability in vaccination rates is not unique to Amish and Plain Anabaptists. It is present in rural communities across the country overall.",
+        "Vaccination rates with the measles, mumps and rubella, or MMR, vaccine have been steadily declining over the past six to seven years in the wake of the COVID-19 pandemic – a phenomenon widely blamed on rising mistrust around public health interventions. But in fact, vaccination rates across the U. S. were already variable , with some of the lowest uptake in rural and underserved areas.",
+        "Here, too, the assumption that, overall, people in rural areas simply don’t want to be vaccinated does not hold up. The number of people in rural communities who report feeling hesitant to vaccinate or skeptical of vaccines is only slightly larger than in urban communities.",
+        "This suggests that what’s keeping vaccine rates low in rural communities and, by extension, in Amish and Plain Anabaptist communities isn’t so much disinterest but rather a relative lack of access to vaccines. For example, driving an hour, one way, to get a vaccine from a stranger, at a strange facility, presents significant barriers that amplify baseline skepticism.",
+        "I believe this discrepancy offers an opportunity for innovation and improvement.",
+        "Based on my experience caring for rural people, particularly Amish and Plain Anabaptist people, trust makes the difference in someone choosing whether to accept an intervention – especially vaccination.",
+        "I’m not referring to an abstract trust in the principles of science and medicine, but a more intimate kind of trust, built through interpersonal connection and collaboration . Establishing that trust requires cultivating relationships , one on one, with members of a given community.",
+        "In my clinical practice, I deliver primary care in families’ homes. It takes months to build a relationship with each person. My work starts from the moment I drive down the back roads to a farmhouse. Children walking home from school know my car, sawyers wave from the mill, and I am typically greeted by no less than three generations of a family before I reach the front door. The strength of these relationships directly determines how seriously these people consider my counsel.",
+        "When parts or all of these communities are choosing not to vaccinate, it is often because they don’t feel a rapport with clinicians, public health representatives or anyone who is trying to tell them what to do without getting to know them first.",
+        "That’s a process that takes time and resources, and that harks back to a more traditional “shoeleather” approach to public health – based not on modern media campaigns, electronic surveys or even phone calls but on understanding a community’s worldview and directly engaging with it.",
+        "In public health parlance, practitioners like me who have established close relationships within communities that tend to be closed to outsiders are often called “ trust brokers .” This group also includes neighbors, drivers, contractors and even people who have gotten to know their Plain Anabaptist neighbors at the local farm stand by shopping there every week.",
+        "Being accepted as a presence within the community allows such people to share health information, watch for outbreaks and bring in interventions like vaccines.",
+        "It’s easy to imagine that the Amish and Plain Anabaptist communities that broadly opt out of modern life require a specific, meticulously crafted approach. But though these communities can seem foreign to most Americans from the outside, in reality the interpersonal connections they seek are no different than those sought by any other community."
+      ],
+      "external": true,
+      "order": 26
+    },
+    {
+      "id": "conversation-domestic-violence-survivors-need-housing-and-legal-support",
+      "title": "Domestic violence survivors need housing and legal support, yet popular family justice centers rely heavily on police involvement that can backfire",
+      "dek": "The holidays are not joyful for every family. For many survivors of intimate partner violence, the holidays can be more dangerous because of financial and family pressures,…",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T13:18:28.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/domestic-violence-survivors-need-housing-and-legal-support-yet-popular-family-justice-centers-rely-heavily-on-police-involvement-that-can-backfire-297351"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "The holidays are not joyful for every family. For many survivors of intimate partner violence, the holidays can be more dangerous because of financial and family pressures, as well as simply more time with their abuser.",
+        "Holidays are therefore a time when survivors seek help. But the help on offer is not always the help that is needed.",
+        "That includes the sites known as family justice centers.",
+        "With a promise of making it easier for survivors of intimate partner violence to get the broad range of services they need in one place, the first family justice center opened its doors in 2002 in San Diego .",
+        "Family justice centers are not the traditional shelters open to victims of intimate partner violence. Those shelters are typically privately run and provide emergency housing as well as other services, including counseling, support groups, children’s programs and help with navigating legal and welfare systems.",
+        "Unlike traditional shelters, the family justice center model offers the services of staff from both private and public agencies, including representatives from police departments and prosecutor’s offices.",
+        "The model has quickly gained popularity, assisted by grants from the U. S. Department of Justice’s Office on Violence Against Women , among other government institutions and private foundations.",
+        "Congress named family justice centers a funding priority in 2005 . There are now more than 150 of them across the United States and 300 worldwide.",
+        "I am a lawyer and advocate with more than a decade of experience representing survivors of intimate partner violence. I also direct the Gender Justice Workshop at the University of Arizona , where I supervise law students in representing survivors and conducting research on best practices for supporting those experiencing intimate partner violence.",
+        "I understand the appeal of the family justice center model. But there are few studies that rigorously analyze its effectiveness .",
+        "It may actually worsen the situation that survivors face.",
+        "Survivors need a safe and welcoming place to live, with their children if they have them, that allows them to be in charge of their own decisions . They also need a way to pay for daily needs, such as food, housing and utilities.",
+        "Many need a lawyer to get a protection order, custody or a divorce, and many need medical care and counseling to recover and plan for their safety.",
+        "Just as important, survivors need to be in charge of their own decisions.",
+        "Nearly all centers have a law enforcement partner on-site, such as the Guilford County Family Justice Center in Greensboro, North Carolina, or the Spokane Family Justice Center in Washington State. A 2018 federal review of 52 centers found that only 12 had no law enforcement or district attorney partner there.",
+        "But adding law enforcement to the mix at the centers may be counterproductive.",
+        "The most widely cited writing on the effectiveness of the centers comes from their founders and the organization that promotes them , and it relies mostly on anecdotes and client testimony.",
+        "But there is rigorous, peer-reviewed research on the centers that shows that simply locating law enforcement on the premises with other services is likely to cause a chilling effect for survivors.",
+        "In other words, many survivors will choose not to go to a center because of the presence of law enforcement.",
+        "This is particularly true for survivors who may be undecided about or unwilling to engage with the criminal legal system . This group includes survivors of color; immigrants, particularly if undocumented; members of the LGBTQ+ community; survivors whose abusive partners are in law enforcement, the military, or veterans; survivors who use illegal substances, struggle with addiction or face outstanding arrest warrants; and survivors who have experienced police brutality or come from communities that have experienced it.",
+        "Another issue is that survivors who visit a family justice center without understanding the risks of law enforcement involvement may unexpectedly face consequences that jeopardize their well-being, safety and economic stability.",
+        "This includes financial hardship when the abuser is incarcerated or placed in deportation proceedings, or eviction from a home after police involvement. It also includes the possibility of a child protection case being brought against the survivor, potentially resulting in the removal of their children from their custody on the grounds of “failure to protect.”",
+        "This is because many professionals at these centers, including police, prosecutors and medical providers, must report suspected abuse of children or exposure of children to domestic violence to child welfare agencies or the police .",
+        "Legal scholar Jane Stoever warns that low-income women and women of color face the greatest risk, because they have the greatest need for shelter, financial support and counseling services. They are also most often affected by laws that punish a parent for what state workers see as a failure to protect their child or children."
+      ],
+      "external": true,
+      "order": 27
+    },
+    {
+      "id": "conversation-why-your-holiday-memories-keep-changing-and-how-misremembe",
+      "title": "Why your holiday memories keep changing – and how misremembering together can be a gift",
+      "dek": "The roast is carved, the green beans are making their way around the table, and your brother, with a mouthful of mashed potatoes, says, “Remember the year the yams caught fire?”",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T13:16:35.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/why-your-holiday-memories-keep-changing-and-how-misremembering-together-can-be-a-gift-296119"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "The roast is carved, the green beans are making their way around the table, and your brother, with a mouthful of mashed potatoes, says, “Remember the year the yams caught fire?”",
+        "The fire alarm wailing. Mom shouting in one breath, “Don’t open the door!” and “My good pan!” Grandma shooing away the smoke with a dish towel. Dad rushing over with the fire blanket and tripping over the dog. Your brother filming the entire fiasco on his phone. Dinner literally went up in flames.",
+        "But then Mom pipes up. She says it wasn’t the yams, it was the rolls. Your brother says he didn’t even have a phone back then. Dad insists he never, in his life, tripped over anything. And Grandma very gently reminds you that you weren’t at the holiday meal that year. You were upstairs with the flu.",
+        "But you can see it. The thick smoke. The checkered towel. Your dad on the floor with Buddy licking his ego. It doesn’t feel like a story you heard but rather an experience you lived. What’s going on with your memory?",
+        "People like to think of their holiday memories as snapshots they can pull out of storage and revisit. As an experimental psychologist who studies memory , I can tell you that memory doesn’t work that way. The human mind doesn’t make static records of the past that can be accessed and replayed.",
+        "Each time you remember, you reconstruct that memory anew . Your brain pieces together the fragments of experience that remain and unconsciously fills in the gaps with what you know about how things usually go, details you’ve picked up elsewhere, and your current state of mind, mood and goals. You build a story that feels like a single, seamless memory.",
+        "Because each of these factors is always changing, today you’ll remember the past differently – if ever so slightly – from how you remembered it yesterday, and differently from how you’ll remember it tomorrow.",
+        "Holiday memories can feel made for sharing. But to tell others, you need to transform the raw sensory sights and sounds and smells of your holidays into words – and words can capture only so much. So, people downsize. This pruning step has consequences for memory. People later remember their own spoken descriptions better than the original experience. Psychologists call this phenomenon verbal overshadowing .",
+        "The warm cinnamon notes mingled with a hint of clove in your aunt’s homemade apple pie and the after-dinner debate about whether kindergartners should have the right to vote gets retold in the office as: “The holidays were nice. The family came in. We argued about politics and ate too much pie.” Later that week when the boss asks about your holiday, the exact taste of the filling and the details of the debate are gone. All that remains to tell is the stripped-down version.",
+        "People also shape their holiday stories to fit their audience. In his retelling to friends, Cousin Eddy may take a good deal of creative liberty describing the New Year’s Eve he “borrowed” his dad’s ’67 Chevelle to pick up some eggnog and got pulled over for driving the wrong way down a one-way street. He wants to keep his audience entertained.",
+        "These tunings, however, have implications for what Cousin Eddy will later remember. Anytime people revamp the past, they’re more likely to later remember things in line with the revised versions rather than the original. Psychologists call this phenomenon the saying-is-believing effect . The more someone shares an amendment, the more likely they are to believe their own distortions.",
+        "It’s why Grandpa, after years of telling everyone the fire department came the year the yams caught fire, now believes it. People don’t just tell the stories they remember. They remember the stories they tell .",
+        "Retellings can even manufacture new memories of holidays you missed.",
+        "Each time your family tells the burned yams story, you picture the details in your head. Each retelling makes these images more vivid. The people and places in the story activate real memories of them that start to become associated with the scenario you’re imagining. The real melds with the imagined , and you come to believe you were there.",
+        "This glitch is called a source error: The memory feels experienced, so your brain labels it as experienced. The memory is real, but the source is wrong .",
+        "And reminiscing about the holidays is not a solo act. When people retell shared experiences with others, the group negotiates a collective version of the past. Consequently, individual memories are revised to become progressively more alike among group members.",
+        "You think you were there for the yams. But everyone else says no, you were out cold, under the covers. Yes, you slowly start to remember waking up to the fire alarm, feeling like you were hit by a bus.",
+        "And now – no matter what really happened – this is the story you’ll tell next time you reminisce about that holiday.",
+        "Last year at the holiday gathering when cousin Aya brought her new boyfriend, Remi, she gushed about how he was all the things she wanted in a partner: emotionally mature, financially stable, physically fit and someone who loved to travel.",
+        "This year Aya showed up solo. She said she knew from the beginning that she and Remi never had a chance. How could they? He’s an emotionally immature, penniless, out-of-shape homebody.",
+        "Was this the same Remi? Yes. Had Aya lost touch with reality? No. Her memory was a victim of a change bias. People retrospectively distort the past based on their own current knowledge, feelings and beliefs. These rewrites say more about how someone feels now than about what happened then .",
+        "If all this sounds like bad news, hear me out. Memory would not serve you well if it were a perfect archive.",
+        "Memory has bigger jobs , like connecting you to other people and helping you protect your psychological well-being. I’d argue that the real gauge of successful remembering is not accuracy but rather things such as the extent to which it’s nurtured your relationships or met your emotional needs.",
+        "When a family settles on one version of the yam fire, they aren’t failing at accuracy. They’re building a shared history that bonds everyone closer to one another."
+      ],
+      "external": true,
+      "order": 28
+    },
+    {
+      "id": "conversation-gen-z-has-its-own-age-divide-heres-why-it-matters-for-empl",
+      "title": "Gen Z has its own age divide – here’s why it matters for employers",
+      "dek": "Employers have been trying to figure out what Gen Z wants for years, and the answers given are often the same: flexibility, purpose, better communication from managers and…",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-11",
+      "publishedAt": "2026-12-11T13:16:21.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/gen-z-has-its-own-age-divide-heres-why-it-matters-for-employers-296450"
+      },
+      "cover": "books",
+      "accent": "blue",
+      "paragraphs": [
+        "Employers have been trying to figure out what Gen Z wants for years, and the answers given are often the same: flexibility, purpose, better communication from managers and space to grow.",
+        "The catch: Many members of Gen Z aren’t that young anymore. Roughly speaking, the term applies to people born between 1997 and 2012, which means the eldest are approaching their 30s. And now that they’ve been in the workforce a few years, some are already graduating to supervisory roles.",
+        "At the other end are young Gen Zers who are just starting their careers or finishing their studies. Despite being part of the same generation, they grew up in very different times. As a scholar of workplace culture and communication , I believe these two groups can have a hard time relating to each other.",
+        "A case in point is an older member of the Gen Z generation I recently spoke with. He has taken on a supervisory role at a midsize financial services company, with several younger workers reporting to him. When I asked him which generation he relates to most at work, his response didn’t surprise me.",
+        "“I probably relate more to the millennials,” he said. “Some of the younger Gen Z employees I supervise just had a very different experience growing up.”",
+        "One of his younger subordinates saw it a little differently.",
+        "“I relate to him a lot more than I thought I would,” he told me. “But I don’t think he can completely relate to what COVID-19 and some of the other things that happened during those years were like for us. Those were formative years for me.”",
+        "To further understand this divide, I surveyed hundreds of members of Gen Z across the age range in an online poll, posing two questions.",
+        "First, did they feel like they knew their own generation’s workplace preferences? About 60% answered no. Another 7% answered that they weren’t sure.",
+        "Second, did they feel like they knew their generation in general? I got roughly the same results, with 55% answering no, and just 2% saying that they weren’t sure.",
+        "There’s some independent research that suggests this disconnect may extend beyond my small poll. A 2026 Polish study of Gen X parents and their Gen Z adult children found that the latter’s descriptions of themselves differed notably from the broad generalizations applied to their generation. Similarly, a 2025 workplace study examining the broad stereotypes about Gen Z found that these perceptions can undermine relationships between Gen Z employees and members of other generations.",
+        "The first question to resolve is what is meant by the term “Gen Z.”",
+        "Generational delineations aren’t precise , and members of one generation shouldn’t be assumed to have the same experiences or values. The same applies to Gen Z.",
+        "Take those two employees, ages 29 and 21. When COVID-19 hit in 2020, the 29-year-old was around 23. He probably would have been graduating college or starting his career. The 21-year-old was 14 or 15. His high school years no doubt would have included distance learning, canceled extracurricular activities and friendships mainly maintained through screens.",
+        "They both experienced the same historic event, but at very different stages of life.",
+        "Younger Gen Zers are also entering a very different, and tougher, job market. The unemployment rate among recent college graduates, while still relatively low at 5. 2%, is higher and has risen faster than the rate for all college graduates or workers in general, according to a recent report by the Federal Reserve Bank of New York. What’s more, 42. 5% of recent college grads reported they were underemployed, up from around 39% in late 2022 – meaning they were working in jobs that typically don’t require a college degree.",
+        "These facts matter when people talk about what younger Gen Zers expect from work. Someone struggling to land a first professional job may approach stability, advancement, pay or even the value of a college degree differently from an older Gen Zer who entered the workforce several years earlier.",
+        "Another factor is technology. Older Gen Zers grew up watching smartphones and social media evolve. Younger Gen Zers came of age in a world already populated by them. Younger Gen Zers might now be experiencing artificial intelligence before ever hitting the professional world. Older Gen Zers are learning how to integrate AI into jobs that they’ve already been doing.",
+        "I see older Gen Zers as people straddling a generational borderland, like “Generation Jones” described younger baby boomers who had different formative experiences than the older members of their generation.",
+        "But as someone who has written before about the supposed split within Gen Z , based on nearly a decade of teaching members of the generation, I’ve noticed a lot more values in common than differences.",
+        "As one example, for 10 years I’ve had students rank the values they want in a leader. No matter what has changed in the world, attributes like kindness, communication skills and knowledge have remained important. My studies on Gen Z have shown similar consistency .",
+        "So I don’t think there’s enough evidence to support splitting all of Gen Z into two separate cohorts. But I believe the same traits show up differently, depending on where someone is in life and at what age.",
+        "First, employers need to understand that what they consider Gen Z traits might be something completely different. This tracks with guidance from the National Academies of Sciences, Engineering, and Medicine, which suggests that separating generational impact from age, life stage and historic context is extremely difficult . Other studies have also questioned how much attributing differences to generations can really tell employers about their employees.",
+        "Practically speaking, what might seem like a Gen Z trait might just be what it’s like to be 22 right now."
+      ],
+      "external": true,
+      "order": 29
+    }
+  ]
+}
