@@ -1,0 +1,1098 @@
+{
+  "generatedAt": "2026-12-16T08:23:02.695Z",
+  "date": "2026-12-16",
+  "failedSources": [],
+  "articles": [
+    {
+      "id": "nasa-aqua-satellite-eyes-punjab-fires",
+      "title": "Aqua Satellite Eyes Punjab Fires",
+      "dek": "Smoky skies have become routine in satellite imagery of northern India in recent decades, particularly from October to December. ",
+      "category": "科技",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T05:01:00.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/"
+      },
+      "cover": "pencil",
+      "accent": "orange",
+      "paragraphs": [
+        "Smoky skies have become routine in satellite imagery of northern India in recent decades, particularly from October to December. That’s the season when many farmers in Punjab and other states rush to burn off plant “stubble” after the rice harvest as they prepare to sow winter wheat. The practice contributes to pollution surges that can push particulate matter concentrations well above the amount considered safe, affecting hundreds of millions of people in the densely populated Indo-Gangetic Plain .",
+        "Remote-sensing scientists and other observers track the burning season every year using a range of satellites. Monitoring the 2026 burning season has been particularly illuminating, NASA researchers say, because of the changing orbit of NASA’s Aqua satellite. For nearly two decades, the nearly 25-year-old satellite observed fire activity daily at 1:35 p. m. local time. But starting in 2022, dwindling fuel supplies prevented flight engineers from correcting for atmospheric drag, leading to slight shifts in its orbit that have pushed passes progressively later into the afternoon . By 2026, its afternoon passes over Punjab occurred about two and a half hours later.",
+        "“The later timing allowed Aqua to observe many late-afternoon fires in 2026 that it would have missed in earlier years,” said Hiren Jethva , a NASA and Morgan State University researcher who has closely tracked fires in the region for more than a decade.",
+        "MODIS (Moderate Resolution Imaging Spectroradiometer), a sensor on Aqua, captured the images above and below at about 4 p. m. local time (10:30 Universal Time) on November 8, 2026. That date, which coincided with Diwali festivities, fell within the busiest week for crop burning in 2026, according to Jethva. The small, circular plumes topped with puffs of white smoke scattered throughout the image are signs of “fresh, undiluted and unmixed smoke,” he said.",
+        "Jethva’s calculations show that Aqua’s MODIS made about 41,500 fire detections in Punjab between October 1 and November 28, 2026, compared with 4,900 for VIIRS (Visible Infrared Imaging Radiometer Suite), a similar sensor on the NOAA-20 satellite that makes observations at about 1 p. m. The much higher counts from Aqua’s MODIS are the result of a trend toward later burning times by farmers in that state, Jethva said. (Owing to differences in the fire-detection capabilities of MODIS and VIIRS , Jethva uses a scaling relationship to convert MODIS observations to a VIIRS-like spatial resolution . )",
+        "Jethva emphasized that context is required to properly interpret fire counts from MODIS and VIIRS because these sensors capture fire activity only during select times of the day and don’t detect every fire. For a more complete picture of fire activity, he recommends considering a wide range of data sources. It’s important, for instance, to consider how fire activity varies hourly by using observations from geostationary satellites . And other satellites and sensors that track the area of farmland burned each season and how much smoke is in the air are important for assessing long-term trends in fire activity, he said.",
+        "“We were fortunate this year to have a rare glimpse of late-afternoon fires because of Aqua’s changing orbit,” Jethva said. “But fire counts from MODIS and VIIRS are just one piece of the puzzle.”"
+      ],
+      "external": true,
+      "order": 0
+    },
+    {
+      "id": "nasa-news-aqua-satellite-eyes-punjab-fires",
+      "title": "Aqua Satellite Eyes Punjab Fires",
+      "dek": "Smoky skies have become routine in satellite imagery of northern India in recent decades, particularly from October to December. ",
+      "category": "科技",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T05:01:00.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/"
+      },
+      "cover": "pencil",
+      "accent": "orange",
+      "paragraphs": [
+        "Smoky skies have become routine in satellite imagery of northern India in recent decades, particularly from October to December. That’s the season when many farmers in Punjab and other states rush to burn off plant “stubble” after the rice harvest as they prepare to sow winter wheat. The practice contributes to pollution surges that can push particulate matter concentrations well above the amount considered safe, affecting hundreds of millions of people in the densely populated Indo-Gangetic Plain .",
+        "Remote-sensing scientists and other observers track the burning season every year using a range of satellites. Monitoring the 2026 burning season has been particularly illuminating, NASA researchers say, because of the changing orbit of NASA’s Aqua satellite. For nearly two decades, the nearly 25-year-old satellite observed fire activity daily at 1:35 p. m. local time. But starting in 2022, dwindling fuel supplies prevented flight engineers from correcting for atmospheric drag, leading to slight shifts in its orbit that have pushed passes progressively later into the afternoon . By 2026, its afternoon passes over Punjab occurred about two and a half hours later.",
+        "“The later timing allowed Aqua to observe many late-afternoon fires in 2026 that it would have missed in earlier years,” said Hiren Jethva , a NASA and Morgan State University researcher who has closely tracked fires in the region for more than a decade.",
+        "MODIS (Moderate Resolution Imaging Spectroradiometer), a sensor on Aqua, captured the images above and below at about 4 p. m. local time (10:30 Universal Time) on November 8, 2026. That date, which coincided with Diwali festivities, fell within the busiest week for crop burning in 2026, according to Jethva. The small, circular plumes topped with puffs of white smoke scattered throughout the image are signs of “fresh, undiluted and unmixed smoke,” he said.",
+        "Jethva’s calculations show that Aqua’s MODIS made about 41,500 fire detections in Punjab between October 1 and November 28, 2026, compared with 4,900 for VIIRS (Visible Infrared Imaging Radiometer Suite), a similar sensor on the NOAA-20 satellite that makes observations at about 1 p. m. The much higher counts from Aqua’s MODIS are the result of a trend toward later burning times by farmers in that state, Jethva said. (Owing to differences in the fire-detection capabilities of MODIS and VIIRS , Jethva uses a scaling relationship to convert MODIS observations to a VIIRS-like spatial resolution . )",
+        "Jethva emphasized that context is required to properly interpret fire counts from MODIS and VIIRS because these sensors capture fire activity only during select times of the day and don’t detect every fire. For a more complete picture of fire activity, he recommends considering a wide range of data sources. It’s important, for instance, to consider how fire activity varies hourly by using observations from geostationary satellites . And other satellites and sensors that track the area of farmland burned each season and how much smoke is in the air are important for assessing long-term trends in fire activity, he said.",
+        "“We were fortunate this year to have a rare glimpse of late-afternoon fires because of Aqua’s changing orbit,” Jethva said. “But fire counts from MODIS and VIIRS are just one piece of the puzzle.”"
+      ],
+      "external": true,
+      "order": 1
+    },
+    {
+      "id": "phys-succession-begins-at-birth-how-the-gender-of-children-shap",
+      "title": "Succession begins at birth: How the gender of children shapes business decisions in Ethiopian businesses",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T04:40:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-succession-birth-gender-children-business.html"
+      },
+      "cover": "bulb",
+      "accent": "yellow",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "In rural Ethiopian family farms, the birth of a son was associated with an 8. 8-percentage-point increase in the probability of adopting at least one new agricultural technology; no statistically significant association was detected for daughters. The association was stronger in remote areas, consistent with the interpretation that succession norms favoring sons shape long-term investment.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "In family businesses, investing in the future also means envisioning who will carry on the business. This perspective is particularly important in microenterprises in developing countries, where family and business often overlap: family members provide the labor, make the decisions and pass the business down through generations. Expectations regarding heirs can therefore shape business decisions well before the handover takes place. And when these expectations favor male children, they can also affect the willingness to invest today in processes that influence the business's future development prospects.",
+        "This is the mechanism at the heart of a study published in Organization Science by Luisa Gagliardi, of the Department of Management and Technology at Bocconi University and a research fellow at ICRIOS (Invernizzi Center for Research on Innovation, Organization, Strategy, and Entrepreneurship), together with Salvatore Di Falco of the University of Geneva and Valerio Pelucco of LUISS. The study, titled \"Newborn Gender and Technology Adoption Among Rural Entrepreneurs in Ethiopian Family Firms,\" analyzes family-owned microenterprises operating in the Ethiopian agricultural sector.",
+        "The empirical context allows for a detailed analysis of how entrepreneurs react to the birth of a new heir and how the resulting changes in the pool of potential heirs influence their current decisions. The results, however, shed light on a broader organizational dynamic: the link between family structure, succession prospects and investment decisions.",
+        "The researchers tracked 734 Ethiopian families across three surveys conducted in 2013, 2016 and 2019. Their businesses exhibit the typical characteristics of family-owned microenterprises: few or no external employees, often informal management and a strong overlap between family assets, labor and responsibilities. The study examines whether the birth of a child—and in particular, the gender of the newborn—influences the likelihood of adopting new technologies.",
+        "In the most comprehensive analysis, the birth of a son is associated with an 8. 8-percentage-point increase in the probability of adopting at least one of the technologies considered. In contrast, the birth of a daughter does not appear to have a statistically significant effect."
+      ],
+      "external": true,
+      "order": 2
+    },
+    {
+      "id": "phys-immigration-creates-winners-and-losers-in-the-labor-market",
+      "title": "Immigration creates winners and losers in the labor market, and its effects depend on public policy",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "社会",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T04:00:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-immigration-winners-losers-labor-effects.html"
+      },
+      "cover": "books",
+      "accent": "blue",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Immigration’s average effects on wages and employment remain uncertain: capital owners and workers with complementary skills tend to gain, while workers competing for the same jobs may lose. Immigration accounted for 91% of Spain’s population growth from 1990 to 2023. Regularization and early work access for asylum seekers can improve labor market integration.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "The economic effects of immigration are more complex than public debate often suggests. Although there is no scientific consensus on the magnitude of its average impact on wages and employment, economic research shows that immigration generates benefits and costs that are unevenly distributed across different population groups. This is one of the main conclusions of a new report by the Universidad Carlos III de Madrid (UC3M) Observatory of New Trends, which reviews several decades of economic research on immigration.",
+        "The study, authored by three researchers from UC3M's Department of Economics—Jesús Fernández-Huertas Moraga, Luigi Minale and Jan Stuhler—analyzes how the effects of immigration depend not only on the number of people arriving in a country but also on migration policies and the conditions under which newcomers participate in society.",
+        "\"Research shows that people who own capital or housing, as well as workers whose skills complement those of newcomers, tend to benefit, whereas workers who compete directly for the same jobs—including earlier immigrants and those trying to enter the labor market—tend to bear the costs of wage or hiring adjustments,\" explains Fernández-Huertas Moraga, a co-author of the report.",
+        "\"In fact, in Spain, one of the positive effects of immigration occurs within households thanks to the entry of migrant women into the care and domestic service sectors. This has helped reduce the earnings penalties associated with motherhood, making it easier for many native-born women to return to the labor market sooner and access better jobs after having children. These benefits are partly explained by the low wages of immigrant women working in these sectors,\" he adds.",
+        "Beyond economic impacts, the report also highlights the strong demographic influence of immigration in Spain. In Spain, where the population is aging and birth rates are lower, immigration accounted for 91% of population growth between 1990 and 2023."
+      ],
+      "external": true,
+      "order": 3
+    },
+    {
+      "id": "phys-shoppers-turn-to-ai-for-gift-ideas-but-keep-the-final-deci",
+      "title": "Shoppers turn to AI for gift ideas, but keep the final decision personal",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科技",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T03:40:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-shoppers-ai-gift-ideas-decision.html"
+      },
+      "cover": "pencil",
+      "accent": "orange",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Consumers use AI to generate gift ideas and narrow their options, but tend to keep the final decision personal, especially when buying for someone close. They are more willing to delegate routine purchases, and trust in AI recommendations rests partly on perceived neutrality.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "To streamline their holiday shopping, some consumers are turning to artificial intelligence for help, even for traditionally personal purchases such as gifts for loved ones.",
+        "University of Mississippi marketing professor Nina Krey and her collaborators in the U. S. and Europe examined 75 previous marketing studies to gauge how consumers are using AI tools. Her conclusions , published in Psychology & Marketing , indicate that people are using AI for more than simple searches, asking the tools to take on functions people normally perform themselves or rely on others to provide.",
+        "\"I'll admit I leaned on AI quite a bit this year myself,\" Krey said. \"Over Black Friday weekend, I asked Claude to find suitable toys for my nephews.",
+        "\"However, what I didn't do was click straight through from its links. I went to the retailer's own website and did more research on my own before making a final decision.\"",
+        "A recent Visa survey found that 65% of consumers said they would let AI help with their holiday shopping, though 41% of them would not tell the recipient that AI helped select the gift."
+      ],
+      "external": true,
+      "order": 4
+    },
+    {
+      "id": "phys-pfas-free-textile-coating-proved-at-industrial-scale",
+      "title": "PFAS-free textile coating proved at industrial scale",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T03:20:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-pfas-free-textile-coating-industrial.html"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "by Marie-Luise Righi, Fraunhofer Institute for Silicate Research ISC",
+        "A water-based, PFAS-free hybrid polymer coating was applied to a 30 m roll of polyester at industrial scale. The coated fabric remained highly breathable and reached a water repellency rating of 4 out of 5 after 14 days of curing at 80 °C. Poor wash durability and long curing times remain barriers to production.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "PFAS are considered problematic due to their persistence and high mobility in the environment. They have been linked, among other things, to cancer and reduced fertility. The European Union is therefore tightening regulations governing their use. PFAS have been widely used in the textile industry to date: A 2024 report by the European Environment Agency estimates that approximately 35% of global PFAS demand comes from the textile industry. Several research approaches for PFAS-free coatings already exist. In practice, however, many fail due to limited durability on the fabric, the use of organic solvents, or volatile organic compounds that can be produced during manufacturing.",
+        "A research team at the Fraunhofer Institute for Silicate Research ISC has developed a water-based, PFAS-free coating as part of the EU project ZeroF that makes textiles water-repellent. For a coating trial on an industrial scale, the team coated a 30-meter-long and 1. 6-meter-wide piece of fabric.",
+        "In the ZeroF project, Fraunhofer ISC developed textile coatings based on inorganic-organic hybrid polymers. This special class of materials can be chemically adapted in a highly versatile manner to meet different requirements. A particular challenge in developing such new formulations is scaling them up from the laboratory to production scale.",
+        "\"As an institute for applied research, we can develop new materials in the lab, scale up their production to larger quantities, and test them on a production line in collaboration with industry partners,\" explains Professor Dr. Miriam M. Unterlass, director of the Fraunhofer Institute for Silicate Research ISC."
+      ],
+      "external": true,
+      "order": 5
+    },
+    {
+      "id": "phys-machine-learning-models-peek-behind-the-veil-into-the-micr",
+      "title": "Machine-learning models peek behind the veil into the microphysics of clouds",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "环境",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T03:00:04.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-machine-peek-veil-microphysics-clouds.html"
+      },
+      "cover": "wave",
+      "accent": "blue",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Machine learning trained on superdroplet simulations derives simplified representations of warm-cloud droplet coalescence and rain formation for Earth system models. Models trained on paired satellite images and radar profiles infer three-dimensional cloud structure from two-dimensional imagery.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "The scene deep within a cloud is like a crowded subway station. Tiny liquid droplets jostle like passengers as they get shoved by updrafts, yanked by turbulence and body-slammed by other droplets. These chaotic microscopic processes lead to rain—and they also create some of the biggest sources of uncertainty in Earth system models.",
+        "At Lawrence Livermore National Laboratory (LLNL), researchers are tying machine learning to detailed simulations and real-world data to fundamentally improve the way scientists represent clouds.",
+        "\"With our methods, it's almost like we can peek at a very detailed level inside of a cloud,\" said Emily de Jong, a Lawrence postdoctoral fellow. \"Improving models of clouds is really important for decision-making when it comes to preparing for severe weather events, protecting critical infrastructure and ensuring national security.\"",
+        "De Jong and colleagues model the droplets inside of clouds with the \"superdroplet method.\" It represents each collection of similar drops as a computational particle and solves physics equations for where that particle will move as the simulation steps forward in time. The model also accounts for more complicated processes, such as collisions between particles that form rain.",
+        "\"The atmosphere is not just a nice, viscous fluid moving around,\" said de Jong. \"There's actually a lot of chaotic, turbulent motions, and in particular in clouds, we have updrafts.\""
+      ],
+      "external": true,
+      "order": 6
+    },
+    {
+      "id": "phys-seagrass-meadows-rebound-when-given-a-break-from-turtle-gr",
+      "title": "Seagrass meadows rebound when given a break from turtle grazing",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T02:40:04.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-seagrass-meadows-rebound-turtle-grazing.html"
+      },
+      "cover": "bulb",
+      "accent": "yellow",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "At two sites in the Cocos (Keeling) Islands, seagrass recovered when protected from green turtle grazing for more than two years. Grazed seagrass had substantially less root and rhizome biomass, which supports regrowth. Grazing refuges could help depleted meadows recover while conserving turtles.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "New research from Edith Cowan University (ECU) has shown the remarkable recovery potential of seagrass meadows when given a reprieve from turtle grazing.",
+        "The study broadly examined seagrass meadows at the Cocos (Keeling) Islands (CKI)—a remote tropical coral reef atoll in the eastern Indian Ocean—following devastating declines.",
+        "The study, \"Turtle Herbivory Suppresses Seagrass Function but Reveals Recovery Potential in a Remote Coral Reef Atoll,\" is published in Ecology and Evolution .",
+        "Seagrass meadows are critically important marine ecosystems, providing food, shelter and nursery areas for a wide variety of marine life.",
+        "While marine heat waves and coastal development could account for some of the declines, community members at the CKI were concerned that intensive grazing from large green turtle populations was preventing seagrass recovery."
+      ],
+      "external": true,
+      "order": 7
+    },
+    {
+      "id": "scitechdaily-95-clinical-trials-reveal-just-3-diets-that-may-help-crohn",
+      "title": "95 Clinical Trials Reveal Just 3 Diets That May Help Crohn’s Disease",
+      "dek": "A review of 95 clinical trials found that just three diets, including the Mediterranean diet, showed promise for helping people with Crohn’s disease reach remission.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T01:33:58.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/95-clinical-trials-reveal-just-3-diets-that-may-help-crohns-disease/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "A review of 95 clinical trials found that just three diets, including the Mediterranean diet, showed promise for helping people with Crohn’s disease reach remission.",
+        "If you live with Crohn’s disease or ulcerative colitis, being told that diet matters only gets you so far. Can changing what you eat help bring a flare under control or prevent the next one?",
+        "UCLA Health researchers looked for answers in 95 clinical trials of diets that included solid foods. For ulcerative colitis, they found no strong evidence that any diet helped people reach or stay in remission, a period when symptoms ease or disappear.",
+        "Three diets showed promise for bringing Crohn’s disease into remission, although the researchers rated the certainty of the evidence as low to very low.",
+        "One was a fasting-mimicking diet, a low-calorie, plant-based eating plan that typically lasts just a few days and aims to reproduce some of the effects of intermittent fasting. Another approach, known as partial enteral nutrition, involves supplementing a healthy diet of solid foods with specialized liquid formulas.",
+        "The Mediterranean diet also showed promise. It emphasizes vegetables, fruits, whole grains, legumes, nuts, olive oil, and fish while limiting red meat and processed foods.",
+        "Once Crohn’s disease was in remission, though, eating less red meat didn’t reduce the risk of symptoms returning. Neither did cutting back on refined carbohydrates.",
+        "Scientists have spent decades exploring how diet might influence the course and severity of these two inflammatory bowel diseases. Growing interest among patients in how food affects digestive symptoms has helped fuel a recent surge in research. Of the 95 trials published through 2025 that the team included in its review, 59 took place in 2022 or later.",
+        "“Just like a diet, when it comes to diet research, quality matters more than quantity,” said Dr. Berkeley Limketkai, lead author of the review published in Clinical Gastroenterology and Hepatology and a gastroenterologist who directs clinical research at the Center for Inflammatory Bowel Diseases at UCLA Health. “While it is worth continuing to explore new diets, the field now needs to put more weight on testing the most promising ones in larger, well-designed studies.”",
+        "Many trials enrolled relatively few participants, and researchers varied widely in which diets they tested and how they designed their studies. Securing funding for nutrition research also remains a persistent challenge, Limketkai said.",
+        "“Diet research should be held to standards closer to those we expect in drug trials, with consistent study designs and ways of measuring results, so that findings can be compared and trusted,” Limketkai said. “We especially need more high-quality trials in ulcerative colitis to understand what role diet plays in that condition.”",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "Save my name, email, and website in this browser for the next time I comment.",
+        "Type above and press Enter to search. Press Esc to cancel."
+      ],
+      "external": true,
+      "order": 8
+    },
+    {
+      "id": "nasa-making-an-impact-johnson-recognizes-fall-2026-interns-and-",
+      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+      "dek": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience…",
+      "category": "科学",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T00:30:35.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/"
+      },
+      "cover": "bulb",
+      "accent": "yellow",
+      "paragraphs": [
+        "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration.",
+        "The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who dedicate their time to developing the next generation of NASA talent.",
+        "Hatler led shock testing of Orion’s pilot mortar assemblies, which deploy the pilot parachutes that pull out the spacecraft’s main parachutes for a safe splashdown. He developed test plans and procedures, prepared test fixtures, led a team of technicians and a quality assurance inspector, and analyzed data to verify that the hardware could withstand forces expected during flight. He completed the project ahead of schedule while meeting all technical requirements, helping advance hardware toward flight certification for Artemis III and beyond.",
+        "“This performance significantly exceeded expectations for an intern-level position, demonstrating technical competence, professional maturity, and ownership that directly supported Orion program critical path activities,” Hacker said.",
+        "Phan developed, implemented, and tested code and trajectory files used by the Artemis IV mission design team to assess an abort posture from a new lunar orbit. Her findings informed discussions across multiple Artemis program teams and working groups.",
+        "“Her analysis has been presented at several forums leading to the top of the Artemis program, and her findings are shaping the mission design for Artemis IV and beyond,” Brown said.",
+        "Reid supported critical thermal performance testing of the Spacesuit Water Membrane Evaporator and conducted market research to identify opportunities to improve cartridge manufacturing and mitigate risks. She researched materials, consulted manufacturers and a subject matter expert, and presented her findings to the team.",
+        "“What stands out most about LaDonna is her initiative and willingness to take on new challenges,” Ho said. “She consistently goes out of her way to find additional tasks, takes the initiative to get the training she needs, and works independently to figure things out.”",
+        "Grayson integrated a powered descent guidance algorithm for Blue Origin’s lunar lander into Copernicus, a software NASA uses to help with mission design, to improve the fidelity of trajectory simulations. She completed the project ahead of schedule while learning new software, programming, and optimization techniques. Her work is already supporting trajectory analyses for human landing systems.",
+        "“Her enthusiasm and curiosity stood out; she studied the relevant literature and consistently asked insightful questions,” her nomination read. “Bella is a team player who welcomes feedback. She is exceptionally capable, and we expect her to have a very successful career.”",
+        "Zhaohan Sun | Astronaut Health and Performance System Development",
+        "Sun helped prepare a NASA technology known as the ARC-ANGEL system, which was developed to offload a space suited test subject’s arms for human-in-the-loop evaluations in Johnson’s Active Response Gravity Offload System (ARGOS) facility. His contributions included designing and installing motor covers, updating software and firmware, and conducting tests to assess system safety and performance.",
+        "“Without his contributions, ARGOS evaluation would have been significantly delayed with a confidence level in system behavior much reduced,” Beck said.",
+        "Issa Alkhoury | Astronaut Health and Performance System Development"
+      ],
+      "external": true,
+      "order": 9
+    },
+    {
+      "id": "nasa-news-making-an-impact-johnson-recognizes-fall-2026-interns-and-",
+      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
+      "dek": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience…",
+      "category": "科学",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T00:30:35.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/"
+      },
+      "cover": "bulb",
+      "accent": "yellow",
+      "paragraphs": [
+        "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration.",
+        "The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who dedicate their time to developing the next generation of NASA talent.",
+        "Hatler led shock testing of Orion’s pilot mortar assemblies, which deploy the pilot parachutes that pull out the spacecraft’s main parachutes for a safe splashdown. He developed test plans and procedures, prepared test fixtures, led a team of technicians and a quality assurance inspector, and analyzed data to verify that the hardware could withstand forces expected during flight. He completed the project ahead of schedule while meeting all technical requirements, helping advance hardware toward flight certification for Artemis III and beyond.",
+        "“This performance significantly exceeded expectations for an intern-level position, demonstrating technical competence, professional maturity, and ownership that directly supported Orion program critical path activities,” Hacker said.",
+        "Phan developed, implemented, and tested code and trajectory files used by the Artemis IV mission design team to assess an abort posture from a new lunar orbit. Her findings informed discussions across multiple Artemis program teams and working groups.",
+        "“Her analysis has been presented at several forums leading to the top of the Artemis program, and her findings are shaping the mission design for Artemis IV and beyond,” Brown said.",
+        "Reid supported critical thermal performance testing of the Spacesuit Water Membrane Evaporator and conducted market research to identify opportunities to improve cartridge manufacturing and mitigate risks. She researched materials, consulted manufacturers and a subject matter expert, and presented her findings to the team.",
+        "“What stands out most about LaDonna is her initiative and willingness to take on new challenges,” Ho said. “She consistently goes out of her way to find additional tasks, takes the initiative to get the training she needs, and works independently to figure things out.”",
+        "Grayson integrated a powered descent guidance algorithm for Blue Origin’s lunar lander into Copernicus, a software NASA uses to help with mission design, to improve the fidelity of trajectory simulations. She completed the project ahead of schedule while learning new software, programming, and optimization techniques. Her work is already supporting trajectory analyses for human landing systems.",
+        "“Her enthusiasm and curiosity stood out; she studied the relevant literature and consistently asked insightful questions,” her nomination read. “Bella is a team player who welcomes feedback. She is exceptionally capable, and we expect her to have a very successful career.”",
+        "Zhaohan Sun | Astronaut Health and Performance System Development",
+        "Sun helped prepare a NASA technology known as the ARC-ANGEL system, which was developed to offload a space suited test subject’s arms for human-in-the-loop evaluations in Johnson’s Active Response Gravity Offload System (ARGOS) facility. His contributions included designing and installing motor covers, updating software and firmware, and conducting tests to assess system safety and performance.",
+        "“Without his contributions, ARGOS evaluation would have been significantly delayed with a confidence level in system behavior much reduced,” Beck said.",
+        "Issa Alkhoury | Astronaut Health and Performance System Development"
+      ],
+      "external": true,
+      "order": 10
+    },
+    {
+      "id": "scitechdaily-is-dopamine-secretly-changing-how-you-experience-time",
+      "title": "Is Dopamine Secretly Changing How You Experience Time?",
+      "dek": "By tracking dopamine during brain surgery, scientists have uncovered a clue to why our sense of time doesn’t always match the clock.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-16T00:22:10.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/is-dopamine-secretly-changing-how-you-experience-time/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "By tracking dopamine during brain surgery, scientists have uncovered a clue to why our sense of time doesn’t always match the clock.",
+        "Knowing when to respond in a conversation, keep a steady walking pace, or judge when to cross a busy street all depends on the brain’s ability to keep track of time, often without us realizing it.",
+        "Scientists are still working out how the brain makes these judgments, and a new study has traced part of the process to rapid changes in dopamine inside the human brain. The findings could help researchers better understand what happens when dopamine signaling is disrupted in conditions such as Parkinson’s disease, depression, and substance use disorder.",
+        "Dopamine is best known for its role in motivation, reward, and learning. A new study suggests it also plays a part in how accurately we perceive time. Published online ahead of print in the peer-reviewed journal Brain , the research offers a rare look at dopamine activity as the brain makes decisions.",
+        "The findings help connect dopamine activity with a basic part of everyday behavior. Senior study co-author Kenneth T. Kishida, the Boswell Presidential Chair of Neuroscience and Society at Wake Forest University, explained why understanding this relationship matters.",
+        "“This kind of research is really important for understanding the neural mechanisms underlying fundamental human behaviors,” he said. “If we don’t know how something works in the first place, then we can’t understand how disease changes it or what we should be aiming for in reversing those effects.”",
+        "Dopamine helps the brain learn which actions lead to rewards, but knowing what to do is only part of the equation. The brain must also work out when to act. Whether someone is walking without stumbling or responding at the right moment during a conversation, timing helps determine how successfully an action unfolds.",
+        "A research probe inserted into the brain of Parkinson’s patients undergoing brain surgery measured dopamine levels every 100ms over roughly 20 minutes. Wake Forest University’s Kenneth T. Kishida and his collaborators pioneered this technique, called fast-scan cyclic voltammetry in humans, in 2011. Kishida has found that dopamine levels affect how humans perceive how quickly time passes. Credit: 2026 Wake Forest University",
+        "“Part of the problem that needs to be solved in goal-driven challenges is the timing of events and actions that lead to the best outcomes,” Kishida said. “Dopamine seems to be involved in learning when to act and what the best action is.”",
+        "To observe dopamine during decision-making, the team worked with patients who had Parkinson’s disease and had already chosen to receive permanent deep brain stimulation electrodes. Parkinson’s progressively damages the dopamine system, while electrical stimulation can help relieve symptoms such as tremors. Because the patients were awake during the procedure, researchers could measure brain chemistry while they completed a simple timing exercise.",
+        "Participants first learned to distinguish between two durations, 500 milliseconds and 1,100 milliseconds, by watching a white circle flash on a black screen. They then completed a series of randomized trials:",
+        "The experiment lasted 15 to 20 minutes. A probe inserted into the brain measured dopamine levels every 100 milliseconds using fast-scan cyclic voltammetry, a technique Kishida and his collaborators pioneered in humans in 2011. The researchers also measured serotonin to check whether the differences in time perception were specific to dopamine fluctuations.",
+        "The Kishida lab had previously investigated how conditions such as depression and impulse control disorder affect Parkinson’s patients’ performance on the same timing task. This study goes further by measuring dopamine changes during the decision itself. Although the findings could eventually inform research into conditions such as depression and substance use disorder, the experiment directly examined patients with Parkinson’s disease.",
+        "The researchers now want to investigate whether dopamine also helps the brain follow rhythms. Parkinson’s can make movement difficult to coordinate, and some patients find that music or a metronome helps them maintain a steadier walking rhythm. Measuring dopamine during these activities could help explain why rhythmic rehabilitation works better for some patients than others."
+      ],
+      "external": true,
+      "order": 11
+    },
+    {
+      "id": "scitechdaily-scientists-turn-pancreatic-cancers-greatest-strength-again",
+      "title": "Scientists Turn Pancreatic Cancer’s Greatest Strength Against It",
+      "dek": "Scientists studying pancreatic cancer have uncovered a potential weakness in the very process that allows tumor cells to survive when cancer drugs disrupt their growth.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-15T23:11:56.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/scientists-turn-pancreatic-cancers-greatest-strength-against-it/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "Scientists studying pancreatic cancer have uncovered a potential weakness in the very process that allows tumor cells to survive when cancer drugs disrupt their growth.",
+        "Immunotherapy has had limited success against pancreatic cancer, yet researchers at Ohio State University may have found a way to make it more effective. Their approach exploits a survival mechanism that allows cancer cells to keep growing even when a drug cuts off their supply of essential materials.",
+        "In a study published in the November 19 issue of Molecular Cancer Therapeutics , researchers at The Ohio State University Comprehensive Cancer Center – Arthur G. James Cancer Hospital and Richard J. Solove Research Institute (OSUCCC – James) tested an experimental drug called HOSU-53, also known as JBZ-001 .",
+        "For cancer cells to multiply, they need a steady supply of building blocks to make DNA. HOSU-53 disrupts that supply by blocking an enzyme called DHODH. The drug, discovered and developed by a multidisciplinary team through Ohio State’s Drug Development Institute, showed antitumor activity in both human and nonhuman pancreatic cancer cells, though some tumors were more sensitive than others.",
+        "“Pancreatic cancer cells are remarkably adaptable. When we blocked one source of the materials they need to grow, some cells found another way to get them. By identifying and targeting that backup route, we may be able to design combination treatments that are harder for the cancer to escape,” said Shivam Vij, first author of the study and doctoral candidate in pharmaceutical sciences at The Ohio State University.",
+        "The researchers discovered that cancer cells could use a transport protein called SLC29A1 to draw similar DNA building blocks from their surroundings. Blocking this protein alongside DHODH put the cells under considerable stress, slowing tumor growth and reducing the spread of cancer in preclinical models.",
+        "Crucially, the combination also increased immune activity in and around tumors and improved their response to anti-PD-1, an immunotherapy that helps the immune system attack cancer. The researchers suggest that levels or activity of DHODH and SLC29A1 could eventually help doctors identify which tumors are most likely to respond to the combination treatment.",
+        "The approach has so far been tested only in laboratory and animal models.",
+        "“One of the most encouraging findings was that this strategy not only stressed the cancer cells but also appeared to make the tumor environment more responsive to immunotherapy. These results give us a strong scientific rationale to continue studying the approach, but we still need to establish its safety, dosing and effectiveness before it can be considered for patients,” said study co-author Shafia Rahman, MD, a medical oncologist specializing in pancreatic cancer and a member of the Translational Therapeutics Program at the OSUCCC – James.",
+        "The findings could guide the development of combination treatments that cut off both sources of the materials pancreatic cancer cells need to grow, potentially alongside immunotherapy. Researchers must now determine whether the benefits observed in laboratory and animal models can be safely reproduced in patients.",
+        "The study was supported by grants from the National Institutes of Health and OSUCCC startup funds to corresponding author Rajgopal Govindarajan, DVM, PhD, a member of the Translational Therapeutics Program at the OSUCCC – James.",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "Save my name, email, and website in this browser for the next time I comment.",
+        "Type above and press Enter to search. Press Esc to cancel."
+      ],
+      "external": true,
+      "order": 12
+    },
+    {
+      "id": "conversation-trump-seeks-tariffs-on-brazils-jets-which-could-increase-u",
+      "title": "Trump seeks tariffs on Brazil’s jets, which could increase US airfares without boosting US aircraft sales",
+      "dek": "Flying has gotten much more expensive in the U. S. , with airfares costing nearly 30% more in November 2026 than a year earlier – mainly due to higher fuel costs. ",
+      "category": "科技",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-15T20:54:55.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/trump-seeks-tariffs-on-brazils-jets-which-could-increase-us-airfares-without-boosting-us-aircraft-sales-298930"
+      },
+      "cover": "pencil",
+      "accent": "orange",
+      "paragraphs": [
+        "Flying has gotten much more expensive in the U. S. , with airfares costing nearly 30% more in November 2026 than a year earlier – mainly due to higher fuel costs. A step the Trump administration may soon take could make it even more expensive.",
+        "On Nov. 25, 2026, the Trump administration proposed a 10% tariff on the small Brazilian-made jets that carry passengers on many domestic short-haul flights.",
+        "If you have flown on American Airlines between New York’s LaGuardia Airport and Grand Rapids, Michigan , for example, or on United from Aspen, Colorado, to Denver , you probably made that trip aboard an Embraer E175 made in Brazil.",
+        "About 800 of Embraer’s E175s, which seat 76-88 passengers, are already in use in the United States – mostly on routes linking small and midsize cities to the major airlines’ hubs. The tariffs could jack up the prices of the more than 200 Embraer jets that U. S. airlines have ordered but not yet received.",
+        "Until now, President Donald Trump’s tariffs on Brazilian goods have exempted finished aircraft . The administration has not explained why, but I believe there’s a good explanation: U. S. airlines have no other source of new jets of this size .",
+        "As a scholar of international political economy who studies U. S. trade policy , I see this proposal as an attempt to pressure Brazil on disputes that have little to do with aviation. Also, I think it’s worth observing that if U. S. airlines must pay more for Embraer jets, millions of U. S. travelers would probably have to pay more to fly.",
+        "The Trump administration’s trade policy toward Brazil is somewhat puzzling overall. The general rationale for Trump’s tariffs is that the U. S. runs a big trade deficit. But it’s applying steep tariffs to Brazilian goods even though the U. S. sells more to Brazil than it buys.",
+        "The U. S. trade surplus with Brazil stood at about US$6 billion in 2024. That gap has since widened: It totaled $16. 4 billion in the first 10 months of 2026, the fifth-largest for any country .",
+        "Trump’s concerns may have little to do with trade. When he first threatened Brazil with a 50% tariff in July 2025, he cited the prosecution of former President Jair Bolsonaro , his political ally, calling it a “witch hunt.” Bolsonaro was later sentenced to 27 years in prison for attempting a coup. President Luiz Inácio Lula da Silva was reelected in October 2026 , and tensions between the two largest economies in the Western Hemisphere have escalated rather than cooled.",
+        "Tariffs are usually justified as a way to shield U. S. factories from foreign competition, especially when other governments give their companies an unfair edge, for example through subsidies. But the tariff the Trump administration wants to impose on Brazilian planes is different.",
+        "Washington would not be protecting an American competitor, because there isn’t one that makes the small jets that airlines need when they aren’t flying between two major hubs.",
+        "The proposal is the latest chapter in a dispute that began on July 15, 2025, when the U. S. government opened an investigation under Section 301 of the Trade Act of 1974. That law lets the U. S. government retaliate against foreign practices it considers unfair.",
+        "The investigation covered Brazil’s policies on digital trade and electronic payments , access to its ethanol market, intellectual property, anti-corruption efforts and illegal deforestation.",
+        "Formal talks between the two governments ended in April 2026 . On July 20, the Trump administration imposed a 25% tariff on many Brazilian goods. Aircraft were exempt.",
+        "No issues under investigation have much to do with airplanes. U. S. Trade Representative Jamieson Greer has said he wants to end the exemption anyway : “to help bring Brazil to the table” and to provide “greater leverage.”",
+        "Washington also wants to raise tariffs on sugar . Brazil, the world’s top sugar exporter, would be the main target. The U. S. restricts sugar imports to protect American growers. It lets a limited amount of foreign sugar in at low tariffs, and Brazil holds about 14% of that quota , the second-largest share.",
+        "Embraer’s E175 was the most-flown commercial aircraft in the U. S. in the first eight months of 2026. It made 841,405 departures from U. S. airports, about 14% of all scheduled passenger flights, according to a Brazilian news outlet’s analysis of Department of Transportation data.",
+        "Embraer depends on the U. S. market as much as U. S. airlines depend on the Brazilian jetmaker. Of the 840 E175s Embraer has delivered since 2005, 748, or 89%, went to U. S. customers. Its future orders are mostly bound for American Airlines, SkyWest, Republic and other U. S. airlines. Avelo Airlines, a low-cost carrier, has ordered 50 of Embraer’s larger E195-E2 jets .",
+        "Airlines plan their fleets years ahead and cannot quickly switch to U. S. -made jets. Analysts at UBS BB, a Brazilian investment bank, estimate that the tariff would add about $100 million to the cost of U. S. airlines’ E175 purchases next year, and that airlines may ask Embraer to postpone deliveries .",
+        "Embraer paid a 10% tariff on the planes it sold in the U. S. from April 2025 until the Supreme Court struck down those tariffs in February 2026. Embraer CEO Francisco Gomes Neto estimated that this cost the company about $80 million in 2025, or roughly $2 million per plane.",
+        "Gomes Neto also says that more than 40% of each plane’s content is American . If that’s right, a tariff meant to punish Brazil would essentially slap a new tax on components made by U. S. suppliers. The company also says it has $3. 5 billion in assets and more than 2,500 employees in the United States .",
+        "Embraer says it “ continues to believe in and strongly defends ” the zero-tariff system that has governed the global aerospace industry since the 1980s.",
+        "Envoy, Piedmont and Republic airlines have previously objected to Trump’s tariffs on Brazilian goods.",
+        "If the administration goes ahead with the Brazilian aircraft tariffs, they could take effect as early as January 2027 . The public can submit written comments until Dec. 30, and the U. S. Trade Representative will hold a hearing on Jan. 14 . Embraer says its 2026 deliveries won’t be affected ."
+      ],
+      "external": true,
+      "order": 13
+    },
+    {
+      "id": "scitechdaily-a-strange-new-magnet-reveals-a-hidden-pattern-inside-its-e",
+      "title": "A Strange New Magnet Reveals a Hidden Pattern Inside Its Electrons",
+      "dek": "Scientists have spotted a hidden pattern inside an unusual magnet that could one day help computers process information while using less energy.",
+      "category": "校园",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-15T19:58:19.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/a-strange-new-magnet-reveals-a-hidden-pattern-inside-its-electrons/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "Scientists have spotted a hidden pattern inside an unusual magnet that could one day help computers process information while using less energy.",
+        "A tiny patch of magnetic material can store a 1 or a 0 depending on which way its magnetism points. Scientists think there may be another way to store information, one that takes advantage of the intricate shapes that clouds of electrons form around atoms.",
+        "For the first time, researchers have seen one of these patterns in a relatively new type of magnet called an altermagnet. The discovery helps explain why these materials have attracted the attention of scientists working on faster, more energy-efficient electronics.",
+        "The pattern emerged when an international research team led by the University of Tokyo’s Graduate School of Engineering mapped the electrons surrounding chromium atoms in a crystal of chromium antimonide (CrSb). Although the chromium atoms were chemically identical, the clouds of electrons around them looked different depending on which atom the researchers examined. The same shape appeared over and over again, alternating between two orientations throughout the crystal.",
+        "To understand why that arrangement matters, consider what happens inside a familiar magnet. Each magnetic atom behaves a little like a miniature bar magnet with a north and south pole. When enough of them point in the same direction, their combined magnetism is strong enough to hold a shopping list against a refrigerator door.",
+        "Physicists call materials with this kind of alignment ferromagnets. In another group of materials, known as antiferromagnets, the tiny magnets point in opposite directions and cancel one another out. An antiferromagnet can have a highly organized magnetic structure internally even though its overall magnetization is zero.",
+        "For decades, these two categories formed the basis of how scientists classified magnets. Then came altermagnets, which share characteristics of both.",
+        "Like antiferromagnets, altermagnets have opposing magnetic moments that cancel out. The resemblance to ferromagnets becomes apparent when scientists measure how much energy electrons have as they move through the material.",
+        "Every electron has a property called spin, a form of angular momentum that you can picture as a little arrow pointing up or down. In an altermagnet, an electron with its spin pointing up can have a different energy from one with its spin pointing down, even when the two have exactly the same momentum. The ability to distinguish electrons by their spin is particularly useful for developing electronics that use spin to carry information.",
+        "Physicists can see this difference on graphs that plot electron energy against momentum. The bands of energy available to electrons split apart according to which way their spins point. Scientists suspected that the explanation for this split lay in the arrangement of electrons around individual atoms, on a scale that made the predicted pattern difficult to see.",
+        "At Japan’s SPring-8 synchrotron facility, the researchers directed high-energy X-rays at the chromium antimonide crystal. The way the crystal scattered the X-rays contained information about the whereabouts of its electrons, including those bound tightly to the center of each atom.",
+        "What interested the team most were the electrons farther out. Known as valence electrons, they help determine many of a material’s properties. Using an analysis technique developed over more than a decade, the researchers applied a mathematical method called Fourier synthesis to separate the contributions of the inner and outer electrons. That gave them a detailed picture of where the valence electrons were most likely to be found.",
+        "Around each chromium atom, the electrons were more concentrated in some directions than others. By analyzing the geometry of the alternating pattern, the team identified what physicists call a g -wave hexadecapole.",
+        "The name describes a particularly elaborate arrangement of electric charge. Just as a magnetic dipole describes the familiar arrangement of a north and south pole, higher-order multipoles describe more complex distributions of charge or magnetism. The findings, published in Nature , mark the first direct observation of higher-order multipoles in an altermagnet."
+      ],
+      "external": true,
+      "order": 14
+    },
+    {
+      "id": "scitechdaily-scientists-discover-baboons-may-enjoy-learning-just-like-h",
+      "title": "Scientists Discover Baboons May Enjoy Learning Just Like Humans",
+      "dek": "Some baboons willingly give up easy food rewards to tackle harder challenges, suggesting that the satisfaction of learning may not be uniquely human.",
+      "category": "科学",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-15T19:23:24.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/scientists-discover-baboons-may-enjoy-learning-just-like-humans/"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "Some baboons willingly give up easy food rewards to tackle harder challenges, suggesting that the satisfaction of learning may not be uniquely human.",
+        "When a monkey solves a puzzle in exchange for food, scientists can learn something about its intelligence. What is harder to determine is whether the monkey is interested in solving the puzzle itself or simply wants the food. A new experiment with baboons suggests that some of our primate relatives may find learning rewarding in its own right.",
+        "Humans share a natural curiosity with many other primates, particularly the tendency to seek out new information. However, the desire to learn and improve simply for the satisfaction of doing so has previously been documented only in humans. Noëmon Baudouin of Paris Sciences et Lettres University in France and colleagues investigated whether baboons might share this trait in a study published on December 9, 2026, in the open-access journal PLOS One .",
+        "The researchers presented 22 baboons at the CNRS Primatology Station in France with a touchscreen that allowed them to choose between tasks of varying difficulty. To earn a food reward, the monkeys had to select the correct symbol. The easiest task displayed only the correct symbol, while progressively harder tasks introduced up to three incorrect symbols.",
+        "“The baboons come to our testing booths whenever they like and leave whenever they want. Nobody forces them to perform experiments, which is exactly what makes their choices meaningful,” explains Nicolas Claidière.",
+        "After each baboon completed 1,500 trials, the researchers compared their choices with mathematical models to determine what most likely motivated their behavior. Across the group, the monkeys selected the easiest task about two-thirds of the time. Two individuals, named Mako and Lome, stood out.",
+        "“Most of our baboons did the sensible thing and picked the task that gave a reward every time. But two of them kept choosing harder tasks, giving up easy food for a challenge they could get better at. That’s what we’d expect if some monkeys find learning itself rewarding,” says Baudouin.",
+        "“Our study suggests that some baboons enjoy learning for the sake of it, while others don’t seem to care, and just try to maximize short-term rewards. Analogies with humans are tempting but premature.”",
+        "The study involved a small group of highly trained captive baboons, making it difficult to determine how widespread this behavior might be. Future experiments involving challenges that animals naturally encounter in the wild could help confirm the findings and make it easier to compare learning motivations across species.",
+        "“We can’t yet say these baboons are tracking their own progress. Task difficulty is an indirect measure. The next step is to design experiments that measure learning progress directly,” explains Hugo Mercier.",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "Save my name, email, and website in this browser for the next time I comment.",
+        "Type above and press Enter to search. Press Esc to cancel."
+      ],
+      "external": true,
+      "order": 15
+    },
+    {
+      "id": "scitechdaily-ancient-dna-challenges-what-we-knew-about-the-origins-of-m",
+      "title": "Ancient DNA Challenges What We Knew About the Origins of Modern Dog Breeds",
+      "dek": "Dogs came in many shapes and sizes in ancient Rome, yet DNA reveals that the genetic lineages behind many familiar European breeds emerged only during the Middle Ages.",
+      "category": "科学",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-15T18:48:04.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/ancient-dna-challenges-what-we-knew-about-the-origins-of-modern-dog-breeds/"
+      },
+      "cover": "bulb",
+      "accent": "yellow",
+      "paragraphs": [
+        "Dogs came in many shapes and sizes in ancient Rome, yet DNA reveals that the genetic lineages behind many familiar European breeds emerged only during the Middle Ages.",
+        "The short legs of a Dachshund are among its most recognizable features, and part of their genetic history stretches back centuries before the breed was formally established.",
+        "A dog from Germany, dating to the 16th or 17th century, was remarkably close genetically to modern Dachshunds and even carried a genetic variant associated with their distinctive short-legged build. An older dog recovered in Barcelona, dating to the 12th or 13th century, was particularly closely related to today’s Spanish Greyhound ( Galgo Español ), suggesting that the ancestral lineage of sighthounds was already present in medieval Europe.",
+        "These animals are part of a new study published in Nature that provides the first direct evidence of when the genetic ancestors of many modern European dog breeds emerged. Although most breeds we recognize today were formally established during the 19th and 20th centuries, their genetic roots extend much further into the past.",
+        "The international study was led by researchers from the Centre for Research in Agricultural Genomics (CRAG), Stony Brook University in New York, and the University of Michigan, with Laura Botigué, a CSIC researcher at CRAG, among its leaders.",
+        "Descended from wolves, dogs were the first animals domesticated by humans, long before the emergence of agriculture. Archaeological evidence shows that people and dogs were already living together more than 14,000 years ago. Previous genetic studies had also established that present-day European dogs descend primarily from two ancestral populations originating in Asia and Siberia. Far less was known about what happened in the thousands of years between the mixing of those populations and the establishment of modern breeds.",
+        "The researchers sequenced the entire genomes of 51 ancient dogs from Spain, Germany, and Hungary, combining their results with 30 previously published ancient Eurasian dog genomes and a collection of 331 modern breeds and traditional village dogs from the Dog10K project. The international initiative has assembled one of the world’s most extensive catalogs of canine genetic diversity.",
+        "By studying DNA preserved in ancient remains, a field known as paleogenomics, the researchers could compare dogs that lived thousands of years apart. They examined genetic similarities, used statistical models to determine whether populations persisted over time, simulated changes in those populations, and reconstructed ancestral relationships. These techniques had never before been applied on such a large scale to the study of dog evolution, making this one of the most detailed reconstructions of European canine genetic history to date.",
+        "By the end of the Neolithic, approximately 4,000 years ago, dogs with a broadly similar genetic makeup were already distributed across much of Europe. That population remained remarkably stable for thousands of years and formed the ancestral foundation of most modern European breeds. Even during the Roman period, when dogs began to exhibit a much wider variety of sizes and physical appearances, their genomes showed none of the genetic patterns characteristic of modern breeds. Dogs could look quite different from one another without belonging to the distinct ancestral lineages we recognize today.",
+        "The first clear signs of those lineages separating appeared during the Middle Ages.",
+        "“The history of dogs is closely intertwined with the history of human societies, and archaeological evidence and written records show that that as early as the Iron Age there were already different types of dogs oriented towards the execution of specific tasks. Our results show that there is no continuity between those specific lineages and present-day breeds. The emergence of differentiated lineages coincides with a period of profound transformation in medieval Europe, characterized by economic growth, increased mobility of people and animals, and the expansion of trade networks,” explains Botigué, co-leader of the study.",
+        "The researchers suspect that these social, economic, and cultural changes helped new canine lineages form and spread across Europe. Centuries later, systematic breeding programs, developed primarily during the 19th century, shaped these ancestral populations into the breeds familiar to dog owners today."
+      ],
+      "external": true,
+      "order": 16
+    },
+    {
+      "id": "conversation-fda-approves-first-blood-test-to-detect-over-50-cancers-bu",
+      "title": "FDA approves first blood test to detect over 50 cancers – but caveats about its effectiveness remain",
+      "dek": "When a blood test comes along that claims to be able to screen for over 50 cancers at once in a single blood draw before symptoms appear – as is the case for the Galleri test…",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-15T18:42:24.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/fda-approves-first-blood-test-to-detect-over-50-cancers-but-caveats-about-its-effectiveness-remain-299244"
+      },
+      "cover": "books",
+      "accent": "blue",
+      "paragraphs": [
+        "When a blood test comes along that claims to be able to screen for over 50 cancers at once in a single blood draw before symptoms appear – as is the case for the Galleri test , by the biotech company GRAIL – it might seem like society has a Holy Grail of modern medicine at its fingertips, akin to the notorious claim from the defunct Elizabeth Holmes company Theranos that it could run multiple lab tests from one drop of blood.",
+        "The Food and Drug Administration approved the first multicancer detection test on Dec. 15, 2026. But a closer look at the evidence suggests that the Galleri test, while by no means another Theranos, is not yet the universal screening breakthrough patients and doctors hope for.",
+        "As a physician who studies early cancer detection , and as chair of the American Cancer Society’s screening guideline development group , I have been following this test’s development with interest.",
+        "While the Galleri test certainly shows great promise, clinical trial data indicates that it struggles with early-stage cancer detection and has not yet been shown to lower the risk of death from cancer or prevent advanced cancer. Across all cancer stages, the test missed over two-thirds of cancer cases.",
+        "On Sept. 23, 2026, an advisory panel to the U. S. Food and Drug Administration voted to recommend approval of the Galleri test. But even as the advisory panel approved the test, panelists recommended that the word “early” be removed from “early cancer detection test” in product labeling. Panel members were not convinced the test can find cancers at their earliest and most curable stages, and they expressed uncertainty about the test’s benefit to patients at this time.",
+        "Given this uncertainty, careful scrutiny of the data behind the test can help doctors and patients make informed decisions about whether to use it.",
+        "Galleri is part of an emerging class of multicancer early detection tests . These tests do not diagnose cancer: If a test is positive, further evaluation is necessary to determine whether cancer is present, and, if so, what type of cancer. It is offered as a screening test, similar to mammography for breast cancer screening or PSA testing for prostate cancer screening, but with the potential advantage of screening for many cancers at once, including many for which no screening test currently exists.",
+        "The Galleri test looks for DNA fragments in blood that are associated with cancer. When something goes wrong with your DNA, whether because you inherited a mutation or something in your environment triggered that mutation, the processes that regulate cell division can go awry. Uncontrolled cell division can trigger the growth of cancer cells.",
+        "Galleri and other multicancer early detection tests in development look for differences that distinguish the DNA produced by tumor cells from normal cells. Galleri identifies unique tags on cancer DNA called methylation markers and uses machine learning algorithms to generate a positive or negative test result.",
+        "The Galleri test looks for DNA signals from over 50 cancers , including the 12 that account for almost two-thirds of cancer deaths in the U. S , such as lung and pancreas cancer. Importantly, it provides information on which organ the possible tumor likely originated from. Currently recommended cancer screenings are largely limited to four types of cancer.",
+        "Many of the cancers the Galleri test looks for are not currently included in routine screening. Moreover, the test has a very low false positive rate: Only about 0. 5% of people who get the test are incorrectly identified as having cancer, or one person out of every 200 tests. A false positive rate is the percentage of people who are told they have cancer but actually don’t. This requires that patients get more testing, which can be costly, sometimes risky and often worrisome.",
+        "In comparison, many currently recommended screening tests, such as the Cologuard stool test for colorectal cancer, have false positive rates in the 10% range .",
+        "This very low false positive rate also translates into another strength – a very high positive predictive value, or PPV , which is the probability that a positive test result actually means cancer is present. The PPV of the Galleri test was 52% across three annual screens , meaning over half the positive results actually led to a cancer diagnosis. This is good because it gives people confidence that the test is more than 50% correct.",
+        "For context, the PPVs of most recommended screening tests – such as stool tests for colorectal cancer, mammography for breast cancer, or the HPV test for cervical cancer – are typically below 10%, meaning most positive results don’t lead to a cancer diagnosis.",
+        "The Galleri test also can predict with high accuracy where a cancer originated in the body. In one study of 32,000 U. S. adults age 50 and older who received a Galleri blood test, cancer was diagnosed in about 0. 5% of them – 173 patients . Of these patients, the test correctly predicted the cancer type in 91%. This specificity could help clinicians select more targeted evaluations rather than looking for cancer anywhere in the body.",
+        "Despite these impressive results, the Galleri test has several major shortcomings.",
+        "For one, the test is not as good at detecting cancer in its earliest stages as currently recommended screening tests, which is the main point of a cancer screening test. The test’s ability to detect cancer at all stages was less than 31% over three annual rounds of screening, meaning the test missed 69% of cases . Of the cancers detected in the study, comparing outcomes from getting the Galleri test three years in a row to routine cancer screening, 60% of the cancers detected in the people who got the Galleri test were early stage, which was almost identical to those who didn’t get it.",
+        "In addition, the Galleri test did not perform any better than standard screening tests at detecting cancer early. The detection rate for early-stage cancers was only 21% over three years of screening , meaning almost 80% were missed. Cancer is most curable in its early stages , so this shortcoming is a major one. Such a low detection rate can lead to false reassurance from an incorrectly negative test result.",
+        "Perhaps the most important shortcoming of the Galleri test is that it hasn’t yet proved that it can save lives or even reduce the risk of being diagnosed with late-stage cancer. The main goal of the trial was to show that the test could reduce the incidence of late-stage cancers over three years of screening – and it failed to do so . In other words, one of the hopes was that the test could reduce the risk of being diagnosed with advanced cancer by finding and treating cancer early – but as of now, there is no evidence to support this.",
+        "There was a hint that the incidence of Stage 4 cancer was trending lower by the third year of screening. But more time is needed to determine whether this is a true finding and, if so, whether it leads to a lower risk of dying from cancer.",
+        "Recommendations from the FDA advisory panel were taken into account by the FDA, leading to their approval of the Galleri test. The advisory panel took three votes . While one of of these votes followed the evidence, two of them were surprisingly counterintuitive.",
+        "First, the panel voted 10-0 to recommend that the Galleri test is safe. While undergoing a blood test doesn’t typically involve any substantive risk, a positive result may prompt further testing, such as biopsies, that are riskier than a blood test and can incur additional costs.",
+        "These harms can be particularly hard to swallow if the test turns out to be a false alarm, as it will in about half of cases. One study evaluating Galleri’s safety found that 0. 6% of those who had the test ended up undergoing an invasive diagnostic procedure , but none experienced serious complications. Hence, the safety vote appears to have been warranted.",
+        "Second, the panel voted 6-4 to recommend that the test is effective, though a number of the panelists cast their yes vote on the condition that the company remove the term “early” from the label “multi-cancer early detection” test."
+      ],
+      "external": true,
+      "order": 17
+    },
+    {
+      "id": "conversation-blue-wave-would-have-been-even-bigger-without-gerrymandere",
+      "title": "‘Blue wave’ would have been even bigger without gerrymandered maps in Louisiana, Florida and Texas",
+      "dek": "Republicans recently prevailed in the final two congressional races of the 2026 cycle, held in Louisiana’s 5th and 6th Congressional districts. ",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-15T18:25:23.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/blue-wave-would-have-been-even-bigger-without-gerrymandered-maps-in-louisiana-florida-and-texas-299235"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "Republicans recently prevailed in the final two congressional races of the 2026 cycle, held in Louisiana’s 5th and 6th Congressional districts. The wins netted a new seat for Republicans, who earlier in 2026 drew new boundaries that zeroed out the state’s only remaining majority-Black district.",
+        "But Louisiana was far from the only state to alter its maps this cycle. In 2025 and 2026, Republicans enacted a series of gerrymanders – a form of partisan redistricting – in a handful of states to give them a disproportionate edge over Democrats in their congressional delegations. Democrats responded with a successful redistricting effort in California and an unsuccessful one in Virginia .",
+        "Gerrymandering has obvious implications for fairness and democracy, characterized by some as politicians picking their voters, not voters picking their politicians.",
+        "There’s also a practical consideration for those doing the gerrymandering: The efforts can fail when they overplay their hand.",
+        "By spreading their supportive voters across many districts, parties can create more seats that may lean in their direction. But if spread too thin, these efforts can backfire and net seats for the other party, particularly in a “wave” election year that favors the other party. This unintended consequence is often referred to as a “dummymander .”",
+        "So, with such massive Democratic majorities poised to enter the 120th Congress, did Republican attempts to gerrymander actually end up costing them some seats in the U. S. House?",
+        "Republican state legislatures in Ohio and North Carolina redrew their congressional maps in 2025 , crafting a set of districts they believed would maximize the number of seats they could win in the House.",
+        "Despite both states being traditionally competitive in statewide elections, their state legislatures drew a collection of seats Republicans believed they would win: 12 of these 15 new seats in Ohio and 11 out of 14 in North Carolina included a majority of voters who voted for Donald Trump in the 2024 presidential election.",
+        "But in 2026, Democrats across the country won dozens of seats that had previously seemed out of reach, including districts Trump won by double digits in 2024. Many of these seats were in heavily gerrymandered Republican seats.",
+        "In Ohio and North Carolina, the size and scope of the midterm backlash against Trump and his party put many of the seats Republicans targeted in these states, including ones Trump won by as many as 20 points, in serious jeopardy.",
+        "In the end, the Democratic wave overcame so many Trump-won seats in these states that their new delegations to Congress may be more Democratic than they would have been without the gerrymanders.",
+        "Texas and Florida also targeted a series of Democrat-held seats to flip their way in 2026. Nine such seats across these two states, as well as a vulnerable seat held by Democratic U. S. Rep. Shomari Figures in Alabama, were the targets of gerrymanders that created new districts that Trump won in 2024, all by 9 percentage points or more.",
+        "Republicans did make inroads in some racially gerrymandered areas like southeast Louisiana. But once the 2026 Democratic wave swept through the deep South, the gains from many of these gerrymanders were essentially canceled out. Despite the gains the party projected, Republicans in these three states appear likely to enter the 120th Congress with delegations the same size as they had in the 119th.",
+        "Other Republican gerrymandering attempts were successful, but only barely. In Tennessee’s 9th District, the last remaining Democratic seat in the state was gerrymandered into a district Donald Trump won by 21 points in 2024. Republicans did hold that seat as expected, but only by 2,500 votes, or just over 1 percentage point.",
+        "Many of these gerrymanders were not maximally successful. But were they true dummymanders?",
+        "In North Carolina and Ohio it does appear that Republicans overplayed their hand by counting on past Trump voters in a national environment that proved so favorable to the Democrats.",
+        "In Ohio, a gerrymander that aimed for a two-thirds Republican majority in their House delegation will net them less than half of that in the 120th Congress . That outcome ended up producing a more representative result, one that was roughly in line with the two parties’ 2026 popular vote shares in the state.",
+        "North Carolina was a more drastic dummymander: The Republicans aimed to design districts where they would win seats accounting for almost two-thirds of their congressional delegation. But the party is currently poised to hold , at best, less than one-third of their state’s seats.",
+        "And California, which Democrats gerrymandered in reaction to Republican efforts in other states, is a partisan success story . The state is projected to send only 8% of their delegation to the House as Republicans, despite voting 30% for Republicans statewide.",
+        "In Texas and Florida the story is more complicated. Democrats in those states retained most of the seats they held that their Republican legislatures targeted in their gerrymanders, thanks to historic shifts by Hispanic voters who had voted for Trump in the 2024 election.",
+        "But gerrymanders can be effective beyond marginal, targeted districts. Taken as a whole, Texas’ and Florida’s district boundaries were drawn so favorably for Republicans that even a Democratic tsunami managed only to keep these states’ delegations identical in the next Congress, since many other districts remained safe for Republicans.",
+        "In these states, Republicans still enjoy a greater proportion of House seats than their popular vote margins would reflect. And in a less Democrat-leaning election cycle, many of these gerrymandered seats could very well shift back toward Republicans.",
+        "As poor as the outcome of the 2026 midterms was for Republicans, it could have been even worse. In fact, some Republican states might count themselves lucky that their attempts to gerrymander failed in the lead-up to the midterms.",
+        "In traditionally Republican states such as Missouri and Utah , courts struck down gerrymanders that would have created a series of districts that Trump won by around 20 percentage points . If the gerrymanders had not been struck down, Democrats’ shocking success in similar districts across the country could have netted them as many as five additional seats in these states."
+      ],
+      "external": true,
+      "order": 18
+    },
+    {
+      "id": "nasa-nasa-sets-coverage-for-crew-13-dragon-space-station-reloca",
+      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+      "dek": "Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. ",
+      "category": "科学",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-15T18:21:41.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/"
+      },
+      "cover": "bulb",
+      "accent": "yellow",
+      "paragraphs": [
+        "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station.",
+        "Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s forward port for upcoming spacecraft operations.",
+        "Port relocation coverage will stream live beginning at 6 a. m. EST through a variety of platforms. Learn where to watch online:",
+        "NASA astronauts Jessica Watkins and Luke Delaney , CSA (Canadian Space Agency) astronaut Joshua Kutryk, and Roscosmos cosmonaut Sergey Teteryatnikov will relocate their SpaceX Dragon spacecraft from the forward port to the space-facing port of the orbiting laboratory’s Harmony module. The spacecraft is scheduled to undock at 6:20 a. m. and redock at approximately 7 a. m. Flight controllers at NASA’s Johnson Space Center in Houston and SpaceX’s facility in Hawthorne, California, will monitor the operation. This will be the sixth port relocation of a crewed Dragon spacecraft.",
+        "The opening of Harmony’s forward port supports the launch of NASA’s Boeing Starliner-1 mission to the orbital outpost. Starliner-1 will evaluate the system’s technical performance and validate planned spacecraft redesigns needed to support future crew rotations as early as 2028.",
+        "NASA’s SpaceX Crew-13 mission launched on Oct. 1 from Cape Canaveral Space Force Station in Florida and docked later that day, setting a record for the fastest launch-to-docking by a U. S. spacecraft in space station history.",
+        "Crew-13 is scheduled to return to Earth in spring 2027 following a brief handover with the four crew members of NASA’s SpaceX Crew-14 mission.",
+        "Follow space station updates on the International Space Station blog , on X at @NASASpaceOps and @space_station , and on the International Space Station’s Facebook and Instagram accounts.",
+        "Jimi Russell Headquarters, Washington 202-358-1100 james. j. russell@nasa. gov",
+        "Sandra Jones Johnson Space Center, Houston 281-483-5111 sandra. p. jones@nasa. gov"
+      ],
+      "external": true,
+      "order": 19
+    },
+    {
+      "id": "nasa-news-nasa-sets-coverage-for-crew-13-dragon-space-station-reloca",
+      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
+      "dek": "Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. ",
+      "category": "科学",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2026-12-16",
+      "publishedAt": "2026-12-15T18:21:41.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/"
+      },
+      "cover": "bulb",
+      "accent": "yellow",
+      "paragraphs": [
+        "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station.",
+        "Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s forward port for upcoming spacecraft operations.",
+        "Port relocation coverage will stream live beginning at 6 a. m. EST through a variety of platforms. Learn where to watch online:",
+        "NASA astronauts Jessica Watkins and Luke Delaney , CSA (Canadian Space Agency) astronaut Joshua Kutryk, and Roscosmos cosmonaut Sergey Teteryatnikov will relocate their SpaceX Dragon spacecraft from the forward port to the space-facing port of the orbiting laboratory’s Harmony module. The spacecraft is scheduled to undock at 6:20 a. m. and redock at approximately 7 a. m. Flight controllers at NASA’s Johnson Space Center in Houston and SpaceX’s facility in Hawthorne, California, will monitor the operation. This will be the sixth port relocation of a crewed Dragon spacecraft.",
+        "The opening of Harmony’s forward port supports the launch of NASA’s Boeing Starliner-1 mission to the orbital outpost. Starliner-1 will evaluate the system’s technical performance and validate planned spacecraft redesigns needed to support future crew rotations as early as 2028.",
+        "NASA’s SpaceX Crew-13 mission launched on Oct. 1 from Cape Canaveral Space Force Station in Florida and docked later that day, setting a record for the fastest launch-to-docking by a U. S. spacecraft in space station history.",
+        "Crew-13 is scheduled to return to Earth in spring 2027 following a brief handover with the four crew members of NASA’s SpaceX Crew-14 mission.",
+        "Follow space station updates on the International Space Station blog , on X at @NASASpaceOps and @space_station , and on the International Space Station’s Facebook and Instagram accounts.",
+        "Jimi Russell Headquarters, Washington 202-358-1100 james. j. russell@nasa. gov",
+        "Sandra Jones Johnson Space Center, Houston 281-483-5111 sandra. p. jones@nasa. gov"
+      ],
+      "external": true,
+      "order": 20
+    },
+    {
+      "id": "nasa-multimedia-nasa-finds-new-structures-at-solar-systems-edge",
+      "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+      "dek": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere —…",
+      "category": "科学",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T14:49:30.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/"
+      },
+      "cover": "bulb",
+      "accent": "yellow",
+      "paragraphs": [
+        "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos.",
+        "The data unveiled structures like a wispy feature called the “filament,” which suggests the edges of the heliosphere are scalloped and change over time. The observations are also sharpening details of previously identified structures, offering insights about the heliosphere’s tail and the interstellar magnetic fields that surround the heliosphere. The results additionally pinpoint our location in our local stellar neighborhood with unprecedented precision, showing we’re situated where two interstellar clouds converge.",
+        "Launched in 2025, IMAP charts the heliosphere from its location at Lagrange point 1, a million miles from Earth toward the Sun. These findings from IMAP were presented in multiple sessions at the American Geophysical Union’s 2026 Annual Meeting in San Francisco on December 8.",
+        "Learn more about IMAP’s discoveries: https://science. nasa. gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+        "To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video"
+      ],
+      "external": true,
+      "order": 21
+    },
+    {
+      "id": "nasa-news-multimedia-nasa-finds-new-structures-at-solar-systems-edge",
+      "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
+      "dek": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere —…",
+      "category": "科学",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T14:49:30.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/"
+      },
+      "cover": "bulb",
+      "accent": "yellow",
+      "paragraphs": [
+        "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fills the cosmos.",
+        "The data unveiled structures like a wispy feature called the “filament,” which suggests the edges of the heliosphere are scalloped and change over time. The observations are also sharpening details of previously identified structures, offering insights about the heliosphere’s tail and the interstellar magnetic fields that surround the heliosphere. The results additionally pinpoint our location in our local stellar neighborhood with unprecedented precision, showing we’re situated where two interstellar clouds converge.",
+        "Launched in 2025, IMAP charts the heliosphere from its location at Lagrange point 1, a million miles from Earth toward the Sun. These findings from IMAP were presented in multiple sessions at the American Geophysical Union’s 2026 Annual Meeting in San Francisco on December 8.",
+        "Learn more about IMAP’s discoveries: https://science. nasa. gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+        "To view this video please enable JavaScript, and consider upgrading to a web browser that supports HTML5 video"
+      ],
+      "external": true,
+      "order": 22
+    },
+    {
+      "id": "conversation-ketamine-is-a-confusingly-effective-miracle-drug-for-depre",
+      "title": "Ketamine is a confusingly effective ‘miracle drug’ for depression – a neuroscientist explains its curious biochemistry",
+      "dek": "Most people who have been exposed to ketamine know it as an anesthetic that sedated them for a hospital procedure, or as an analgesic that helped treat chronic pain. ",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T13:42:34.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/ketamine-is-a-confusingly-effective-miracle-drug-for-depression-a-neuroscientist-explains-its-curious-biochemistry-297395"
+      },
+      "cover": "books",
+      "accent": "blue",
+      "paragraphs": [
+        "Most people who have been exposed to ketamine know it as an anesthetic that sedated them for a hospital procedure, or as an analgesic that helped treat chronic pain. A smaller group know it as a recreational drug, often called Special K, known for its dissociative and hallucinogenic effects and for its potential for abuse . Yet an even smaller group of people relies on this drug to simply stay alive, as it can lessen their risk of suicide .",
+        "The main difference between these groups of people is the dosage of ketamine they have taken. A high dose , starting around 2 milligrams per kilogram of body weight, induces anesthesia and dissociation within 30 seconds, with effects lasting about 10 minutes. But in lower doses , closer to 0. 5 milligrams per kilogram, ketamine has been touted as a “ miracle drug ” in treating depression.",
+        "A single, low-dose infusion of ketamine can significantly reduce depression symptoms and suicidal ideation in patients with treatment-resistant depression within hours. These effects last for days or even weeks with repeated infusions, and they can continue long after ketamine has been cleared from the body. These findings have been so promising that the U. S. Food and Drug Administration approved esketamine (Spravato) – one of the two molecules that make up ketamine – as an antidepressant nasal spray in 2019.",
+        "How can a single infusion of low-dose ketamine seemingly wipe away someone’s most debilitating, persistent depressive symptoms, at least for a little while? What is it doing in the brain to have such rapid, transformative effects?",
+        "As a neuroscience researcher , I investigate how low doses of ketamine alter the way neurons talk to each other.",
+        "Ketamine blocks excitatory neural activity ; that is, it reduces the activity of neurons that stimulate other neurons. This effect is regulated throughout the brain and spinal cord through a molecule called glutamate, a neurotransmitter essential in learning, memory, cognition and regulating mood . There are over 80 billion neurons in the human brain , and almost all of them respond to glutamate through specific receptors located on their surfaces.",
+        "Ketamine reduces the activity of one of these receptors, called N-methyl-D-aspartate (NMDA) receptor , because the drug sits inside the receptor and prevents electrical currents from flowing into the neuron. This makes it harder for the neuron to send signals on to neighboring cells and form new connections with other neurons.",
+        "So ketamine generally inhibits glutamate activity. But when administered at low doses, ketamine paradoxically increases glutamate release in a region of the brain that is known to be less active in patients with treatment-resistant depression .",
+        "The cellular trigger that initiates ketamine’s activity in this brain region and its antidepressant effects remains unclear. But researchers have proposed a few theories.",
+        "One well-supported theory is the disinhibition hypothesis , which suggests that when given in low doses, ketamine will preferentially bind to the NMDA receptors on neurons that inhibit the activity of other neurons. When ketamine quiets these inhibitory neurons, it allows excitatory neurons potentially involved in mood regulation to be more active. This effect may explain why researchers see an increase in neural activity after administering low-dose ketamine.",
+        "You can think of the disinhibition hypothesis as one of two ways to speed up a car. You could activate more excitatory neurons, which is like directly pressing the gas pedal, or you could block the effects of inhibitory neurons with ketamine, which is like placing the car on a hill and releasing the brake.",
+        "Despite several rodent and cell model studies that support the disinhibition hypothesis, researchers haven’t been able to prove it in people . There is also evidence – including recent data from my lab – suggesting that low-dose ketamine may be working not on neurons but on a different cell type altogether.",
+        "Astrocytes are another type of cell in the brain. Often known as helper cells , astrocytes keep the brain’s environment running smoothly for neurons.",
+        "Astrocytes recycle glutamate throughout the brain so neurons aren’t too active for too long. If ketamine alters the activity of astrocytes, then the neural processes that glutamate mediates are likely to be altered as well.",
+        "Other evidence against the disinhibition hypothesis is that drugs that also reduce the activity of NMDA receptors – such as memantine , which is used to treat Alzheimer’s disease – do not share its antidepressant effects .",
+        "These findings suggest that ketamine’s antidepressant effects may not involve the NMDA receptor as theorized.",
+        "The challenge of pinning down how low-dose ketamine works may not be surprising. Ketamine is known to be a dirty drug : It binds to many different targets in the body.",
+        "Although ketamine’s primary targets are NMDA receptors involved in the glutamate system, it also interacts with many other types of receptors throughout the brain, such as opioid , dopamine and serotonin receptors. It increases the activity of some while decreasing the activity of others.",
+        "Further, because of its serious side effects and potentially fatal consequences when abused, clinicians are hesitant to prescribe ketamine. These concerns limit the large-scale use of ketamine in clinics, so it remains a specialized option for treating the most severe cases of depression.",
+        "Over the past few decades, ketamine has provided and will continue to provide researchers with valuable insights into the neuroscience behind major depression. Continued research on ketamine can help researchers better understand its unique antidepressant effects, which could lead to new treatment strategies without unwanted side effects.",
+        "Samantha Schwarz receives funding from the National Institutes of Health."
+      ],
+      "external": true,
+      "order": 23
+    },
+    {
+      "id": "conversation-king-tides-are-returning-to-california-for-christmas-heres",
+      "title": "King tides are returning to California for Christmas – here’s how El Niño, storms and sea-level rise combine to supercharge the damage",
+      "dek": "The king tides that swamped the California coast in November 2026 broke records at tide gauges as they flooded coastal streets and homes and battered piers and sea walls . ",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T13:42:21.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/king-tides-are-returning-to-california-for-christmas-heres-how-el-nino-storms-and-sea-level-rise-combine-to-supercharge-the-damage-299049"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "The king tides that swamped the California coast in November 2026 broke records at tide gauges as they flooded coastal streets and homes and battered piers and sea walls . Now, another round is on the way Dec. 23-25, and a third is coming Jan. 21-22, 2027 .",
+        "These dates are set by the positions of the Earth, Sun and Moon , but other forces can make their effects much worse, including higher water from El Niño, storms and rising sea levels as global temperatures increase and water expands.",
+        "“ King tide ” is not a scientific term. It is what people call the highest tides of the year, the ones that push water onto streets even on sunny days.",
+        "No single cause produces a king tide. Instead, several influences combine. Some can be predicted years in advance – like the positions of the Sun and Moon – and others cannot. The mix determines whether a king tide merely makes a splash or floods the streets.",
+        "As a coastal geographer , I pay attention to king tides, in part because they show what’s at risk in the future as sea levels continue to rise.",
+        "Understanding tides starts with the Moon, whose gravity does most of the work . Large bodies, like the Moon, tug on everything around them, and the water facing the Moon feels the strongest pull. It rises into a bulge, and as the Earth rotates through it, we get high tides.",
+        "Twice a month, at new and full moon, the Sun, Earth and Moon line up, and their gravitational pulls combine, producing higher “ spring tides ,” which, despite their name, have nothing to do with seasons.",
+        "That effect gets even stronger when their alignment coincides with the Moon’s closest approach to Earth , made possible because its orbit is an oval rather than a circle.",
+        "Earth’s own oval orbit around the Sun adds a small boost. Earth is nearest the Sun in early January, so the Sun’s pull is slightly stronger in winter. That’s one reason the biggest tides on the West Coast cluster between November and February .",
+        "The Moon also follows slower rhythms: a 4. 4-year cycle in how its closest approach lines up with the Sun and an 18. 6-year wobble in the tilt of its orbit. Right now, both cycles are near a high point . A recent study estimates the wobble alone changes coastal water levels by an inch or two, enough to matter when streets flood.",
+        "All of this runs on a celestial clock, so the dates of the highest tides are listed well ahead of time, as are the yearly high-tide flooding outlooks .",
+        "Tide tables don’t factor in the weather, and that is what can make high tides especially dangerous.",
+        "A strong storm can raise the water level by a foot or more because low air pressure connected with the storm causes the sea surface to bulge upward. Onshore winds push that bulge toward the coast, and large waves ride on top of it.",
+        "That is why a king tide on a calm day is a nuisance, while one that arrives with a storm can be especially destructive, as happened over Thanksgiving week 2026, when king tides and a powerful winter storm hit the U. S. West Coast at the same time . King tides and storms magnify one another.",
+        "The temperature of the ocean itself also influences the water’s height. During an El Niño, warm water spreads along the American Pacific coast. Warm water expands, so the sea stands higher than normal.",
+        "This year, sea surface temperatures along much of California’s coast have been well above average, with the San Diego area seeing record highs this fall and temperatures more than 11 degrees Fahrenheit (exceeding 6 degrees Celsius) above normal in early December.",
+        "El Niño also sends Kelvin waves up the coast from the tropics. These slow bulges of warm water lift the sea surface as they pass. A new one is expected to reach California in mid-December, and it could add another 3 to 6 inches (8 to 15 centimeters) to the water level.",
+        "On top of that, El Niño winters also tend to steer more storms toward California.",
+        "The 2026 El Niño is the strongest since modern records began in 1950 , and forecasters at the National Oceanic and Atmospheric Administration have been warning for months about the risks of flooding and erosion.",
+        "On Dec. 24, San Francisco’s high tide is predicted to peak around 7. 2 feet (2. 2 meters). If El Niño raises sea levels as much as it did in November, when San Francisco Bay’s water set a new record , the water could reach 8 feet (2. 4 meters) or more. Add a low-pressure system, onshore winds or a storm, and it could go higher, flooding streets and homes and eroding beaches.",
+        "Beneath all of this is a slowly rising sea level along much of the coast. In San Francisco and San Diego, the relative sea level has risen about 8 to 9 inches (20 to 23 centimeters) over the past century .",
+        "King tides run 1 to 2 feet (0. 3 to 0. 6 meters) above average high tides . With sea level projected to be nearly a foot higher by 2050 , they’re a rough preview of everyday high tides by mid-century.",
+        "That’s why I and many other scientists see king tides as an early warning of the risks ahead as the planet warms.",
+        "El Niño is adding water to California’s king tides, but the Southeast has also been inundated this fall."
+      ],
+      "external": true,
+      "order": 24
+    },
+    {
+      "id": "conversation-greening-vacant-philly-lots-can-reduce-neighborhood-crime-",
+      "title": "Greening vacant Philly lots can reduce neighborhood crime for a decade or more",
+      "dek": "When an overgrown or trash-filled parcel of land in Philadelphia gets cleaned up and remediated, it can lead to lower rates of violence and crime in the surrounding area –…",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T13:41:57.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/greening-vacant-philly-lots-can-reduce-neighborhood-crime-for-a-decade-or-more-297967"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "When an overgrown or trash-filled parcel of land in Philadelphia gets cleaned up and remediated, it can lead to lower rates of violence and crime in the surrounding area – and those benefits can last even 10 years after the initial remediation .",
+        "That’s according to a study we led and recently published in the Proceedings of the National Academy of Sciences, a peer-reviewed journal. We are epidemiologists at Rutgers University and the University of Washington who study how urban planning and design can reduce violence and crime.",
+        "Our study followed up on the impacts of a greening intervention in Philadelphia in 2013. At that time, the Pennsylvania Horticultural Society partnered with researchers at the University of Pennsylvania to remove trash and debris, grade the land, plant new grass and trees, and install low, wooden perimeter fences at randomly selected clusters of vacant lots across the city. These researchers found that over 18 months, the intervention reduced nearby crime by 3. 1%, including gun assaults by 4. 5%, burglaries by 3. 9% and nuisances by 7. 3%. Nuisances include curfew violations, disorderly conduct, public drunkenness, illegal dumping, loitering, noise violations, prostitution and vandalism.",
+        "Using data on crime from the Philadelphia Police Department over the next decade, and accounting for overall trends in crime, our recently published follow-up found that the effect persisted. In the 10 years after the vacant lot greening intervention, crime dropped by about 9% in the surrounding area. This held true for both crime overall and violent crime specifically, measured per square mile per year.",
+        "Vacant and blighted lots are an everyday scene for millions of people living in postindustrial U. S. cities such as Philadelphia. These spaces can negatively affect the physical and mental health of people in that community and shape how people interact with the surroundings and perceive the neighborhood’s safety.",
+        "A growing body of evidence, which includes our study, suggests that transforming vacant lots into clean, green spaces may enhance the day-to-day experiences of nearby residents by preventing violence and crime , improving perceptions of safety and simply increasing access to grass and other vegetation .",
+        "We used two approaches to evaluate whether the safety benefits of the vacant lot greening were sustained in the years since.",
+        "First, using the original intervention assignment, we estimated the long-term effects of being assigned to the greening intervention compared to lots that did not receive the greening intervention.",
+        "Second, we used Google Street View photos to assess the condition of each lot over time. Some lots that were assigned the greening intervention may not have remained green over time, while lots assigned to no intervention may have been cleaned up later by the city or neighboring residents. We reviewed these changes over time. We then estimated the long-term effects of greening while accounting for changes in lot conditions that occurred later.",
+        "With both approaches, we found sustained reductions in violence associated with vacant lot greening. The analysis based on Google Street View audits found more pronounced violence prevention effects among lots that remained green over time.",
+        "Furthermore, most lots that were originally greened in 2013 remained green over time, which suggests that vacant lot greening can be a durable, sustainable intervention.",
+        "It is unclear exactly how greening prevents violence. Several mechanisms have been proposed, including by residents who live near the lots.",
+        "One hypothesis is that greening removes places where drugs and weapons can be stored . By also providing a space for community use and engagement , greening may increase the perception that neighborhood activity is more visible to others, discouraging unwanted behavior.",
+        "Future research might explore other ways that vacant lot greening continues to benefit neighborhoods over time and what helps maintain these improvements. Studies might distinguish between lower-maintenance, park-like spaces that simply offer an attractive community space and more intensive interventions such as raised garden beds that require more neighborhood investment.",
+        "The Research Brief is a short take on interesting academic work."
+      ],
+      "external": true,
+      "order": 25
+    },
+    {
+      "id": "nasa-hubble-reveals-the-darker-side-of-star-formation",
+      "title": "Hubble Reveals the Darker Side of Star Formation",
+      "dek": "This new image from the NASA/ESA Hubble Space Telescope features a rarely seen site of star formation. ",
+      "category": "科学",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T13:25:33.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "This new image from the NASA/ESA Hubble Space Telescope features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan), and it’s inhabited by two remarkable concentrations of gas and dust above and to the right of the two bright stars in this image.",
+        "The Northern Coalsack Nebula, where these small packets of dust and gas reside, is an absorption nebula that is visible not by emitting light, but by an absence of light. Such “dark nebulae” appear as holes in the endless field of stars in the sky — in reality, they block and absorb light emitted by the stars within and behind them. (Some holes, however, really are just holes . ) They are a natural part of molecular clouds, which are regions filled with cold hydrogen molecules in which stars can form.",
+        "In this area of the Northern Coalsack, the stars that formed have worn away much of the gas clouds that created them. The pair of bright stars in this image are helping to do just that. The smaller star is an O-type star, the hottest and most luminous class of star; the larger is a star of the slightly cooler B type, but it is a supergiant star and even more massive. These types of stars live relatively short lives, but they emit intense stellar winds and ultraviolet radiation that ionizes and disperses gas clouds.",
+        "The result is that this area of space is largely transparent, with just a few misty, translucent clouds spread across the background. The two dark globules, which would normally be nearly invisible, are revealed by the strong ultraviolet radiation falling on them — this powerful radiation ionizes the hydrogen atoms in the clouds, which then emit light in a characteristic red color and drift away from the globules. Astronomers have named these clumps “Free-floating Evaporating Gaseous Globules”, or “frEGGs”!",
+        "Much of the molecular cloud that once inhabited this region has been disintegrated, leaving behind only these frEGGs and the background gas. The frEGGs have not yet eroded away because they are denser than the rest of the cloud they were once embedded in. Within these dense clumps, new stars are forming. In the future, these hidden young stars may one day be revealed, either from the stellar winds and radiation from the newborn stars themselves, or from the massive stars continuing to chip away at the frEGGs’ borders.",
+        "The Northern Coalsack sits near one end of the so-called “Great Rift”, an expanse of dark nebula that crosses through the center of the Milky Way galaxy as we see it from Earth. We see this feature because Earth sits out on one of our galaxy’s spiral arms, and when we look toward the middle of the galaxy’s disk, we peer through a network of overlapping dusty clouds. These clouds must be truly vast to block the light from the billions of stars on our galaxy’s far side: the dust grains that block our view are individually no larger than particles in a wisp of smoke.",
+        "To evade this dusty obstacle, it’s necessary to move beyond what our eyes can see and into infrared astronomy. Infrared light can more easily pass through gas and dust clouds, rendering nebulae transparent. Hubble is well suited to tracing sculpted, dusty clouds like these frEGGs, bringing out intricate details for closer study. Astronomers used Hubble to carry out an observing program (# 15208 ; PI: Sahai) to study two dozen frEGGs. With Hubble’s sensitive Advanced Camera for Surveys working to pick out the faint glow of frEGGs, researchers aim to understand how frEGGs form and how their formation shapes the birth of stars within them.",
+        "Claire Andreoli NASA’s Goddard Space Flight Center , Greenbelt, MD claire. andreoli@nasa. gov",
+        "Since its 1990 launch, the Hubble Space Telescope has changed our fundamental understanding of the universe.",
+        "These ethereal veils of gas and dust tell the story of star birth and death.",
+        "Hubble’s most notable scientific discoveries reflect the broad range of research and the breakthroughs it has achieved."
+      ],
+      "external": true,
+      "order": 26
+    },
+    {
+      "id": "nasa-news-hubble-reveals-the-darker-side-of-star-formation",
+      "title": "Hubble Reveals the Darker Side of Star Formation",
+      "dek": "This new image from the NASA/ESA Hubble Space Telescope features a rarely seen site of star formation. ",
+      "category": "科学",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T13:25:33.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/missions/hubble/hubble-reveals-the-darker-side-of-star-formation/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "This new image from the NASA/ESA Hubble Space Telescope features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan), and it’s inhabited by two remarkable concentrations of gas and dust above and to the right of the two bright stars in this image.",
+        "The Northern Coalsack Nebula, where these small packets of dust and gas reside, is an absorption nebula that is visible not by emitting light, but by an absence of light. Such “dark nebulae” appear as holes in the endless field of stars in the sky — in reality, they block and absorb light emitted by the stars within and behind them. (Some holes, however, really are just holes . ) They are a natural part of molecular clouds, which are regions filled with cold hydrogen molecules in which stars can form.",
+        "In this area of the Northern Coalsack, the stars that formed have worn away much of the gas clouds that created them. The pair of bright stars in this image are helping to do just that. The smaller star is an O-type star, the hottest and most luminous class of star; the larger is a star of the slightly cooler B type, but it is a supergiant star and even more massive. These types of stars live relatively short lives, but they emit intense stellar winds and ultraviolet radiation that ionizes and disperses gas clouds.",
+        "The result is that this area of space is largely transparent, with just a few misty, translucent clouds spread across the background. The two dark globules, which would normally be nearly invisible, are revealed by the strong ultraviolet radiation falling on them — this powerful radiation ionizes the hydrogen atoms in the clouds, which then emit light in a characteristic red color and drift away from the globules. Astronomers have named these clumps “Free-floating Evaporating Gaseous Globules”, or “frEGGs”!",
+        "Much of the molecular cloud that once inhabited this region has been disintegrated, leaving behind only these frEGGs and the background gas. The frEGGs have not yet eroded away because they are denser than the rest of the cloud they were once embedded in. Within these dense clumps, new stars are forming. In the future, these hidden young stars may one day be revealed, either from the stellar winds and radiation from the newborn stars themselves, or from the massive stars continuing to chip away at the frEGGs’ borders.",
+        "The Northern Coalsack sits near one end of the so-called “Great Rift”, an expanse of dark nebula that crosses through the center of the Milky Way galaxy as we see it from Earth. We see this feature because Earth sits out on one of our galaxy’s spiral arms, and when we look toward the middle of the galaxy’s disk, we peer through a network of overlapping dusty clouds. These clouds must be truly vast to block the light from the billions of stars on our galaxy’s far side: the dust grains that block our view are individually no larger than particles in a wisp of smoke.",
+        "To evade this dusty obstacle, it’s necessary to move beyond what our eyes can see and into infrared astronomy. Infrared light can more easily pass through gas and dust clouds, rendering nebulae transparent. Hubble is well suited to tracing sculpted, dusty clouds like these frEGGs, bringing out intricate details for closer study. Astronomers used Hubble to carry out an observing program (# 15208 ; PI: Sahai) to study two dozen frEGGs. With Hubble’s sensitive Advanced Camera for Surveys working to pick out the faint glow of frEGGs, researchers aim to understand how frEGGs form and how their formation shapes the birth of stars within them.",
+        "Claire Andreoli NASA’s Goddard Space Flight Center , Greenbelt, MD claire. andreoli@nasa. gov",
+        "Since its 1990 launch, the Hubble Space Telescope has changed our fundamental understanding of the universe.",
+        "These ethereal veils of gas and dust tell the story of star birth and death.",
+        "Hubble’s most notable scientific discoveries reflect the broad range of research and the breakthroughs it has achieved."
+      ],
+      "external": true,
+      "order": 27
+    },
+    {
+      "id": "nasa-many-shades-of-lake-magadi",
+      "title": "Many Shades of Lake Magadi",
+      "dek": "Nestled within faults in the Great Rift Valley , Lake Magadi in Kenya puts on colorful displays that can seem more like the stuff of holiday decor than products of the…",
+      "category": "环境",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T05:01:00.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "Editor’s Note: Today’s story is the answer to the December Puzzler .",
+        "Nestled within faults in the Great Rift Valley , Lake Magadi in Kenya puts on colorful displays that can seem more like the stuff of holiday decor than products of the natural world. With a crust of sodium salts forming its base, the hypersaline lake is fed by hot springs and ephemeral streams along its perimeter. Its water level and salinity fluctuate with the seasons, and different conditions produce various shades of pink, green, and red.",
+        "Lake Magadi shows some of its many colors in these images, captured in November and December 2026 with the OLI (Operational Land Imager) on Landsat 8 and Landsat 9 , respectively. On November 19, the lake holds some water amid Kenya’s short rainy season . The bright red color indicates the water is at the right salinity for halophilic, or salt-loving, microorganisms to flourish. Many halophilic species are known to produce pigmented compounds that are colored pink, orange, or red, and their populations can grow large enough to tinge vast expanses of water. In some of the spring-fed lagoon areas along the lake’s edges, different conditions may support other microbial mixes that account for contrasting colors.",
+        "On December 13, Lake Magadi appears drier, and more of its bed of bright salt comes into view. This crust is up to 40 meters (130 feet) thick and composed mostly of trona, a salt that can be refined into sodium carbonate, or soda ash . Sustained in part by mineral-rich geothermal springs, trona has been harvested here for over 100 years and is now collected using dredging barges and piped to a processing plant on the lake’s eastern edge. Nearby, evaporation pans concentrate other salts from the lake’s brine.",
+        "Lake Magadi boasts noteworthy biology to match its distinct geology. Lesser flamingos flock there to feed on cyanobacteria. And one fish species, the Magadi tilapia ( Alcolapia grahami ), is the only vertebrate that lives in the lake. Described by some scientists as “ the hottest fish on Earth ,” it thrives in the water of Magadi’s highly alkaline hot springs, with temperatures exceeding 40 degrees Celsius (104 degrees Fahrenheit)."
+      ],
+      "external": true,
+      "order": 28
+    },
+    {
+      "id": "nasa-news-many-shades-of-lake-magadi",
+      "title": "Many Shades of Lake Magadi",
+      "dek": "Nestled within faults in the Great Rift Valley , Lake Magadi in Kenya puts on colorful displays that can seem more like the stuff of holiday decor than products of the…",
+      "category": "环境",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2026-12-15",
+      "publishedAt": "2026-12-15T05:01:00.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "Editor’s Note: Today’s story is the answer to the December Puzzler .",
+        "Nestled within faults in the Great Rift Valley , Lake Magadi in Kenya puts on colorful displays that can seem more like the stuff of holiday decor than products of the natural world. With a crust of sodium salts forming its base, the hypersaline lake is fed by hot springs and ephemeral streams along its perimeter. Its water level and salinity fluctuate with the seasons, and different conditions produce various shades of pink, green, and red.",
+        "Lake Magadi shows some of its many colors in these images, captured in November and December 2026 with the OLI (Operational Land Imager) on Landsat 8 and Landsat 9 , respectively. On November 19, the lake holds some water amid Kenya’s short rainy season . The bright red color indicates the water is at the right salinity for halophilic, or salt-loving, microorganisms to flourish. Many halophilic species are known to produce pigmented compounds that are colored pink, orange, or red, and their populations can grow large enough to tinge vast expanses of water. In some of the spring-fed lagoon areas along the lake’s edges, different conditions may support other microbial mixes that account for contrasting colors.",
+        "On December 13, Lake Magadi appears drier, and more of its bed of bright salt comes into view. This crust is up to 40 meters (130 feet) thick and composed mostly of trona, a salt that can be refined into sodium carbonate, or soda ash . Sustained in part by mineral-rich geothermal springs, trona has been harvested here for over 100 years and is now collected using dredging barges and piped to a processing plant on the lake’s eastern edge. Nearby, evaporation pans concentrate other salts from the lake’s brine.",
+        "Lake Magadi boasts noteworthy biology to match its distinct geology. Lesser flamingos flock there to feed on cyanobacteria. And one fish species, the Magadi tilapia ( Alcolapia grahami ), is the only vertebrate that lives in the lake. Described by some scientists as “ the hottest fish on Earth ,” it thrives in the water of Magadi’s highly alkaline hot springs, with temperatures exceeding 40 degrees Celsius (104 degrees Fahrenheit)."
+      ],
+      "external": true,
+      "order": 29
+    }
+  ]
+}
