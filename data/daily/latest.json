@@ -1,23 +1,171 @@
 {
-  "generatedAt": "2026-12-18T21:39:00.470Z",
-  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T20:55:23.572Z",
+  "date": "2026-12-20",
   "failedSources": [],
   "articles": [
     {
-      "id": "phys-one-of-the-largest-ocean-fish-is-returning-to-british-wate",
-      "title": "One of the largest ocean fish is returning to British waters after decades—an expert explains why",
+      "id": "phys-new-shrew-found-hiding-out-in-the-rockies",
+      "title": "New shrew found hiding out in the Rockies",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-19T20:30:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-shrew-rockies.html"
+      },
+      "cover": "bulb",
+      "accent": "yellow",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "The Miipuvuchi shrew (Sorex miipuvuchi) is the first new U. S. land mammal species described from newly collected specimens since 1938. Skull and tooth characteristics and genomic data distinguish it from other shrews. It is known only from elevations of 2,300–2,600 meters in Colorado’s San Juan Mountains.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "All of 3 inches (7. 6 centimeters) from nose to rump and lighter than a nickel, a tiny new species of shrew has been found in the southern Rocky Mountains, the first land mammal discovered in the United States in nearly nine decades.",
+        "Named after the Ute word for \"tiny,\" the Miipuvuchi shrew (Sorex miipuvuchi)—pronounced Me-poo-vooch, with a silent final \"i\"—was described in a study based on collected specimens and published in the Journal of Mammalogy .",
+        "The finding has generated considerable excitement among scientists and the broader public.",
+        "\"It's, I think, a really cool discovery,\" said Christy McCain, a professor of ecology and evolutionary biology at the University of Colorado Boulder who led the work.",
+        "\"I'm glad people appreciate that there's new things out there to be found, even in well-studied areas,\" she told AFP in an interview on Thursday."
+      ],
+      "external": true,
+      "order": 0
+    },
+    {
+      "id": "phys-first-images-from-roman-telescope-foretell-bright-future",
+      "title": "First images from Roman telescope foretell bright future",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-19T20:00:02.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "The Roman Space Telescope released five initial datasets, including coronagraph images of Beta Carinae. The coronagraph suppressed the star’s light, a step toward directly imaging exoplanets in visible light. Further observations will establish the instrument’s performance limits.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "The first images from NASA's new flagship observatory, the Nancy Grace Roman Space Telescope, demonstrate how productive the telescope is going to be, according to a Cornell researcher who is leading part of the project.",
+        "\"Beyond being incredibly beautiful in their own right, the images released demonstrate just how well Roman is working,\" said Dmitry Savransky '04, M. Eng. '05, a principal investigator on the Roman Coronagraph Community Participation Program. The coronagraph blocks out direct light from a star or another bright object in order to image dimmer objects, such as exoplanets.",
+        "The images were unveiled Dec. 7 at the American Geophysical Union Annual Meeting in San Francisco.",
+        "\"These are the very first results from this mission, and yet they rival and in some cases surpass much of the data that has been painstakingly collected over decades of observations with other facilities,\" said Savransky, associate professor of aerospace engineering in the Cornell Duffield College of Engineering and of astronomy in the College of Arts and Sciences. \"These images guarantee that Roman will be incredibly productive and will reveal aspects of the universe we've never seen before.\"",
+        "The space-based observatory is designed to settle essential questions in the areas of dark energy, exoplanets and infrared astrophysics. With a 2. 4-meter (7. 9-foot) mirror, the same size as the Hubble telescope's mirror, it will be the first to attempt direct imaging of exoplanets at visible-light wavelengths."
+      ],
+      "external": true,
+      "order": 1
+    },
+    {
+      "id": "phys-new-optics-sharpen-a-ground-based-telescopes-view-by-count",
+      "title": "New optics sharpen a ground-based telescope's view by countering atmospheric blur",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-19T19:00:06.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-optics-sharpen-ground-based-telescope.html"
+      },
+      "cover": "bulb",
+      "accent": "yellow",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Adaptive optics corrects atmospheric turbulence 1,000 times per second, enabling the Gran Telescopio Canarias to achieve near-diffraction-limited infrared imaging at 25–40 milliarcseconds. The system resolved the two red dwarfs in DG Canum Venaticorum and achieved a Strehl ratio above 70%, exceeding its 65% requirement.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Observing the night sky from the ground is like looking at an object at the bottom of a swimming pool: its image becomes blurred due to the turbulence of the water. In the same way, images of celestial bodies lose their sharpness when their light passes through Earth's atmosphere, due to variations in temperature, humidity and pressure.",
+        "This effect limits the competitiveness of ground-based telescopes compared to space-based telescopes, but it can be eliminated using a sophisticated optical technique known as adaptive optics, which compensates for the effects of atmospheric turbulence by measuring the distortion of the light reaching us from space and correcting it with a deformable mirror, thereby enabling our camera to capture perfectly sharp images.",
+        "In April 2026, researchers began the first scientific observations using GRANCAIN, the first infrared scientific camera developed to receive light corrected by the Gran Telescopio Canarias' adaptive optics system (GTCAO). Developed by the Canary Islands Institute of Astrophysics (IAC), GRANCAIN, in combination with the GTCAO, enables the Gran Telescopio Canarias (GTC) to achieve its maximum spatial resolution, known as the diffraction limit. \"The GTCAO corrects the light 1,000 times per second so that GRANCAIN can produce images at the GTC's diffraction limit,\" explains Marcos Reyes, head of the Instrumentation Division at the IAC.",
+        "The GTC's spatial resolution in the infrared is approximately 25–40 milliarcseconds. This means it can distinguish details more than 10 times better than without atmospheric correction, four times better than the Hubble Space Telescope and approximately 1. 5 times better than the James Webb Space Telescope.",
+        "Observations carried out between April and September 2026 yielded the first infrared images at the GTC's spatial resolution limit. Of particular note is the image of DG Canum Venaticorum (DG CVn), a young binary star system situated some 59 light-years from Earth, in the constellation Canes Venatici (the Hunting Dogs). The system consists of two identical red dwarf stars, and the distance between them is equivalent to one pixel on the GTC's OSIRIS+ instrument. Thanks to adaptive optics correction, the core of each star can be seen at a resolution close to the GTC's diffraction limit."
+      ],
+      "external": true,
+      "order": 2
+    },
+    {
+      "id": "phys-two-tesla-field-shifts-exciton-energies-by-a-record-amount",
+      "title": "Two-tesla field shifts exciton energies by a record amount in a layered semiconductor",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科技",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-19T19:00:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "A magnetic field of about 2 T aligns the magnetization of neighboring layers in chromium sulfide bromide (CrSBr). Two higher-energy excitonic transitions shift in opposite directions: one decreases by more than 100 meV and the other increases by about 85 meV. Band-structure calculations link both shifts to the change in magnetic alignment.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "A team from the Faculty of Physics at the University of Warsaw, in collaboration with scientists from Wrocław University of Science and Technology and from research centers in Münster, Prague and Grenoble, has observed a remarkably strong effect of a magnetic field on excitons in a layered magnetic semiconductor. A relatively modest field, on the order of 2 tesla, is enough to produce the effect. The results have been published in Nature Communications .",
+        "Chromium sulfide bromide (CrSBr) is made of atomically thin layers that, as with graphene, can be mechanically exfoliated using adhesive tape. It is a semiconductor, but it also has magnetic properties. Below a temperature of 132 K, antiferromagnetic order sets in: each individual layer of the material is magnetized, with neighboring layers magnetized in opposite directions, like a stack of bar magnets pointing alternately left and right.",
+        "The magnetic and optical properties of CrSBr are intertwined. Light absorbed by the material creates excitons—short-lived pairs consisting of an electron and a hole. As it turns out, the energy of these excitons depends very strongly on how the magnetic moments in neighboring layers of the material are oriented.",
+        "Studies of CrSBr have so far concentrated mainly on its fundamental excitons, that is, those with lower energies. The team from the Faculty of Physics focused on a higher-energy range and found two optical transitions that respond to a magnetic field exceptionally strongly: one shifts toward lower energies by more than 100 meV; the other shifts in the opposite direction by about 85 meV. That is several percent of the energy of the light—an effect nearly an order of magnitude stronger than has been observed in any other material to date.",
+        "An external magnetic field tilts the magnetization of neighboring layers until, at about 2 tesla, all the magnetic moments line up in the same direction. Calculations carried out by the team showed that this changes the band structure of the material, and with it the energies of the excitons. The direction in which the individual bands shift also explains why one of the observed optical transitions moves down in energy while the other moves up."
+      ],
+      "external": true,
+      "order": 3
+    },
+    {
+      "id": "phys-cleaner-shipping-fuels-could-be-warming-the-planet-more-th",
+      "title": "Cleaner shipping fuels could be warming the planet more than previously thought",
       "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
       "category": "环境",
       "tags": [
         "Phys.org"
       ],
-      "date": "2026-12-19",
-      "publishedAt": "2026-12-18T21:20:06.000Z",
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-19T18:20:01.000Z",
       "source": {
         "name": "Phys.org",
         "license": "Free daily science news",
         "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-largest-ocean-fish-british-decades.html"
+        "url": "https://phys.org/news/2026-12-cleaner-shipping-fuels-planet-previously.html"
       },
       "cover": "leaf",
       "accent": "green",
@@ -29,183 +177,35 @@
         "Phys. org can't send alerts until you allow them in your browser.",
         "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
         "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Atlantic bluefin tuna have returned to British and Irish waters after decades of scarcity. Stricter catch limits, better monitoring and enforcement helped stocks recover after severe overfishing. The recovery has reopened commercial fishing opportunities, but rising catch limits and climate-driven shifts in migration and prey availability pose ongoing challenges.",
+        "The 2020 shipping fuel sulfur limits reduced sulfate aerosols that brighten marine clouds, weakening their cooling effect. A climate model with a revised representation of ship exhaust estimated a warming influence of 0. 19–0. 41 W/m², above earlier estimates of 0. 07–0. 15 W/m² and closer to satellite-based estimates.",
         "This summary was automatically generated using AI. Full disclaimer",
-        "Once a familiar sight in parts of British waters, bluefin tuna largely disappeared from the U. K. and wider northeast Atlantic during the 1960s.",
-        "Now, after more than six decades, recovering populations have brought these ocean giants back to U. K. and Irish waters, with sightings extending as far north as Greenland . Their remarkable comeback represents an important conservation success, demonstrating the potential for depleted marine populations to recover.",
-        "In October 2026, Atlantic bluefin tuna were commercially caught, landed and sold in Wales for the first time ever, marking a significant milestone and opening up new opportunities for Welsh fisheries.",
-        "As well as in Wales, sightings of tuna have become increasingly common off Devon, Cornwall and Ireland over the past decade.",
-        "In the past few weeks, there have even been rare sightings of whales off the Welsh coast, prompting speculation that the return of bluefin tuna may be attracting these powerful predators into the area. Orcas are among the few natural predators capable of hunting adult bluefin tuna ."
-      ],
-      "external": true,
-      "order": 0
-    },
-    {
-      "id": "phys-physicists-uncover-a-fundamental-rule-for-magnetic-memory-",
-      "title": "Physicists uncover a fundamental rule for magnetic memory switching",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "科学",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-12-19",
-      "publishedAt": "2026-12-18T21:20:04.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-physicists-uncover-fundamental-magnetic-memory.html"
-      },
-      "cover": "star",
-      "accent": "blue",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Deterministic magnetic switching requires breaking every symmetry that maps the target state to a competing state. This can occur through asymmetries in state energies, energy barriers, or driving torques. The rule applies to coherent rotation and domain-wall motion in ferromagnets, antiferromagnets, and altermagnets.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "As artificial intelligence (AI), big data and high-performance computing continue to drive demand for high-capacity, ultrafast and energy-efficient data storage, a collaborative research team from The Hong Kong University of Science and Technology (HKUST) and Tsinghua University has developed a unified theory of deterministic magnetic switching, providing a new theoretical foundation for next-generation magnetic memory technologies.",
-        "The findings are published in Physical Review Letters under the title \" Unified Theory of Deterministic Magnetic Switching .\" The study introduces the concept of switching symmetry and identifies a fundamental requirement for deterministic magnetic switching: all switching symmetries connecting a desired magnetic state to undesired states must be broken.",
-        "The framework provides a unified explanation for various switching mechanisms in ferromagnets, antiferromagnets and emerging altermagnets, offering new guidance for the design of efficient and reliable magnetic memory devices.",
-        "Magnetic memory technologies store binary information, represented by \"0\" and \"1,\" through the controlled orientation of magnetic order parameters and constitute an important class of nonvolatile data storage. Although there has been remarkable progress in conventional ferromagnetic memory devices, further improvements in storage density, operating speed and energy efficiency remain challenging.",
-        "Antiferromagnets have attracted increasing attention as promising candidates for next-generation magnetic memory because of their potential for ultrafast dynamics, high integration density and unique spintronic properties. However, the direction of the Néel vector in antiferromagnets is very difficult to measure and switch."
-      ],
-      "external": true,
-      "order": 1
-    },
-    {
-      "id": "phys-greenphilia-human-attraction-to-greenery-may-be-distorting",
-      "title": "Greenphilia: Human attraction to greenery may be distorting global conservation efforts",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "科学",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-12-19",
-      "publishedAt": "2026-12-18T21:00:03.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-greenphilia-human-greenery-distorting-global.html"
-      },
-      "cover": "bulb",
-      "accent": "yellow",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Across six countries, adults rated green landscapes more favorably than nongreen ones but showed no consistent preference for savanna-like landscapes. Preference for greenery was stronger among respondents who perceived their surroundings as more urban. Conservation priorities should reflect native ecosystem needs rather than visual appeal.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "While global efforts to protect biodiversity have been consistently increasing in recent decades, not all ecosystems receive the same degree of attention and funding. Forests hold an undeniably prominent place in conservation programs and restoration plans, as well as climate initiatives. On the other hand, naturally open ecosystems with few trees, such as grasslands, savannas, wetlands and drylands, are often overlooked. This imbalance can have serious ecological consequences, since many open ecosystems support unique biodiversity and are already threatened by human activities.",
-        "But why would forests be favored in conservation efforts? One possible explanation for this lies in human psychology. People commonly associate nature with trees, lush vegetation and visibly green landscapes, and scientists have proposed two evolutionary reasons for this perspective. The savanna hypothesis suggests that humans evolved to prefer open landscapes with scattered trees, resembling the African savannas inhabited by our ancestors. A more recent explanation, called the greenery hypothesis, proposes that humans evolved to respond positively to vegetation greenness because it historically provided cues about the availability of food and water.",
-        "However, it remains unclear which of these landscape features actually drives human preferences and whether these preferences could explain existing conservation biases.",
-        "To address these knowledge gaps, Associate Professor Yuya Fukano from the Graduate School of Horticulture, Chiba University, Japan, and Associate Professor Masashi Soga from the Graduate School of Agricultural and Life Sciences, The University of Tokyo, Japan, tested these hypotheses across six countries. Their study, which introduces the concept of \"greenphilia,\" was scheduled to be published in BioScience on Dec. 15, 2026.",
-        "The researchers conducted an online survey involving 7,239 adults from Canada, Japan, Nigeria, Pakistan, the Philippines and the United Kingdom. Participants were shown photographs of four landscape types, namely forests, grasslands, bush landscapes and caves. The bush landscapes featured scattered trees and open views, resembling the environments described by the savanna hypothesis. Each landscape category was presented in two versions: one with visible green vegetation and another without it, reflecting conditions such as drought or seasonal leaf loss. Participants then rated how attractive and calming they found each image on a five-point scale."
-      ],
-      "external": true,
-      "order": 2
-    },
-    {
-      "id": "phys-ultrashort-proton-pulses-reveal-how-electrons-behave-in-wa",
-      "title": "Ultrashort proton pulses reveal how electrons behave in water",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "环境",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-12-19",
-      "publishedAt": "2026-12-18T21:00:01.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-ultrashort-proton-pulses-reveal-electrons.html"
-      },
-      "cover": "wave",
-      "accent": "blue",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "At extreme proton dose rates in water, electron hydration was delayed by up to 173 picoseconds, and fewer hydrated electrons formed. They also decayed faster, with the slower component’s half-life falling to about 21 nanoseconds. The measurements do not establish whether these changes reduce radiation damage in cells.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "LMU researchers have directly observed the earliest electron dynamics in water exposed to ultrashort, laser-driven proton pulses.",
-        "FLASH radiotherapy is being investigated as a promising approach to cancer treatment. It delivers a high radiation dose over a very short time. Preclinical research suggests that ultrahigh-dose-rate irradiation can reduce damage to healthy tissue under certain conditions while preserving tumor control. However, the mechanisms underlying these effects remain under investigation.",
-        "What happens in water immediately after such intense irradiation? A team led by Professor Jörg Schreiber at LMU's Centre for Advanced Laser Applications (CALA) has now directly probed the earliest electron dynamics in water. The study was carried out in close collaboration with researchers at Queen's University Belfast.",
-        "Using ultrashort proton pulses generated by the ATLAS-3000 high-power laser and lasting only a few picoseconds (a picosecond is 10⁻¹² seconds), the researchers investigated the earliest radiation-induced processes in water. \"With ATLAS-3000, we reach a proton dose rate of up to 10¹³ Gy/s, far beyond that of conventional particle accelerators,\" says Schreiber.",
-        "The results, published in Nature Communications , reveal how the life cycle of hydrated electrons changes at extreme proton dose rates. When radiation releases electrons in water, most become stabilized by surrounding water molecules in a process called hydration. The researchers found that this process can be delayed by up to 173 picoseconds, while the yield of hydrated electrons falls markedly at the highest dose rates."
-      ],
-      "external": true,
-      "order": 3
-    },
-    {
-      "id": "phys-tiny-cavities-trap-terahertz-light-to-probe-graphenes-elec",
-      "title": "Tiny cavities trap terahertz light to probe graphene's electromagnetic response",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "科学",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-12-19",
-      "publishedAt": "2026-12-18T20:40:05.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-tiny-cavities-terahertz-probe-graphene.html"
-      },
-      "cover": "bulb",
-      "accent": "yellow",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Microscopic superconducting cavities strongly confined and slowed terahertz light, modifying graphene’s electromagnetic response at near-zero temperatures. A Josephson junction spectrometer probed the cavities with roughly a millionfold lower heat load and up to 100-fold finer frequency resolution than conventional sub-terahertz methods.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "Cornell researchers have discovered a new technique to explore a material's electromagnetic properties by creating structures with extremely small cavities and then probing those cavities with light. Conducted at near-absolute-zero temperatures, the research opens the door to future studies of hybrid light-matter systems.",
-        "\"Our research program addresses the question of whether the electromagnetic environment can change a material's properties,\" said Valla Fatemi, assistant professor in the School of Applied and Engineering Physics and the study's principal investigator. \"We've put together a new paradigm for trying to explore this question, both in terms of the way that we shape the electromagnetic environment and the material in it, and also in the way that we probe it.\"",
-        "The research was published in Science . The study's co-lead authors were Luojia Zhang, a doctoral student, and Andrew T. Pierce, a postdoctoral associate, both in the Department of Physics in the College of Arts and Sciences.",
-        "The researchers built three structures with microscopic cavities, each made from superconducting layers and graphene layers. They conducted the experiments at temperatures near absolute zero, where materials made from these layers start to exhibit interesting physical properties such as superconductivity.",
-        "The researchers wanted to understand how light would interact with the graphene when the energy of the light matched the energy scales of the materials they were studying."
+        "In 2020, the International Maritime Organization (IMO) brought in new rules that cut the sulfur content of ship fuels, reducing sulfur dioxide emissions from shipping by roughly 80%. While this was good news for air quality, it also removed many of the tiny sulfate particles that form from these emissions—and with them, a significant source of cooling that had been partially offsetting the warming influence of greenhouse gas emissions.",
+        "In a detailed new analysis published in Atmospheric Chemistry and Physics , researchers led by Joshua Smith at the University of Exeter suggest that current climate models probably underestimate how much warming the shipping sulfur cuts have caused.",
+        "Before the IMO's new ruling came into play, sulfate particles had been brightening low clouds over the ocean , so that the clouds reflected more sunlight back into space and cooled the waters below. In effect, ships were partly canceling out the warming caused by the greenhouse gases they released when burning the same fuels.",
+        "To quantify this kind of influence, climatologists measure the extra energy entering Earth's climate system, in watts per square meter. Several recent studies have used climate models to estimate the effect of the IMO rules.",
+        "These studies have landed on fairly similar values: an extra warming influence of between 0. 07 and 0. 15 watts per square meter, mostly because the clouds have become dimmer. The catch is that these models all rely on similar simplified assumptions about how ship exhaust behaves soon after it is released."
       ],
       "external": true,
       "order": 4
     },
     {
-      "id": "phys-birds-may-use-ants-as-a-natural-defense-against-parasites",
-      "title": "Birds may use ants as a natural defense against parasites",
+      "id": "phys-ai-amplifies-injustice-already-embedded-in-policing-study-",
+      "title": "AI amplifies injustice already embedded in policing, study argues",
       "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "科学",
+      "category": "科技",
       "tags": [
         "Phys.org"
       ],
-      "date": "2026-12-19",
-      "publishedAt": "2026-12-18T20:40:03.000Z",
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-19T17:30:01.000Z",
       "source": {
         "name": "Phys.org",
         "license": "Free daily science news",
         "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-birds-ants-natural-defense-parasites.html"
+        "url": "https://phys.org/news/2026-12-ai-amplifies-injustice-embedded-policing.html"
       },
-      "cover": "bulb",
-      "accent": "yellow",
+      "cover": "pencil",
+      "accent": "orange",
       "paragraphs": [
         "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
         "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
@@ -214,16 +214,207 @@
         "Phys. org can't send alerts until you allow them in your browser.",
         "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
         "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Simulated anting with two Lasius species deposited volatile compounds, predominantly dendrolasin, on Japanese gray thrush plumage and drove off blood-feeding flies. Ant-treated feathers also repelled mosquitoes. These results support anting as a form of self-medication against ectoparasites.",
+        "Policing AI can amplify existing inequalities when data from disproportionately policed communities drive further scrutiny of those same communities. Technical safeguards and oversight cannot by themselves address the institutional sources of these disparities. Shared corporate infrastructure across policing, immigration and defense may also spread practices beyond any one state's oversight.",
         "This summary was automatically generated using AI. Full disclaimer",
-        "In the wild, the impact of infection with harmful viruses, bacteria and parasites has encouraged the evolution of self-medication and preventive medication in organisms. Anting, the application of ants or ant substitutes to plumage, has been reported in more than 200 bird species worldwide. Several hypotheses have been proposed about the functions of this peculiar behavior. The hypothesis that anting is a form of self-treatment against parasites and bacteria is the most convincing because many ant species eject pungent fluids from their exocrine glands, which might help remove ectoparasites and microparasites from a bird's body.",
-        "In a recent study, researchers tested the hypothesis using the Japanese gray thrush (Turdus cardis) and two ant species, Lasius spathepus and L. nipponensis. The findings are published in Scientific Reports .",
-        "They simulated anting on captured T. cardis using the two ant species. Gas chromatography and gas chromatography-mass spectrometry analyses confirmed the presence of volatile chemical substances in the birds' plumage after treatment with either ant species. The amount of dendrolasin, 3-(4,8-dimethyl-3,7-nonadienyl)furan, a species-specific volatile chemical of ants, was the highest.",
-        "Moreover, the anting treatments drove many ectoparasites off the birds. Specifically, blood-sucking dipteran insects such as louse flies and black flies were frequently collected, suggesting that anting was significantly effective at removing ectoparasites. In addition, feather pieces treated with the ants also repelled mosquitoes.",
-        "These results strongly suggest that the volatile substances emitted by the two Lasius species, mainly dendrolasin, have repellent effects on dipteran insects. These insects are obligate blood-feeding ectoparasites of birds and mammals that are harmful to their hosts."
+        "Artificial intelligence amplifies existing inequalities in policing because it is being introduced into a justice system that is not itself neutral, new University of Bath research argues.",
+        "The study challenges the assumption that AI bias can primarily be addressed through better data, regulation and human oversight. It argues that technological safeguards alone cannot address inequalities originating in the justice system itself.",
+        "Dr. Omar Phoenix Khan, a lecturer in criminology in the University of Bath's Department of Social & Policy Sciences, said, \"There is an assumption that AI can make policing fairer by taking human bias out of decisions. But AI doesn't enter a neutral system. The end result is that it becomes a 'force multiplier' for injustice.",
+        "\"If decades of unequal policing are already reflected in the data, AI risks automating those patterns and reproducing them at a scale no individual police officer ever could.\"",
+        "Published as an open-access article in Justice, Power and Resistance , \"Death-worlds by design: how state–Palantir AI partnerships amplify the coloniality of justice\" examines the growing role of U. S. technology company Palantir in policing, government and defense."
       ],
       "external": true,
       "order": 5
+    },
+    {
+      "id": "nasa-tilt-wing-test-rig-test-1-twtr1-performance-data",
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "dek": "The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. ",
+      "category": "科学",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T03:21:02.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due to a lack of publicly available data to validate against. To address this need, a new test rig, the Tilt-Wing Test Rig (TWTR), was developed to provide insight into the tilt-wing configuration.",
+        "This purpose of this site is to release some of the data that were acquired during the first wind tunnel entry (TWTR1) of the Tilt-Wing Test Rig, which was conducted at the 14- by 22-Foot Subsonic Wind Tunnel at NASA Langley Research Center in 2025. Linked below is a data report, NASA/TM–20260011439, which contains an overview of the model and its design, test conditions, instrumentation, and sample data from the six configurations that the model was tested in.",
+        "The six configurations tested were the clean wing with stowed flap; wing with flap stowed and nacelles installed; wing with flap stowed, nacelles, and blades; wing with flap deployed 60°; wing with flap deployed 60° and nacelles installed; and wing with flap deployed 60°, nacelles, and blades. Additionally, the performance of an isolated prop, from testing of an isolated Motor-Propeller Assembly (MPA) from the TWTR, is documented in this data report. The isolated prop work was conducted in the Low-Speed Aeroacoustics Wind Tunnel at NASA Langley Research Center in 2026.",
+        "Data Report: Litherland, B. L. ; Schaeffler, N. W. ; Monnier, B. P. ; Pokela, R. C. ; and Sells, B. E. ; Tilt-Wing Test Rig First Wind Tunnel Entry Data Report, NASA/TM–20260011439, NASA Langley Research Center, Hampton, VA, December 2026. URL: https://ntrs. nasa. gov/citations/20260011439"
+      ],
+      "external": true,
+      "order": 6
+    },
+    {
+      "id": "nasa-news-tilt-wing-test-rig-test-1-twtr1-performance-data",
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "dek": "The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. ",
+      "category": "科学",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T03:21:02.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due to a lack of publicly available data to validate against. To address this need, a new test rig, the Tilt-Wing Test Rig (TWTR), was developed to provide insight into the tilt-wing configuration.",
+        "This purpose of this site is to release some of the data that were acquired during the first wind tunnel entry (TWTR1) of the Tilt-Wing Test Rig, which was conducted at the 14- by 22-Foot Subsonic Wind Tunnel at NASA Langley Research Center in 2025. Linked below is a data report, NASA/TM–20260011439, which contains an overview of the model and its design, test conditions, instrumentation, and sample data from the six configurations that the model was tested in.",
+        "The six configurations tested were the clean wing with stowed flap; wing with flap stowed and nacelles installed; wing with flap stowed, nacelles, and blades; wing with flap deployed 60°; wing with flap deployed 60° and nacelles installed; and wing with flap deployed 60°, nacelles, and blades. Additionally, the performance of an isolated prop, from testing of an isolated Motor-Propeller Assembly (MPA) from the TWTR, is documented in this data report. The isolated prop work was conducted in the Low-Speed Aeroacoustics Wind Tunnel at NASA Langley Research Center in 2026.",
+        "Data Report: Litherland, B. L. ; Schaeffler, N. W. ; Monnier, B. P. ; Pokela, R. C. ; and Sells, B. E. ; Tilt-Wing Test Rig First Wind Tunnel Entry Data Report, NASA/TM–20260011439, NASA Langley Research Center, Hampton, VA, December 2026. URL: https://ntrs. nasa. gov/citations/20260011439"
+      ],
+      "external": true,
+      "order": 7
+    },
+    {
+      "id": "scitechdaily-this-100-million-year-old-crocodile-relative-was-nothing-l",
+      "title": "This 100-Million-Year-Old Crocodile Relative Was Nothing Like Today’s Crocs",
+      "dek": "Fossils from Idaho offer a rare glimpse into the evolutionary history of crocodiles, revealing a prehistoric world in which their relatives led remarkably different lives.",
+      "category": "校园",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-19T00:54:19.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/this-100-million-year-old-crocodile-relative-was-nothing-like-todays-crocs/"
+      },
+      "cover": "pencil",
+      "accent": "blue",
+      "paragraphs": [
+        "Fossils from Idaho offer a rare glimpse into the evolutionary history of crocodiles, revealing a prehistoric world in which their relatives led remarkably different lives.",
+        "For years, paleontologists L. J. Krumenacker and Randall Irmis had been studying the remains of a giant crocodile relative from southeastern Idaho. They estimate its skull alone was four feet long. Then they examined a fragment of a second skull, this one from an animal that measured just over three feet from snout to tail.",
+        "About the size of a house cat, Florencechampsa bobsimoni was an active, long-legged predator that likely hunted small animals on land 100 million years ago. It belonged to a rare family of crocodile relatives known as gobiosuchids, none of which had ever been found in North America.",
+        "“This animal is special because it is so different from crocodilians today,” said Krumenacker, a paleontologist at Idaho State University and lead author of the study describing the two new species, published in the Journal of Vertebrate Paleontology .",
+        "Krumenacker collected both fossils from Idaho’s Wayan Formation, where the larger specimen was discovered in the early 2000s. The rocks preserve evidence of a rich variety of life during the Cretaceous Period, although most of what researchers had recovered from ancient crocodile relatives amounted to individual teeth and pieces of bony armor.",
+        "Expert volunteers at the Natural History Museum of Utah prepared the smaller skull fragment for study. Researchers then used a technique called microCT scanning at the University of Utah’s Preclinical Imaging Core Facility to examine its structure in detail. They identified the animal as a close relative of species known from just a handful of fossils scattered across China, Mongolia, and Spain.",
+        "“Of all the types of crocs that we might find in North America known to be from Asia and Europe, I would have guessed nearly any other group first because their fossils are more numerous,” said Irmis, a co-author of the study, professor of geology and geophysics at the University of Utah, and curator of paleontology at the Natural History Museum of Utah. “So, it makes it special that this was found because it’s a relatively rare group of animals.”",
+        "How the relatives of Florencechampsa came to live on three continents may have something to do with changing sea levels. As the continents slowly drifted toward their present positions, Irmis suggests that falling seas periodically exposed routes between landmasses, allowing animals to cross before rising waters separated populations again.",
+        "“It’s like the Bering land bridge between Asia and Alaska during the much more recent ice ages,” Irmis said. “At some times, the animals could cross. At other times, sea levels were high enough to create a barrier.”",
+        "The giant from Idaho came from a different branch of the crocodyliform family tree, the broader group that includes modern crocodiles, alligators, and their extinct relatives. Its family, Paluxysuchidae, was previously known only from fossils found in Texas.",
+        "Still unnamed, the Idaho species may have reached 23 feet in length, rivaling the largest crocodiles alive today. It spent much of its time in the water and likely ambushed its prey. For all its resemblance to an alligator, it was only distantly related to modern crocodiles and alligators.",
+        "“You always hear about crocodiles and alligators as these, quote, ‘living fossils,’ that don’t look like they’ve changed very much in appearance,” Irmis said. “But the fossil record tells a much more diverse story. There were many other crocodilian lineages that looked very different from those alive today, and Florencechampsa is a great example of that.”",
+        "Few well-preserved fossils from North America document a shift underway in the middle of the Cretaceous. Older groups such as gobiosuchids and paluxysuchids were giving way to new lineages that would become dominant predators. Some survived the mass extinction at the end of the Cretaceous, including Eusuchia, the group to which all living crocodilians belong.",
+        "Krumenacker, who is also an adjunct professor of geosciences at the College of Eastern Idaho and an affiliate curator at the Idaho Museum of Natural History, named the smaller species after two personal favorites. Florencechampsa honors the indie band Florence + the Machine, while bobsimoni recognizes Bob Simon, a longtime friend and mentor who helped make Krumenacker’s fossil research possible."
+      ],
+      "external": true,
+      "order": 8
+    },
+    {
+      "id": "nasa-space-technology-early-stage-innovations-smallsat-technolo",
+      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+      "dek": "Mandatory Preliminary Proposal Due: January 19, 2027 at 5:00pm ET Invited Full Proposal Due: April 29, 2027 at 5:00pm ET",
+      "category": "科学",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-18T23:22:21.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "Mandatory Preliminary Proposal Due: January 19, 2027 at 5:00pm ET Invited Full Proposal Due: April 29, 2027 at 5:00pm ET",
+        "Description: The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled “Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).” The solicitation is available by opening the NSPIRES homepage at https://nspires. nasaprs. com/ , selecting “Open” under “Solicitations,” and searching ” Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP)” under Keywords, or directly via https://solicitation. nasaprs.",
+        "com/NNH26ZTR001N-26ESI_B8 .",
+        "Through ESI, Space Technology Research Grants (STRG) Program within RTMD solicits proposals from U. S. institutions of higher education (IHEs) for innovative, early-stage space technology research of high priority to NASA. Proposals are sought on specific space technologies that are currently at low Technology Readiness Levels (TRLs).",
+        "The solicitation exclusively seeks proposals that are responsive to the following topic: Distributed Autonomous Fault Detection, Isolation, and Recovery for Small Spacecraft Swarms in Cislunar Space and Beyond.",
+        "Only U. S. IHEs are eligible to submit proposals to this Appendix. The Principal Investigator (PI) must be either a tenured faculty member or an untenured faculty member on the tenure track from the proposing IHE. This solicitation requires partnering between the IHE and a NASA Center or Jet Propulsion Laboratory. Additional teaming and collaboration are permitted, subject to the restrictions described in the solicitation.",
+        "Awards are planned to start in September 2027. NASA plans to make approximately three awards as a result of this solicitation, subject to the receipt of meritorious proposals and the availability of funds.",
+        "All proposals must be submitted electronically through NSPIRES by an authorized organizational representative. Proposals are being solicited via a two-step process where preliminary proposals are mandatory and only those invited may submit a full proposal. Mandatory preliminary proposals are due on or before January 19, 2027, 5 pm Eastern, and the target deadline for invited full proposals is April 29, 2027, 5 pm Eastern. Detailed submission instructions and due dates are provided in the solicitation.",
+        "Technical and programmatic comments and questions may be addressed by email to the Space Technology Research Grants Portfolio Manager, Matthew Deans, at hq-esi-call@mail. nasa. gov . Responses to inquiries will be answered by email and may also be included in the Frequently Asked Questions (FAQ) documents located on the NSPIRES page associated with the solicitation; anonymity of persons/institutions who submit questions will be preserved."
+      ],
+      "external": true,
+      "order": 9
+    },
+    {
+      "id": "nasa-news-space-technology-early-stage-innovations-smallsat-technolo",
+      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+      "dek": "Mandatory Preliminary Proposal Due: January 19, 2027 at 5:00pm ET Invited Full Proposal Due: April 29, 2027 at 5:00pm ET",
+      "category": "科学",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-18T23:22:21.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "Mandatory Preliminary Proposal Due: January 19, 2027 at 5:00pm ET Invited Full Proposal Due: April 29, 2027 at 5:00pm ET",
+        "Description: The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled “Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).” The solicitation is available by opening the NSPIRES homepage at https://nspires. nasaprs. com/ , selecting “Open” under “Solicitations,” and searching ” Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP)” under Keywords, or directly via https://solicitation. nasaprs.",
+        "com/NNH26ZTR001N-26ESI_B8 .",
+        "Through ESI, Space Technology Research Grants (STRG) Program within RTMD solicits proposals from U. S. institutions of higher education (IHEs) for innovative, early-stage space technology research of high priority to NASA. Proposals are sought on specific space technologies that are currently at low Technology Readiness Levels (TRLs).",
+        "The solicitation exclusively seeks proposals that are responsive to the following topic: Distributed Autonomous Fault Detection, Isolation, and Recovery for Small Spacecraft Swarms in Cislunar Space and Beyond.",
+        "Only U. S. IHEs are eligible to submit proposals to this Appendix. The Principal Investigator (PI) must be either a tenured faculty member or an untenured faculty member on the tenure track from the proposing IHE. This solicitation requires partnering between the IHE and a NASA Center or Jet Propulsion Laboratory. Additional teaming and collaboration are permitted, subject to the restrictions described in the solicitation.",
+        "Awards are planned to start in September 2027. NASA plans to make approximately three awards as a result of this solicitation, subject to the receipt of meritorious proposals and the availability of funds.",
+        "All proposals must be submitted electronically through NSPIRES by an authorized organizational representative. Proposals are being solicited via a two-step process where preliminary proposals are mandatory and only those invited may submit a full proposal. Mandatory preliminary proposals are due on or before January 19, 2027, 5 pm Eastern, and the target deadline for invited full proposals is April 29, 2027, 5 pm Eastern. Detailed submission instructions and due dates are provided in the solicitation.",
+        "Technical and programmatic comments and questions may be addressed by email to the Space Technology Research Grants Portfolio Manager, Matthew Deans, at hq-esi-call@mail. nasa. gov . Responses to inquiries will be answered by email and may also be included in the Frequently Asked Questions (FAQ) documents located on the NSPIRES page associated with the solicitation; anonymity of persons/institutions who submit questions will be preserved."
+      ],
+      "external": true,
+      "order": 10
+    },
+    {
+      "id": "scitechdaily-nasas-punch-mission-reveals-the-first-3d-images-of-the-sun",
+      "title": "NASA’s PUNCH Mission Reveals the First 3D Images of the Sun’s Invisible Wind",
+      "dek": "A three-dimensional view of the solar wind could help scientists predict when storms from the Sun might endanger astronauts and spacecraft. ",
+      "category": "环境",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-19",
+      "publishedAt": "2026-12-18T20:28:35.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/nasas-punch-mission-reveals-the-first-3d-images-of-the-suns-invisible-wind/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "A three-dimensional view of the solar wind could help scientists predict when storms from the Sun might endanger astronauts and spacecraft. Every four minutes, NASA’s PUNCH satellites photograph the solar wind across the inner solar system, picking up a glimmer of sunlight a thousand times fainter than the Milky Way. In new three-dimensional movies assembled from those images, you can watch the wind sweep past Earth in jets and swirls.",
+        "The particles that make up the solar wind stream out of the Sun’s outer atmosphere, or corona, filling a vast region of space known as the heliosphere. As sunlight scatters off these particles, some of it becomes polarized, meaning the light waves tend to vibrate in a particular direction. Scientists at Southwest Research Institute (SwRI) used measurements of that polarization to bring depth to the movies in PUNCH’s latest data release.",
+        "“When you see these colorized movies, you can immediately perceive that the corona is not confined to a flat plane. It’s like a sea urchin, with spikes emanating in all directions in 3D,” said Dr. Craig DeForest, principal investigator of the PUNCH mission and a director in SwRI’s Solar System Science and Exploration Division in Boulder, Colorado.",
+        "To photograph the entire inner solar system around the clock, NASA’s Polarimeter to Unify the Corona and Heliosphere (PUNCH) mission relies on four small satellites built by SwRI. Together, they work as a single camera with a 90-degree field of view.",
+        "Each frame of the new movies combines 12 images collected by the four spacecraft. Back on Earth, SwRI’s operations team has to line up those images with extraordinary precision and remove the background glow of the sky, which is hundreds of times brighter than the solar wind itself.",
+        "Watch the PUNCH’s the first polarized-light movie ever made of the solar wind.",
+        "“The PUNCH mission has built a data reduction pipeline of unprecedented complexity, producing over 200 different types of cataloged data products to create wide-field image sequences of the corona and solar wind,” said Dr. Sarah Gibson of the University Corporation for Atmospheric Research and PUNCH project scientist. “PUNCH has produced over 2. 5 million camera frames, averaging one every seventeen seconds around the clock since we started taking data. Images are aligned to within 1/25th of a pixel across a 4,000×4,000-pixel field of view.”",
+        "PUNCH’s wide field of view also allows scientists to watch space storms travel through the inner solar system and wash over Earth.",
+        "“The PUNCH team, which includes scientists across America and four other continents, is using the 3D information to improve space weather forecasting and better understand the large-scale structure of the solar wind,” DeForest said. “Solar events such as coronal mass ejections, massive explosions of solar materials, create space weather that can impact space technology and astronaut safety.”",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "Within the frameworks of the Fluidized Absolute Space Theory (FAST) and the Topological Vortex Theory (TVT), the observational results described in this report may be restated as follows: Through polarized-light measurement, NASA’s four-spacecraft PUNCH array has, for the first time, achieved three-dimensional continuous imaging of the excited states of the space medium.",
+        "The observations indicate that the solar corona is not a planar distribution of “atmosphere,” but rather a three-dimensional network of vortex tubes radiating outward from the Sun as source point within the space medium; therein, quasi-steady vortex tubes present as “spike-like jets,” while vortex tubes undergoing kink instability and entering nonlinear topological evolution present as “curled ejecta.” So-called “solar storms” are in fact the migration of topological defects within the fluidized space medium. The degree of polarization corresponds directly to the degree of orientational order of the vortices, and may therefore serve as a quantitative indicator of topological integrity.",
+        "What DeForest states in the report—”the corona is not confined to a plane; it is like a sea urchin, with spikes radiating in all directions”—is not, within TVT, a metaphor, but the direct presentation of topological structure:"
+      ],
+      "external": true,
+      "order": 11
     },
     {
       "id": "nasa-nasa-supported-mission-to-test-cryogenic-propellant-techno",
@@ -255,7 +446,7 @@
         "NASA’s LOXSAT team is comprised of members of the agency’s Cryogenic Fluid Management Portfolio Project from NASA Marshall, NASA’s Glenn Research Center in Cleveland, and NASA’s Kennedy Space Center in Florida. The portfolio is part of NASA’s Advanced Research and Technology Division within the agency’s Research and Technology Mission Directorate."
       ],
       "external": true,
-      "order": 6
+      "order": 12
     },
     {
       "id": "nasa-news-nasa-supported-mission-to-test-cryogenic-propellant-techno",
@@ -287,7 +478,7 @@
         "NASA’s LOXSAT team is comprised of members of the agency’s Cryogenic Fluid Management Portfolio Project from NASA Marshall, NASA’s Glenn Research Center in Cleveland, and NASA’s Kennedy Space Center in Florida. The portfolio is part of NASA’s Advanced Research and Technology Division within the agency’s Research and Technology Mission Directorate."
       ],
       "external": true,
-      "order": 7
+      "order": 13
     },
     {
       "id": "nasa-nasa-takes-quantum-communications-to-skies",
@@ -324,7 +515,7 @@
         "The research includes three flight campaigns. The first, which concluded in December, proved a quantum signal could travel between an aircraft and the ground. Next, the team plans to distribute entanglement between distant locations. Finally, the team will explore linking connections through entanglement swapping, which joins separate networks. This is a key step toward building larger U. S. quantum networks which could protect systems that guide aircraft and missions."
       ],
       "external": true,
-      "order": 8
+      "order": 14
     },
     {
       "id": "nasa-news-nasa-takes-quantum-communications-to-skies",
@@ -361,7 +552,7 @@
         "The research includes three flight campaigns. The first, which concluded in December, proved a quantum signal could travel between an aircraft and the ground. Next, the team plans to distribute entanglement between distant locations. Finally, the team will explore linking connections through entanglement swapping, which joins separate networks. This is a key step toward building larger U. S. quantum networks which could protect systems that guide aircraft and missions."
       ],
       "external": true,
-      "order": 9
+      "order": 15
     },
     {
       "id": "scitechdaily-mysterious-black-hole-signal-is-real-but-its-not-what-scie",
@@ -398,7 +589,7 @@
         "The research was supported by the Herschel Smith Research Fellowship and the Science and Technology Facilities Council (STFC), part of UK Research and Innovation (UKRI)."
       ],
       "external": true,
-      "order": 10
+      "order": 16
     },
     {
       "id": "conversation-streaming-platforms-like-tidal-have-implemented-ai-music-b",
@@ -445,7 +636,7 @@
         "This isn’t to say that listeners don’t care about the stories behind their favorite songs. Instead, the immediate pleasure of listening can temporarily overshadow concerns about where a song came from."
       ],
       "external": true,
-      "order": 11
+      "order": 17
     },
     {
       "id": "nasa-nasas-dragonfly-gears-up-to-probe-titan-element-by-element",
@@ -480,7 +671,7 @@
         "Dragonfly is being designed and built under the direction of the Johns Hopkins Applied Physics Laboratory in Laurel, Maryland, which manages the mission for NASA. Elizabeth Turtle of APL is the principal investigator. Dragonfly is the fourth mission in NASA’s New Frontiers Program, managed by NASA’s Marshall Space Flight Center in Huntsville, Alabama, for the agency’s Science Mission Directorate in Washington."
       ],
       "external": true,
-      "order": 12
+      "order": 18
     },
     {
       "id": "nasa-news-nasas-dragonfly-gears-up-to-probe-titan-element-by-element",
@@ -515,7 +706,7 @@
         "Dragonfly is being designed and built under the direction of the Johns Hopkins Applied Physics Laboratory in Laurel, Maryland, which manages the mission for NASA. Elizabeth Turtle of APL is the principal investigator. Dragonfly is the fourth mission in NASA’s New Frontiers Program, managed by NASA’s Marshall Space Flight Center in Huntsville, Alabama, for the agency’s Science Mission Directorate in Washington."
       ],
       "external": true,
-      "order": 13
+      "order": 19
     },
     {
       "id": "scitechdaily-naturally-occurring-compound-found-in-many-common-foods-ma",
@@ -552,7 +743,7 @@
         "The researchers describe the underlying biological pathway as “depression → tumor NE accumulation → PPARγ inhibition → CD8⁺ T-cell desertification → accelerated breast cancer growth.”"
       ],
       "external": true,
-      "order": 14
+      "order": 20
     },
     {
       "id": "nasa-eic-earth-science-technology-office",
@@ -580,7 +771,7 @@
         "NASA partners with the U. S. Department of Agriculture (USDA) to help stabilize world food markets by providing critical Earth observation data that tracks global crop production."
       ],
       "external": true,
-      "order": 15
+      "order": 21
     },
     {
       "id": "nasa-news-eic-earth-science-technology-office",
@@ -608,131 +799,7 @@
         "NASA partners with the U. S. Department of Agriculture (USDA) to help stabilize world food markets by providing critical Earth observation data that tracks global crop production."
       ],
       "external": true,
-      "order": 16
-    },
-    {
-      "id": "nasa-nasa-announces-new-awards-for-11-innovative-aerospace-conc",
-      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-      "dek": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging…",
-      "category": "科学",
-      "tags": [
-        "NASA"
-      ],
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-18T15:42:24.000Z",
-      "source": {
-        "name": "NASA",
-        "license": "Public Domain",
-        "licenseLabel": "公有领域",
-        "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/"
-      },
-      "cover": "orbit",
-      "accent": "lilac",
-      "paragraphs": [
-        "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons.",
-        "The multi-phase program funds early-stage ideas that could transform future NASA missions while engaging America’s innovators and entrepreneurs. These investments also strengthen NASA’s technology pipeline by exploring groundbreaking approaches to challenges across aeronautics, space exploration, and science. Each of the 11 new awards support concepts that have already completed the first NIAC phase, showing the feasibility of their futuristic ideas.",
-        "Following their initial Phase I investigations, these NIAC Phase II projects have been awarded up to $750,000 each over two years to continue developing their advanced Phase I concepts and to explore potential infusion opportunities within and beyond NASA.",
-        "Director of the Advanced Research and Technology Division’s Innovation Program Office at NASA Headquarters in Washington",
-        "After Phase II, these concepts could advance to the final NIAC phase, earning additional funding and consideration toward development to support a future aerospace mission.",
-        "The 11 concepts chosen for 2026 NIAC Phase II awards are:",
-        "The Advanced Research and Technology Division within NASA’s Research and Technology Mission Directorate funds the NIAC program. To learn more about NIAC and the 2026 Phase II studies, visit:"
-      ],
-      "external": true,
-      "order": 17
-    },
-    {
-      "id": "nasa-news-nasa-announces-new-awards-for-11-innovative-aerospace-conc",
-      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-      "dek": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging…",
-      "category": "科学",
-      "tags": [
-        "NASA News"
-      ],
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-18T15:42:24.000Z",
-      "source": {
-        "name": "NASA News",
-        "license": "Public Domain",
-        "licenseLabel": "公有领域",
-        "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/"
-      },
-      "cover": "orbit",
-      "accent": "lilac",
-      "paragraphs": [
-        "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons.",
-        "The multi-phase program funds early-stage ideas that could transform future NASA missions while engaging America’s innovators and entrepreneurs. These investments also strengthen NASA’s technology pipeline by exploring groundbreaking approaches to challenges across aeronautics, space exploration, and science. Each of the 11 new awards support concepts that have already completed the first NIAC phase, showing the feasibility of their futuristic ideas.",
-        "Following their initial Phase I investigations, these NIAC Phase II projects have been awarded up to $750,000 each over two years to continue developing their advanced Phase I concepts and to explore potential infusion opportunities within and beyond NASA.",
-        "Director of the Advanced Research and Technology Division’s Innovation Program Office at NASA Headquarters in Washington",
-        "After Phase II, these concepts could advance to the final NIAC phase, earning additional funding and consideration toward development to support a future aerospace mission.",
-        "The 11 concepts chosen for 2026 NIAC Phase II awards are:",
-        "The Advanced Research and Technology Division within NASA’s Research and Technology Mission Directorate funds the NIAC program. To learn more about NIAC and the 2026 Phase II studies, visit:"
-      ],
-      "external": true,
-      "order": 18
-    },
-    {
-      "id": "nasa-venus-atmosphere-and-cloud-particle-sample-return-for-astr",
-      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
-      "dek": "Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. ",
-      "category": "环境",
-      "tags": [
-        "NASA"
-      ],
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-18T15:27:54.000Z",
-      "source": {
-        "name": "NASA",
-        "license": "Public Domain",
-        "licenseLabel": "公有领域",
-        "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/"
-      },
-      "cover": "leaf",
-      "accent": "green",
-      "paragraphs": [
-        "Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is known to host concentrated sulfuric acid in nature.",
-        "Longstanding puzzles remain (an unidentified ultraviolet absorber that takes up roughly half the incident solar energy, a lower haze recently attributed to infalling cosmic dust, and laboratory evidence that organic molecules can persist in concentrated sulfuric acid), raising open questions about whether a carbon cycle operates in Venus’ clouds and what limit of chemical complexity is achievable in concentrated sulfuric acid. Establishing the abiotic chemical background of the clouds is therefore essential for any astrobiology interpretation; detecting life would be a low-probability but transformational outcome.",
-        "A NIAC Phase I study established the basic feasibility of returning Venus atmosphere and cloud-particle samples to Earth, where state-of-the-art instruments can analyze them far beyond what is possible in situ. Since Phase I, the team has demonstrated an aerosol collector in the laboratory and field, built and tested a concentrated-sulfuric-acid sample-handling system, and fabricated and flight-tested balloon and parachute prototypes for a precursor habitability mission.",
-        "This Phase II study extends and matures the Phase I concept toward a credible, end-to-end mission and resolves the key remaining unknowns: rapid balloon inflation and aerial-platform operations; Venus Ascent Vehicle (VAV) mass, launch dynamics, and navigation without a planetary magnetic field; Venus orbit rendezvous with an uncertain insertion location and the ascent-vehicle-to-orbiter communications link; power and energy management across the day-night cycle; the sample-return capsule and Earth reentry; and planetary protection and contamination control designed in from the start.",
-        "We will advance the readiness of enabling technologies and deliver a technology roadmap and infusion path for development beyond NIAC.",
-        "The work is organized around a systematic, holistic mission design that explores the full trade space rather than point solutions, supported by agentic (SI-assisted) design methods, building on demonstrated autonomous-research capabilities, that we will document and release publicly as a reusable systems-engineering tool. Tasks address: (1) holistic mission design; (2) balloon inflation modeling and test; (3) the Venus Ascent Vehicle; (4) Venus orbit rendezvous and relay communications; (5) the sample-return capsule and Earth reentry; and (6) engagement of the sample-curation and planetary-protection community, definition of in-situ context measurements, and application of Mars Sample Return lessons learned.",
-        "A U. S. subawardee leads inflation modeling and analysis, and a vendor provides balloon test articles and conducts an inflation test at its facility. Results feed the integrated mission design and technology roadmap.",
-        "The concept directly supports NASA’s vision of exploring the unknown for the benefit of all, advancing astrobiology and planetary-science priorities. A returned Venus cloud sample would provide the first definitive, Earth-laboratory characterization of the cloud environment and its potential habitability. The architecture and methods (balloon operations, launch from within an atmosphere, autonomous rendezvous, and entry, descent, and return systems) extend broadly to other atmosphere bearing bodies, while solutions specific to the sulfuric-acid environment are identified as such.",
-        "Wider benefits include an openly released mission-design system, workforce development through student participation, and strong potential to inspire the public and build advocacy for a bold new mission."
-      ],
-      "external": true,
-      "order": 19
-    },
-    {
-      "id": "nasa-news-venus-atmosphere-and-cloud-particle-sample-return-for-astr",
-      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
-      "dek": "Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. ",
-      "category": "环境",
-      "tags": [
-        "NASA News"
-      ],
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-18T15:27:54.000Z",
-      "source": {
-        "name": "NASA News",
-        "license": "Public Domain",
-        "licenseLabel": "公有领域",
-        "url": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/"
-      },
-      "cover": "leaf",
-      "accent": "green",
-      "paragraphs": [
-        "Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is known to host concentrated sulfuric acid in nature.",
-        "Longstanding puzzles remain (an unidentified ultraviolet absorber that takes up roughly half the incident solar energy, a lower haze recently attributed to infalling cosmic dust, and laboratory evidence that organic molecules can persist in concentrated sulfuric acid), raising open questions about whether a carbon cycle operates in Venus’ clouds and what limit of chemical complexity is achievable in concentrated sulfuric acid. Establishing the abiotic chemical background of the clouds is therefore essential for any astrobiology interpretation; detecting life would be a low-probability but transformational outcome.",
-        "A NIAC Phase I study established the basic feasibility of returning Venus atmosphere and cloud-particle samples to Earth, where state-of-the-art instruments can analyze them far beyond what is possible in situ. Since Phase I, the team has demonstrated an aerosol collector in the laboratory and field, built and tested a concentrated-sulfuric-acid sample-handling system, and fabricated and flight-tested balloon and parachute prototypes for a precursor habitability mission.",
-        "This Phase II study extends and matures the Phase I concept toward a credible, end-to-end mission and resolves the key remaining unknowns: rapid balloon inflation and aerial-platform operations; Venus Ascent Vehicle (VAV) mass, launch dynamics, and navigation without a planetary magnetic field; Venus orbit rendezvous with an uncertain insertion location and the ascent-vehicle-to-orbiter communications link; power and energy management across the day-night cycle; the sample-return capsule and Earth reentry; and planetary protection and contamination control designed in from the start.",
-        "We will advance the readiness of enabling technologies and deliver a technology roadmap and infusion path for development beyond NIAC.",
-        "The work is organized around a systematic, holistic mission design that explores the full trade space rather than point solutions, supported by agentic (SI-assisted) design methods, building on demonstrated autonomous-research capabilities, that we will document and release publicly as a reusable systems-engineering tool. Tasks address: (1) holistic mission design; (2) balloon inflation modeling and test; (3) the Venus Ascent Vehicle; (4) Venus orbit rendezvous and relay communications; (5) the sample-return capsule and Earth reentry; and (6) engagement of the sample-curation and planetary-protection community, definition of in-situ context measurements, and application of Mars Sample Return lessons learned.",
-        "A U. S. subawardee leads inflation modeling and analysis, and a vendor provides balloon test articles and conducts an inflation test at its facility. Results feed the integrated mission design and technology roadmap.",
-        "The concept directly supports NASA’s vision of exploring the unknown for the benefit of all, advancing astrobiology and planetary-science priorities. A returned Venus cloud sample would provide the first definitive, Earth-laboratory characterization of the cloud environment and its potential habitability. The architecture and methods (balloon operations, launch from within an atmosphere, autonomous rendezvous, and entry, descent, and return systems) extend broadly to other atmosphere bearing bodies, while solutions specific to the sulfuric-acid environment are identified as such.",
-        "Wider benefits include an openly released mission-design system, workforce development through student participation, and strong potential to inspire the public and build advocacy for a bold new mission."
-      ],
-      "external": true,
-      "order": 20
+      "order": 22
     },
     {
       "id": "scitechdaily-two-common-types-of-diabetes-drugs-linked-to-lower-risk-of",
@@ -769,7 +836,7 @@
         "“While these findings are encouraging, they are an important first step and need to be confirmed in larger, randomized clinical trials,” Presti said."
       ],
       "external": true,
-      "order": 21
+      "order": 23
     },
     {
       "id": "conversation-2026-was-a-landmark-year-for-nasas-return-to-the-moon-5-es",
@@ -798,7 +865,7 @@
         "In the months after that announcement, Blue Origin faced a major setback when a rocket exploded on its launchpad at Cape Canaveral in May 2026. Meanwhile, SpaceX has hit several milestones with the Starship rocket , though the Human Landing System is still under development. Later in 2026, NASA laid out more specific plans they’d developed with each company for Artemis III and IV, based on the design of each lander."
       ],
       "external": true,
-      "order": 22
+      "order": 24
     },
     {
       "id": "conversation-when-a-loved-one-has-misophonia-holiday-gatherings-around-",
@@ -845,7 +912,7 @@
         "Similarly, letting the person with misophonia know before you eat a snack and acknowledging that you know it can be difficult for them might make it easier for them to tolerate the sounds. If this ultimately allows you to have more positive experiences together, even in the presence of trigger sounds, this may be considered a toward move."
       ],
       "external": true,
-      "order": 23
+      "order": 25
     },
     {
       "id": "conversation-a-dizzying-year-for-space-8-essential-reads-on-space-explo",
@@ -875,7 +942,7 @@
         "“Thanks to the internet and social media, which allow people to access images at a greater speed and volume than ever before, photographs from the Artemis II crew became almost instantly iconic,” Levasseur wrote ."
       ],
       "external": true,
-      "order": 24
+      "order": 26
     },
     {
       "id": "conversation-after-iran-war-began-americans-sought-transportation-optio",
@@ -912,7 +979,7 @@
         "Ruijie \"Rebecca\" Bian does not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment."
       ],
       "external": true,
-      "order": 25
+      "order": 27
     },
     {
       "id": "conversation-how-wildland-managers-in-us-and-europe-are-adapting-to-a-c",
@@ -953,7 +1020,7 @@
         "Caroline Bean received funding from the Northwest Climate Adaptation Science Center for work on this article."
       ],
       "external": true,
-      "order": 26
+      "order": 28
     },
     {
       "id": "scitechdaily-britains-forgotten-rainforests-could-hold-the-secret-to-fi",
@@ -987,79 +1054,6 @@
         "Ruth Swetnam, carbon and research manager at The Wildlife Trusts, said: “Rainforests are the most incredible ecosystems and it’s so exciting to learn that they can be our natural allies in the challenge to combat increasing climate change pressures like flooding. This is the first study to have been published as part of our massive 100-year vision for rainforest restoration, and the findings have exceeded our expectations. Understanding how these wonderful habitats have thrived throughout history, and the impact they can have on landscapes for decades to come, is integral to our long-term commitment to restore and protect temperate rainforests across our isles.”",
         "Porton and his research collaborator, Professor Dominick Spracklen, received funding from Aviva through the insurer’s landmark £38 million commitment to support The Wildlife Trusts in restoring and expanding the UK’s temperate rainforests.",
         "The investigation is part of a broader research effort exploring the many benefits these ecosystems can provide. Future studies will examine their contributions to biodiversity, water movement and storage, atmospheric nutrient cycling, and the well-being of local communities."
-      ],
-      "external": true,
-      "order": 27
-    },
-    {
-      "id": "scitechdaily-a-giant-supervolcano-is-hiding-hundreds-of-cubic-kilometer",
-      "title": "A Giant Supervolcano Is Hiding Hundreds of Cubic Kilometers of Magma",
-      "dek": "A new way to estimate hidden magma could help scientists assess eruption risks worldwide, starting with one of Earth’s largest supervolcanoes.",
-      "category": "环境",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-18T11:25:49.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/a-giant-supervolcano-is-hiding-hundreds-of-cubic-kilometers-of-magma/"
-      },
-      "cover": "wave",
-      "accent": "blue",
-      "paragraphs": [
-        "A new way to estimate hidden magma could help scientists assess eruption risks worldwide, starting with one of Earth’s largest supervolcanoes.",
-        "Toba, one of Earth’s largest supervolcanoes, last erupted around 75,000 years ago, forcing 5,000 cubic kilometers (about 1,200 cubic miles) of magma to the surface. The eruption released enough sulfur dioxide and ash to change the global climate.",
-        "For scientists studying volcanoes, the amount of molten rock beneath the surface is an important indicator of volcanic activity. Generally, the more magma present, the greater the likelihood of an eruption. Until now, however, researchers have lacked a way to determine how much is actually there.",
-        "An international research team led by Professor Boris Kaus of the Institute of Geosciences at Johannes Gutenberg University Mainz (JGU) has developed a method for estimating this volume and applied it to Toba, located on the Indonesian island of Sumatra. Their findings, published in Science , offer some reassurance.",
-        "“The total volume of magma detected beneath Toba is around 270 cubic kilometers,” said Kaus. “An eruption is therefore unlikely, because there is currently less than a tenth of the amount of magma from the last eruption beneath the volcano. So there is no evidence that it is about to erupt.”",
-        "Scientists typically investigate the interior of volcanoes by measuring how quickly seismic waves travel through Earth’s crust. These vibrations can come from earthquakes or even the background noise generated by ocean waves breaking against coastlines.",
-        "Changes in wave speed reveal differences in the rock underground. However, several factors, including rock temperature and water content, influence how quickly these waves travel. Seismic measurements alone cannot reliably establish how much molten rock is present.",
-        "Summary of various models of the subsurface beneath Toba. Credit: Nicolas Riel, JGU",
-        "Kaus and his colleagues addressed this limitation by combining seismic measurements with information about the chemical composition of rocks and the conditions under which they melt. Although laboratory experiments have established these properties for certain types of rock, they remain unknown for many others.",
-        "To fill these gaps, the researchers developed software that uses thermodynamic principles to predict how rocks melt, drawing on information from rocks brought to the surface during previous volcanic eruptions. The work was conducted as part of the MAGMA project (Melting and Geodynamic Models of Ascent), funded by the European Union through an ERC Consolidator Grant.",
-        "“Our new approach essentially determines the chemistry of the subsurface and combines this information with seismic data. This gives us a good picture of the composition of the rock at the point where the seismic data was collected, and of how much magma is present there,” explained Kaus.",
-        "Using JGU’s MOGON NHR Süd-West high-performance computer, the researchers simulated hundreds of thousands of possible scenarios for Toba. They produced a three-dimensional model that maps seismic wave speeds alongside rock chemistry, magma temperature, and the volume of molten material beneath the volcano.",
-        "“The uncertainty with which we can calculate the amount of magma is only around 33 percent. For Toba, that comes to around 90 cubic kilometers,” said Kaus. “In principle, our new method can be used to survey any volcano and determine more precisely the amount of magma beneath it – and thus its likelihood of erupting.”",
-        "Scientists could potentially apply the method to other volcanoes using seismic measurements that have already been collected."
-      ],
-      "external": true,
-      "order": 28
-    },
-    {
-      "id": "scitechdaily-a-tiny-molecular-upgrade-to-an-mrna-vaccine-could-transfor",
-      "title": "A Tiny Molecular Upgrade to an mRNA Vaccine Could Transform How We Fight Cancer",
-      "dek": "Researchers found that a small change to an experimental cancer vaccine helped slow the growth of breast tumors in mice.",
-      "category": "健康",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-18T01:42:47.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/a-tiny-molecular-upgrade-to-an-mrna-vaccine-could-transform-how-we-fight-cancer/"
-      },
-      "cover": "flower",
-      "accent": "pink",
-      "paragraphs": [
-        "Researchers found that a small change to an experimental cancer vaccine helped slow the growth of breast tumors in mice.",
-        "Scientists can choose which protein an mRNA cancer vaccine tells the body’s cells to make. It’s harder to control which cells get those instructions. The tiny particles that protect and carry messenger RNA (mRNA) can travel to different organs and deliver their contents to a wide range of cells, making it difficult to get enough mRNA to the immune cells that help the body recognize cancer.",
-        "Researchers at Kyushu University and their collaborators found a way to give those immune cells something to latch onto. They added a synthetic sugar to the particles and tested the new vaccine formulation in mice. When the researchers later implanted the mice with triple-negative breast cancer cells, tumors grew more slowly and the animals lived longer than mice that received control formulations. The study was published in Advanced Science .",
-        "The immune system relies on some of the same cells to recognize cancer as it does to recognize an infection. Some vaccines give the immune system its first look at a weakened or inactivated germ, or even just a piece of one. With an mRNA vaccine, the body’s own cells make one of the germ’s proteins instead.",
-        "“Immunity is built when immune cells, called antigen-presenting cells, display fragments of proteins from disease-causing organisms to T cells. When the actual pathogen enters the body, the immune system recognizes it and fights it,” explains Professor Naoya Matsunaga of Kyushu University’s Faculty of Pharmaceutical Sciences, one of the study’s leaders. “The mRNA vaccine can even be used to fight cancer. You can develop a vaccine that teaches the body’s immune system to recognize signals on cancer cells and fight them. Getting your own immune system to fight cancer is called cancer immunotherapy.”",
-        "To reach those antigen-presenting cells, Matsunaga and his colleagues changed the composition of the tiny particles that carry the mRNA, known as lipid nanoparticles (LNPs). They built a new version, called KGL004-LNP, using a lipid, or fat molecule, with the synthetic sugar attached.",
-        "“This synthetic sugar is recognized by CLEC10A, a receptor on the surface of some antigen-presenting cells. The idea is that the mRNA vaccine equipped with KGL004-LNP would more easily attach to antigen-presenting cells, making it more likely that the immune response would develop,” continues Matsunaga. “We tested this new LNP in mice and found that the mRNA vaccine was preferentially delivered to antigen-presenting cells.”",
-        "How well the vaccine might work against an existing tumor remains unknown. The researchers plan to study its effectiveness in mice more closely, with the hope of eventually applying the approach to humans. The same delivery system could also carry a different set of genetic instructions depending on the cancer being targeted.",
-        "“By varying the mRNA encapsulated in the LNP, this treatment could potentially be applied to different types of cancer,” concludes Matsunaga. “The mRNA vaccine is a transformative piece of technology, and it is exciting to work to harness its potential.”",
-        "This research was supported by the JSPS (Japan Society for the Promotion of Science): 22H00504 (N. M. ), 22H00442 (S. O. ), 25K21795 (N. M. ), 21K18249 (S. O. ), AMED (Japan Agency for Medical Research and Development): BINDS (Platform Project for Supporting Drug Discovery and Life Science Research); JP25ama121031, SCARDA (Strategic Center of Biomedical Advanced Vaccine Research and Development for Preparedness and Response); 253fa727001h0004, 253fa827004h0004, 263fa727001h0005, 263fa827004h0005.",
-        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
-        "Save my name, email, and website in this browser for the next time I comment.",
-        "Type above and press Enter to search. Press Esc to cancel."
       ],
       "external": true,
       "order": 29
