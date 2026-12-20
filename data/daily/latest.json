@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-19T20:55:23.572Z",
-  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T21:09:51.657Z",
+  "date": "2026-12-21",
   "failedSources": [],
   "articles": [
     {
-      "id": "phys-new-shrew-found-hiding-out-in-the-rockies",
-      "title": "New shrew found hiding out in the Rockies",
+      "id": "phys-thousands-of-new-potential-planets-outside-the-solar-syste",
+      "title": "Thousands of new potential planets outside the solar system announced with one huge data drop from the Gaia telescope",
       "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
       "category": "科学",
       "tags": [
         "Phys.org"
       ],
-      "date": "2026-12-20",
-      "publishedAt": "2026-12-19T20:30:01.000Z",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-20T20:30:01.000Z",
       "source": {
         "name": "Phys.org",
         "license": "Free daily science news",
         "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-shrew-rockies.html"
+        "url": "https://phys.org/news/2026-12-thousands-potential-planets-solar-huge.html"
       },
-      "cover": "bulb",
-      "accent": "yellow",
+      "cover": "star",
+      "accent": "blue",
       "paragraphs": [
         "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
         "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
@@ -29,35 +29,35 @@
         "Phys. org can't send alerts until you allow them in your browser.",
         "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
         "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "The Miipuvuchi shrew (Sorex miipuvuchi) is the first new U. S. land mammal species described from newly collected specimens since 1938. Skull and tooth characteristics and genomic data distinguish it from other shrews. It is known only from elevations of 2,300–2,600 meters in Colorado’s San Juan Mountains.",
+        "Gaia’s fourth data release yielded about 4,000 new exoplanet candidates: 362 from dips in starlight and roughly 3,600 from wobbles in stars’ positions. Most candidates identified by stellar wobbles are estimated to be more massive than Jupiter. Follow-up observations are needed to confirm the candidates and refine their mass estimates.",
         "This summary was automatically generated using AI. Full disclaimer",
-        "All of 3 inches (7. 6 centimeters) from nose to rump and lighter than a nickel, a tiny new species of shrew has been found in the southern Rocky Mountains, the first land mammal discovered in the United States in nearly nine decades.",
-        "Named after the Ute word for \"tiny,\" the Miipuvuchi shrew (Sorex miipuvuchi)—pronounced Me-poo-vooch, with a silent final \"i\"—was described in a study based on collected specimens and published in the Journal of Mammalogy .",
-        "The finding has generated considerable excitement among scientists and the broader public.",
-        "\"It's, I think, a really cool discovery,\" said Christy McCain, a professor of ecology and evolutionary biology at the University of Colorado Boulder who led the work.",
-        "\"I'm glad people appreciate that there's new things out there to be found, even in well-studied areas,\" she told AFP in an interview on Thursday."
+        "Every year, astronomers use observatories in space to discover hundreds of exoplanets—planets outside our solar system. But on Dec. 2, 2026, something special happened.",
+        "The Gaia collaboration , an international group of researchers in astronomy, published its fourth data release, using observations from the space telescope Gaia to precisely map the locations and motions of about 2 billion stars in our galaxy.",
+        "This incredibly sensitive dataset allowed astronomers to search for signatures of planetary companions hidden in the starlight and identify about 4,000 new exoplanet candidates in a single stroke. That's more than half of the census of exoplanets that had already been awaiting confirmation. For those candidates, researchers still need independent observations to ascertain their existence.",
+        "The discoveries came thanks mainly to two exoplanet detection methods.",
+        "To date, missions like NASA's Kepler Space Telescope and the Transiting Exoplanet Survey Satellite have identified more than 4,800 exoplanets in our galaxy by detecting the tiny but periodic decrease in stars' brightness as their planets pass in front of them during their orbital dance. Known as the transit method , this technique has been the dominant method of detecting and characterizing exoplanets."
       ],
       "external": true,
       "order": 0
     },
     {
-      "id": "phys-first-images-from-roman-telescope-foretell-bright-future",
-      "title": "First images from Roman telescope foretell bright future",
+      "id": "phys-marine-invertebrates-offer-clues-to-fertility-and-aging",
+      "title": "Marine invertebrates offer clues to fertility and aging",
       "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
       "category": "科学",
       "tags": [
         "Phys.org"
       ],
-      "date": "2026-12-20",
-      "publishedAt": "2026-12-19T20:00:02.000Z",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-20T20:00:01.000Z",
       "source": {
         "name": "Phys.org",
         "license": "Free daily science news",
         "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-images-roman-telescope-bright-future.html"
+        "url": "https://phys.org/news/2026-12-marine-invertebrates-clues-fertility-aging.html"
       },
-      "cover": "orbit",
-      "accent": "lilac",
+      "cover": "star",
+      "accent": "blue",
       "paragraphs": [
         "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
         "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
@@ -66,32 +66,69 @@
         "Phys. org can't send alerts until you allow them in your browser.",
         "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
         "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "The Roman Space Telescope released five initial datasets, including coronagraph images of Beta Carinae. The coronagraph suppressed the star’s light, a step toward directly imaging exoplanets in visible light. Further observations will establish the instrument’s performance limits.",
+        "In Botryllus, germline stem cells showed greater age-related shifts in gene expression than mature sperm. Some germline markers changed similarly with age in mice and humans, suggesting that aspects of germline stem cell aging are evolutionarily conserved.",
         "This summary was automatically generated using AI. Full disclaimer",
-        "The first images from NASA's new flagship observatory, the Nancy Grace Roman Space Telescope, demonstrate how productive the telescope is going to be, according to a Cornell researcher who is leading part of the project.",
-        "\"Beyond being incredibly beautiful in their own right, the images released demonstrate just how well Roman is working,\" said Dmitry Savransky '04, M. Eng. '05, a principal investigator on the Roman Coronagraph Community Participation Program. The coronagraph blocks out direct light from a star or another bright object in order to image dimmer objects, such as exoplanets.",
-        "The images were unveiled Dec. 7 at the American Geophysical Union Annual Meeting in San Francisco.",
-        "\"These are the very first results from this mission, and yet they rival and in some cases surpass much of the data that has been painstakingly collected over decades of observations with other facilities,\" said Savransky, associate professor of aerospace engineering in the Cornell Duffield College of Engineering and of astronomy in the College of Arts and Sciences. \"These images guarantee that Roman will be incredibly productive and will reveal aspects of the universe we've never seen before.\"",
-        "The space-based observatory is designed to settle essential questions in the areas of dark energy, exoplanets and infrared astrophysics. With a 2. 4-meter (7. 9-foot) mirror, the same size as the Hubble telescope's mirror, it will be the first to attempt direct imaging of exoplanets at visible-light wavelengths."
+        "At first glance, you might be surprised—maybe even offended—to learn that you share close to 75% of your genes with a marine invertebrate called Botryllus. After all, it is a spineless creature that forms colonies on the seafloor, reproduces both asexually and sexually, and cycles rapidly through generations. But tunicates, the group to which Botryllus belongs, are our closest living invertebrate relatives, and the study of this particular invertebrate has been fruitful for decades.",
+        "Tom Levy, a research scientist and instructor at Stanford's Institute for Stem Cell Biology and Regenerative Medicine, is the lead author of a paper in Nature Communications that expands this research into questions of fertility.",
+        "Institute member Ayelet Voskoboynik, an assistant professor of biology, and former institute director Irv Weissman, M. D. , are co-senior authors. They developed a new way to isolate germline stem cells—the precursors of sperm—in Botryllus and then study the fitness of these individual cells, especially in regard to aging.",
+        "What they figured out by studying the cells was revealing: At the single-cell level, gene expression differed little between young and old sperm but substantially between young and old germline stem cells. In other words, the aging-related issues with fertility may be more accurately traced to germline stem cells, not to sperm.",
+        "The researchers also found parallels in single-cell data from humans and mice: Specific germline markers showed similar age-related changes in gene expression. \"This reveals that the core rules of stem cell aging have remained virtually unchanged for hundreds of millions of years, giving us a powerful new framework to understand and potentially preserve fertility,\" Voskoboynik explains."
       ],
       "external": true,
       "order": 1
     },
     {
-      "id": "phys-new-optics-sharpen-a-ground-based-telescopes-view-by-count",
-      "title": "New optics sharpen a ground-based telescope's view by countering atmospheric blur",
+      "id": "phys-studying-spotted-lanternflies-pee-could-help-researchers-d",
+      "title": "Studying spotted lanternflies' pee could help researchers devise ways to control these invasive insects",
       "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
       "category": "科学",
       "tags": [
         "Phys.org"
       ],
-      "date": "2026-12-20",
-      "publishedAt": "2026-12-19T19:00:06.000Z",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-20T19:00:01.000Z",
       "source": {
         "name": "Phys.org",
         "license": "Free daily science news",
         "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-optics-sharpen-ground-based-telescope.html"
+        "url": "https://phys.org/news/2026-12-lanternflies-pee-ways-invasive-insects.html"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Adult spotted lanternflies catapult sugary honeydew droplets more slowly than the appendage that launches them, unlike sharpshooters, whose droplets outpace the launcher. Honeydew ejection uses only a tiny fraction of the energy in lanternflies’ sugar-rich diet. Lanternflies detect honeydew odors, making these odors candidates for monitoring and trapping lures.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "We know you're supposed to squash these guys if you ever happen to meet one. But not here, at a U. S. Department of Agriculture lab in Massachusetts, where our high-speed cameras with high-magnification lenses focused on spotted lanternflies. These enigmatic red, white and black bugs, native to Asia but invasive in the United States, sat calmly on potted plants in cages while we waited for them to pee.",
+        "Yes, the goal of our peculiar photo shoot was to learn more about one aspect of spotted lanternfly behavior: how they pee.",
+        "We are bioengineers , and this research project explores lots of the science we're interested in: plant-insect interactions, fluid mechanics and environmental and agricultural engineering. How a bug pees is tied to what it eats, and understanding more about this behavior in lanternflies could help scientists devise new ways to track and trap an invasive pest that is spreading across the U. S.",
+        "For about five years, our lab had been studying a cousin of the spotted lanternfly, the glassy-winged sharpshooter. We think of these tiny bugs as a plant's mosquitoes. They pierce a plant's stem or branch with their needlelike mouthparts and suck fluid out.",
+        "That fluid is xylem sap —you can think of it as the plant equivalent of blood. It's 95% water and travels up from the plant's roots, carrying minerals and minute quantities of organic substances. For a bug to get enough nutrition, it needs to drink a lot of xylem sap, up to 300 times its own body weight in a day . And that means a lot of pee."
+      ],
+      "external": true,
+      "order": 2
+    },
+    {
+      "id": "phys-spotted-lanternfly-whips-its-sticky-waste-away-with-a-buil",
+      "title": "Spotted lanternfly whips its sticky waste away with a built-in catapult",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-20T18:00:03.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-lanternfly-sticky-built-catapult.html"
       },
       "cover": "bulb",
       "accent": "yellow",
@@ -103,35 +140,35 @@
         "Phys. org can't send alerts until you allow them in your browser.",
         "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
         "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Adaptive optics corrects atmospheric turbulence 1,000 times per second, enabling the Gran Telescopio Canarias to achieve near-diffraction-limited infrared imaging at 25–40 milliarcseconds. The system resolved the two red dwarfs in DG Canum Venaticorum and achieved a Strehl ratio above 70%, exceeding its 65% requirement.",
+        "Spotted lanternfly nymphs pivot a rear appendage to squeeze out sticky honeydew droplets. Adults use a flexible structure at the appendage’s base to store elastic energy and release it in a rapid snap, flinging droplets free despite surface tension.",
         "This summary was automatically generated using AI. Full disclaimer",
-        "Observing the night sky from the ground is like looking at an object at the bottom of a swimming pool: its image becomes blurred due to the turbulence of the water. In the same way, images of celestial bodies lose their sharpness when their light passes through Earth's atmosphere, due to variations in temperature, humidity and pressure.",
-        "This effect limits the competitiveness of ground-based telescopes compared to space-based telescopes, but it can be eliminated using a sophisticated optical technique known as adaptive optics, which compensates for the effects of atmospheric turbulence by measuring the distortion of the light reaching us from space and correcting it with a deformable mirror, thereby enabling our camera to capture perfectly sharp images.",
-        "In April 2026, researchers began the first scientific observations using GRANCAIN, the first infrared scientific camera developed to receive light corrected by the Gran Telescopio Canarias' adaptive optics system (GTCAO). Developed by the Canary Islands Institute of Astrophysics (IAC), GRANCAIN, in combination with the GTCAO, enables the Gran Telescopio Canarias (GTC) to achieve its maximum spatial resolution, known as the diffraction limit. \"The GTCAO corrects the light 1,000 times per second so that GRANCAIN can produce images at the GTC's diffraction limit,\" explains Marcos Reyes, head of the Instrumentation Division at the IAC.",
-        "The GTC's spatial resolution in the infrared is approximately 25–40 milliarcseconds. This means it can distinguish details more than 10 times better than without atmospheric correction, four times better than the Hubble Space Telescope and approximately 1. 5 times better than the James Webb Space Telescope.",
-        "Observations carried out between April and September 2026 yielded the first infrared images at the GTC's spatial resolution limit. Of particular note is the image of DG Canum Venaticorum (DG CVn), a young binary star system situated some 59 light-years from Earth, in the constellation Canes Venatici (the Hunting Dogs). The system consists of two identical red dwarf stars, and the distance between them is equivalent to one pixel on the GTC's OSIRIS+ instrument. Thanks to adaptive optics correction, the core of each star can be seen at a resolution close to the GTC's diffraction limit."
+        "The spotted lanternfly, one of the most wanted invasive insects in the United States, has a remarkable way of peeing. By whipping an appendage on its behind with greater acceleration than a cheetah can muster in a sprint, the bug uses a mechanism similar to a catapult to fling its sticky liquid waste away.",
+        "The discovery, published Dec. 15 in PNAS Nexus , could help entomologists develop pest-control strategies to limit populations of the spotted lanternfly. It could also inspire engineers to design more efficient liquid-ejection systems for water-resistant electronics.",
+        "\"When you think about an insect peeing, you probably don't imagine a sophisticated piece of engineering,\" said Nami Ha, the paper's first author and a graduate student in the Department of Chemical and Biological Engineering. \"It's a great reminder that we often overlook the fascinating physics happening in everyday biological processes.\"",
+        "About the length of a paper clip, the spotted lanternfly is a sap-sucking insect native to parts of Asia. Named for the distinctive black spots on its wings, the lanternfly arrived in the United States in the 2010s, likely hitchhiking on shipping containers. It has since spread to at least 19 states and the District of Columbia.",
+        "The insects pierce plants to feed on their sap and then excrete a sugary liquid waste called honeydew. The sticky fluid can coat leaves and branches, leading to mold and bacterial growth that can spread to nearby plants."
       ],
       "external": true,
-      "order": 2
+      "order": 3
     },
     {
-      "id": "phys-two-tesla-field-shifts-exciton-energies-by-a-record-amount",
-      "title": "Two-tesla field shifts exciton energies by a record amount in a layered semiconductor",
+      "id": "phys-in-vivo-phage-display-uncovers-distinct-peptide-organizati",
+      "title": "In vivo phage display uncovers distinct peptide organization in whole organs and tissues",
       "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "科技",
+      "category": "科学",
       "tags": [
         "Phys.org"
       ],
-      "date": "2026-12-20",
-      "publishedAt": "2026-12-19T19:00:01.000Z",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-20T18:00:01.000Z",
       "source": {
         "name": "Phys.org",
         "license": "Free daily science news",
         "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-tesla-field-shifts-exciton-energies.html"
+        "url": "https://phys.org/news/2026-12-vivo-phage-display-uncovers-distinct.html"
       },
-      "cover": "orbit",
-      "accent": "lilac",
+      "cover": "star",
+      "accent": "blue",
       "paragraphs": [
         "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
         "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
@@ -140,32 +177,32 @@
         "Phys. org can't send alerts until you allow them in your browser.",
         "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
         "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "A magnetic field of about 2 T aligns the magnetization of neighboring layers in chromium sulfide bromide (CrSBr). Two higher-energy excitonic transitions shift in opposite directions: one decreases by more than 100 meV and the other increases by about 85 meV. Band-structure calculations link both shifts to the change in magnetic alignment.",
+        "In vivo phage display in mice recovered peptides that formed distinct repertoires in whole organs, capillary beds, and parenchymal regions. Compartment-level profiling captured patterns missed by whole-organ analysis: EVGTARY was abundant in cortex-associated parenchyma but was not prioritized in whole-organ data.",
         "This summary was automatically generated using AI. Full disclaimer",
-        "A team from the Faculty of Physics at the University of Warsaw, in collaboration with scientists from Wrocław University of Science and Technology and from research centers in Münster, Prague and Grenoble, has observed a remarkably strong effect of a magnetic field on excitons in a layered magnetic semiconductor. A relatively modest field, on the order of 2 tesla, is enough to produce the effect. The results have been published in Nature Communications .",
-        "Chromium sulfide bromide (CrSBr) is made of atomically thin layers that, as with graphene, can be mechanically exfoliated using adhesive tape. It is a semiconductor, but it also has magnetic properties. Below a temperature of 132 K, antiferromagnetic order sets in: each individual layer of the material is magnetized, with neighboring layers magnetized in opposite directions, like a stack of bar magnets pointing alternately left and right.",
-        "The magnetic and optical properties of CrSBr are intertwined. Light absorbed by the material creates excitons—short-lived pairs consisting of an electron and a hole. As it turns out, the energy of these excitons depends very strongly on how the magnetic moments in neighboring layers of the material are oriented.",
-        "Studies of CrSBr have so far concentrated mainly on its fundamental excitons, that is, those with lower energies. The team from the Faculty of Physics focused on a higher-energy range and found two optical transitions that respond to a magnetic field exceptionally strongly: one shifts toward lower energies by more than 100 meV; the other shifts in the opposite direction by about 85 meV. That is several percent of the energy of the light—an effect nearly an order of magnitude stronger than has been observed in any other material to date.",
-        "An external magnetic field tilts the magnetization of neighboring layers until, at about 2 tesla, all the magnetic moments line up in the same direction. Calculations carried out by the team showed that this changes the band structure of the material, and with it the energies of the excitons. The direction in which the individual bands shift also explains why one of the observed optical transitions moves down in energy while the other moves up."
+        "Peptides are naturally occurring chains of amino acids that can be used to treat various diseases. The discovery of new peptides facilitates the development of new therapies, and research has usually focused on identifying individual sequences recovered from target organs.",
+        "Studies involving in vivo phage display—using bacteriophages to isolate and display proteins—have identified tissue-specific and organ-homing peptides, the latter binding to specific molecules in tumor cells or tissues. However, whether the recovered peptides form structured peptide repertoires or merely a collection of arbitrary tissue-specific hits has remained unclear.",
+        "This motivated a team of researchers at Kyoto University to investigate how these recoverable peptide repertoires are organized. The findings are published in Advanced Science .",
+        "While the use of in vivo phage display for peptide analysis of a whole target organ is common, extending this approach in combination with sequencing of blood vessels and microenvironmental tissues within those organs is both costly and time-consuming. Nevertheless, researchers often choose to undertake this extended approach.",
+        "\"We believed that our approach would reveal novel findings hidden behind whole-organ analysis, because whole organs consist of vascular vessels and microenvironmental tissues,\" says first author Junko Okano."
       ],
       "external": true,
-      "order": 3
+      "order": 4
     },
     {
-      "id": "phys-cleaner-shipping-fuels-could-be-warming-the-planet-more-th",
-      "title": "Cleaner shipping fuels could be warming the planet more than previously thought",
+      "id": "phys-new-and-long-lost-sea-slug-species-discovered-beneath-the-",
+      "title": "New and long-lost sea slug species discovered beneath the waters of a busy Sicilian port",
       "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
       "category": "环境",
       "tags": [
         "Phys.org"
       ],
-      "date": "2026-12-20",
-      "publishedAt": "2026-12-19T18:20:01.000Z",
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-20T17:10:01.000Z",
       "source": {
         "name": "Phys.org",
         "license": "Free daily science news",
         "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-cleaner-shipping-fuels-planet-previously.html"
+        "url": "https://phys.org/news/2026-12-lost-sea-slug-species-beneath.html"
       },
       "cover": "leaf",
       "accent": "green",
@@ -177,53 +214,232 @@
         "Phys. org can't send alerts until you allow them in your browser.",
         "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
         "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "The 2020 shipping fuel sulfur limits reduced sulfate aerosols that brighten marine clouds, weakening their cooling effect. A climate model with a revised representation of ship exhaust estimated a warming influence of 0. 19–0. 41 W/m², above earlier estimates of 0. 07–0. 15 W/m² and closer to satellite-based estimates.",
+        "A survey of Syracuse’s port recorded 34 sea slug species, including the newly described Phidiana viatrix, three potentially new species, and Alderella comosa, not recorded for about 160 years. Routine port surveys could document overlooked marine diversity and detect nonnative species.",
         "This summary was automatically generated using AI. Full disclaimer",
-        "In 2020, the International Maritime Organization (IMO) brought in new rules that cut the sulfur content of ship fuels, reducing sulfur dioxide emissions from shipping by roughly 80%. While this was good news for air quality, it also removed many of the tiny sulfate particles that form from these emissions—and with them, a significant source of cooling that had been partially offsetting the warming influence of greenhouse gas emissions.",
-        "In a detailed new analysis published in Atmospheric Chemistry and Physics , researchers led by Joshua Smith at the University of Exeter suggest that current climate models probably underestimate how much warming the shipping sulfur cuts have caused.",
-        "Before the IMO's new ruling came into play, sulfate particles had been brightening low clouds over the ocean , so that the clouds reflected more sunlight back into space and cooled the waters below. In effect, ships were partly canceling out the warming caused by the greenhouse gases they released when burning the same fuels.",
-        "To quantify this kind of influence, climatologists measure the extra energy entering Earth's climate system, in watts per square meter. Several recent studies have used climate models to estimate the effect of the IMO rules.",
-        "These studies have landed on fairly similar values: an extra warming influence of between 0. 07 and 0. 15 watts per square meter, mostly because the clouds have become dimmer. The catch is that these models all rely on similar simplified assumptions about how ship exhaust behaves soon after it is released."
-      ],
-      "external": true,
-      "order": 4
-    },
-    {
-      "id": "phys-ai-amplifies-injustice-already-embedded-in-policing-study-",
-      "title": "AI amplifies injustice already embedded in policing, study argues",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "科技",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-12-20",
-      "publishedAt": "2026-12-19T17:30:01.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-ai-amplifies-injustice-embedded-policing.html"
-      },
-      "cover": "pencil",
-      "accent": "orange",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Policing AI can amplify existing inequalities when data from disproportionately policed communities drive further scrutiny of those same communities. Technical safeguards and oversight cannot by themselves address the institutional sources of these disparities. Shared corporate infrastructure across policing, immigration and defense may also spread practices beyond any one state's oversight.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "Artificial intelligence amplifies existing inequalities in policing because it is being introduced into a justice system that is not itself neutral, new University of Bath research argues.",
-        "The study challenges the assumption that AI bias can primarily be addressed through better data, regulation and human oversight. It argues that technological safeguards alone cannot address inequalities originating in the justice system itself.",
-        "Dr. Omar Phoenix Khan, a lecturer in criminology in the University of Bath's Department of Social & Policy Sciences, said, \"There is an assumption that AI can make policing fairer by taking human bias out of decisions. But AI doesn't enter a neutral system. The end result is that it becomes a 'force multiplier' for injustice.",
-        "\"If decades of unequal policing are already reflected in the data, AI risks automating those patterns and reproducing them at a scale no individual police officer ever could.\"",
-        "Published as an open-access article in Justice, Power and Resistance , \"Death-worlds by design: how state–Palantir AI partnerships amplify the coloniality of justice\" examines the growing role of U. S. technology company Palantir in policing, government and defense."
+        "Syracuse is a busy port on the southeastern coast of Sicily with commercial ships, pleasure yachts and fishing boats all passing through its waters. There is plenty going on beneath the waves too, as a recent survey of the port's sea slugs revealed.",
+        "In less than three months, scientists discovered a sea slug previously unknown to science, three other potentially new species and a species not recorded for around 160 years. And that was just a fraction of what they found.",
+        "When it comes to studying marine biodiversity, ports have traditionally been overlooked, perhaps because of the assumption that pollution and poor water circulation make them unwelcoming places for marine life. However, previous studies in Barcelona and southern Italy have shown that ports can support numerous species.",
+        "Andrea Toso, Egidio Trainito and Giulia Furfaro conducted 10 sampling sessions in the port between November 2024 and January 2025, scraping material from its walls at depths of up to 50 centimeters (20 inches).",
+        "Back in the lab, the researchers photographed their finds and took a close look at their physical features. For further clues to their identities, they compared DNA from selected specimens with genetic sequences in public databases."
       ],
       "external": true,
       "order": 5
+    },
+    {
+      "id": "scitechdaily-a-hidden-flaw-could-threaten-the-future-of-microchips",
+      "title": "A Hidden Flaw Could Threaten the Future of Microchips",
+      "dek": "The semiconductor industry could be relying on misleading data to select the materials that will power its next generation of microchips. ",
+      "category": "校园",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-20T16:43:52.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/a-hidden-flaw-could-threaten-the-future-of-microchips/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "The semiconductor industry could be relying on misleading data to select the materials that will power its next generation of microchips. Common laboratory tests used to assess the durability of ultrathin electrical insulators often produce unreliable estimates of how long these materials will survive under real operating conditions.",
+        "Researchers from TU Wien, IBM, and the National University of Singapore have developed a more practical testing method that combines electrical measurements with statistical analysis. Their approach could help manufacturers identify reliable materials and production techniques without spending months conducting conventional durability experiments.",
+        "As the semiconductor industry explores new materials and transistor architectures, predicting the durability of insulating layers has become increasingly challenging. At nanometer scales, electrical breakdown depends on microscopic defects, temperature, sample dimensions, and the duration of electrical stress. Larger insulating surfaces are more likely to contain defects that can initiate failure.",
+        "“For thick insulating layers, you can simply apply a voltage, keep increasing it, and measure the voltage at which it breaks down,” says Prof. Tibor Grasser from the Institute for Microelectronics at TU Wien. “The voltage at which the material fails is then converted accordingly. Roughly speaking: if the insulating layer in the transistor is only one tenth as thick, one assumes that it will break down at the same field strength, and therefore withstand only one tenth of the voltage.”",
+        "That assumption becomes unreliable when insulating layers are just a few nanometers thick. Rather than failing immediately at a predictable voltage, these materials can deteriorate under sustained electrical stress. Even the speed at which researchers increase the voltage during an experiment can significantly influence the measured breakdown strength.",
+        "“The breakdown field strength of thin layers is not simply a material constant; rather, breakdown is a random and time-dependent phenomenon. The failure of the layer therefore depends sensitively on the test conditions,” explains Tibor Grasser.",
+        "Incorrect estimates of material durability can lead to premature electronic failures and substantial economic losses. The problem is particularly pressing as manufacturers search for suitable insulating materials for emerging semiconductor technologies.",
+        "“Our experience clearly shows that if one estimates the robustness of materials for electronic components using this oversimplified method, the results are usually completely wrong,” Grasser emphasizes.",
+        "A more reliable conventional technique involves exposing samples of different surface areas to several constant voltages and recording how long each takes to fail. Although the resulting data can be analyzed statistically to predict material lifetimes, gathering sufficient measurements is time-consuming. “With this method, however, it can take months to obtain usable data,” says Tibor Grasser.",
+        "The researchers discovered that rapidly obtained breakdown measurements can provide meaningful lifetime predictions when experiments are performed at multiple voltage ramp rates and evaluated using an appropriate statistical framework.",
+        "“We propose a more practical method,” says Tibor Grasser. “We ramp up the voltage in a precisely defined way until the component fails. However, we do not directly transfer the resulting data to electronic components; instead, we use a special statistical procedure. This shows that at least three different voltage ramp rates must be tested. From these, voltage acceleration can then be statistically linked to the probability of failure. In this way, we can calculate from the measurement results exactly the data that matter for industry.”",
+        "The method allows engineers to determine operating voltage limits based on component size, intended service life, and acceptable failure probability, rather than relying on a single breakdown measurement.",
+        "“This allows us to say: what maximum voltage can a certain number of components of a certain area withstand over a certain period of time? That tells us which maximum operating voltage may be used for these components,” says Tibor Grasser. “This makes it possible to compare different materials reliably, without having to fear discovering years later that the wrong materials were used, and that they reach the end of their lifetime sooner than predicted.”",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News ."
+      ],
+      "external": true,
+      "order": 6
+    },
+    {
+      "id": "scitechdaily-nasas-roman-captures-10-million-stars-in-a-stunning-portra",
+      "title": "NASA’s Roman Captures 10 Million Stars in a Stunning Portrait of Our Galactic Neighbor",
+      "dek": "NASA’s Roman Space Telescope has unveiled a dazzling panorama of more than 10 million stars that could help scientists measure the universe with unprecedented precision.",
+      "category": "科学",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-20T16:08:51.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/nasas-roman-captures-10-million-stars-in-a-stunning-portrait-of-our-galactic-neighbor/"
+      },
+      "cover": "bulb",
+      "accent": "yellow",
+      "paragraphs": [
+        "NASA’s Roman Space Telescope has unveiled a dazzling panorama of more than 10 million stars that could help scientists measure the universe with unprecedented precision.",
+        "More than 10 million orange-hued stars resemble a vast field of glowing fireflies in a spectacular new image from NASA’s Nancy Grace Roman Space Telescope. The image focuses on a dense, elongated collection of stars known as a “bar” that sits off-center in the Large Magellanic Cloud, or LMC, a dwarf galaxy orbiting the Milky Way. Released Monday, this remarkable view offers an early demonstration of Roman’s ability to reveal how the universe changes over time.",
+        "“We’ve never had such a large, fully connected view of the LMC at this resolution,” said Rachael Beaton, an astronomer on Roman’s commissioning team at the Space Telescope Science Institute. “You’d never be able to get enough observation time with other telescopes that can capture similar resolution, so prior to Roman we just had patchy high-resolution windows. And they were just snapshots, so they couldn’t see things changing the way Roman’s repeated observations have.”",
+        "Visible without a telescope from the Southern Hemisphere, the Large Magellanic Cloud is an unusual cosmic neighbor. Although it is the largest satellite galaxy of the Milky Way, it is only about 10% the size of our galaxy. Its distorted appearance places it in a category known as irregular galaxies.",
+        "“The LMC is like a mom with multiple kids pulling her in different directions,” Beaton said. “It’s close enough that the Milky Way is tugging on it, and it also has a satellite of its own called the Small Magellanic Cloud, or SMC. Both the Milky Way and SMC pull at the LMC’s stars, gas, and dust.”",
+        "A substantial amount of gas has escaped from the LMC, forming part of an enormous structure called the Magellanic Stream that stretches nearly all the way around the Milky Way. The galaxy’s dense stellar bar is also noticeably displaced from its center, unlike the centrally positioned bars typically found in other galaxies.",
+        "Following its August 30 launch, Roman observed the LMC’s stellar bar to help calibrate its instruments. Astronomers have already measured the positions and brightness of many stars in this galaxy with exceptional precision, making it an ideal reference for testing the telescope’s accuracy. These observations help ensure that Roman will produce reliable scientific data throughout its mission. The telescope is currently undergoing commissioning, during which its systems are being fine-tuned and calibrated ahead of full science operations scheduled to begin by January 1, 2027.",
+        "Animation zooming into Roman’s images of the Large Magellanic Cloud. Two boxes show different levels of zoom. Both are midnight blue, lit by bluish-white splotches that are stars and galaxies. The left box is wider, so there are many more stars and galaxies dotting the entire frame. An inset box indicates the tighter field of view in the right image. The zoom is so tight that only a dozen stars and galaxies are visible as large blue-white splotches of different sizes. Right in the center, one of the smaller dots is light blue. As the animation plays, it flashes dimmer and brighter. This is a variable star. Credit: NASA",
+        "By photographing the same region multiple times, Roman captured changes that would be invisible in a single image. Combining these observations into a sequence, much like the pages of a flipbook, reveals stars repeatedly growing brighter and fainter.",
+        "Most stars appear to twinkle from Earth because our atmosphere bends their light, causing small fluctuations in the amount of light reaching our eyes. However, certain stars genuinely change in brightness, producing patterns that can reveal important information about their physical properties.",
+        "Among the examples captured by Roman are eclipsing binaries. These systems consist of two stars orbiting each other in such an orientation that, from our perspective, they periodically pass directly in front of one another.",
+        "Whenever one star moves in front of its companion, it blocks some of the more distant star’s light, causing the system to temporarily appear dimmer. Its combined brightness increases again as the stars move apart, and the cycle repeats with each orbit."
+      ],
+      "external": true,
+      "order": 7
+    },
+    {
+      "id": "scitechdaily-scientists-find-a-new-clue-to-parkinsons-depression-anxiet",
+      "title": "Scientists Find a New Clue to Parkinson’s Depression, Anxiety, and Memory Problems",
+      "dek": "Parkinson’s disease affects far more than movement, but the biology behind its emotional and cognitive symptoms remains poorly understood.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T12:57:33.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/scientists-find-a-new-clue-to-parkinsons-depression-anxiety-and-memory-problems/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "Parkinson’s disease affects far more than movement, but the biology behind its emotional and cognitive symptoms remains poorly understood.",
+        "Abnormal protein deposits associated with Parkinson’s disease appear to accumulate in some of the same brain cells that show signs of molecular stress. Researchers at UC San Francisco (UCSF) and Genentech, a member of the Roche Group, discovered this pattern in the amygdala, a brain region that helps regulate emotions and process memories.",
+        "Using microscopic analysis of brain tissue from people with Parkinson’s, the researchers found that Lewy bodies, abnormal accumulations of protein and cellular debris, were concentrated in excitatory neurons, which stimulate activity in other brain cells.",
+        "“Lewy bodies are more than markers. They’re concentrated in nerve cells that show signs of being sick or functioning abnormally,” said Brad Friedman, PhD, a scientist at Genentech and co-senior author of the paper. “Now we need to understand what’s going wrong in those cells and whether there’s a way to help.”",
+        "Although Parkinson’s is widely recognized for its characteristic tremors and other movement difficulties, its effects extend beyond the brain’s motor system. Many people with the disease also experience depression, anxiety, and cognitive changes, symptoms whose underlying biological mechanisms remain less well understood.",
+        "“These non-motor symptoms can be deeply disabling for people with Parkinson’s and their families,” said Daniel A. Mordes, MD, PhD, a neuropathologist at UCSF and co-senior author of the paper. “Understanding the biology behind them could help us work toward more tailored treatments.”",
+        "For the study, published December 10 in Nature Aging , scientists analyzed brain tissue from 15 people with Parkinson’s and eight older adults without the disease. Advanced sequencing technology enabled the team to examine gene activity within the nuclei of individual cells in the amygdala.",
+        "Excitatory neurons displayed particularly pronounced molecular changes, including altered activity in genes responsible for regulating metabolism and responding to nutrient shortages. The findings suggest that disruptions in the basic processes that keep neurons functioning could contribute to the emotional and cognitive symptoms of Parkinson’s, although further research is needed to establish a causal connection.",
+        "This work was supported by the Alliance for Therapies in Neuroscience; the National Institutes of Health (K08NS104270, P50AG005134, P01AG002132); and Genentech.",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "Save my name, email, and website in this browser for the next time I comment.",
+        "Type above and press Enter to search. Press Esc to cancel."
+      ],
+      "external": true,
+      "order": 8
+    },
+    {
+      "id": "scitechdaily-scientists-discover-a-way-to-reverse-the-most-common-form-",
+      "title": "Scientists Discover a Way To Reverse the Most Common Form of Heart Failure",
+      "dek": "Scientists at UCLA have discovered a way to reverse the most common form of heart failure in animals by manipulating how the body processes an essential nutrient. ",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T11:46:23.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/scientists-discover-a-way-to-reverse-the-most-common-form-of-heart-failure/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "Scientists at UCLA have discovered a way to reverse the most common form of heart failure in animals by manipulating how the body processes an essential nutrient. The researchers successfully combated the disease through genetic modification, dietary changes, and treatment with a naturally occurring molecule, suggesting that a common biological mechanism may be responsible for the condition.",
+        "The findings, published in the journal Cell , center on the methionine salvage pathway (MSP), a cellular recycling system that helps regulate metabolism and gene activity. An analysis of human patients also linked changes in this pathway to heart failure risk.",
+        "Unlike heart failure caused by a weakened heart muscle, heart failure with preserved ejection fraction, or HFpEF, occurs when the heart becomes too stiff to relax and fill properly between beats. Blood can accumulate in the lungs, causing shortness of breath, fatigue, and reduced exercise capacity.",
+        "The condition disproportionately affects women and is closely associated with metabolic disorders. However, researchers have struggled to identify a specific metabolic process that could be targeted to reverse the disease.",
+        "“We’ve known for a long time that this kind of heart failure is tied to metabolism, because its risk factors are metabolic: obesity, diabetes, high blood pressure, aging,” said Dr. Arjun Deb, the study’s senior author, a professor of medicine and molecular, cellular, and developmental biology, and director of the UCLA Cardiovascular Research Theme. “What wasn’t clear was whether there was one pathway you could actually target. Now there is.”",
+        "One of the team’s experiments involved reducing dietary intake of methionine, one of nine essential amino acids that humans must obtain through food. Animals with HFpEF experienced a reversal of the condition within weeks of being placed on a diet low in methionine.",
+        "“People have toyed around with dietary methionine restriction for a while, but not in this context. Methionine restriction has been shown to slow aging in animals from fruit flies to mammals,” said Deb, who is a member of the Eli and Edythe Broad Center of Regenerative Medicine and Stem Cell Research at UCLA. “This is interesting because one of the biggest risk factors for HFpEF is age.”",
+        "Working with collaborators at Cedars-Sinai Medical Center, the scientists also investigated a naturally occurring compound called MTA, which is produced during the synthesis of molecules involved in cell growth and function. Administering MTA both prevented and reversed HFpEF in mice and a genetically distinct rat model of the disease.",
+        "The researchers achieved similar results by deleting a gene called MTAP, which encodes an enzyme that regulates methionine recycling. Mice lacking the gene were resistant to HFpEF despite consuming a diet high in fat that typically triggers the condition. They also gained less weight and performed better during exercise.",
+        "Deleting the gene after heart failure had already developed improved the condition, demonstrating that interfering with the pathway could do more than protect the heart from future damage.",
+        "Methionine does more than provide a building block for proteins. The body also converts it into a compound known as SAM, which supplies chemical groups that can attach to DNA and influence gene activity without altering the underlying genetic sequence.",
+        "In hearts affected by HFpEF, researchers discovered depleted levels of SAM and abnormal patterns of gene regulation, including changes affecting how cardiac muscle uses fuel. The methionine salvage pathway therefore provides a molecular link between nutrient availability, cellular energy metabolism, and heart function.",
+        "Versions of this ancient recycling system exist across remarkably different forms of life, helping plants ripen fruit and microorganisms survive environmental stresses such as drought.",
+        "“This is a cycle that runs from fruit ripening to microbes sensing their environment,” Deb said. “What we’re showing is that it also collides with the metabolic excesses of modern life to drive the most common form of heart failure.”"
+      ],
+      "external": true,
+      "order": 9
+    },
+    {
+      "id": "scitechdaily-mysterious-dust-ring-may-reveal-how-earth-like-planets-are",
+      "title": "Mysterious Dust Ring May Reveal How Earth-Like Planets Are Born",
+      "dek": "A ring of cosmic dust may hold clues to how rocky worlds like Earth take shape, even before astronomers can see the planets themselves.",
+      "category": "环境",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T06:38:46.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/mysterious-dust-ring-may-reveal-how-earth-like-planets-are-born/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "A ring of cosmic dust may hold clues to how rocky worlds like Earth take shape, even before astronomers can see the planets themselves.",
+        "A young star 370 light-years away may offer a glimpse of what our solar system looked like as Earth was forming. Known as PDS 70, the star lies in the constellation Centaurus and is just 5. 4 million years old, compared with our Sun’s 4. 5 billion years.",
+        "PDS 70 gave astronomers their first direct look at planets still taking shape. Now, a study led by the Southwest Research Institute (SwRI) suggests the system could resemble a larger version of our own in its infancy.",
+        "Astronomers have so far spotted two gas giants orbiting the star. PDS 70b is about three times the size of Jupiter and orbits roughly as far from its star as Uranus does from the Sun. PDS 70c, about twice the size of Jupiter, follows an orbit comparable in distance to Neptune’s.",
+        "“Inside the orbit of these two gas giants is a detectable ring of dust, providing evidence of further planet formation,” said Dr. Rogerio Deienno, a lead scientist in SwRI’s Solar System Science and Exploration division and lead author of the study. “Our simulations indicate that terrestrial planet formation can generate a sustained population of dust. Our early solar system may have looked like a fainter, smaller-scale version of PDS 70 while Earth, Venus, Mars and Mercury were forming.”",
+        "Over millions of years, gas and dust around a young star can come together to form planets. The study suggests that planets can develop in separate regions, each with its own supply of material. Around PDS 70, the two gas giants keep dust in the outer disk from drifting inward, raising the question of how the inner ring has survived for so long.",
+        "“Likewise, the inner disc of dust is likely held in place by other protoplanets in early stages of formation,” Deienno said. “Otherwise, the star would have consumed the dust. The fact that we see an inner ring of dust around PDS 70 tells us that planets could be growing there. Our models indicate that growing planets produce a lot of dust from collisions during their early stages of formation.”",
+        "Astronomers have yet to confirm the presence of rocky planets around PDS 70. They are still investigating how far the inner disk extends, how many giant planets orbit the star and where additional planets might be forming.",
+        "The work of R. D. was partially supported by the NASA Emerging Worlds program, grant 80NSSC25K0348, and NASA Exoplanet Research program, grant 80NSSC24K0148. A. M acknowledges support from the European Research Council (ERC) project “HolyEarth”, grant no. 101019380. D. N. acknowledges support from the Center for Lunar Origin and Evolution (CLOE), a team in NASA’s SSERVI program (cooperative agreement 80NSSC23M0176), and the Collège de France for hosting during one month.",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "Save my name, email, and website in this browser for the next time I comment.",
+        "Type above and press Enter to search. Press Esc to cancel."
+      ],
+      "external": true,
+      "order": 10
+    },
+    {
+      "id": "scitechdaily-scientists-discover-a-quantum-phenomenon-that-challenges-o",
+      "title": "Scientists Discover a Quantum Phenomenon That Challenges Our Understanding of Relativity",
+      "dek": "A phenomenon in ultracold quantum matter raises intriguing questions about the origins of relativity and the fundamental rules governing our universe.",
+      "category": "科学",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-20",
+      "publishedAt": "2026-12-20T06:03:44.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/scientists-discover-a-quantum-phenomenon-that-challenges-our-understanding-of-relativity/"
+      },
+      "cover": "bulb",
+      "accent": "yellow",
+      "paragraphs": [
+        "A phenomenon in ultracold quantum matter raises intriguing questions about the origins of relativity and the fundamental rules governing our universe.",
+        "Einstein’s theory of relativity may not always need to be written into the basic rules of a physical system. In computer simulations of an atomically thin material, physicists have discovered that interactions between particles can spontaneously produce behavior resembling one of the fundamental laws of the universe.",
+        "The researchers studied bilayer graphene, a material consisting of two stacked sheets of carbon atoms. Under sufficiently cold conditions, electrons in the simulated material developed a characteristic speed limit despite the absence of relativistic symmetry in the original model. Their collective behavior effectively created a miniature version of relativistic physics, with a maximum speed far below the actual speed of light.",
+        "Physicists Lukas Janssen of TU Dresden and Zi Hong Liu, now at Fudan University in Shanghai, used large-scale quantum Monte Carlo simulations to investigate how interactions between particles influence the electronic properties of bilayer graphene.",
+        "Without interactions, the electrons follow a nonlinear relationship between energy and momentum. However, interactions can fundamentally reshape the material’s electronic structure. As the simulated system cools below approximately 10 kelvin (minus 442 degrees Fahrenheit), its low-energy electronic excitations can begin behaving like massless relativistic particles.",
+        "“At higher temperatures in our simulation, electrons behave much like everyday objects: the more energy they have, the faster they move, with no upper limit. But when we cool the material, the electrons reorganize through their interactions with one another. They then behave like photons, all traveling at the same speed, regardless of their energy. That speed becomes their maximum, their own ‘speed of light’ within the material. This is precisely the kind of speed limit described by Einstein’s theory of relativity. We didn’t build this effect into the simulation. It emerged on its own,” explains Janssen, head of the Emmy Noether Junior Research Group Quantum Critical Matter at TU Dresden.",
+        "The simulations revealed several distinct forms of electronic behavior depending on temperature and the strength of particle interactions. Weak to intermediate interactions reorganized the material’s electronic structure, producing features known as Dirac points, around which particles exhibit a linear relationship between energy and momentum. Similar mathematical relationships describe massless particles in relativistic physics.",
+        "Stronger interactions produced a different outcome. Electric charge became unevenly distributed between the two graphene layers, opening an energy gap and transforming the system from a semimetal into an insulator.",
+        "At the quantum phase transition separating these states, the researchers identified spontaneously emerging relativistic symmetry. Calculated critical exponents, numerical values that characterize physical behavior near a phase transition, agreed with theoretical predictions to within 5%.",
+        "The findings touch on a broader question in fundamental physics: whether some laws of nature could arise from the collective behavior of particles rather than being inherent to their individual properties.",
+        "Although the graphene simulations cannot establish how the fundamental laws of our universe originated, they demonstrate a mechanism through which relativistic behavior can emerge from an initially nonrelativistic quantum system.",
+        "“We are used to thinking of Einstein’s theory of relativity as a fundamental law that always applies. Our result shows that its rules can also emerge from interactions among many particles, even when individual particles behave very differently. That raises an even bigger question: could Einstein’s rules themselves have emerged as our universe cooled after the Big Bang? Our model can’t answer that question. But it shows that nature can take this route,” Janssen concludes.",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "Asks the Scientists： WHat is not the Quantum Phenomenon? What is the Quantum？"
+      ],
+      "external": true,
+      "order": 11
     },
     {
       "id": "nasa-tilt-wing-test-rig-test-1-twtr1-performance-data",
@@ -250,7 +466,7 @@
         "Data Report: Litherland, B. L. ; Schaeffler, N. W. ; Monnier, B. P. ; Pokela, R. C. ; and Sells, B. E. ; Tilt-Wing Test Rig First Wind Tunnel Entry Data Report, NASA/TM–20260011439, NASA Langley Research Center, Hampton, VA, December 2026. URL: https://ntrs. nasa. gov/citations/20260011439"
       ],
       "external": true,
-      "order": 6
+      "order": 12
     },
     {
       "id": "nasa-news-tilt-wing-test-rig-test-1-twtr1-performance-data",
@@ -277,44 +493,7 @@
         "Data Report: Litherland, B. L. ; Schaeffler, N. W. ; Monnier, B. P. ; Pokela, R. C. ; and Sells, B. E. ; Tilt-Wing Test Rig First Wind Tunnel Entry Data Report, NASA/TM–20260011439, NASA Langley Research Center, Hampton, VA, December 2026. URL: https://ntrs. nasa. gov/citations/20260011439"
       ],
       "external": true,
-      "order": 7
-    },
-    {
-      "id": "scitechdaily-this-100-million-year-old-crocodile-relative-was-nothing-l",
-      "title": "This 100-Million-Year-Old Crocodile Relative Was Nothing Like Today’s Crocs",
-      "dek": "Fossils from Idaho offer a rare glimpse into the evolutionary history of crocodiles, revealing a prehistoric world in which their relatives led remarkably different lives.",
-      "category": "校园",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-19",
-      "publishedAt": "2026-12-19T00:54:19.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/this-100-million-year-old-crocodile-relative-was-nothing-like-todays-crocs/"
-      },
-      "cover": "pencil",
-      "accent": "blue",
-      "paragraphs": [
-        "Fossils from Idaho offer a rare glimpse into the evolutionary history of crocodiles, revealing a prehistoric world in which their relatives led remarkably different lives.",
-        "For years, paleontologists L. J. Krumenacker and Randall Irmis had been studying the remains of a giant crocodile relative from southeastern Idaho. They estimate its skull alone was four feet long. Then they examined a fragment of a second skull, this one from an animal that measured just over three feet from snout to tail.",
-        "About the size of a house cat, Florencechampsa bobsimoni was an active, long-legged predator that likely hunted small animals on land 100 million years ago. It belonged to a rare family of crocodile relatives known as gobiosuchids, none of which had ever been found in North America.",
-        "“This animal is special because it is so different from crocodilians today,” said Krumenacker, a paleontologist at Idaho State University and lead author of the study describing the two new species, published in the Journal of Vertebrate Paleontology .",
-        "Krumenacker collected both fossils from Idaho’s Wayan Formation, where the larger specimen was discovered in the early 2000s. The rocks preserve evidence of a rich variety of life during the Cretaceous Period, although most of what researchers had recovered from ancient crocodile relatives amounted to individual teeth and pieces of bony armor.",
-        "Expert volunteers at the Natural History Museum of Utah prepared the smaller skull fragment for study. Researchers then used a technique called microCT scanning at the University of Utah’s Preclinical Imaging Core Facility to examine its structure in detail. They identified the animal as a close relative of species known from just a handful of fossils scattered across China, Mongolia, and Spain.",
-        "“Of all the types of crocs that we might find in North America known to be from Asia and Europe, I would have guessed nearly any other group first because their fossils are more numerous,” said Irmis, a co-author of the study, professor of geology and geophysics at the University of Utah, and curator of paleontology at the Natural History Museum of Utah. “So, it makes it special that this was found because it’s a relatively rare group of animals.”",
-        "How the relatives of Florencechampsa came to live on three continents may have something to do with changing sea levels. As the continents slowly drifted toward their present positions, Irmis suggests that falling seas periodically exposed routes between landmasses, allowing animals to cross before rising waters separated populations again.",
-        "“It’s like the Bering land bridge between Asia and Alaska during the much more recent ice ages,” Irmis said. “At some times, the animals could cross. At other times, sea levels were high enough to create a barrier.”",
-        "The giant from Idaho came from a different branch of the crocodyliform family tree, the broader group that includes modern crocodiles, alligators, and their extinct relatives. Its family, Paluxysuchidae, was previously known only from fossils found in Texas.",
-        "Still unnamed, the Idaho species may have reached 23 feet in length, rivaling the largest crocodiles alive today. It spent much of its time in the water and likely ambushed its prey. For all its resemblance to an alligator, it was only distantly related to modern crocodiles and alligators.",
-        "“You always hear about crocodiles and alligators as these, quote, ‘living fossils,’ that don’t look like they’ve changed very much in appearance,” Irmis said. “But the fossil record tells a much more diverse story. There were many other crocodilian lineages that looked very different from those alive today, and Florencechampsa is a great example of that.”",
-        "Few well-preserved fossils from North America document a shift underway in the middle of the Cretaceous. Older groups such as gobiosuchids and paluxysuchids were giving way to new lineages that would become dominant predators. Some survived the mass extinction at the end of the Cretaceous, including Eusuchia, the group to which all living crocodilians belong.",
-        "Krumenacker, who is also an adjunct professor of geosciences at the College of Eastern Idaho and an affiliate curator at the Idaho Museum of Natural History, named the smaller species after two personal favorites. Florencechampsa honors the indie band Florence + the Machine, while bobsimoni recognizes Bob Simon, a longtime friend and mentor who helped make Krumenacker’s fossil research possible."
-      ],
-      "external": true,
-      "order": 8
+      "order": 13
     },
     {
       "id": "nasa-space-technology-early-stage-innovations-smallsat-technolo",
@@ -346,7 +525,7 @@
         "Technical and programmatic comments and questions may be addressed by email to the Space Technology Research Grants Portfolio Manager, Matthew Deans, at hq-esi-call@mail. nasa. gov . Responses to inquiries will be answered by email and may also be included in the Frequently Asked Questions (FAQ) documents located on the NSPIRES page associated with the solicitation; anonymity of persons/institutions who submit questions will be preserved."
       ],
       "external": true,
-      "order": 9
+      "order": 14
     },
     {
       "id": "nasa-news-space-technology-early-stage-innovations-smallsat-technolo",
@@ -378,43 +557,7 @@
         "Technical and programmatic comments and questions may be addressed by email to the Space Technology Research Grants Portfolio Manager, Matthew Deans, at hq-esi-call@mail. nasa. gov . Responses to inquiries will be answered by email and may also be included in the Frequently Asked Questions (FAQ) documents located on the NSPIRES page associated with the solicitation; anonymity of persons/institutions who submit questions will be preserved."
       ],
       "external": true,
-      "order": 10
-    },
-    {
-      "id": "scitechdaily-nasas-punch-mission-reveals-the-first-3d-images-of-the-sun",
-      "title": "NASA’s PUNCH Mission Reveals the First 3D Images of the Sun’s Invisible Wind",
-      "dek": "A three-dimensional view of the solar wind could help scientists predict when storms from the Sun might endanger astronauts and spacecraft. ",
-      "category": "环境",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-19",
-      "publishedAt": "2026-12-18T20:28:35.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/nasas-punch-mission-reveals-the-first-3d-images-of-the-suns-invisible-wind/"
-      },
-      "cover": "leaf",
-      "accent": "green",
-      "paragraphs": [
-        "A three-dimensional view of the solar wind could help scientists predict when storms from the Sun might endanger astronauts and spacecraft. Every four minutes, NASA’s PUNCH satellites photograph the solar wind across the inner solar system, picking up a glimmer of sunlight a thousand times fainter than the Milky Way. In new three-dimensional movies assembled from those images, you can watch the wind sweep past Earth in jets and swirls.",
-        "The particles that make up the solar wind stream out of the Sun’s outer atmosphere, or corona, filling a vast region of space known as the heliosphere. As sunlight scatters off these particles, some of it becomes polarized, meaning the light waves tend to vibrate in a particular direction. Scientists at Southwest Research Institute (SwRI) used measurements of that polarization to bring depth to the movies in PUNCH’s latest data release.",
-        "“When you see these colorized movies, you can immediately perceive that the corona is not confined to a flat plane. It’s like a sea urchin, with spikes emanating in all directions in 3D,” said Dr. Craig DeForest, principal investigator of the PUNCH mission and a director in SwRI’s Solar System Science and Exploration Division in Boulder, Colorado.",
-        "To photograph the entire inner solar system around the clock, NASA’s Polarimeter to Unify the Corona and Heliosphere (PUNCH) mission relies on four small satellites built by SwRI. Together, they work as a single camera with a 90-degree field of view.",
-        "Each frame of the new movies combines 12 images collected by the four spacecraft. Back on Earth, SwRI’s operations team has to line up those images with extraordinary precision and remove the background glow of the sky, which is hundreds of times brighter than the solar wind itself.",
-        "Watch the PUNCH’s the first polarized-light movie ever made of the solar wind.",
-        "“The PUNCH mission has built a data reduction pipeline of unprecedented complexity, producing over 200 different types of cataloged data products to create wide-field image sequences of the corona and solar wind,” said Dr. Sarah Gibson of the University Corporation for Atmospheric Research and PUNCH project scientist. “PUNCH has produced over 2. 5 million camera frames, averaging one every seventeen seconds around the clock since we started taking data. Images are aligned to within 1/25th of a pixel across a 4,000×4,000-pixel field of view.”",
-        "PUNCH’s wide field of view also allows scientists to watch space storms travel through the inner solar system and wash over Earth.",
-        "“The PUNCH team, which includes scientists across America and four other continents, is using the 3D information to improve space weather forecasting and better understand the large-scale structure of the solar wind,” DeForest said. “Solar events such as coronal mass ejections, massive explosions of solar materials, create space weather that can impact space technology and astronaut safety.”",
-        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
-        "Within the frameworks of the Fluidized Absolute Space Theory (FAST) and the Topological Vortex Theory (TVT), the observational results described in this report may be restated as follows: Through polarized-light measurement, NASA’s four-spacecraft PUNCH array has, for the first time, achieved three-dimensional continuous imaging of the excited states of the space medium.",
-        "The observations indicate that the solar corona is not a planar distribution of “atmosphere,” but rather a three-dimensional network of vortex tubes radiating outward from the Sun as source point within the space medium; therein, quasi-steady vortex tubes present as “spike-like jets,” while vortex tubes undergoing kink instability and entering nonlinear topological evolution present as “curled ejecta.” So-called “solar storms” are in fact the migration of topological defects within the fluidized space medium. The degree of polarization corresponds directly to the degree of orientational order of the vortices, and may therefore serve as a quantitative indicator of topological integrity.",
-        "What DeForest states in the report—”the corona is not confined to a plane; it is like a sea urchin, with spikes radiating in all directions”—is not, within TVT, a metaphor, but the direct presentation of topological structure:"
-      ],
-      "external": true,
-      "order": 11
+      "order": 15
     },
     {
       "id": "nasa-nasa-supported-mission-to-test-cryogenic-propellant-techno",
@@ -446,7 +589,7 @@
         "NASA’s LOXSAT team is comprised of members of the agency’s Cryogenic Fluid Management Portfolio Project from NASA Marshall, NASA’s Glenn Research Center in Cleveland, and NASA’s Kennedy Space Center in Florida. The portfolio is part of NASA’s Advanced Research and Technology Division within the agency’s Research and Technology Mission Directorate."
       ],
       "external": true,
-      "order": 12
+      "order": 16
     },
     {
       "id": "nasa-news-nasa-supported-mission-to-test-cryogenic-propellant-techno",
@@ -478,7 +621,7 @@
         "NASA’s LOXSAT team is comprised of members of the agency’s Cryogenic Fluid Management Portfolio Project from NASA Marshall, NASA’s Glenn Research Center in Cleveland, and NASA’s Kennedy Space Center in Florida. The portfolio is part of NASA’s Advanced Research and Technology Division within the agency’s Research and Technology Mission Directorate."
       ],
       "external": true,
-      "order": 13
+      "order": 17
     },
     {
       "id": "nasa-nasa-takes-quantum-communications-to-skies",
@@ -515,7 +658,7 @@
         "The research includes three flight campaigns. The first, which concluded in December, proved a quantum signal could travel between an aircraft and the ground. Next, the team plans to distribute entanglement between distant locations. Finally, the team will explore linking connections through entanglement swapping, which joins separate networks. This is a key step toward building larger U. S. quantum networks which could protect systems that guide aircraft and missions."
       ],
       "external": true,
-      "order": 14
+      "order": 18
     },
     {
       "id": "nasa-news-nasa-takes-quantum-communications-to-skies",
@@ -552,44 +695,7 @@
         "The research includes three flight campaigns. The first, which concluded in December, proved a quantum signal could travel between an aircraft and the ground. Next, the team plans to distribute entanglement between distant locations. Finally, the team will explore linking connections through entanglement swapping, which joins separate networks. This is a key step toward building larger U. S. quantum networks which could protect systems that guide aircraft and missions."
       ],
       "external": true,
-      "order": 15
-    },
-    {
-      "id": "scitechdaily-mysterious-black-hole-signal-is-real-but-its-not-what-scie",
-      "title": "Mysterious Black Hole Signal Is Real – but It’s Not What Scientists Expected",
-      "dek": "Astronomers have confirmed the existence of a faint gravitational wave hidden within the aftermath of black hole collisions.",
-      "category": "校园",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-19",
-      "publishedAt": "2026-12-18T19:17:42.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/mysterious-black-hole-signal-is-real-but-its-not-what-scientists-expected/"
-      },
-      "cover": "pencil",
-      "accent": "blue",
-      "paragraphs": [
-        "Astronomers have confirmed the existence of a faint gravitational wave hidden within the aftermath of black hole collisions.",
-        "A fleeting signal buried in the gravitational waves produced by colliding black holes could help physicists put Einstein’s theory of gravity to more precise tests. However, new research suggests the signal cannot reveal what happens at one of the most mysterious boundaries in the universe.",
-        "Astronomers at the University of Cambridge have independently confirmed the existence of a faint gravitational signal known as the direct wave. Their analysis revealed that its frequency changes by 10% to 20% over time, undermining an earlier proposal that it could be used to investigate a black hole’s event horizon.",
-        "When two black holes merge, the resulting black hole briefly vibrates as it settles into a stable state. These disturbances generate gravitational waves that travel through spacetime, carrying information about the newly formed black hole. The frequencies of these vibrations reveal its mass and rotation rate, much as the sound of a struck bell reflects its physical characteristics.",
-        "“It’s actually less like a bell and more like a thud: a tiny bit of data the end of the collision, but there’s a lot of interesting physics you can do with it,” said Richard Dyer from Cambridge’s Institute of Astronomy.",
-        "Embedded within this brief burst of gravitational waves is the considerably weaker direct wave, which originates from the merger itself. An earlier study published in Nature reported the first identification of this signal in observational data collected by the LIGO gravitational wave detectors.",
-        "The authors of the earlier study suggested that the frequency of the direct wave was connected to the properties of the event horizon, the boundary beyond which nothing, not even light, can escape. Because the event horizon cannot be observed directly, identifying a gravitational signal that encodes its properties would provide a new means of investigating it.",
-        "“The idea was that the wave comes from something falling into the black hole, and as it falls in, it inherits some of the properties of the event horizon,” said Dyer. “So, it starts to swirl around at the frequency of the event horizon, which would be very cool.”",
-        "To investigate this possibility, the Cambridge researchers analyzed computer simulations of black hole mergers, where interference from observational noise is largely absent. Using statistical techniques capable of separating overlapping gravitational wave components, the team isolated the direct wave and tracked how its frequency evolved.",
-        "The analysis, published in Physical Review Letters , showed that the direct wave does not maintain the constant frequency expected if it were directly linked to the event horizon in the proposed way. Instead, its frequency varies substantially during the brief period following the collision.",
-        "“We’ve independently verified the existence of the direct wave, which is quite exciting,” said Dyer. “But the question of probing the event horizon, which is a really interesting question, I think is still unresolved. We’re not ruling it out completely though: it’s possible someone may find a way to probe the event horizon under specific circumstances, but the evidence suggest that the recently identified direct wave is not the right way to do it.”",
-        "Although the direct wave appears unsuitable for studying the event horizon in the proposed manner, accounting for it could improve the accuracy of gravitational wave models. Black hole mergers allow physicists to test general relativity under extreme gravitational conditions, but identifying genuine departures from Einstein’s predictions requires a detailed understanding of every detectable component of the signal.",
-        "“If you want to spot a crack in Einstein’s theory, you need to make sure you’ve got everything perfectly accounted for, and only once you’ve done that will you be able to spot any deviation,” said Dyer. “This is why confirming the direct wave matters, even if it is not a window to the event horizon. Including it in models means we can improve those models. A louder signal would make any deviation from Einstein’s predictions easier to see.”",
-        "The research was supported by the Herschel Smith Research Fellowship and the Science and Technology Facilities Council (STFC), part of UK Research and Innovation (UKRI)."
-      ],
-      "external": true,
-      "order": 16
+      "order": 19
     },
     {
       "id": "conversation-streaming-platforms-like-tidal-have-implemented-ai-music-b",
@@ -636,7 +742,7 @@
         "This isn’t to say that listeners don’t care about the stories behind their favorite songs. Instead, the immediate pleasure of listening can temporarily overshadow concerns about where a song came from."
       ],
       "external": true,
-      "order": 17
+      "order": 20
     },
     {
       "id": "nasa-nasas-dragonfly-gears-up-to-probe-titan-element-by-element",
@@ -671,7 +777,7 @@
         "Dragonfly is being designed and built under the direction of the Johns Hopkins Applied Physics Laboratory in Laurel, Maryland, which manages the mission for NASA. Elizabeth Turtle of APL is the principal investigator. Dragonfly is the fourth mission in NASA’s New Frontiers Program, managed by NASA’s Marshall Space Flight Center in Huntsville, Alabama, for the agency’s Science Mission Directorate in Washington."
       ],
       "external": true,
-      "order": 18
+      "order": 21
     },
     {
       "id": "nasa-news-nasas-dragonfly-gears-up-to-probe-titan-element-by-element",
@@ -706,44 +812,7 @@
         "Dragonfly is being designed and built under the direction of the Johns Hopkins Applied Physics Laboratory in Laurel, Maryland, which manages the mission for NASA. Elizabeth Turtle of APL is the principal investigator. Dragonfly is the fourth mission in NASA’s New Frontiers Program, managed by NASA’s Marshall Space Flight Center in Huntsville, Alabama, for the agency’s Science Mission Directorate in Washington."
       ],
       "external": true,
-      "order": 19
-    },
-    {
-      "id": "scitechdaily-naturally-occurring-compound-found-in-many-common-foods-ma",
-      "title": "Naturally Occurring Compound Found in Many Common Foods May Counteract Stress-Driven Cancer Growth",
-      "dek": "A naturally occurring compound found in many common foods may counteract the tumor-promoting effects of chronic stress, according to new preclinical research.",
-      "category": "健康",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-19",
-      "publishedAt": "2026-12-18T16:14:55.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/naturally-occurring-compound-found-in-many-common-foods-may-counteract-stress-driven-cancer-growth/"
-      },
-      "cover": "flower",
-      "accent": "pink",
-      "paragraphs": [
-        "A naturally occurring compound found in many common foods may counteract the tumor-promoting effects of chronic stress, according to new preclinical research.",
-        "Scientists have discovered how depression may help breast cancer grow and spread, uncovering a surprising connection between stress hormones and the body’s ability to fight tumors. Their research also suggests that a natural compound found in many fruits and vegetables could help interrupt this process.",
-        "The study, published in the Chinese Journal of Natural Medicines , offers a biological explanation for why breast cancer patients with depression often experience poorer health outcomes.",
-        "Depression is particularly common among people with breast cancer. Previous research involving 282,203 patients identified depression as an independent risk factor for poorer outcomes, but scientists have struggled to understand exactly how emotional distress affects tumors.",
-        "Researchers from Guangdong Provincial Hospital of Chinese Medicine, Guangzhou University of Chinese Medicine, and collaborating institutions examined tumor samples from breast cancer patients with and without depression.",
-        "They discovered that tumors from patients with depression contained unusually high levels of norepinephrine (NE), a chemical released by the body during stress. These tumors also had lower levels of PPARγ, a protein involved in regulating cell growth and metabolism. Reduced levels of this protein were associated with poorer patient outcomes.",
-        "Laboratory experiments showed that norepinephrine helped breast cancer cells grow, survive, and move more easily while preventing them from undergoing natural cell death. Mice exposed to prolonged stress also developed faster-growing tumors.",
-        "The researchers found that chronic stress weakened the immune system’s ability to fight cancer by reducing the number of specialized immune cells known as CD8⁺ T cells within tumors. These cells play an important role in identifying and destroying cancerous cells.",
-        "Increasing levels of PPARγ helped reverse the harmful effects of chronic stress. Experiments involving mice with deficient immune systems provided further evidence that immune cells play a central role in the connection between depression and tumor growth.",
-        "The researchers identified quercetin, a naturally occurring compound abundant in apples, onions, berries, and other plant foods, as a potential way to counteract these effects.",
-        "Quercetin binds to and stabilizes PPARγ, helping protect cancer cells’ normal growth controls from disruption by stress hormones. In laboratory experiments, it reduced cancer cell growth and movement while partially restoring the body’s anticancer immune response.",
-        "The compound also slowed tumor growth in chronically stressed mice, with higher doses producing stronger effects. However, it had no significant impact on tumors in mice that were not exposed to chronic stress, suggesting that its benefits may specifically target stress-related changes.",
-        "Additional genetic analysis provided evidence that depression may also contribute to the risk of developing breast cancer, rather than simply occurring alongside the disease.",
-        "The researchers describe the underlying biological pathway as “depression → tumor NE accumulation → PPARγ inhibition → CD8⁺ T-cell desertification → accelerated breast cancer growth.”"
-      ],
-      "external": true,
-      "order": 20
+      "order": 22
     },
     {
       "id": "nasa-eic-earth-science-technology-office",
@@ -771,7 +840,7 @@
         "NASA partners with the U. S. Department of Agriculture (USDA) to help stabilize world food markets by providing critical Earth observation data that tracks global crop production."
       ],
       "external": true,
-      "order": 21
+      "order": 23
     },
     {
       "id": "nasa-news-eic-earth-science-technology-office",
@@ -799,44 +868,7 @@
         "NASA partners with the U. S. Department of Agriculture (USDA) to help stabilize world food markets by providing critical Earth observation data that tracks global crop production."
       ],
       "external": true,
-      "order": 22
-    },
-    {
-      "id": "scitechdaily-two-common-types-of-diabetes-drugs-linked-to-lower-risk-of",
-      "title": "Two Common Types of Diabetes Drugs Linked to Lower Risk of Parkinson’s Disease",
-      "dek": "A study of Medicare records links two common types of diabetes medication to a lower risk of Parkinson’s in older adults with a REM sleep disorder.",
-      "category": "健康",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-18T15:03:58.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/two-common-types-of-diabetes-drugs-linked-to-lower-risk-of-parkinsons-disease/"
-      },
-      "cover": "flower",
-      "accent": "pink",
-      "paragraphs": [
-        "A study of Medicare records links two common types of diabetes medication to a lower risk of Parkinson’s in older adults with a REM sleep disorder.",
-        "By the time Parkinson’s disease causes a noticeable tremor, muscle stiffness, or a slowing of movement, it has already done considerable damage to nerve cells. In some people, an early warning sign appears years or even decades earlier, when they begin acting out their dreams.",
-        "People with a condition called isolated REM sleep behavior disorder, or iRBD, may kick, punch, or even try to run in their sleep, sometimes injuring themselves. Long-term studies suggest that about three out of four people with the disorder will develop Parkinson’s or a related neurodegenerative disease within 12 years. Estimates of the lifetime risk run as high as 90%.",
-        "That long interval gives scientists a rare opportunity to study people at high risk for Parkinson’s while there may still be time to slow the damage. Researchers at the University of Florida (UF) have now found a link between a lower risk of Parkinson’s and two types of medication that many people already take to manage type 2 diabetes.",
-        "“Our findings raise the possibility that medications already widely used for Type 2 diabetes could influence what happens during the period before significant neurodegeneration has occurred,” said UF Health researcher Michael Presti, M. D. , Ph. D.",
-        "Presti and his colleagues at UF and the Norman Fixel Institute for Neurological Diseases examined Medicare claims from older adults who had both iRBD and type 2 diabetes. Using records stripped of identifying information, they tracked which patients went on to develop Parkinson’s after starting one of three classes of diabetes medication.",
-        "Patients who began taking glucagon-like peptide-1 receptor agonists (GLP-1s) or sodium-glucose cotransporter-2 inhibitors (SGLT-2s) had a lower risk of developing Parkinson’s than those who started taking dipeptidyl peptidase-4 inhibitors (DPP-4s).",
-        "Both groups also had a lower risk of parkinsonism, a broader term for movement problems characteristic of Parkinson’s disease. The researchers found no statistically significant difference in risk between patients taking GLP-1s and those taking SGLT-2s.",
-        "Why either class of medication might affect the development of Parkinson’s remains unclear. Previous research suggests that alongside their effects on blood sugar, these drugs may influence inflammation, how brain cells use energy, and other processes that help keep nerve cells healthy.",
-        "“What makes these findings particularly interesting is that GLP-1 receptor agonists and SGLT-2 inhibitors are medications we already use to treat type 2 diabetes. Understanding whether these drugs may also affect pathways involved in neurodegeneration could open new avenues for studying Parkinson’s disease prevention,” Presti said.",
-        "The study brought together researchers from across UF and collaborators at Indiana’s Regenstrief Institute and the Indiana University School of Medicine.",
-        "“By bringing together expertise from across UF and beyond, we can ask important questions about how existing therapies might be applied in new ways to neurological disease,” said Michael Jaffee, M. D. , chair of the UF College of Medicine’s Department of Neurology.",
-        "The study included a small number of patients, and an analysis of existing Medicare records cannot establish whether either class of medication actually prevented Parkinson’s.",
-        "“While these findings are encouraging, they are an important first step and need to be confirmed in larger, randomized clinical trials,” Presti said."
-      ],
-      "external": true,
-      "order": 23
+      "order": 24
     },
     {
       "id": "conversation-2026-was-a-landmark-year-for-nasas-return-to-the-moon-5-es",
@@ -865,7 +897,7 @@
         "In the months after that announcement, Blue Origin faced a major setback when a rocket exploded on its launchpad at Cape Canaveral in May 2026. Meanwhile, SpaceX has hit several milestones with the Starship rocket , though the Human Landing System is still under development. Later in 2026, NASA laid out more specific plans they’d developed with each company for Artemis III and IV, based on the design of each lander."
       ],
       "external": true,
-      "order": 24
+      "order": 25
     },
     {
       "id": "conversation-when-a-loved-one-has-misophonia-holiday-gatherings-around-",
@@ -912,7 +944,7 @@
         "Similarly, letting the person with misophonia know before you eat a snack and acknowledging that you know it can be difficult for them might make it easier for them to tolerate the sounds. If this ultimately allows you to have more positive experiences together, even in the presence of trigger sounds, this may be considered a toward move."
       ],
       "external": true,
-      "order": 25
+      "order": 26
     },
     {
       "id": "conversation-a-dizzying-year-for-space-8-essential-reads-on-space-explo",
@@ -942,7 +974,7 @@
         "“Thanks to the internet and social media, which allow people to access images at a greater speed and volume than ever before, photographs from the Artemis II crew became almost instantly iconic,” Levasseur wrote ."
       ],
       "external": true,
-      "order": 26
+      "order": 27
     },
     {
       "id": "conversation-after-iran-war-began-americans-sought-transportation-optio",
@@ -979,7 +1011,7 @@
         "Ruijie \"Rebecca\" Bian does not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment."
       ],
       "external": true,
-      "order": 27
+      "order": 28
     },
     {
       "id": "conversation-how-wildland-managers-in-us-and-europe-are-adapting-to-a-c",
@@ -1018,42 +1050,6 @@
         "We are convinced that European and American protected area managers have a lot to learn from each other, as well as from Indigenous land managers , as the available options shift.",
         "Christopher J. Preston received funding from the United States Geological Survey, North Central Climate Adaptation Science Center for work related to this article. Grant # GA G22AC00472.",
         "Caroline Bean received funding from the Northwest Climate Adaptation Science Center for work on this article."
-      ],
-      "external": true,
-      "order": 28
-    },
-    {
-      "id": "scitechdaily-britains-forgotten-rainforests-could-hold-the-secret-to-fi",
-      "title": "Britain’s Forgotten Rainforests Could Hold the Secret to Fighting Extreme Flooding",
-      "dek": "Restoring Britain’s temperate rainforests could provide a powerful natural defense against flooding. ",
-      "category": "环境",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-18",
-      "publishedAt": "2026-12-18T12:36:53.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/britains-forgotten-rainforests-could-hold-the-secret-to-fighting-extreme-flooding/"
-      },
-      "cover": "wave",
-      "accent": "blue",
-      "paragraphs": [
-        "Restoring Britain’s temperate rainforests could provide a powerful natural defense against flooding. In the first UK study of its kind, researchers at the University of Leeds found that fully restoring these rare ecosystems could reduce downstream flood peaks by as much as 40%.",
-        "Temperate rainforests occupy only 1% of England’s land area. These lush, shaded forests feature ancient, deep-rooted broadleaf trees surrounded by abundant mosses, ferns, and lichens. In addition to providing important habitats for rare wildlife such as red squirrels and storing substantial amounts of carbon, these forests function like enormous natural sponges, absorbing rainfall and gradually releasing it long after storms have passed.",
-        "With support from leading UK insurer Aviva and The Wildlife Trusts, researchers have now measured the potential of these ecosystems to slow the movement of water through river catchments, the areas of land that collect and channel water into rivers. Their findings, published December 8 in the Journal of Ecological Solutions and Evidence , suggest that full rainforest restoration could lower peak river flows during floods by up to 40%.",
-        "The research marks the first published study under The Wildlife Trusts’ ambitious 100-year initiative to restore temperate rainforests throughout the British Isles.",
-        "George Porton, a research assistant at the University of Leeds Institute for Climate and Atmospheric Science and the study’s lead author, said: “Temperate rainforests are among the most ecologically valuable habitats in the UK and are famous for being covered in unique mosses and lichens. However, this study is the first to highlight their huge flood reduction ability, with all the mosses and lichens helping by storing large volumes of water. The reduction in flood risk for rivers downstream of temperate rainforests is particularly pertinent as we enter the wetter months, with flooding damage likely again this winter.",
-        "“With temperate rainforests now only found in a fragment of its former range, this pioneering research highlights the need for governments and devolved powers to protect the rainforest we have left and plant more native woodland in the places it grows best, helping to safeguard communities and nature from the impacts of climate change.”",
-        "To investigate how rainforest restoration might influence flooding, the researchers examined existing vegetation throughout the River Duddon catchment in the Lake District. They then modeled several scenarios involving different levels of temperate rainforest expansion.",
-        "Their analysis revealed that every 10% increase in rainforest cover resulted in an average 4. 44% reduction in peak river flow. The models suggest that restoring temperate rainforest throughout a catchment could lower flood peaks by as much as 40%. That is nearly twice the potential reduction provided by woodland without extensive growth of mosses, ferns, and lichens.",
-        "The UK’s remaining temperate rainforests are scattered primarily along its wetter western coastlines. Despite their fragmented distribution, these habitats support an exceptional diversity of plants and animals, including vulnerable wildlife such as pine martens.",
-        "The study highlights the important role played by epiphytes, including the abundant mosses, lichens, and ferns that grow on the trees in these forests. By capturing large quantities of rainwater and releasing it gradually, these organisms help regulate the movement of water through the surrounding landscape, moderating the extremes associated with both flooding and drought.",
-        "Ruth Swetnam, carbon and research manager at The Wildlife Trusts, said: “Rainforests are the most incredible ecosystems and it’s so exciting to learn that they can be our natural allies in the challenge to combat increasing climate change pressures like flooding. This is the first study to have been published as part of our massive 100-year vision for rainforest restoration, and the findings have exceeded our expectations. Understanding how these wonderful habitats have thrived throughout history, and the impact they can have on landscapes for decades to come, is integral to our long-term commitment to restore and protect temperate rainforests across our isles.”",
-        "Porton and his research collaborator, Professor Dominick Spracklen, received funding from Aviva through the insurer’s landmark £38 million commitment to support The Wildlife Trusts in restoring and expanding the UK’s temperate rainforests.",
-        "The investigation is part of a broader research effort exploring the many benefits these ecosystems can provide. Future studies will examine their contributions to biodiversity, water movement and storage, atmospheric nutrient cycling, and the well-being of local communities."
       ],
       "external": true,
       "order": 29
