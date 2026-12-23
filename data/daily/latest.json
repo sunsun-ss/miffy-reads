@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-22T22:46:39.595Z",
-  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T22:37:31.775Z",
+  "date": "2026-12-24",
   "failedSources": [],
   "articles": [
     {
-      "id": "phys-study-raising-flood-insurance-subsidies-for-homeowners-wou",
-      "title": "Study: Raising flood insurance subsidies for homeowners would save the government money",
+      "id": "phys-satellite-images-illustrate-arctic-river-patterns-amid-mel",
+      "title": "Satellite images illustrate Arctic river patterns amid melting sea ice",
       "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
       "category": "环境",
       "tags": [
         "Phys.org"
       ],
-      "date": "2026-12-23",
-      "publishedAt": "2026-12-22T22:40:03.000Z",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-23T22:20:01.000Z",
       "source": {
         "name": "Phys.org",
         "license": "Free daily science news",
         "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-subsidies-homeowners-money.html"
+        "url": "https://phys.org/news/2026-12-satellite-images-arctic-river-patterns.html"
       },
-      "cover": "wave",
-      "accent": "blue",
+      "cover": "leaf",
+      "accent": "green",
       "paragraphs": [
         "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
         "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
@@ -29,32 +29,69 @@
         "Phys. org can't send alerts until you allow them in your browser.",
         "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
         "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "by Peter Dizikes, Massachusetts Institute of Technology",
-        "A 10% increase in U. S. flood insurance premiums reduced coverage by about 3%, increasing federal disaster aid costs. The costs of the 2021 subsidy cuts were about ten times the benefits from increased relocation and home elevation. The estimated optimal subsidy is 52%.",
+        "Satellite imagery from 2003–2023 showed that spring sea ice breakup began nearshore or offshore depending on the Arctic river outlet. Sediment plumes arrived about two weeks earlier at the Lena and one week earlier at the Kolyma. At the Mackenzie, earlier ice breakup likely made existing plumes visible sooner rather than changing sediment delivery.",
         "This summary was automatically generated using AI. Full disclaimer",
-        "A new study co-authored by an MIT economist suggests the U. S. federal government would save money by increasing its flood insurance subsidies for homeowners—reversing a 2021 policy change meant to deter people from living in flood-prone areas.",
-        "The empirical findings are a challenge to policymakers, and perhaps economists, since they run counter to certain expectations about homeowner behavior.",
-        "For decades, the U. S. government subsidized about 50% of the cost of flood insurance. Five years ago, officials lowered that subsidy, making flood insurance more expensive for homeowners. The idea? If insurance cost more, it would reduce overbuilding in risky areas and encourage people to elevate homes that are already built.",
-        "But there is another part of the equation. When disasters such as floods strike, the Federal Emergency Management Agency (FEMA) often helps compensate homeowners. And as the new study shows, lowering subsidies actually leads to bigger FEMA payouts. Ultimately, the optimal subsidy level is 52%, the researchers say."
+        "When climate scientists forecast the future in the fast-warming Arctic, they often gauge sea ice. Its melting is understood to raise ocean temperatures and contribute to hotter global weather and longer-range Arctic thawing, but changes in the natural landscape around that ice remain largely unknown, according to a research team from the Penn State College of Earth and Mineral Sciences that investigated Arctic rivers.",
+        "In a new study, published in the Journal of Geophysical Research: Oceans , the group identified shifting conditions in major Arctic rivers that influence the under-observed seasonal phenomena of coastal sea ice breakup and sediment plumes. Specifically, the researchers found that rivers that channel fresh water in the spring are delivering sediment to some coastal areas much earlier in the season. They also found the melting time for sea ice has shortened near several river outlets in Russia.",
+        "The discoveries followed a federal priority to understand and predict changing natural conditions and hazards in the Arctic , which researchers said is heating up to four times as fast as the rest of Earth. In particular, river trends may foreshadow how the waterways will affect Arctic temperatures and influence the rest of the planet, they said.",
+        "\"This landscape is incredibly vulnerable right now. The more information and datasets we can provide about how it's changing, the more we can refine models to forecast what's coming,\" said Elizabeth Tofte, the paper's lead author.",
+        "Now a doctoral student in physical geography at the University of St. Andrews in Scotland, Tofte completed her master's degree in geosciences in 2026 and her bachelor's degree in earth science in 2024, both at Penn State."
       ],
       "external": true,
       "order": 0
     },
     {
-      "id": "phys-ai-personas-give-counselors-in-training-a-low-stakes-empat",
-      "title": "AI personas give counselors-in-training a low-stakes empathy practice space",
+      "id": "phys-ice-age-remains-reveal-life-at-la-garma-from-butchering-an",
+      "title": "Ice Age remains reveal life at La Garma, from butchering animals to keeping house",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "文化",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-23T22:00:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-ice-age-reveal-life-la.html"
+      },
+      "cover": "books",
+      "accent": "yellow",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Noninvasive mapping of a 17,000-year-old dwelling at La Garma showed that butchery and marrow extraction clustered around a central hearth. Red deer dominated the identified remains and were likely brought in whole, whereas only meat- and marrow-rich horse parts were carried in. The debris pattern suggests occupants kept the southeastern floor clear.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Over 10,000 years ago, an entrance to the La Garma cave in Cantabria, Spain, collapsed, permanently sealing away the lives and stories of people who may have lived there. Fast-forward to recent times: Animal remains found in the unusually well-preserved dwelling area inside the cave are helping scientists understand how Ice Age hunter-gatherers organized their daily home life and diet in a cave dwelling roughly 17,000 years ago.",
+        "The main focus of this new study in PLOS One was Structure I-A, Zone I, an enclosure of roughly 5 square meters (54 square feet) in the cave system's Lower Gallery that was still in use around 15,800–15,200 B. C. , during the Middle Magdalenian. Using high-resolution photography and digital tablets onsite, the team recorded the exact 3D location of more than 4,600 animal bones, stone tools and ornaments found on the floor exactly where the occupants left them.",
+        "The researchers identified each bone by species—red deer, wild horse or ibex—and traced it to the part of the animal it came from. They then examined the bones for traces of human activity, including cut marks left by stone blades, breaks from cracking bones open for marrow and burn marks from cooking fires. They also checked bite marks to see whether humans or carnivores had left them.",
+        "Mapping the remains revealed that the dwelling floor was highly organized and laid out in a clear radial pattern centered around the fireplace, rather than a messy scatter of refuse. Red deer were by far the most common animals in the cave, accounting for nearly 68% of all identified bone fragments. Hunters likely carried almost the entire animal into the cave, where they skinned and butchered it, then cracked open its long bones one by one to get to the rich marrow inside.",
+        "Archaeologists have always been drawn to ancient caves that were homes to those who came before us. The leftover animal bones, stone tools and ash around fireplaces are not accidental trash piles. They are records of how people organized their lives."
+      ],
+      "external": true,
+      "order": 1
+    },
+    {
+      "id": "phys-physicists-use-light-to-see-an-atom-without-actually-illum",
+      "title": "Physicists use light to 'see' an atom, without actually illuminating it",
       "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
       "category": "科学",
       "tags": [
         "Phys.org"
       ],
-      "date": "2026-12-23",
-      "publishedAt": "2026-12-22T22:40:01.000Z",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-23T21:40:03.000Z",
       "source": {
         "name": "Phys.org",
         "license": "Free daily science news",
         "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-ai-personas-counselors-stakes-empathy.html"
+        "url": "https://phys.org/news/2026-12-physicists-atom-illuminating.html"
       },
       "cover": "bulb",
       "accent": "yellow",
@@ -66,32 +103,69 @@
         "Phys. org can't send alerts until you allow them in your browser.",
         "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
         "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "In an uncontrolled pilot of 10 adults, mean self-rated empathy rose from 23. 1 to 25. 8 out of 32 immediately after facilitated text interactions with AI personas. The pilot did not establish whether AI caused the increase, whether it persisted, or whether it translated to more empathic behavior in human interactions.",
+        "Polaritons probed the state of a single Rydberg atom outside the light beam, enabling nondestructive readout in tens of microseconds. Varying the atom–beam separation revealed a crossover from classical-like interactions to quantum excitation hopping.",
         "This summary was automatically generated using AI. Full disclaimer",
-        "Rodney Luster, a university research chair at the University of Phoenix College of Doctoral Studies, is the lead investigator and lead author of a study examining how structured interactions with artificial intelligence (AI) may provide opportunities for people to practice empathy. Published in Behavioral Sciences , the exploratory pilot study found that participants reported higher empathy self-assessment scores immediately following professionally facilitated encounters with AI-generated personas, offering preliminary insights into potential applications in counselor education.",
-        "Luster co-authored the article, \" Facilitated AI Persona Engagement and Empathic Responding: A Pilot Study for Counselor Education ,\" with Aaron Smith of Yorkville University. The research shifts attention from how AI simulates empathy to how thoughtfully designed AI interactions might support the practice and observation of empathic responding among humans.",
-        "\"Much of the conversation about artificial intelligence and empathy has focused on how effectively technology can simulate human understanding,\" Luster said. \"We wanted to turn that question around and explore whether carefully designed, professionally facilitated interactions with AI could provide opportunities for people to practice empathy themselves. For counselor educators, this opens an important avenue of inquiry into how technology might support the development of deeply human professional skills.\"",
-        "Empathy is foundational to effective counseling, yet its multidimensional and relational nature can make it challenging for educators to provide consistent opportunities for practice and assessment. Luster and Smith explored whether interactions with AI-generated personas could offer a supplementary approach to established experiential learning methods in counselor education.",
-        "The study involved 10 adults, including four graduate counseling students. Each participant completed one session facilitated by Luster, a licensed professional counselor, involving two text-based encounters with fictional AI personas designed to present complex interpersonal and emotional experiences."
+        "Imagine that shining a flashlight into a pitch-black room allowed you to \"see\" an object that was still in the dark, entirely outside of the light's beam. That's essentially what MIT physicists have managed to do at the quantum scale.",
+        "In a study published in the journal Physical Review X , the physicists report using light to measure the quantum state of a single atom—without directly illuminating the atom. Their approach may help to speed up the readout of qubits in future quantum computers.",
+        "The physicists pulled off the photonic feat by first turning ordinary photons into \"polaritons\"—quasiparticles that are part light, part matter. Normally, photons are impervious to other photons. Atoms, on the other hand, interact constantly, ricocheting like billiard balls or latching together like Velcro, depending on their atomic state.",
+        "When photons are beamed through a cloud of strongly interacting atoms, they can morph into polaritons, which inherit the atoms' ability to interact but can travel close to the speed of light like photons. Together, the quasiparticles can sync up and exhibit quantum effects.",
+        "The MIT physicists produced a beam of polaritons and studied how the quasiparticles interact with a single, strongly interacting atom outside the beam. For the first time, they observed how these interactions shift from classical-like to quantum-like behavior. What's more, they were able to use the polaritons to read the atom's quantum state within tens of microseconds and without directly measuring the atom itself."
       ],
       "external": true,
-      "order": 1
+      "order": 2
     },
     {
-      "id": "phys-a-metal-free-organic-phosphors-blue-glow-fades-on-a-micros",
-      "title": "A metal-free organic phosphor's blue glow fades on a microsecond scale",
+      "id": "phys-zebra-finches-use-the-same-brain-clock-to-remember-songs-a",
+      "title": "Zebra finches use the same brain clock to remember songs and sing them",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "健康",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-23T21:20:04.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-zebra-finches-brain-clock-songs.html"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "In juvenile zebra finches, cooling the brain region HVC only while they listened to a tutor caused them to later sing faster copies of the tutor’s song. Greater cooling produced greater speedups. This supports a shared role for HVC in encoding song timing during learning and controlling timing during singing.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "The distinctive song of a zebra finch—a reliable sequence of sounds that the bird sings again and again, never missing a beat—is the result of months of practice. Baby songbirds learn their tune from a parent, then fine-tune their own song until they get it right.",
+        "New research from scientists at MIT's McGovern Institute shows how young birds store a memory of their tutor's song in the brain. The memory encodes the precise temporal sequence of the song, which birds reproduce down to the millisecond when they sing.",
+        "Michale Fee, the Glen V. and Phyllis F. Dorflinger Professor of Neuroscience at MIT, who led the research, says the discovery of this auditory memory in the zebra finch brain might shed light on how brains keep track of temporal structures more generally. His team published its findings Dec. 23, 2026, in the journal Nature . Andrew Bahle, a former graduate student in Fee's lab, is the first author of the paper.",
+        "Fee says birds' songs are among the most precise behaviors in the animal kingdom. That's due in part to exquisitely timed activity in a part of the bird's brain called the HVC, which Fee describes as a sequence generator. Sequential bursts of activity from different neurons in the HVC signal to motor areas in the brain, which tell muscles how to configure the vocal organ moment by moment to produce exactly the right series of sounds to make the bird's song.",
+        "Before they know their song, baby birds basically babble. During learning, they compare their early vocalizations to a memory of a song they heard from their tutor, then try again, repeating sounds that sound like their parent's and trying out something new where they detect a mismatch."
+      ],
+      "external": true,
+      "order": 3
+    },
+    {
+      "id": "phys-bat-friendly-amber-lighting-may-not-be-so-bat-friendly-aft",
+      "title": "'Bat-friendly' amber lighting may not be so bat-friendly after all",
       "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
       "category": "科学",
       "tags": [
         "Phys.org"
       ],
-      "date": "2026-12-23",
-      "publishedAt": "2026-12-22T22:30:01.000Z",
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-23T21:00:08.000Z",
       "source": {
         "name": "Phys.org",
         "license": "Free daily science news",
         "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-metal-free-phosphor-blue-microsecond.html"
+        "url": "https://phys.org/news/2026-12-friendly-amber.html"
       },
       "cover": "orbit",
       "accent": "lilac",
@@ -103,16 +177,411 @@
         "Phys. org can't send alerts until you allow them in your browser.",
         "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
         "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Dimethyl dibromoterephthalate crystals had phosphorescence lifetimes of 15 µs when their carbonyl groups twisted in the same direction, versus 80 µs when they twisted in opposite directions. A metal-free cyclic derivative that locks in the faster conformation showed blue phosphorescence with a 12 µs lifetime in a polymer film.",
+        "At maternity roosts, lesser horseshoe bats emerged 15 minutes later under amber LEDs and 16 minutes later under white LEDs than in darkness. Bat activity in tunnels varied by species and light color, with no color consistently benign. Preserving darkness is preferable to changing light color.",
         "This summary was automatically generated using AI. Full disclaimer",
-        "A simple molecular design rule, discovered by a research team led by University of Michigan Engineering and Ajou University, yielded a blue, metal-free organic phosphor able to fade within microseconds.",
-        "The result could help solve a long-standing problem in organic light-emitting diode technology. While phosphorescence is more energy-efficient than fluorescence, OLEDs typically require a heavy metal to help electrons out of the states that produce phosphorescent emission. Engineers have been seeking an organic phosphor that can quickly fade without that expensive and environmentally harmful assistance.",
-        "The researchers found that a light-emitting synthetic molecule called MeBrTPA, short for dimethyl dibromoterephthalate, comes in two forms. Two carbonyl groups, which stick out like arms, can twist either in the same direction or in opposite directions.",
-        "Light fades faster when the arms twist in the same direction than when they point in opposite directions. Using this principle, the researchers designed a new ring-shaped compound called CyclicBrTPA that forces the arms to point in the same direction.",
-        "\"We took the favorable shape we found in a crystal and built it into the molecular structure, so we could achieve fast blue phosphorescence even in a plastic film. That makes it a principle we can use to design real materials,\" said Jungmoo Heo, an assistant professor of applied chemistry and molecular science at Ajou University, a former postdoctoral researcher at U-M and the lead author of the study published in Angewandte Chemie International Edition ."
+        "Switching to \"wildlife-friendly\" LED lights may not be enough to protect a rare species of bat, say scientists at the University of Bath, who have published new research highlighting that reducing artificial light at night is far more effective than changing its color.",
+        "The emergence behavior of a rare European species—the lesser horseshoe bat (Rhinolophus hipposideros)—was studied in controlled field-based experiments by U. K. researchers from the Bat Conservation Research Lab in the University of Bath's Centre for Evolution and the Global Change Genetics Lab at the University of Exeter.",
+        "The researchers conducted controlled experiments at eight lesser horseshoe bat maternity roosts across South West England during the post-maternity season. On different nights, roost entrances were left dark or illuminated with white or phosphor-converted (PC) amber LEDs. The team recorded whether lighting affected the timing of bat emergence and the numbers leaving the roost.",
+        "The findings, published in Biological Conservation , showed that the bats emerged from their roosts an average of 16 minutes later under white light than in darkness. Although the effect was slightly less when PC amber lights were used, bats still emerged 15 minutes later than they did in darkness.",
+        "White light also significantly affected whether some bats emerged from their roosts at all, whereas amber light tended to delay their emergence rather than deterring them completely."
       ],
       "external": true,
-      "order": 2
+      "order": 4
+    },
+    {
+      "id": "phys-the-hidden-language-barrier-of-math-word-problems",
+      "title": "The hidden language barrier of math word problems",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "社会",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-23T21:00:06.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-hidden-language-barrier-math-word.html"
+      },
+      "cover": "books",
+      "accent": "blue",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "An analysis of 56 two-step math word problems written by preservice teachers identified ambiguous wording, unclear contexts, and weak links between steps as potential barriers to comprehension. Revising these features can reduce language demands without changing the mathematical challenge.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "A teacher buys three packs of pencils, each containing 24 pencils of red, blue and green. She distributes the pencils equally among six students. How many pencils does each student receive? If you're stumped, it might not be because of your math skills. The difficulty comes from how the problem is written.",
+        "Dr. Michelle Kwok of Texas A&M University's College of Education and Human Development, along with then-graduate students Miriam Sanders (now at the University of Wyoming) and Micayla Gooden (now at the University of Oklahoma), explored the linguistic challenges of word problems in a study published in the Journal of Mathematical Behavior .",
+        "Unlike a straightforward equation, a word problem requires students to work through mathematical, linguistic and contextual information simultaneously. The challenge can become greater when the problem requires multiple steps.",
+        "\"Math is laden with very technical words, terms and very specific ways of communicating,\" Kwok said.",
+        "The researchers analyzed 56 two-step math word problems written by preservice teachers enrolled in a problem-solving course focused on elementary school math. Rather than concentrating only on how students interpret word problems, the team examined whether the construction of the problems themselves could create confusion."
+      ],
+      "external": true,
+      "order": 5
+    },
+    {
+      "id": "scitechdaily-dinosaurs-519-foot-trail-reveals-secrets-hidden-for-110-mi",
+      "title": "Dinosaur’s 519-Foot Trail Reveals Secrets Hidden for 110 Million Years",
+      "dek": "An Australian paleontologist has used freely available tourist maps to investigate the movements of a dinosaur that lived 110 million years ago.",
+      "category": "校园",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-23T20:22:34.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/dinosaurs-519-foot-trail-reveals-secrets-hidden-for-110-million-years/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "An Australian paleontologist has used freely available tourist maps to investigate the movements of a dinosaur that lived 110 million years ago.",
+        "A young meat-eating dinosaur walked across what is now Texas 110 million years ago, leaving behind a 158-meter (519-foot) trail of footprints. An Australian paleontologist has now reconstructed the animal’s movements using freely available tourist maps, without ever visiting the site.",
+        "The Lone Ranger trackway is the longest documented trail of dinosaur footprints in Dinosaur Valley State Park. Its analysis by Dr. Anthony Romilio of the University of Queensland’s Dinosaur Lab has revealed changes in the dinosaur’s walking pattern that could easily have been overlooked in a shorter trackway.",
+        "The footprints are thought to belong to a juvenile Acrocanthosaurus atokensis , a large predatory dinosaur. The young animal had an estimated hip height of 1. 42 meters (4. 7 feet), compared with approximately 4 meters (13 feet) in adulthood.",
+        "The dinosaur followed a nearly straight path while frequently making small directional adjustments. Its stride length varied from 0. 71 to 2. 60 meters (2. 3 to 8. 5 feet), with estimated walking speeds of about 1 to 8 km/h (0. 6 to 5 mph). There was no evidence that it broke into a run.",
+        "Step-by-step analysis of the Lone Ranger trackway, Dinosaur Valley State Park, Texas, USA Credit: Dr Anthony Romilio",
+        "Romilio identified an asymmetry in the dinosaur’s gait along a 26-meter (85-foot) section of the trackway. Steps from left to right were approximately 11 centimeters (4 inches) longer than those from right to left.",
+        "“This pattern is sometimes read as a limp, but the difference wasn’t seen in the first 110 meters,” he said.",
+        "“Had we only examined a short section of the track we might have reached a different conclusion about how this animal walked.",
+        "“Not every trackway will reveal an injury or a change in gait, but we can’t know what information it holds until we test for it.”",
+        "Rather than examining the fossilized footprints in person, Romilio analyzed digital maps produced by the Texas Parks and Wildlife Department. Designed to guide park visitors, the maps were based on scientific documentation collected in 2008 and 2009.",
+        "“The maps were made to help visitors find dinosaur footprints, but are detailed and accurate enough to support serious research,” Dr. Romilio said.",
+        "“I didn’t need to set foot in Texas or even the same hemisphere to get insights into these few moments in the life of a dinosaur.”",
+        "An analysis of the Lone Ranger trackway in the Dinosaur Valley State Park, USA. Credit: Dr Anthony Romilio"
+      ],
+      "external": true,
+      "order": 6
+    },
+    {
+      "id": "scitechdaily-forever-chemicals-may-affect-liver-cancer-risk-differently",
+      "title": "Forever Chemicals May Affect Liver Cancer Risk Differently in Men and Women",
+      "dek": "Emerging research on PFAS exposure reveals unexpected differences in liver cancer risk between men and women.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-23T17:18:26.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/forever-chemicals-may-affect-liver-cancer-risk-differently-in-men-and-women/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "Emerging research on PFAS exposure reveals unexpected differences in liver cancer risk between men and women.",
+        "Some studies have detected elevated concentrations of persistent industrial chemicals in people with liver cancer, but evidence linking exposure to cancer risk remains inconsistent.",
+        "A review published in Hepatobiliary & Pancreatic Diseases International examines how per- and polyfluoroalkyl substances (PFASs) may contribute to hepatocellular carcinoma (HCC), which accounts for 75% to 85% of primary liver cancers.",
+        "Strong carbon-fluorine bonds make PFASs resistant to degradation and useful in nonstick cookware, waterproof fabrics, and firefighting foams. Human exposure occurs through contaminated drinking water, food packaging, and occupational activities.",
+        "Blood serum concentrations of perfluorooctanoic acid (PFOA) and perfluorooctane sulfonic acid (PFOS) typically range from 0. 5 to 10 ng/mL in the general population but can exceed 50 ng/mL among highly exposed individuals.",
+        "Several clinical studies have detected higher PFAS concentrations in patients with HCC than in individuals without the disease. However, an analysis of 12 prospective cohorts found no significant association between overall PFAS exposure and liver cancer incidence in some populations.",
+        "Higher PFOA concentrations were associated with increased HCC risk in men but lower risk in women. Hormonal differences could partly explain these opposing associations, although further investigation is needed.",
+        "Laboratory experiments suggest that PFASs disrupt fat and bile acid metabolism, trigger oxidative stress, and promote chronic inflammation. These effects may accelerate metabolic dysfunction-associated steatotic liver disease (MASLD), an established risk factor for HCC. Earlier research used the terms “nonalcoholic fatty liver disease” or “NAFLD.”",
+        "Experimental studies also implicate peroxisome proliferator-activated receptor alpha (PPARα), a protein involved in regulating fat metabolism, and other signaling pathways that control cellular growth and survival.",
+        "PFASs may also alter gene regulation and inhibit necroptosis, a regulated form of cell death, potentially allowing cancerous cells to survive and multiply.",
+        "Shorter-chain PFAS alternatives may accumulate less readily in the body but remain widespread in water systems. Evidence linking these compounds to human liver cancer remains limited, as does research on chemical mixtures and immune responses.",
+        "As the authors explain, “the dose-response relationship of PFASs remains poorly characterized, particularly at environmentally relevant concentrations.”",
+        "The researchers call for long-term population studies and experiments using realistic exposure levels to clarify cancer risks, improve exposure prevention, and assess the potential benefits of targeted health monitoring.",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News ."
+      ],
+      "external": true,
+      "order": 7
+    },
+    {
+      "id": "nasa-nasas-moonfall-lunar-drones-taking-shape-at-jpl",
+      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+      "dek": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole…",
+      "category": "环境",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-23T17:00:09.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s first lunar outpost.",
+        "Since NASA announced MoonFall in March 2026, a team of about 140 JPL engineers and specialists has worked to refine the mission concept and drone design, construct prototypes, test systems in real and simulated environments, and plan the build-out of hardware. They’re currently field-testing flight software using a commercial drone. About a year from now, the first MoonFall drone will be complete and ready for environmental testing to ensure it can withstand the rigors of launch and landing.",
+        "“It’s been a whirlwind. We went from something that was barely a concept back in February to preliminary design to building hardware in such a short amount of time,” said Ray Baker, project manager for the MoonFall mission at JPL. “Now we’re entering a critical period, and we’re pumped to begin cutting metal.”",
+        "By the end of 2028, a trio of three-legged drones — each about 6. 6 feet (2 meters) in diameter and 3. 8 feet (1. 2 meters) tall — will fly to the Moon (a fourth drone will stay on Earth as a spare). The mission will launch from Cape Canaveral Space Force Station in Florida aboard a Blue Origin New Glenn rocket. A customized version of Firefly Aerospace’s Elytra Dark spacecraft will separate from the rocket and transport the drones from Earth orbit to the Moon, then deploy them about 22 miles (35 kilometers) above the lunar surface. Each 550-pound (250-kilogram) drone will employ six small rocket engines to autonomously land in separate, strategically important locations.",
+        "Then, during the daylight hours of a single lunar day (about 14 Earth days), the drones will make up to four parabolic hops, with each drone aiming to cover about 3. 1 miles (5 kilometers) in total. (Their total range will depend on the amount of fuel they expend on their initial descent to the surface. ) The goal is to demonstrate the viability of MoonFall drones for future exploration and science endeavors while also transmitting never-before-seen images and other science data back to Earth.",
+        "“They’ll fly over and survey the terrain we can’t access with astronauts or rovers — doing reconnaissance for the Moon Base ,” said Autumn Lui, deputy project manager for the mission at JPL. “We’re calling them drones because they’ll perform a similar function to terrestrial drones, but really these are small spacecraft in their own right.”",
+        "While route planning will be completed before the mission launches, the drones will rely on software and algorithms like those Ingenuity relied on to take off and land autonomously, using their navigation and hazard-avoidance cameras as well as other sensors to make adjustments in flight and pinpoint safe landing spots.",
+        "To get up-close views of the Moon’s surface, the mission will feature a new camera system called Lunar Dashcam, developed at JPL and based on the entry, descent, and landing camera system that captured the arrival of NASA’s Perseverance rover at Mars. Lunar Dashcam features 10 ultrahigh-definition (24-megapixel) cameras for taking time-lapse images of the landscape, making maps, and documenting the effects of drones’ thrusters and footpads on lunar regolith — data that could support future Moon landings.",
+        "There also will be a seismometer developed and provided by Caltech, which manages JPL for NASA, part of a survive-the-night-payload called the Cold Avionics Survival Technology Lunar Experiment, or CASTLE. This self-contained system can withstand the Moon’s extreme overnight temperatures, unlike the drones’ other instruments and electronics.",
+        "The MoonFall drones also will carry several science instruments. The Neutron Spectrometer System will help locate ice under the surface by detecting the abundance of hydrogen, while the Linear Energy Transfer Spectrometer II will monitor the radiation environment to collect data to help keep future astronauts safe. The Laser Retroflector Array will be used for navigation, precisely locating the drones, and potential geophysical experiments."
+      ],
+      "external": true,
+      "order": 8
+    },
+    {
+      "id": "nasa-news-nasas-moonfall-lunar-drones-taking-shape-at-jpl",
+      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+      "dek": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole…",
+      "category": "环境",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-23T17:00:09.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s first lunar outpost.",
+        "Since NASA announced MoonFall in March 2026, a team of about 140 JPL engineers and specialists has worked to refine the mission concept and drone design, construct prototypes, test systems in real and simulated environments, and plan the build-out of hardware. They’re currently field-testing flight software using a commercial drone. About a year from now, the first MoonFall drone will be complete and ready for environmental testing to ensure it can withstand the rigors of launch and landing.",
+        "“It’s been a whirlwind. We went from something that was barely a concept back in February to preliminary design to building hardware in such a short amount of time,” said Ray Baker, project manager for the MoonFall mission at JPL. “Now we’re entering a critical period, and we’re pumped to begin cutting metal.”",
+        "By the end of 2028, a trio of three-legged drones — each about 6. 6 feet (2 meters) in diameter and 3. 8 feet (1. 2 meters) tall — will fly to the Moon (a fourth drone will stay on Earth as a spare). The mission will launch from Cape Canaveral Space Force Station in Florida aboard a Blue Origin New Glenn rocket. A customized version of Firefly Aerospace’s Elytra Dark spacecraft will separate from the rocket and transport the drones from Earth orbit to the Moon, then deploy them about 22 miles (35 kilometers) above the lunar surface. Each 550-pound (250-kilogram) drone will employ six small rocket engines to autonomously land in separate, strategically important locations.",
+        "Then, during the daylight hours of a single lunar day (about 14 Earth days), the drones will make up to four parabolic hops, with each drone aiming to cover about 3. 1 miles (5 kilometers) in total. (Their total range will depend on the amount of fuel they expend on their initial descent to the surface. ) The goal is to demonstrate the viability of MoonFall drones for future exploration and science endeavors while also transmitting never-before-seen images and other science data back to Earth.",
+        "“They’ll fly over and survey the terrain we can’t access with astronauts or rovers — doing reconnaissance for the Moon Base ,” said Autumn Lui, deputy project manager for the mission at JPL. “We’re calling them drones because they’ll perform a similar function to terrestrial drones, but really these are small spacecraft in their own right.”",
+        "While route planning will be completed before the mission launches, the drones will rely on software and algorithms like those Ingenuity relied on to take off and land autonomously, using their navigation and hazard-avoidance cameras as well as other sensors to make adjustments in flight and pinpoint safe landing spots.",
+        "To get up-close views of the Moon’s surface, the mission will feature a new camera system called Lunar Dashcam, developed at JPL and based on the entry, descent, and landing camera system that captured the arrival of NASA’s Perseverance rover at Mars. Lunar Dashcam features 10 ultrahigh-definition (24-megapixel) cameras for taking time-lapse images of the landscape, making maps, and documenting the effects of drones’ thrusters and footpads on lunar regolith — data that could support future Moon landings.",
+        "There also will be a seismometer developed and provided by Caltech, which manages JPL for NASA, part of a survive-the-night-payload called the Cold Avionics Survival Technology Lunar Experiment, or CASTLE. This self-contained system can withstand the Moon’s extreme overnight temperatures, unlike the drones’ other instruments and electronics.",
+        "The MoonFall drones also will carry several science instruments. The Neutron Spectrometer System will help locate ice under the surface by detecting the abundance of hydrogen, while the Linear Energy Transfer Spectrometer II will monitor the radiation environment to collect data to help keep future astronauts safe. The Laser Retroflector Array will be used for navigation, precisely locating the drones, and potential geophysical experiments."
+      ],
+      "external": true,
+      "order": 9
+    },
+    {
+      "id": "scitechdaily-depression-may-make-the-brain-age-faster-scientists-find",
+      "title": "Depression May Make the Brain Age Faster, Scientists Find",
+      "dek": "Scientists have uncovered a link between brain aging, cognitive difficulties, and antidepressant response that could help reveal distinct biological subtypes of depression.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-23T16:07:31.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/depression-may-make-the-brain-age-faster-scientists-find/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "Scientists have uncovered a link between brain aging, cognitive difficulties, and antidepressant response that could help reveal distinct biological subtypes of depression.",
+        "People with major depression tend to have brains that appear biologically older than their actual age, but the extent of this difference varies considerably among individuals. New research suggests that accelerated brain aging is particularly pronounced in people who experience cognitive difficulties and respond poorly to antidepressants.",
+        "The study, published in Biological Psychiatry by Elsevier, found that people with major depressive disorder (MDD) had an estimated brain age approximately two years older, relative to their actual age, than people with no history of depression. The difference was greater than previous analyses had suggested.",
+        "The researchers found that the disparity in brain aging became increasingly pronounced from the mid-30s onward, with the largest differences observed among older adults. However, because the study compared individuals of different ages rather than tracking changes within individuals over time, it cannot establish how quickly depression causes the brain to age.",
+        "Previous investigations into depression and brain aging have included relatively few older adults. To address this limitation, researchers analyzed brain scans from 1,290 participants across 11 international research sites belonging to the COORDINATE-MDD consortium. Half were experiencing an episode of major depression and were not taking psychiatric medications when scanned, while the other half had no history of depression. The study included a substantial number of adults over age 65.",
+        "The team used machine learning to estimate the biological age of each participant’s brain based on the structure and volume of different brain regions. Comparing these estimates with participants’ actual ages allowed researchers to quantify the difference (corrected brain age gap; cBAG).",
+        "Major depression affects more than 250 million people worldwide, yet its underlying neurobiology remains poorly understood. The association between greater brain age gaps, cognitive impairment, and poorer antidepressant response suggests that structural brain changes may be more pronounced in certain biological subtypes of the disorder.",
+        "“The most intriguing and novel finding of our study is that the brain age gap is not uniform across individuals with depression,” says lead investigator Benicio N. Frey, MD, PhD, Professor in the Department of Psychiatry and Behavioural Neurosciences at McMaster University and researcher at St Joseph’s Healthcare Hamilton in Canada. “These results encourage future longitudinal investigation on interventions that can block and hopefully normalize the impact of depression on brain structure, particularly in a subgroup of individuals with depression who have a history of cognitive impairment and worse antidepressant response.”",
+        "The findings raise questions about whether depression may involve progressive changes in brain structure in some patients, even though the disorder is generally characterized by recurring episodes. Identifying individuals vulnerable to such changes could eventually inform more targeted treatments and long-term clinical care.",
+        "John Krystal, MD, Editor of Biological Psychiatry , comments, “Major depression is typically viewed as an episodic rather than a progressive disorder. However, the evidence that it may be progressive in a subgroup of patients may help to explain the emergence of treatment-resistant symptoms and cognitive impairments across episodes of depression. These data focus our attention on the particular biology and clinical needs of this group of patients, which may lead us to new treatments.”",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "EVERYONE NEEDS SALVATION HERE ARE THE WORDS OF SALVATION PLEASE FORGIVE ME JESUS IM A SINNER COME INTO MY HEART AND SAVE ME FROM MY SIN I NO THAT YOU ARE THE SAVIOR AND I NO THAT YOU DIED FOR ME ON CALVARY AND I NO THAT GOD RAISE YOU FROM THE DEAD AND YOU ARE ALIVE AND I THANKYOU FOR YOUR SALVATION IN JESUS HOLY NAME AMEN AND ITS IMPORTANT TO ALWAYS ASK FOR FORGIVENESS EVERY NIGHT AND HOPE SOMEONE GETS SAVED ITS IMPORTANT"
+      ],
+      "external": true,
+      "order": 10
+    },
+    {
+      "id": "nasa-nasas-curiosity-mars-rover-becomes-longest-operating-surfa",
+      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "dek": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. ",
+      "category": "科学",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-23T16:02:41.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more day than NASA’s Opportunity rover operated on Mars.",
+        "Snapped on Dec. 11 and Dec. 17, the 5,101st and 5,106th sols of Curiosity’s mission, the selfie shows the dust-covered rover in a valley nicknamed “Valle Grande,” with a butte nicknamed “Cordillera” looming behind. Curiosity recently drilled a rock sample in this location, where scientists noticed rice-grain-size flakes made from crystallized sediment.",
+        "Two years after landing, Curiosity began ascending the foothills of Mount Sharp, which rises up 3 miles (5 kilometers) from the floor of Gale Crater. Visible in the selfie’s distant background, the crater’s northern rim peeks through a dusty haze on the horizon. On Aug. 26, 2026, Curiosity set another record when its ascent reached 3,281 feet (1 kilometer).",
+        "Rover selfies are no simple affair. Curiosity’s are taken with the Mars Hand Lens Imager, or MAHLI, a camera on the end of the rover’s 7-foot-long (2. 5-meter-long) robotic arm. Think of it as a selfie stick, albeit one that requires dozens of positions to capture different angles of the rover, as shown in this video taken by one of the black-and-white cameras on Curiosity’s mast, or “head.”",
+        "The new selfie consists of an initial 57 images — each requiring an arm movement — captured on Dec. 11 by MAHLI and stitched together on Earth. The rover’s Mast Camera, or Mastcam, took a second series of images on Dec. 17 to fill in scenery at the top of the selfie. The color in the images was adjusted to match lighting conditions as the human eye would see them on Earth.",
+        "The arm relies on braking mechanisms to help control its movements, and in recent years, engineers at NASA’s Jet Propulsion Laboratory in Southern California have minimized wear on those brakes by reserving arm movements primarily for science activities. It’s been five years since the rover has taken a selfie .",
+        "Joseph Carsten, the rover driver at NASA JPL who choreographed the arm motions for Curiosity’s very first selfie back in 2012, adapted that process to reduce wear on a rover arm for this latest selfie, reducing demand on the brakes to an amount similar to a day of normal science operations.",
+        "“The rover self-portrait is such an iconic and inspiring set of images. It’s a highlight of my career that I’ve been able to follow it from inception through its various iterations on Curiosity, adapt it for Perseverance, and now be part of this latest version,” Carsten said. “It’s a testament to all the people who built and operated Curiosity that it is still collecting valuable science data, now longer than any other Mars surface mission.”",
+        "Managed by Caltech in Pasadena, California, JPL built the rover and leads the mission on behalf of NASA’s Science Mission Directorate in Washington as part of the agency’s Mars Exploration Program portfolio. Malin Space Science Systems in San Diego built and operates both MAHLI and Mastcam.",
+        "Andrew Good Jet Propulsion Laboratory, Pasadena, Calif. 818-393-2433 andrew. c. good@jpl. nasa. gov",
+        "Karen Fox / Molly Wasser Headquarters, Washington 240-285-5155 / 240-419-1732 karen. c. fox@nasa. gov / molly. l. wasser@nasa. gov",
+        "This rover and its aerial sidekick were assigned to study the geology of Mars and seek signs of ancient microbial…",
+        "NASA’s SkyFall mission to Mars, building on the success of the Ingenuity helicopter, will send a trio of aircraft to…",
+        "Life and Habitability Determine the astrobiological potential of Mars and the processes that govern the preservation of organic and physical…"
+      ],
+      "external": true,
+      "order": 11
+    },
+    {
+      "id": "nasa-news-nasas-curiosity-mars-rover-becomes-longest-operating-surfa",
+      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "dek": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. ",
+      "category": "科学",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-23T16:02:41.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more day than NASA’s Opportunity rover operated on Mars.",
+        "Snapped on Dec. 11 and Dec. 17, the 5,101st and 5,106th sols of Curiosity’s mission, the selfie shows the dust-covered rover in a valley nicknamed “Valle Grande,” with a butte nicknamed “Cordillera” looming behind. Curiosity recently drilled a rock sample in this location, where scientists noticed rice-grain-size flakes made from crystallized sediment.",
+        "Two years after landing, Curiosity began ascending the foothills of Mount Sharp, which rises up 3 miles (5 kilometers) from the floor of Gale Crater. Visible in the selfie’s distant background, the crater’s northern rim peeks through a dusty haze on the horizon. On Aug. 26, 2026, Curiosity set another record when its ascent reached 3,281 feet (1 kilometer).",
+        "Rover selfies are no simple affair. Curiosity’s are taken with the Mars Hand Lens Imager, or MAHLI, a camera on the end of the rover’s 7-foot-long (2. 5-meter-long) robotic arm. Think of it as a selfie stick, albeit one that requires dozens of positions to capture different angles of the rover, as shown in this video taken by one of the black-and-white cameras on Curiosity’s mast, or “head.”",
+        "The new selfie consists of an initial 57 images — each requiring an arm movement — captured on Dec. 11 by MAHLI and stitched together on Earth. The rover’s Mast Camera, or Mastcam, took a second series of images on Dec. 17 to fill in scenery at the top of the selfie. The color in the images was adjusted to match lighting conditions as the human eye would see them on Earth.",
+        "The arm relies on braking mechanisms to help control its movements, and in recent years, engineers at NASA’s Jet Propulsion Laboratory in Southern California have minimized wear on those brakes by reserving arm movements primarily for science activities. It’s been five years since the rover has taken a selfie .",
+        "Joseph Carsten, the rover driver at NASA JPL who choreographed the arm motions for Curiosity’s very first selfie back in 2012, adapted that process to reduce wear on a rover arm for this latest selfie, reducing demand on the brakes to an amount similar to a day of normal science operations.",
+        "“The rover self-portrait is such an iconic and inspiring set of images. It’s a highlight of my career that I’ve been able to follow it from inception through its various iterations on Curiosity, adapt it for Perseverance, and now be part of this latest version,” Carsten said. “It’s a testament to all the people who built and operated Curiosity that it is still collecting valuable science data, now longer than any other Mars surface mission.”",
+        "Managed by Caltech in Pasadena, California, JPL built the rover and leads the mission on behalf of NASA’s Science Mission Directorate in Washington as part of the agency’s Mars Exploration Program portfolio. Malin Space Science Systems in San Diego built and operates both MAHLI and Mastcam.",
+        "Andrew Good Jet Propulsion Laboratory, Pasadena, Calif. 818-393-2433 andrew. c. good@jpl. nasa. gov",
+        "Karen Fox / Molly Wasser Headquarters, Washington 240-285-5155 / 240-419-1732 karen. c. fox@nasa. gov / molly. l. wasser@nasa. gov",
+        "This rover and its aerial sidekick were assigned to study the geology of Mars and seek signs of ancient microbial…",
+        "NASA’s SkyFall mission to Mars, building on the success of the Ingenuity helicopter, will send a trio of aircraft to…",
+        "Life and Habitability Determine the astrobiological potential of Mars and the processes that govern the preservation of organic and physical…"
+      ],
+      "external": true,
+      "order": 12
+    },
+    {
+      "id": "scitechdaily-scientists-break-a-longstanding-barrier-in-quantum-sensing",
+      "title": "Scientists Break a Longstanding Barrier in Quantum Sensing",
+      "dek": "Scientists have developed a quantum sensor that operates directly on the surface of a material, overcoming a longstanding barrier to nanoscale measurements. ",
+      "category": "校园",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T12:54:54.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/scientists-break-a-longstanding-barrier-in-quantum-sensing/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "Scientists have developed a quantum sensor that operates directly on the surface of a material, overcoming a longstanding barrier to nanoscale measurements. Unlike conventional sensors that require a protective crystal, the new device uses organic molecules supported by an ultrathin material.",
+        "Researchers at the University of Chicago Pritzker School of Molecular Engineering (UChicago PME) and Northwestern University demonstrated that their molecular qubits can detect nearby nuclear and electron spins while retaining quantum information for about as long as leading qubits embedded just beneath crystal surfaces.",
+        "“Our research shows for the first time that optically addressable molecular qubits can operate on a surface without the need for a three-dimensional host crystal,” said Peter Maurer, associate professor of molecular engineering and co-senior author of the study, published in Nature Nanotechnology .",
+        "Many quantum sensors rely on spin qubits, which behave like microscopic magnets whose quantum states can be measured using laser light. A prominent example is the nitrogen-vacancy (NV) center, an atomic defect in diamond. However, the surrounding crystal limits how close these sensors can get to their targets.",
+        "“All the existing spin qubits are in crystal hosts, and the best you can do is put them as close to the surface as possible,” said Tian-Xing Zheng, a former UChicago PME PhD student and co-first author. “But you can never put them on the surface, because the host material is protecting, or defining, the qubit itself.”",
+        "“The signals that you measure with qubit sensors decrease rapidly with distance,” said co-first author M. Iqbal Bakti Utama, a former postdoctoral fellow at Northwestern. “So it’s really important to bring the qubit as close as possible to the sample or the analytes.”",
+        "The researchers deposited pentacene, a small organic molecule with established quantum properties, onto hexagonal boron nitride (hBN). The molecules assembled into upright formations resembling rows of dominoes. Microscopic defects appeared to encourage this arrangement, and deliberately introducing more defects increased the number of functioning qubits.",
+        "“The interdisciplinary collaboration between molecular engineering and materials science was essential to achieving our surface-scaffolded molecular qubit,” said co-senior author Mark Hersam, a professor of materials science and engineering at Northwestern.",
+        "By replacing hydrogen atoms in pentacene with deuterium, a heavier hydrogen isotope, and applying specialized pulse sequences to suppress noise, the researchers achieved a quantum coherence time of 214 microseconds at cryogenic temperatures. This rivals the performance of nitrogen-vacancy centers closest to diamond surfaces. The molecular qubits also functioned at room temperature, although for shorter periods.",
+        "“That’s why the system is interesting,” Zheng said. “It’s not even that it’s close to the surface and achieving this coherence. It’s right on the surface.”",
+        "Surface molecular qubits could eventually reveal nanoscale structures that emerge when two-dimensional materials are stacked and twisted. They could also be incorporated into scanning microscopes to improve the resolution of biological imaging.",
+        "“Hexagonal boron nitride is an extremely versatile substrate that has been integrated into many different device architectures,” Maurer said. “Being now able to connect a molecular qubit with this host opens up a new class of applications.”",
+        "The researchers now aim to control the arrangement of pentacene molecules and explore other combinations of organic molecules and two-dimensional materials.",
+        "The work was supported by the Center for Molecular Quantum Transduction (CMQT), a U. S. Department of Energy Energy Frontier Research Center; the sensing work was part of the National Science Foundation’s QuBBE Quantum Leap Challenge Institute."
+      ],
+      "external": true,
+      "order": 13
+    },
+    {
+      "id": "scitechdaily-a-3-minute-test-could-give-old-ev-batteries-a-second-life",
+      "title": "A 3-Minute Test Could Give Old EV Batteries a Second Life",
+      "dek": "A three-minute electrical test could help give retired electric car batteries a second life by revealing how much energy their cells can still store.",
+      "category": "校园",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T11:43:46.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/a-3-minute-test-could-give-old-ev-batteries-a-second-life/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "A three-minute electrical test could help give retired electric car batteries a second life by revealing how much energy their cells can still store.",
+        "As an electric car battery loses capacity, it can still be recharged, but the car travels fewer miles on a full charge. Even when the loss of driving range warrants replacing the battery, it may still have enough capacity to store electricity generated by solar panels or wind turbines.",
+        "Finding out how much charge a used battery cell can hold typically involves a test that can take a couple of days. Researchers at Chalmers University of Technology in Sweden have found a way to get an initial estimate in just three minutes, without knowing anything about the cell’s previous use.",
+        "“We have discovered that we can estimate how much charge a used battery cell can hold by following its voltage for a short time. This can be described as a three-minute electrical health check of the battery cell,” says Shengyu Tao, a postdoctoral researcher at Chalmers and first author of a new study published in Joule .",
+        "Using short pulses of electric current, the researchers add a small amount of charge to a cell and then draw out exactly the same amount. With no net change in charge, you might expect the voltage to return to its original level. Instead, it ends up slightly different, and the size of that difference helps the researchers estimate how much storage capacity the cell has lost since it was new.",
+        "The team tested the method on 673 retired battery cells spanning three different battery chemistries. Some had powered electric and hybrid vehicles, while others had stored electricity for households and power grids. Even when the researchers applied their model to cells it had never encountered before, its estimates were off by less than two percentage points on average.",
+        "Changfu Zou, a professor at Chalmers and senior researcher on the study, sees an opportunity to reduce the cost of sorting used batteries for reuse.",
+        "“Companies that receive spent batteries often know very little about how the individual batteries have been used. A traditional capacity test can take a couple of days. Our method could give the company an initial estimate of the capacity of a single cell in about three minutes, using standard electrical testing equipment. This would make it easier to group cells with similar capacity and determine which should be further investigated for reuse,” says Zou.",
+        "So far, the researchers have tested cells individually. They now plan to investigate whether they can get similarly accurate estimates while the cells are still assembled into modules or complete battery packs.",
+        "“We envision applying the pulses directly to retired battery modules or packs, while simultaneously measuring the voltage response of individual cells or groups of cells connected in parallel. This could enable rapid screening without having to dismantle the battery into individual cells, although further research is needed to validate the approach,” says Tao.",
+        "This research work was supported by the Swedish Research Council through a project grant (grant no. 2023-04314 [C. Z. ]), the European Union’s Horizon Europe programme through the Marie Skłodowska-Curie Actions (grant nos. 101283078 [S. T. ] and 101131278 [C. Z. ]), the National Natural Science Foundation of China (grant no. 52625312 [G. Z. ]), and the Key Scientific Research Support Project of Shanxi Energy Internet Research Institute (grant no. SXEI2023A002 [X. Z. ]).",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News ."
+      ],
+      "external": true,
+      "order": 14
+    },
+    {
+      "id": "scitechdaily-landmark-30-year-study-reveals-lasting-benefits-of-statins",
+      "title": "Landmark 30-Year Study Reveals Lasting Benefits of Statins",
+      "dek": "Starting statins in middle age may help protect men with high cholesterol from heart disease for decades, according to the longest follow-up of a statin trial to date.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-23T01:39:17.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/landmark-30-year-study-reveals-lasting-benefits-of-statins/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "Starting statins in middle age may help protect men with high cholesterol from heart disease for decades, according to the longest follow-up of a statin trial to date.",
+        "For about five years, thousands of men in Scotland took either a cholesterol-lowering drug called a statin or a placebo. When the trial ended, most of the men who had taken the placebo were prescribed statins, too.",
+        "Yet over the 30 years from the start of the trial, the men originally assigned to statins had a 16% lower rate of death from cardiovascular disease than those assigned to the placebo. They were also hospitalized less often for problems affecting the heart and blood vessels.",
+        "The trial began just before statins came into widespread use in the 1990s. Between 1989 and 1991, researchers recruited 6,595 men with high cholesterol for the West of Scotland Coronary Prevention Study (WOSCOPS) and randomly assigned them to the two groups. The men were 55 years old on average, and none had ever had a heart attack.",
+        "When the researchers published their first results in 1995, they reported that five years of statin treatment had reduced the risk of cardiovascular disease by more than 30%. It was the first trial anywhere in the world to show that statins could lower the risk of heart disease in people who had never had a heart attack.",
+        "To find out how long that benefit might last, researchers at the University of Glasgow turned to hospital admission and death records routinely collected by the National Health Service (NHS). Those records allowed them to trace the health of more than 99% of the original participants for up to three decades.",
+        "The findings, published in JAMA , provide the first evidence that the cardiovascular benefits of preventive statin treatment can extend across 30 years. The study is also among the longest follow-ups ever conducted after a randomized clinical trial of any medical treatment.",
+        "Professor John Petrie, director of the Robertson Centre for Biostatistics and Clinical Trials Unit and professor of diabetes at the University of Glasgow, said, “This follow-up study, for up to 30 years, of middle-aged men originally randomized in the WOSCOPS clinical trial suggests that a five-year exposure to statin therapy to reduce cholesterol levels can alter the trajectory of a person’s risk of cardiovascular disease over the rest of their lifetime—providing a legacy cardiovascular benefit.”",
+        "The study did not test whether people could stop taking statins after five years and retain the same protection as those who continued treatment.",
+        "Despite extensive evidence that statins help prevent heart attacks and strokes, the drugs remain underused in many parts of the world. That leaves many seemingly healthy people at risk of potentially fatal cardiovascular problems.",
+        "Across three decades of health records, the researchers found no evidence that men originally assigned to statins were more likely to be hospitalized or die from other causes, including cancer.",
+        "Professor Ian Ford, a professor of biostatistics and one of the lead investigators of the original WOSCOPS trial, said, “This is the longest post-randomization follow-up of any statin trial to date, and as such it should also provide further reassurance of the long-term safety of these medicines, supporting a continued and wider uptake of statins for primary prevention of cardiovascular disease.”",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "This 30-year follow-up report of the West of Scotland Coronary Prevention Study (WOSCOPS), published inJAMA, is ostensibly a clinical milestone. However, viewed through the lens of the Fluidized Absolute Space Theory (FAST) and the Topological Vortex Theory (TVT), it actually provides a superb observation of “topological phase transitions” and “cumulative flow-state loads” within a macroscopic fluid medium."
+      ],
+      "external": true,
+      "order": 15
     },
     {
       "id": "nasa-nasa-sets-artemis-iii-short-stack-rollout-tanking-test-cov",
@@ -138,7 +607,7 @@
         "A live feed of the rollout, along with the tanking test and a follow-on news conference will stream through a variety of platforms. Learn where to watch at:",
         "The time of rollout and the tanking test is subject to change, if additional time is needed for technical preparations or weather. All times are Eastern.",
         "6 a. m. : Live feed of rollout, Artemis III short stack views from NASA Kennedy",
-        "NASA’s crawler-transporter will carry the rocket’s 212-foot core stage and solid rocket boosters, at about 1 mph from the Vehicle Assembly Building to Launch Pad 39B, a journey that will take up to 12 hours. This is the second SLS rocket that will travel to the launch pad this year after the successful Artemis II mission in April. A 24/7 live feed of the rocket will continue while the rocket is transits to the launch pad.",
+        "NASA’s crawler-transporter will carry the rocket’s 212-foot core stage and solid rocket boosters, at about 1 mph from the Vehicle Assembly Building to Launch Pad 39B, a journey that will take up to 12 hours. This is the second SLS rocket that will travel to the launch pad this year after the successful Artemis II mission in April. A 24/7 live feed of the rocket will continue while the rocket is in transit to the launch pad.",
         "NASA will provide a separate feed capturing tanking activities and share real-time blog updates. Teams will load cryogenic propellants into the roughly 733,000-gallon core stage tanks to test newly redesigned, manufactured, and installed quick disconnect hardware that previously experienced hydrogen leaks during Artemis I and II missions.",
         "The tanking test will include practicing terminal count, the final 10 minutes of the countdown. The countdown will stop just after T-30 seconds, when the ground launch sequencer hands control over to the automated launch sequencer. Teams will then reset the clock to T-10 minutes and conduct a quick disconnect pressurization test of the ground support cryogenic lines, helping prevent any contaminants from entering the system.",
         "1 p. m. : Artemis III short stack tanking test news conference",
@@ -148,7 +617,7 @@
         "Tiffany Fairley Kennedy Space Center, Fla. 321-747-8306 tiffany. l. fairley@nasa. gov"
       ],
       "external": true,
-      "order": 3
+      "order": 16
     },
     {
       "id": "nasa-news-nasa-sets-artemis-iii-short-stack-rollout-tanking-test-cov",
@@ -174,7 +643,7 @@
         "A live feed of the rollout, along with the tanking test and a follow-on news conference will stream through a variety of platforms. Learn where to watch at:",
         "The time of rollout and the tanking test is subject to change, if additional time is needed for technical preparations or weather. All times are Eastern.",
         "6 a. m. : Live feed of rollout, Artemis III short stack views from NASA Kennedy",
-        "NASA’s crawler-transporter will carry the rocket’s 212-foot core stage and solid rocket boosters, at about 1 mph from the Vehicle Assembly Building to Launch Pad 39B, a journey that will take up to 12 hours. This is the second SLS rocket that will travel to the launch pad this year after the successful Artemis II mission in April. A 24/7 live feed of the rocket will continue while the rocket is transits to the launch pad.",
+        "NASA’s crawler-transporter will carry the rocket’s 212-foot core stage and solid rocket boosters, at about 1 mph from the Vehicle Assembly Building to Launch Pad 39B, a journey that will take up to 12 hours. This is the second SLS rocket that will travel to the launch pad this year after the successful Artemis II mission in April. A 24/7 live feed of the rocket will continue while the rocket is in transit to the launch pad.",
         "NASA will provide a separate feed capturing tanking activities and share real-time blog updates. Teams will load cryogenic propellants into the roughly 733,000-gallon core stage tanks to test newly redesigned, manufactured, and installed quick disconnect hardware that previously experienced hydrogen leaks during Artemis I and II missions.",
         "The tanking test will include practicing terminal count, the final 10 minutes of the countdown. The countdown will stop just after T-30 seconds, when the ground launch sequencer hands control over to the automated launch sequencer. Teams will then reset the clock to T-10 minutes and conduct a quick disconnect pressurization test of the ground support cryogenic lines, helping prevent any contaminants from entering the system.",
         "1 p. m. : Artemis III short stack tanking test news conference",
@@ -184,118 +653,7 @@
         "Tiffany Fairley Kennedy Space Center, Fla. 321-747-8306 tiffany. l. fairley@nasa. gov"
       ],
       "external": true,
-      "order": 4
-    },
-    {
-      "id": "phys-contrail-predictor-could-help-reduce-global-warming-from-f",
-      "title": "'Contrail predictor' could help reduce global warming from flights",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "环境",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-12-23",
-      "publishedAt": "2026-12-22T22:20:08.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-contrail-predictor-global-flights.html"
-      },
-      "cover": "wave",
-      "accent": "blue",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Persistent contrails account for an estimated 57% of aviation’s warming impact. A physics-based model predicts the cold, humid conditions where they persist, which could help airlines avoid them through small changes in route or altitude. Contrail avoidance could reduce near-term warming but cannot replace CO₂ cuts.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "A new \"contrail predictor\" could help reduce the amount of global warming caused by air travel.",
-        "Contrails—short for condensation trails—are long ice clouds that form behind planes.",
-        "These are identical to natural cirrus clouds, and as such they both reflect sunlight back into space and infrared radiation back toward the planet.",
-        "The latter effect is more significant in terms of global temperature, meaning that contrails can have a warming effect overall.",
-        "In fact, this is so strong that it accounts for 57% of aviation's current contribution to global warming (despite the industry's significant greenhouse gas emissions)."
-      ],
-      "external": true,
-      "order": 5
-    },
-    {
-      "id": "phys-using-sensor-technology-and-ai-to-protect-human-animal-and",
-      "title": "Using sensor technology and AI to protect human, animal and environmental health",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "环境",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-12-23",
-      "publishedAt": "2026-12-22T22:20:01.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-sensor-technology-ai-human-animal.html"
-      },
-      "cover": "wave",
-      "accent": "blue",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "A One Health surveillance framework proposes combining sensor data on animals and ecosystems with human health data. AI and predictive models could flag ecological changes that precede outbreaks and guide prevention. Mosquito-borne diseases are proposed as an initial test.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "A Perspective article published in Nature Medicine explores a new approach to detecting and preventing infectious diseases transmitted by insects or other animals. The article was written under the leadership of Professor Dr. Joacim Rocklöv and Dr. Marina Treskova, who conduct research at Heidelberg University's Heidelberg Institute of Global Health and Interdisciplinary Center for Scientific Computing.",
-        "In line with a One Health approach, the authors argue that integrated monitoring of humans, animals and ecosystems could provide early warning of potential disease risks. The team, which also includes experts from the Netherlands and Spain, proposes combining emergent sensor technologies with artificial intelligence (AI) and predictive modeling to make this possible.",
-        "Climate change, biodiversity loss and increasing global mobility, among other things, are changing how infectious diseases emerge and spread. According to the researchers, contemporary surveillance systems operate largely independently of one another, often leaving gaps in the data in critical areas. This is particularly true of pathogens transmitted by insects or wild animals.",
-        "The authors consider close monitoring of the environment essential. \"Changes in the natural environment can signal an increased risk of disease long before an infection is detected in humans,\" stresses eco-epidemiologist Treskova. Examples include Ebola in Central Africa, West Nile virus in the U. S. and Rift Valley fever in Senegal. As the scientist explains, mortality rates among wild animals, birds or livestock rose before outbreaks occurred in humans.",
-        "The researchers propose using the latest sensor technologies to systematically track such changes and feed the resulting data into powerful predictive models. These technologies include smart mosquito traps that use optical sensors and AI to identify mosquito species and monitor their activity and abundance."
-      ],
-      "external": true,
-      "order": 6
-    },
-    {
-      "id": "phys-rare-cyclone-pair-straddles-the-equator-where-tropical-sto",
-      "title": "Rare cyclone pair straddles the equator, where tropical storms usually struggle to form",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "环境",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-12-23",
-      "publishedAt": "2026-12-22T22:10:04.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-rare-cyclone-pair-straddles-equator.html"
-      },
-      "cover": "wave",
-      "accent": "blue",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Two tropical cyclones formed on opposite sides of the equator, where weak Coriolis effects usually hinder development. El Niño favored Pacific cyclone activity and suppressed it in the North Atlantic. Warming is projected to increase cyclone rainfall and the share of intense storms, but the rare pair does not establish a trend in near-equatorial cyclones.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "Dr. Shammi Akhter, postdoctoral research associate in Atmospheric, Oceanic and Planetary Physics at Oxford University's Department of Physics, explores why recent tropical cyclones have been so unusual, what we might expect over the coming months, and how a warming climate could change cyclone activity in the longer term.",
-        "In early December, something quite remarkable happened over the Indian Ocean. Two tropical cyclones, Kaani and Bertrand, were active on opposite sides of the equator at the same time. Kaani approached within about 145 km (90 miles) of the equator (1. 3°N) before making a rare landfall in the Maldives, reportedly the first such landfall since 1878. Bertrand intensified to Category 4–equivalent strength and was reported to have become the closest major tropical cyclone to the equator on record in the Southern Hemisphere.",
-        "Meanwhile, the North Atlantic has experienced an exceptionally quiet hurricane season, in stark contrast to the eastern and central North Pacific. All this is happening during one of the strongest El Niño events in modern records. Are we simply witnessing an unusual combination of weather and climate conditions, or are tropical cyclones behaving differently as our planet gets warmer?",
-        "We often associate tropical cyclones with warm oceans, so we might expect them to form readily near the equator. In fact, very few develop within 5 degrees of latitude on either side of it. The rotation of the Earth helps give developing storms their spin through a phenomenon known as the Coriolis effect. This becomes weaker toward the equator, making it much more difficult for a disturbance to develop into a tropical cyclone at these latitudes.",
-        "Occasionally, however, the ocean and atmosphere provide the conditions needed for a storm to develop even where the Coriolis effect is very weak. A preexisting disturbance with rotating winds near the ocean surface can supply some of the initial spin and act as the \"seed\" for cyclone formation."
-      ],
-      "external": true,
-      "order": 7
+      "order": 17
     },
     {
       "id": "nasa-nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-p",
@@ -316,7 +674,8 @@
       "cover": "bulb",
       "accent": "yellow",
       "paragraphs": [
-        "NASA will provide coverage of a series of U. S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The first spacewalk is scheduled to begin at 7 a. m. EST on Thursday, Dec. 24, with coverage starting at 5:30 a. m.",
+        "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U. S. spacewalk 102 start times.",
+        "NASA will provide coverage of a series of U. S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The first spacewalk is scheduled to begin at 7:30 a. m. EST on Thursday, Dec. 24, with coverage starting at 6 a. m.",
         "The crew is safe, and the station remains in a stable operational configuration with a second cooling loop, Loop A, operating normally. Restoring both loops to full operations provide critical redundancy for safe operations. During the spacewalks, the crew will replace a faulty pump on the station’s truss with a spare already at the space station.",
         "NASA will stream its spacewalk coverage through a variety of platforms. Learn where to watch online:",
         "During the Dec. 24 spacewalk, known as U. S. spacewalk 102, NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk will exit the space station’s Quest airlock to begin work to replace the failed pump module. The spacewalkers will prepare the faulty pump for replacement by removing fluid connections and electrical cables, as well as install jumper cables. The crew then will prepare the spare for installation on the second spacewalk.",
@@ -329,7 +688,7 @@
         "Sandra Jones / Anna Schneider Johnson Space Center, Houston 281-483-5111 sandra. p. jones@nasa. gov / anna. c. schneider@nasa. gov"
       ],
       "external": true,
-      "order": 8
+      "order": 18
     },
     {
       "id": "nasa-news-nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-p",
@@ -350,7 +709,8 @@
       "cover": "bulb",
       "accent": "yellow",
       "paragraphs": [
-        "NASA will provide coverage of a series of U. S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The first spacewalk is scheduled to begin at 7 a. m. EST on Thursday, Dec. 24, with coverage starting at 5:30 a. m.",
+        "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U. S. spacewalk 102 start times.",
+        "NASA will provide coverage of a series of U. S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The first spacewalk is scheduled to begin at 7:30 a. m. EST on Thursday, Dec. 24, with coverage starting at 6 a. m.",
         "The crew is safe, and the station remains in a stable operational configuration with a second cooling loop, Loop A, operating normally. Restoring both loops to full operations provide critical redundancy for safe operations. During the spacewalks, the crew will replace a faulty pump on the station’s truss with a spare already at the space station.",
         "NASA will stream its spacewalk coverage through a variety of platforms. Learn where to watch online:",
         "During the Dec. 24 spacewalk, known as U. S. spacewalk 102, NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk will exit the space station’s Quest airlock to begin work to replace the failed pump module. The spacewalkers will prepare the faulty pump for replacement by removing fluid connections and electrical cables, as well as install jumper cables. The crew then will prepare the spare for installation on the second spacewalk.",
@@ -363,7 +723,7 @@
         "Sandra Jones / Anna Schneider Johnson Space Center, Houston 281-483-5111 sandra. p. jones@nasa. gov / anna. c. schneider@nasa. gov"
       ],
       "external": true,
-      "order": 9
+      "order": 19
     },
     {
       "id": "conversation-british-pm-andy-burnham-wants-to-abolish-the-house-of-lord",
@@ -407,7 +767,7 @@
         "Garret Martin receives funding from the European Union for the Transatlantic Policy Center, which he co-directs at American University."
       ],
       "external": true,
-      "order": 10
+      "order": 20
     },
     {
       "id": "nasa-nasas-golden-age-historic-2026-from-moon-to-mars",
@@ -439,7 +799,7 @@
         "NASA and its commercial and international partners expanded what’s possible for humanity’s presence in space. The agency continued regular crew and cargo missions to the International Space Station, issued a call for proposals on commercial orbital destinations in low Earth orbit, and advanced global cooperation under President Trump’s National Space Policy. NASA also welcomed 20 new nations to the Artemis Accords this year, the most of any year since the accords launched in 2020. With Kazakhstan’s signature on Dec. 13, 79 nations are now committed to the peaceful, transparent exploration of space."
       ],
       "external": true,
-      "order": 11
+      "order": 21
     },
     {
       "id": "nasa-news-nasas-golden-age-historic-2026-from-moon-to-mars",
@@ -471,79 +831,7 @@
         "NASA and its commercial and international partners expanded what’s possible for humanity’s presence in space. The agency continued regular crew and cargo missions to the International Space Station, issued a call for proposals on commercial orbital destinations in low Earth orbit, and advanced global cooperation under President Trump’s National Space Policy. NASA also welcomed 20 new nations to the Artemis Accords this year, the most of any year since the accords launched in 2020. With Kazakhstan’s signature on Dec. 13, 79 nations are now committed to the peaceful, transparent exploration of space."
       ],
       "external": true,
-      "order": 12
-    },
-    {
-      "id": "scitechdaily-earths-natural-thermostat-isnt-working-quite-as-scientists",
-      "title": "Earth’s Natural Thermostat Isn’t Working Quite As Scientists Thought",
-      "dek": "Mountains can help cool the planet by absorbing carbon dioxide, yet researchers have discovered that rapidly eroding mountains can have the opposite effect.",
-      "category": "环境",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-23",
-      "publishedAt": "2026-12-22T20:02:46.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/earths-natural-thermostat-isnt-working-quite-as-scientists-thought/"
-      },
-      "cover": "leaf",
-      "accent": "green",
-      "paragraphs": [
-        "Mountains can help cool the planet by absorbing carbon dioxide, yet researchers have discovered that rapidly eroding mountains can have the opposite effect.",
-        "Earth has a natural thermostat that has helped keep the planet habitable over millions of years. Mountains play a part in regulating that thermostat, though their influence on the climate may depend on how quickly they wear away.",
-        "“When rocks weather, what’s going on is a set of chemical reactions through which rocks are essentially either breathing in carbon dioxide or breathing it out, depending on the type of rock and the type of mountain setting,” said Julie Pett-Ridge, a professor in Oregon State University’s (OSU) College of Agricultural Sciences. “Our study is one of the first to consider all of the major weathering processes together, and across a gradient of mountain settings of varying erosion rates.”",
-        "For much of the 20th century, scientists focused on the cooling effect of mountain building. As tectonic forces push mountains upward and erosion exposes fresh silicate minerals, chemical reactions draw carbon dioxide out of the atmosphere. Scientists believed that the long-term balance of atmospheric carbon dioxide was largely governed by how much of the gas volcanoes released and how much silicate weathering removed.",
-        "“We now recognize that other weathering reactions play a critical role, too,” Pett-Ridge said. “In particular, the oxidation of ancient organic matter preserved in sedimentary rocks can release CO 2 back to the atmosphere when these rocks are uplifted and exposed at the Earth’s surface. This counteracts the effect of silicate weathering.”",
-        "Sedimentary rocks can contain carbon from plants and animals that lived millions of years ago. Buried and preserved within the rock, this carbon can eventually return to the atmosphere when mountain building and erosion expose it to oxygen. Despite its potential influence on the climate, the weathering of this ancient organic material has received relatively little scientific attention.",
-        "In a study published in Earth and Planetary Science Letters , Pett-Ridge and Layla Ghazi, a recent Ph. D. graduate of OSU’s College of Earth, Ocean, and Atmospheric Sciences, led a team examining how different weathering reactions interact across mountain ranges in Oregon and California.",
-        "“What we found is that the optimum for carbon drawdown from the atmosphere occurs in slowly eroding mountain systems like the Oregon Cascades,” said Ghazi, now a faculty member at the University of North Carolina-Wilmington. “In contrast, faster-eroding mountains like the California and Oregon Coast Ranges represent a source of carbon to the atmosphere.”",
-        "Erosion controls how quickly fresh rock becomes available for chemical reactions at the surface. The researchers found that the oxidation of organic matter in rocks was more sensitive to erosion rates than other weathering processes. In rapidly eroding mountain systems such as the Northern California Coast Ranges, the amount of carbon dioxide released exceeds the amount removed through weathering.",
-        "“This new data on relative erosion sensitivities changes our understanding of the roles of mountains in regulating climate,” Pett-Ridge said.",
-        "Rising global temperatures could further complicate this natural thermostat. Recent studies suggest that the oxidation of organic matter in rocks is highly sensitive to temperature, and climate change may be accelerating the process by 15% to 30%.",
-        "“Any warming of exposed rocks, as well as any new exposure of sedimentary rocks, such as what is occurring with permafrost thaw, could add additional CO 2 fluxes to the atmosphere in addition to CO 2 fluxes from human activities,” Ghazi said. “Better understanding the interactions between a warming climate and near-surface rock organic carbon reservoirs will improve our ability to anticipate, mitigate, and adapt to climate change impacts.”",
-        "The research was funded by NSF award EAR – 1655506 awarded to J. C. Pett-Ridge, M. Goñi, and B. Haley.",
-        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News ."
-      ],
-      "external": true,
-      "order": 13
-    },
-    {
-      "id": "scitechdaily-astronomers-discover-the-closest-supermassive-black-hole-p",
-      "title": "Astronomers Discover the Closest Supermassive Black Hole Pair Ever Seen in the Early Universe",
-      "dek": "A rare glimpse of two supermassive black holes in the early universe could help astronomers understand what happens to these cosmic giants after their galaxies collide.",
-      "category": "科学",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-23",
-      "publishedAt": "2026-12-22T16:55:34.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/astronomers-discover-the-closest-supermassive-black-hole-pair-ever-seen-in-the-early-universe/"
-      },
-      "cover": "bulb",
-      "accent": "yellow",
-      "paragraphs": [
-        "A rare glimpse of two supermassive black holes in the early universe could help astronomers understand what happens to these cosmic giants after their galaxies collide.",
-        "To find out whether a distant galaxy was home to one supermassive black hole or two, astronomers relied on a quirk of gravity that can make a single object look like several. As light from the galaxy traveled toward Earth, the gravity of a large mass along the way bent it in different directions. Fortunately for astronomers, the multiple images this produced were also brighter and larger, revealing details that even the most powerful telescopes couldn’t have picked out on their own.",
-        "With the help of this natural magnifying glass, known as gravitational lensing, astronomers have confirmed that two supermassive black holes were growing side by side when the universe was about 2 billion years old. The two appear to be just 570 light-years apart, the smallest separation ever confirmed for a pair of supermassive black holes at such an enormous distance from Earth.",
-        "“Finding these very close supermassive black holes in the young universe is vital,” said Dan Schwartz of the Center for Astrophysics | Harvard & Smithsonian (CfA), who led the study using NASA’s Chandra X-ray Observatory . “It gives us clues about how quickly these black holes and the galaxies they inhabit grew, and how they interacted with each other.”",
-        "Astronomers had known for some time that the distant system, called MG B2016+112, contained at least one supermassive black hole. In 2021, Schwartz and his colleagues reported evidence of two distinct sources of X-rays in the system. A single black hole could still account for both, though. A jet of material streaming away from the known black hole might have been magnified enough to show up as a separate spot in Chandra’s images.",
-        "Much deeper observations with Chandra have since ruled out that possibility. Only a second supermassive black hole, largely hidden behind gas, could explain the X-rays coming from the second spot. Together with observations from the Very Large Telescope’s Multi Unit Spectroscopic Explorer (MUSE) , the data confirmed that both black holes were actively growing.",
-        "The researchers published their findings on December 9, 2026, in two related papers in The Astrophysical Journal and The Astrophysical Journal Letters . The MUSE analysis suggests that each black hole has at least 10 million times the mass of the Sun. Julia Sisk-Reynes and Jianghao Huyan of the University of South Carolina and Nanjing University in China co-led that analysis.",
-        "“Our work gives definitive proof that the system contains two supermassive black holes,” said co-author Sisk-Reynes, formerly at CfA and currently at the University of Maryland, Baltimore County. “We think that two large galaxies, each with its own supermassive black hole, collided and merged. Their supermassive black holes each tend to sink toward the center of the merged galaxy.”",
-        "Even at their record-breaking proximity, it would take light nearly six centuries to cross the gap between the two black holes. They’re still too far apart to be gravitationally bound to each other. For that to happen, the distance between them would have to shrink to well under 100 light-years.",
-        "“We think gravity from surrounding stars and gas has tugged on the black holes, so they are forced closer together,” said co-author Anna Barnacka, also of CfA. “We don’t know if this will continue, but our result does show that this effect has brought the black holes to a smaller separation than ever seen before at this distance.”",
-        "Once bound together by gravity, the black holes would be more likely to keep spiraling inward. Eventually, they could orbit each other closely enough to produce gravitational waves, or ripples in spacetime, before merging into a single, larger black hole. The entire process could take about 2 billion years, roughly the age of the universe when the light we’re seeing today began its journey to Earth.",
-        "“This work is important for understanding the dynamical evolution of supermassive black holes when galaxies in the young universe merge,” said Adi Foord of the University of Maryland, Baltimore County, a co-author of the MUSE paper. “These are one-of-a-kind observations that have allowed us to image the environment around each supermassive black hole separately, which would have been impossible without gravitational lensing.”"
-      ],
-      "external": true,
-      "order": 14
+      "order": 22
     },
     {
       "id": "conversation-what-congress-can-and-cant-do-to-investigate-the-trump-adm",
@@ -583,14 +871,14 @@
         "Consider some of the subjects at the top of the incoming leadership’s oversight agenda , several of which address possible corruption and conflicts of interest:",
         "· Trump family members’ business interests, including cryptocurrency assets.",
         "· The business interests of Trump’s son-in-law and special envoy Jared Kushner and Commerce Secretary Howard Lutnick and his family’s investment firm .",
-        "· Private donations to construction of the new White House ballroom and funding of other Trump projects.",
+        "· Private donations for the construction of the new White House ballroom and other Trump projects.",
         "· Department of Homeland Security immigration and procurement policies.",
         "Efforts to obtain information from senior administration officials on these and other matters are likely to meet with assertions of executive privilege , a qualified privilege that allows the president to keep certain communications and documents confidential to protect candid advice and internal deliberations within the executive branch. The administration will also likely object that these efforts exceed Congress’ oversight authority. The White House has made clear that it will come out swinging and will assert executive privilege broadly .",
         "If Congress keeps its requests narrow and tied to a clear legislative purpose, such as enacting new ethics, disclosure, immigration or government contracting laws, and lowers the temperature of its rhetoric, it will improve its chances of success in court if it has to litigate these claims. It might even get some information voluntarily through the accommodations process.",
         "Congress also can direct its focus where it can anticipate less resistance."
       ],
       "external": true,
-      "order": 15
+      "order": 23
     },
     {
       "id": "conversation-is-the-un-still-fit-for-purpose-and-how-do-we-fix-it",
@@ -621,155 +909,7 @@
         "Gisela Hirschmann and Luisa María Lozano Díaz do not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and have disclosed no relevant affiliations beyond their academic appointment."
       ],
       "external": true,
-      "order": 16
-    },
-    {
-      "id": "scitechdaily-nasas-roman-telescope-reveals-the-birth-life-and-death-of-",
-      "title": "NASA’s Roman Telescope Reveals the Birth, Life, and Death of Stars in One Stunning Image",
-      "dek": "NASA’s Roman Space Telescope has unveiled a breathtaking panorama of more than 2 million stars, capturing in just nine hours what would have taken previous telescopes over a month.",
-      "category": "科学",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-22",
-      "publishedAt": "2026-12-22T15:44:47.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/nasas-roman-telescope-reveals-the-birth-life-and-death-of-stars-in-one-stunning-image/"
-      },
-      "cover": "star",
-      "accent": "blue",
-      "paragraphs": [
-        "NASA’s Roman Space Telescope has unveiled a breathtaking panorama of more than 2 million stars, capturing in just nine hours what would have taken previous telescopes over a month.",
-        "NASA’s Nancy Grace Roman Space Telescope has unveiled a spectacular billion-pixel panorama containing more than 2 million stars. The image provides the largest high-resolution view ever captured of the Carina Nebula Complex, an enormous region of space where stars are born, mature, and eventually die.",
-        "The sweeping cosmic landscape brings together stars at nearly every stage of their lives, giving astronomers an exceptional opportunity to investigate how stellar evolution influences the universe around us.",
-        "“Stars are the building blocks of everything,” said Tiffany Meshkat, an astronomer working on the Roman commissioning team at Caltech/IPAC in Pasadena, California. “Their formation and destruction influence everything around them. When we study stellar evolution, we can collect clues to things like how black holes form, where different elements come from, and how stars create or preclude habitable conditions on orbiting worlds.”",
-        "Located approximately 7,500 light-years from Earth, the Carina Nebula Complex is a remarkably active region of the Milky Way. New stars are emerging from vast clouds of gas and dust, while others are nearing the end of their existence.",
-        "Understanding the stars that have helped shape our universe requires observations on multiple scales. NASA’s Hubble and James Webb space telescopes excel at revealing intricate details within individual regions, while Roman can capture enormous cosmic landscapes without sacrificing sharpness.",
-        "Previous observations from Hubble and Webb have revealed spectacular features within Carina, including the famous “ Cosmic Cliffs ” and the extraordinary stellar system known as Eta Carinae . Roman’s first panorama of the complex complements those discoveries by revealing new features and placing them within their wider cosmic surroundings.",
-        "The new mosaic covers approximately 19,000 square light-years. Capturing an area of this size at high resolution would have required more than a month of observations with previous telescopes. Roman accomplished the task in just nine hours, collecting images across three expansive fields of view and combining them into a single panorama.",
-        "Following its launch on August 30 , Roman has been undergoing a commissioning process, during which engineers activate, adjust, and calibrate its systems. These preparations will allow the observatory to begin its full scientific mission by January 1, 2027. With its exceptionally wide field of view and sharp infrared vision, Roman will explore enormous portions of the sky and investigate the history of the universe.",
-        "“Rapidly imaging large swaths of space with such detail offers context we can’t get from any other current telescope,” Meshkat said. “We’re sampling stars in all evolutionary stages, and also in a variety of different environments. That lets us explore which properties are intrinsic to certain types of stars, and which are steered by their surroundings.”",
-        "One of the panorama’s most striking features is Gum 31, a glowing bubble illuminated by a collection of young stars known as NGC 3324. Early in their lives, these stars released intense, high-energy radiation that reshaped the surrounding material, creating the enormous bubble visible today.",
-        "NGC 3324 is an open star cluster, a group of stars that formed together and remain loosely bound by gravity. However, these stellar gatherings are generally temporary. Their gravitational attraction is usually too weak to keep the stars together beyond their relatively early stages of development. Eventually, most will disperse and travel independently through the galaxy.",
-        "Another spectacular open star cluster appears in the lower right portion of Roman’s image. Known as NGC 3293, or the Little Jewel Box Cluster, its brilliant stars resemble a collection of sparkling cosmic gems.",
-        "Many of these stars display 12 distinctive diffraction spikes, a visual pattern produced when light from bright objects interacts with the structural supports holding Roman’s secondary mirror in place. These spikes are not physical features of the stars themselves. Instead, they are a characteristic optical signature of Roman, just as other space telescopes produce their own recognizable patterns."
-      ],
-      "external": true,
-      "order": 17
-    },
-    {
-      "id": "scitechdaily-a-new-approach-to-ptsd-treatment-could-make-therapy-more-a",
-      "title": "A New Approach to PTSD Treatment Could Make Therapy More Affordable",
-      "dek": "Researchers have evaluated an online approach to PTSD treatment that could make therapy more accessible and affordable.",
-      "category": "健康",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-22",
-      "publishedAt": "2026-12-22T12:49:02.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/a-new-approach-to-ptsd-treatment-could-make-therapy-more-affordable/"
-      },
-      "cover": "flower",
-      "accent": "pink",
-      "paragraphs": [
-        "Researchers have evaluated an online approach to PTSD treatment that could make therapy more accessible and affordable.",
-        "Treating post-traumatic stress disorder (PTSD) could become more affordable and accessible by starting patients with self-guided online therapy and providing more intensive treatment when necessary. A clinical trial led by Flinders University researchers found that this approach reduced treatment costs by 8 to 10 percent while producing similar improvements in clinician-assessed PTSD symptoms immediately after treatment compared with conventional therapy.",
-        "However, patients receiving conventional therapy were more likely to complete treatment and reported greater improvements in their PTSD symptoms. The findings highlight a challenge in expanding access to psychological care without compromising treatment outcomes.",
-        "Although several effective treatments exist for PTSD, there is little consensus about which patients require intensive therapy from the outset and when those receiving less intensive treatment should transition to a higher level of care.",
-        "“Clinical guidelines and government health policies increasingly recommend stepped care approaches to address mental health disorders, with a view to improving treatment accessibility through online and e-health technology,” says lead researcher Dr. Larissa Roberts, Research Fellow at Flinders’ College of Human Sciences and Culture.",
-        "The clinical trial involved 84 adults with PTSD or subthreshold PTSD, a condition in which individuals experience symptoms without meeting the full diagnostic criteria. Participants received either stepped care or Cognitive Processing Therapy (CPT), delivered via telehealth. Those in the stepped care group initially used a self-guided online therapy program called This Way Up, with predetermined clinical criteria guiding their transition to CPT.",
-        "Both treatment groups experienced significant improvements in PTSD symptoms, depression, and quality of life during treatment and at the six-month follow-up. Improvements in depression were also similar between the two groups at every assessment.",
-        "Despite its lower cost, stepped care was associated with poorer patient retention. Participants receiving CPT alone were less likely to discontinue treatment (26% versus 43%) and experienced better self-reported PTSD outcomes.",
-        "“The reduced cost of the stepped care approach, as compared to using CPT alone, along with the online nature of the stepped treatments, shows promise to help increase the accessibility of PTSD treatments to clients,” says Flinders University co-researcher Professor Reg Nixon.",
-        "“The stepped care approach was feasible, even among participants with high symptom severity and complexities,” says Nixon.",
-        "Further research will focus on identifying which patients are most likely to benefit from starting with lower-intensity therapy, refining the criteria for transitioning to more intensive treatment, and reducing dropout rates while maximizing clinical benefits.",
-        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
-        "THE NEW CURE FOR SCHIZ-EFFECTIVE THESE SIMPLE OTHERWISE ARE ANOTHER TYPETICAL-ALL-FORMED IN THE ISSUES ISSUES AND DEVELOPED QUESTIONS MEASURES A SIMPLE FACTORS MANIC-DERESSON/ANXIETY DISORDER/PANIC-ATTACKS/HOMOCIDAL-SUDICAL(TYPES OF INTERWINED ARE SHOWN INTO SIX-TYPES OF SIDE-EFFECTS ARE CATAGORIES OF ILLNESS (MENTAL & PHYICAL HEALTH-ISSUES AMOUNTS ARE ONLY THROUGHT THERAPHY-SESSIONS ARE NOT COLLECTONS OF CELL-ULAR INCREASED CELLS OF THE HUMAN-BODY AND DESCRIPTIONS ARE RAPID AND SIMPLE ISSUES OF CERTAIN INCREMENTS OF THE COMBAINTIONS OF VITAMIN/MINERALS/NUTRIENTS(FOODS-COMBINED INTO QUESTIONS ARE RATIO(S) INTO INCREASED COLLECTIONS OF MATHAMATICAL SERIES FEATURES IF EDUCATED AND COMBIANTIONS ARE DECRIPTIONS AND COLLECTIONS QUESTIONS,THE NEW TYPES OF FORMS AND FEATURES ARE CONNECTIONS ACCOMPLISHED COMBINATIONS QUESTIONS DUE TO THESE COLLECTIONS DECREASED COMLPETED AND QUESTIONS AREAS QUESTIONS DECREASED INTO ALL-SIMPLE",
-        "Save my name, email, and website in this browser for the next time I comment."
-      ],
-      "external": true,
-      "order": 18
-    },
-    {
-      "id": "scitechdaily-hidden-belly-fat-may-weaken-the-lungs-natural-defenses-aga",
-      "title": "Hidden Belly Fat May Weaken the Lungs’ Natural Defenses Against Cancer",
-      "dek": "Excess body fat may alter the immune environment of the lungs, potentially weakening the body’s natural defenses against emerging cancer cells.",
-      "category": "健康",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-22",
-      "publishedAt": "2026-12-22T11:38:43.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/hidden-belly-fat-may-weaken-the-lungs-natural-defenses-against-cancer/"
-      },
-      "cover": "flower",
-      "accent": "pink",
-      "paragraphs": [
-        "Excess body fat may alter the immune environment of the lungs, potentially weakening the body’s natural defenses against emerging cancer cells.",
-        "Excess abdominal fat may weaken the immune defenses that protect the lungs against cancer, even when a person’s body mass index (BMI) does not indicate obesity. New research combining patient data and laboratory experiments suggests that the amount and distribution of body fat could help explain an apparent contradiction in decades of lung cancer research.",
-        "In a study involving 1,170 individuals at high risk for lung cancer, researchers found that patients with the disease carried significantly more abdominal fat than those without it, despite having similar BMI values. Experiments in mice also revealed that obesity can alter the lung’s immune environment in ways that favor tumor development.",
-        "The study, published in the Journal of Thoracic Oncology , was led by Joseph Barbi, PhD, and Sai Yendamuri, MD, MBA, FACS, of Roswell Park Comprehensive Cancer Center in Buffalo, New York.",
-        "Previous research has produced seemingly contradictory findings about obesity and lung cancer. Some studies have suggested that people with higher BMI values may have a lower risk of developing the disease, a phenomenon often described as the “obesity paradox.” However, BMI cannot distinguish between muscle and fat or reveal where excess fat accumulates in the body.",
-        "To overcome these limitations, researchers used CT scans to measure total abdominal fat area (TFA) in 594 patients with early-stage lung cancer and 576 individuals without the disease. Median TFA reached 300. 7 cm² (46. 6 square inches) in patients with lung cancer, compared with 267 cm² (41. 4 square inches) in the control group (p=0. 006).",
-        "Median BMI values, meanwhile, were nearly identical at 26. 9 kg/m² and 26. 4 kg/m², respectively. The association between abdominal fat and lung cancer remained statistically significant after researchers accounted for age, sex, and smoking status.",
-        "The immune system plays an important role in recognizing and eliminating abnormal cells before they develop into established tumors. However, an analysis of airway gene activity in patients revealed that greater adiposity was associated with reduced activity in immune pathways involved in these protective functions.",
-        "Researchers investigated this relationship further by comparing mice of normal weight with mice that developed obesity while consuming a high-fat diet. The lungs of obese animals contained larger populations of regulatory T cells and potentially immunosuppressive myeloid cells. At the same time, effector T cells, which help eliminate abnormal or cancerous cells, showed signs of impaired activity.",
-        "Regulatory T cells normally help prevent excessive immune responses that could damage healthy tissue. In cancer, however, their suppressive activity can interfere with the body’s ability to attack malignant cells. Laboratory tests showed that regulatory T cells taken from the lungs of obese mice were significantly more effective at suppressing the proliferation of other T cells than those from normal-weight animals.",
-        "Using two experimental models of lung cancer, one driven by genetic changes and the other induced by chemical exposure, the researchers found that obesity significantly increased tumor development. The results support the possibility that excess body fat compromises the lung’s ability to eliminate emerging cancer cells.",
-        "Evidence of similar immune disturbances also appeared in humans. An examination of fluid samples collected from the airways of 109 patients confirmed that several of the immune changes observed in obese mice were also associated with greater adiposity in people.",
-        "“Overall, our data clearly associate central adiposity with heightened lung cancer risk,” Dr. Barbi writes, pointing to increased immune suppression in the airways of both mice and humans as a potential contributing mechanism.",
-        "Although the human findings do not establish that abdominal fat directly causes lung cancer, the experimental results suggest that obesity-related immune dysfunction may contribute to its development."
-      ],
-      "external": true,
-      "order": 19
-    },
-    {
-      "id": "scitechdaily-water-defies-expectations-under-extreme-pressure-then-free",
-      "title": "Water Defies Expectations Under Extreme Pressure, Then Freezes Almost Instantly",
-      "dek": "Under extreme pressure, water can remain liquid far beyond its previously assumed freezing limit before rapidly transforming into an exotic form of ice.",
-      "category": "环境",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-22",
-      "publishedAt": "2026-12-22T01:06:06.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/water-defies-expectations-under-extreme-pressure-then-freezes-almost-instantly/"
-      },
-      "cover": "leaf",
-      "accent": "green",
-      "paragraphs": [
-        "Under extreme pressure, water can remain liquid far beyond its previously assumed freezing limit before rapidly transforming into an exotic form of ice.",
-        "Water can resist freezing under far greater pressures than previously thought, provided it is compressed quickly enough. New simulations reveal that liquid water can survive pressures exceeding 15 gigapascals (2. 18 million pounds per square inch) before transforming into an exotic form of ice. Once crystallization begins, however, the transformation can unfold in a fraction of a nanosecond.",
-        "The resulting solid, known as ice VII, has an unusual structure consisting of two interpenetrating cubic ice lattices. Scientists believe this dense form of ice exists inside ice giants and planets rich in water. In 2018, researchers also discovered ice VII trapped inside natural diamonds originating from Earth’s deep mantle, providing evidence of water-rich fluids far beneath the planet’s surface.",
-        "The new study, published in National Science Review , reveals how the speed of compression influences water’s ability to remain liquid and how molecular motion drives its remarkably rapid crystallization.",
-        "One of the most striking discoveries involves what happens immediately after a stable ice crystal begins to form. Simulations revealed a layer of unusually mobile water molecules surrounding the growing crystal, where molecules move and rotate more readily than those farther away.",
-        "Rotation is particularly important because water molecules must align in specific orientations to establish the hydrogen bonds that hold ice together. Near the growing crystal, molecules undergo large rotational jumps, allowing the hydrogen-bond network to reorganize rapidly. This behavior is consistent with recent neutron scattering experiments that detected active molecular rotation in a form of ice known as plastic ice.",
-        "The growing crystal also generates its own source of heat. Energy released during freezing accumulates faster than it can escape, creating a local “hot nucleus” that is significantly warmer than the surrounding liquid. This temperature difference helps accelerate molecular rearrangement and provides direct molecular-scale evidence for a phenomenon previously incorporated into hydrodynamic models of ice formation.",
-        "In 2021, laser-driven experiments found that rapidly compressed water crystallized into ice VII at around 8 gigapascals (1. 16 million pounds per square inch), suggesting a possible upper pressure limit for liquid water.",
-        "The new simulations challenge that interpretation. At a compression rate of 5. 3 gigapascals per nanosecond (770,000 pounds per square inch per nanosecond), water began crystallizing at about 8. 6 gigapascals (1. 25 million pounds per square inch). Increasing the compression rate to 75. 2 gigapascals per nanosecond allowed water to remain liquid beyond 15 gigapascals.",
-        "Rapid compression restricts the movement of water molecules while allowing them to retain considerable rotational freedom. When pressure rises faster than molecules can reorganize, the formation of a stable crystal nucleus is delayed. Once a nucleus forms, enhanced molecular mobility and localized heating accelerate crystallization, producing a pattern of “delayed nucleation, accelerated growth.”",
-        "Tracking individual water molecules during such rapid transformations remains beyond the capabilities of current compression experiments. To investigate the underlying physics, researchers from the National University of Defense Technology and Northwestern Polytechnical University developed simulations using a deep neural network model trained on quantum mechanical calculations.",
-        "The approach allowed the team to simulate 64,000 water molecules while maintaining near first-principles accuracy at a substantially lower computational cost. The researchers could then investigate compression speeds far beyond those typically achieved in laboratory experiments.",
-        "Using simulations conducted across different initial temperatures and compression rates, the researchers developed a mathematical scaling law that predicts the pressure at which water crystallizes. The model accounts for increasingly pronounced departures from equilibrium as compression accelerates.",
-        "The predictions agree with experimentally observed trends at lower compression rates and describe simulated freezing behavior at rates approaching 80 gigapascals per nanosecond (11. 6 million pounds per square inch per nanosecond). However, the predictions at the highest compression rates still require experimental confirmation."
-      ],
-      "external": true,
-      "order": 20
+      "order": 24
     },
     {
       "id": "nasa-curiosity-blog-sols-5104-5110-imaging-sedimentological-fea",
@@ -801,7 +941,7 @@
         "This rover and its aerial sidekick were assigned to study the geology of Mars and seek signs of ancient microbial…"
       ],
       "external": true,
-      "order": 21
+      "order": 25
     },
     {
       "id": "nasa-news-curiosity-blog-sols-5104-5110-imaging-sedimentological-fea",
@@ -831,136 +971,6 @@
         "Mars is the fourth planet from the Sun, and the seventh largest. It’s the only planet we know of inhabited…",
         "NASA’s SkyFall mission to Mars, building on the success of the Ingenuity helicopter, will send a trio of aircraft to…",
         "This rover and its aerial sidekick were assigned to study the geology of Mars and seek signs of ancient microbial…"
-      ],
-      "external": true,
-      "order": 22
-    },
-    {
-      "id": "nasa-nasa-awards-contracts-to-expand-moon-base-development",
-      "title": "NASA Awards Contracts to Expand Moon Base Development",
-      "dek": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 ( Lunar Infrastructure Demonstration-1 ) payload developed by Northrop Grumman to the lunar South Pole…",
-      "category": "科学",
-      "tags": [
-        "NASA"
-      ],
-      "date": "2026-12-22",
-      "publishedAt": "2026-12-21T22:06:50.000Z",
-      "source": {
-        "name": "NASA",
-        "license": "Public Domain",
-        "licenseLabel": "公有领域",
-        "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
-      },
-      "cover": "star",
-      "accent": "blue",
-      "paragraphs": [
-        "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 ( Lunar Infrastructure Demonstration-1 ) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development.",
-        "The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface by 2029. The first of three planned infrastructure technology demonstrations from Northrop Grumman for the Moon Base will test survive-the-night systems capable of enduring the Moon’s extreme conditions and multi-day shadow periods. Additional demonstrations will examine essential avionics, power capabilities, and the groundwork for shared surface power supporting critical payloads and other Moon Base assets.",
-        "This contract is the fifth task order for Voyager Lunar Systems as part of NASA’s CLPS (Commercial Lunar Payload Services) initiative, a key element of the agency’s Moon Base Program. In addition to this award, Voyager is making progress on ongoing CLPS contracts.",
-        "The company’s Griffin-1 mission is targeted to launch in early 2027, transporting more than 1,100 pounds of cargo near the lunar South Pole to demonstrate precision landing and heavy payload delivery. It will carry both NASA and commercial payloads, including the largest commercial payload ever delivered to the Moon, Astrolab’s FLIP (FLEX Lunar Innovation Platform) rover. Voyager’s Griffin-1 mission is designed to advance surface mobility capabilities, technology demonstrations, and long-duration lunar operations to support building the Moon Base.",
-        "NASA also has awarded a total of approximately $13. 5 million to Astrolab, Max Space, and Vast for concept development of surface mating systems technologies, which will help connect future habitat and logistics elements during Phase 3 of Moon Base development in the 2030s.",
-        "This effort represents an important step toward the habitation infrastructure that will enable astronauts to live and work on the lunar surface during long-duration missions for the first time in history. The companies will produce concept development and engineering analysis to evaluate potential surface mating systems before the agency establishes detailed flight requirements. The efforts will culminate in ground testing and demonstrations by Sept. 30, 2027.",
-        "The concept development work will focus on how habitats, logistics modules, and other infrastructure delivered separately to the lunar surface by NASA and international partners, could be aligned, connected, and operated together as an integrated outpost. Similar to spacecraft docking systems, surface mating systems would need to physically connect elements, manage structural loads, and potentially enable the transfer of power, data, and other utilities, while accounting for the unique challenges of the lunar environment.",
-        "The work delivered under these contracts will help NASA identify and solve potential problems early by developing concepts and testing systems on Earth. The results will help guide future designs and standards for the mating systems that will connect infrastructure on the Moon. This early work will help ensure the systems can meet the needs of future Moon Base development.",
-        "NASA is advancing development of the Moon Base by pursuing long-term lunar exploration and infrastructure initiatives designed to enable a sustained human presence on the Moon, supported by scientific deliveries and commercial lunar landers."
-      ],
-      "external": true,
-      "order": 23
-    },
-    {
-      "id": "nasa-news-nasa-awards-contracts-to-expand-moon-base-development",
-      "title": "NASA Awards Contracts to Expand Moon Base Development",
-      "dek": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 ( Lunar Infrastructure Demonstration-1 ) payload developed by Northrop Grumman to the lunar South Pole…",
-      "category": "科学",
-      "tags": [
-        "NASA News"
-      ],
-      "date": "2026-12-22",
-      "publishedAt": "2026-12-21T22:06:50.000Z",
-      "source": {
-        "name": "NASA News",
-        "license": "Public Domain",
-        "licenseLabel": "公有领域",
-        "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/"
-      },
-      "cover": "star",
-      "accent": "blue",
-      "paragraphs": [
-        "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 ( Lunar Infrastructure Demonstration-1 ) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development.",
-        "The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface by 2029. The first of three planned infrastructure technology demonstrations from Northrop Grumman for the Moon Base will test survive-the-night systems capable of enduring the Moon’s extreme conditions and multi-day shadow periods. Additional demonstrations will examine essential avionics, power capabilities, and the groundwork for shared surface power supporting critical payloads and other Moon Base assets.",
-        "This contract is the fifth task order for Voyager Lunar Systems as part of NASA’s CLPS (Commercial Lunar Payload Services) initiative, a key element of the agency’s Moon Base Program. In addition to this award, Voyager is making progress on ongoing CLPS contracts.",
-        "The company’s Griffin-1 mission is targeted to launch in early 2027, transporting more than 1,100 pounds of cargo near the lunar South Pole to demonstrate precision landing and heavy payload delivery. It will carry both NASA and commercial payloads, including the largest commercial payload ever delivered to the Moon, Astrolab’s FLIP (FLEX Lunar Innovation Platform) rover. Voyager’s Griffin-1 mission is designed to advance surface mobility capabilities, technology demonstrations, and long-duration lunar operations to support building the Moon Base.",
-        "NASA also has awarded a total of approximately $13. 5 million to Astrolab, Max Space, and Vast for concept development of surface mating systems technologies, which will help connect future habitat and logistics elements during Phase 3 of Moon Base development in the 2030s.",
-        "This effort represents an important step toward the habitation infrastructure that will enable astronauts to live and work on the lunar surface during long-duration missions for the first time in history. The companies will produce concept development and engineering analysis to evaluate potential surface mating systems before the agency establishes detailed flight requirements. The efforts will culminate in ground testing and demonstrations by Sept. 30, 2027.",
-        "The concept development work will focus on how habitats, logistics modules, and other infrastructure delivered separately to the lunar surface by NASA and international partners, could be aligned, connected, and operated together as an integrated outpost. Similar to spacecraft docking systems, surface mating systems would need to physically connect elements, manage structural loads, and potentially enable the transfer of power, data, and other utilities, while accounting for the unique challenges of the lunar environment.",
-        "The work delivered under these contracts will help NASA identify and solve potential problems early by developing concepts and testing systems on Earth. The results will help guide future designs and standards for the mating systems that will connect infrastructure on the Moon. This early work will help ensure the systems can meet the needs of future Moon Base development.",
-        "NASA is advancing development of the Moon Base by pursuing long-term lunar exploration and infrastructure initiatives designed to enable a sustained human presence on the Moon, supported by scientific deliveries and commercial lunar landers."
-      ],
-      "external": true,
-      "order": 24
-    },
-    {
-      "id": "nasa-nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-trave",
-      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-      "dek": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit…",
-      "category": "科学",
-      "tags": [
-        "NASA"
-      ],
-      "date": "2026-12-22",
-      "publishedAt": "2026-12-21T21:27:20.000Z",
-      "source": {
-        "name": "NASA",
-        "license": "Public Domain",
-        "licenseLabel": "公有领域",
-        "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/"
-      },
-      "cover": "orbit",
-      "accent": "lilac",
-      "paragraphs": [
-        "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections.",
-        "NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut Jeremy Hansen, completed a historic flyby of the Moon in April 2026, aboard the agency’s Orion spacecraft.",
-        "The astronauts became the first humans in more than five decades to travel to the Moon and view portions of the lunar far side firsthand. They also witnessed a rare solar eclipse from deep space as the Moon passed between Orion and the Sun. The exhibit’s title, “Moon Joy,” reflects the sense of wonder and connection that the crew experienced during their journey.",
-        "“It was a privilege to be able to help tell this story in such a meaningful way,” said Wayne Saxer, exhibits manager, NASA’s Kennedy Space Center in Florida. “You get a unique perspective, to read some of the reflections the astronauts gave. Their personalities come through, and you really feel connected to this whole mission.”",
-        "The exhibit highlights the crew’s personal perspectives on the mission and features photographs selected by the astronauts themselves. To emphasize the collective nature of the experience, the crew chose not to identify which astronaut captured individual photographs.",
-        "“Moon Joy”is on display through March 7, 2027, at Gallery MCO in the pre-security area between the airport’s Terminals A and B. The exhibit is presented through a Space Act Agreement between NASA and the Greater Orlando Aviation Authority.",
-        "“Not everyone can visit a NASA center, but millions of people pass through Orlando International Airport every year,” said Brian Hughes, center director, NASA Kennedy. “Exhibits like ‘Moon Joy’ help us share not only the achievements of exploration but also the personal moments of wonder that come with it.”",
-        "NASA is now preparing for Artemis III, which will conduct one of the most ambitious and complex test missions in the agency’s history. Launching in 2027, Artemis III will send NASA astronauts Randy Bresnik, Frank Rubio, Andre Douglas, and ESA (European Space Agency) astronaut Luca Parmitano aboard the agency’s Orion spacecraft into low Earth orbit to perform a series of demonstrations with test versions of human landing systems being developed by industry partners Blue Origin and SpaceX.",
-        "During the planned 14-day mission, crews and flight controllers will practice the rendezvous, docking, habitation, and operational procedures that will be essential when Artemis astronauts begin landing near the Moon’s South Pole in 2028.",
-        "Antonia Jaramillo Botero Kennedy Space Center, Fla. 321-867-2468 antonia. jaramillobotero@nasa. gov"
-      ],
-      "external": true,
-      "order": 25
-    },
-    {
-      "id": "nasa-news-nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-trave",
-      "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
-      "dek": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit…",
-      "category": "科学",
-      "tags": [
-        "NASA News"
-      ],
-      "date": "2026-12-22",
-      "publishedAt": "2026-12-21T21:27:20.000Z",
-      "source": {
-        "name": "NASA News",
-        "license": "Public Domain",
-        "licenseLabel": "公有领域",
-        "url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/"
-      },
-      "cover": "orbit",
-      "accent": "lilac",
-      "paragraphs": [
-        "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections.",
-        "NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, along with CSA (Canadian Space Agency) astronaut Jeremy Hansen, completed a historic flyby of the Moon in April 2026, aboard the agency’s Orion spacecraft.",
-        "The astronauts became the first humans in more than five decades to travel to the Moon and view portions of the lunar far side firsthand. They also witnessed a rare solar eclipse from deep space as the Moon passed between Orion and the Sun. The exhibit’s title, “Moon Joy,” reflects the sense of wonder and connection that the crew experienced during their journey.",
-        "“It was a privilege to be able to help tell this story in such a meaningful way,” said Wayne Saxer, exhibits manager, NASA’s Kennedy Space Center in Florida. “You get a unique perspective, to read some of the reflections the astronauts gave. Their personalities come through, and you really feel connected to this whole mission.”",
-        "The exhibit highlights the crew’s personal perspectives on the mission and features photographs selected by the astronauts themselves. To emphasize the collective nature of the experience, the crew chose not to identify which astronaut captured individual photographs.",
-        "“Moon Joy”is on display through March 7, 2027, at Gallery MCO in the pre-security area between the airport’s Terminals A and B. The exhibit is presented through a Space Act Agreement between NASA and the Greater Orlando Aviation Authority.",
-        "“Not everyone can visit a NASA center, but millions of people pass through Orlando International Airport every year,” said Brian Hughes, center director, NASA Kennedy. “Exhibits like ‘Moon Joy’ help us share not only the achievements of exploration but also the personal moments of wonder that come with it.”",
-        "NASA is now preparing for Artemis III, which will conduct one of the most ambitious and complex test missions in the agency’s history. Launching in 2027, Artemis III will send NASA astronauts Randy Bresnik, Frank Rubio, Andre Douglas, and ESA (European Space Agency) astronaut Luca Parmitano aboard the agency’s Orion spacecraft into low Earth orbit to perform a series of demonstrations with test versions of human landing systems being developed by industry partners Blue Origin and SpaceX.",
-        "During the planned 14-day mission, crews and flight controllers will practice the rendezvous, docking, habitation, and operational procedures that will be essential when Artemis astronauts begin landing near the Moon’s South Pole in 2028.",
-        "Antonia Jaramillo Botero Kennedy Space Center, Fla. 321-867-2468 antonia. jaramillobotero@nasa. gov"
       ],
       "external": true,
       "order": 26
