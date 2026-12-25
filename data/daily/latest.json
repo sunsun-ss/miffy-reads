@@ -1,23 +1,97 @@
 {
-  "generatedAt": "2026-12-24T22:31:54.309Z",
-  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T22:31:51.902Z",
+  "date": "2026-12-26",
   "failedSources": [],
   "articles": [
     {
-      "id": "phys-jwst-spots-the-bazaar-a-group-of-early-galaxies-taking-sha",
-      "title": "JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core",
+      "id": "phys-fossils-reveal-a-tiny-hoofed-mammal-that-roamed-india-mill",
+      "title": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
       "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
       "category": "科学",
       "tags": [
         "Phys.org"
       ],
-      "date": "2026-12-25",
-      "publishedAt": "2026-12-24T20:20:05.000Z",
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-25T20:20:01.000Z",
       "source": {
         "name": "Phys.org",
         "license": "Free daily science news",
         "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html"
+        "url": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Eocene jaw fossils from northwestern India identify Lilliputia gujjarorum, an early even-toed mammal estimated to weigh 300–500 g, making it one of the smallest known artiodactyls. Dental comparisons place it near the base of the artiodactyl evolutionary tree, closer to some European and North American forms than to other Asian species.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Deer, pigs, cattle and various other hoofed animals belong to a group of mammals called artiodactyls. While most living artiodactyls are medium-sized or large animals, some of their extinct relatives were exceptionally small.",
+        "Researchers at the Royal Belgian Institute of Natural Sciences, HNB Garhwal University and other institutions recently identified a new, exceptionally small artiodactyl species by studying jaw fossils from the Subathu Formation in northwestern India. The species, dubbed Lilliputia gujjarorum and estimated to weigh just 300–500 g (11–18 ounces), was reported in a paper published in Proceedings of the Royal Society B: Biological Sciences .",
+        "\"This study is part of our long-standing research into the early evolution of artiodactyls (the group of even-toed mammals that includes pigs, deer, camels, hippos and whales),\" Romain Weppe, first author of the paper, told Phys. org. \"For many years, this research has been made possible through a close collaboration between the Royal Belgian Institute of Natural Sciences (RBINS) and Hemvati Nandan Bahuguna Garhwal University (HNBGU), focusing on the exceptionally rich fossil deposits of the Indian Himalayas, in Kashmir.\"",
+        "The many fossils discovered in the Indian Himalayas have been crucial to the understanding of artiodactyls and their early evolutionary history. In this region, paleontologists have uncovered some of the oldest known cetacean fossils, which helped shed light on how the ancestors of whales transitioned from terrestrial to aquatic lifestyles.",
+        "\"Against this background, the discovery of this new artiodactyl fossil was particularly exciting,\" said Weppe. \"Its exceptionally small size, combined with a distinctive set of dental characteristics, immediately caught our attention. Our main objectives were to describe this new species, investigate its evolutionary relationships with other early artiodactyls, and estimate its body mass.\""
+      ],
+      "external": true,
+      "order": 0
+    },
+    {
+      "id": "scitechdaily-the-last-great-cosmic-firework-of-the-milky-way-may-have-l",
+      "title": "The Last Great Cosmic Firework of the Milky Way May Have Left Behind a Stunning Secret",
+      "dek": "Ancient star clusters have revealed compelling evidence of a dramatic event that reshaped the Milky Way some 11 billion years ago.",
+      "category": "校园",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-25T18:22:08.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/the-last-great-cosmic-firework-of-the-milky-way-may-have-left-behind-a-stunning-secret/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "Ancient star clusters have revealed compelling evidence of a dramatic event that reshaped the Milky Way some 11 billion years ago.",
+        "A collection of ancient star clusters near the center of the Milky Way has preserved evidence of one of the most violent episodes in our galaxy’s history. Astronomers have discovered that a collision with a smaller galaxy approximately 11 billion years ago triggered an intense burst of star formation that lasted only a few hundred million years.",
+        "The findings may also resolve a decades-old mystery surrounding Omega Centauri, the Milky Way’s largest and most massive globular cluster. Long suspected of being the surviving core of an ancient galaxy, the object may be a remnant of the very same collision.",
+        "The Milky Way assembled over billions of years by absorbing smaller galaxies. One of its most significant encounters involved a galaxy known as Gaia–Sausage–Enceladus (GSE). Although debris from this merger remains scattered throughout the Milky Way, direct evidence of its impact on star formation has proved difficult to establish.",
+        "In a study published in Monthly Notices of the Royal Astronomical Society , researchers combined stellar motion measurements from the Gaia satellite with information about the ages, chemical compositions, and orbits of ancient star clusters. Their analysis allowed them to determine when the two galaxies first passed close to one another with unprecedented precision.",
+        "“It has long been thought that a massive galactic merger would trigger a fantastic explosion of star formation, but now we have the first direct evidence that this happened in the Milky Way,” notes Matthew Orkney, a researcher at the Institute of Cosmos Sciences of the University of Barcelona (ICCUB) and the Institute for Space Studies of Catalonia (IEEC).",
+        "Much of the evidence comes from globular clusters, tightly packed, roughly spherical collections that can contain hundreds of thousands or even millions of stars. Many of these clusters formed during the early history of the universe, preserving information about the conditions under which galaxies developed.",
+        "The researchers identified a distinct population of globular clusters near the galactic center that formed within a remarkably narrow period approximately 11 billion years ago. The timing suggests that the passage of GSE through the Milky Way compressed enormous reservoirs of gas, creating conditions favorable for rapid star and cluster formation.",
+        "The team named this population Tainá , a Tupí-Guaraní term meaning star or morning star . The precise age measurements distinguish this relatively brief episode from the generally elevated rates of star formation that characterized the early universe.",
+        "Unlike typical globular clusters, Omega Centauri contains multiple stellar populations with different chemical compositions. Its exceptional size, mass, and chemical diversity have fueled speculation that it is not an ordinary star cluster but the exposed nucleus of a galaxy stripped of its outer regions by the Milky Way.",
+        "“Omega Centauri’s origin has been a mystery and subject of debate for almost 40 years, but we think we might have cracked the code,” notes study leader Chervin Laporte, affiliated with the ICCUB, the IEEC, and the Paris Observatory (French National Centre for Scientific Research, CNRS).",
+        "The researchers discovered striking similarities between the ages and chemical characteristics of Omega Centauri’s stars and those of globular clusters associated with GSE. These findings support the hypothesis that Omega Centauri is the surviving central core of the galaxy, which was largely dismantled during its merger with the Milky Way.",
+        "A major challenge to reconstructing Omega Centauri’s history has been its retrograde orbit, which carries it around the Milky Way in the opposite direction to the galaxy’s rotation.",
+        "The researchers propose that the Milky Way’s central bar, an elongated, rotating concentration of stars, gradually altered the cluster’s trajectory through gravitational interactions. Gaia observations lend support to this explanation by revealing a trail of stars extending from the inner regions of the GSE debris toward Omega Centauri’s orbit."
+      ],
+      "external": true,
+      "order": 1
+    },
+    {
+      "id": "phys-ancient-bones-suggest-neanderthals-may-not-have-been-the-c",
+      "title": "Ancient bones suggest Neanderthals may not have been the cannibals we thought they were",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-25T17:20:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-ancient-bones-neanderthals-cannibals-thought.html"
       },
       "cover": "star",
       "accent": "blue",
@@ -29,32 +103,106 @@
         "Phys. org can't send alerts until you allow them in your browser.",
         "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
         "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "JWST observed a compact group of five candidate galaxies at redshift 3. 74 that may be assembling into a brightest cluster galaxy. The group contains both star-forming and quiescent galaxies, suggesting that close interactions may have suppressed star formation before a mature cluster formed. Three members are spectroscopically confirmed.",
+        "At Les Pradelles, Neanderthal long-bone fragments had more frequent cut marks than reindeer fragments, but lacked the lengthwise cuts linked to meat removal for drying. Evidence of marrow extraction was also less clear in Neanderthal bones. These differences suggest distinct processing goals; defleshing alone does not establish cannibalism.",
         "This summary was automatically generated using AI. Full disclaimer",
-        "Astronomers have found a compact group of five galaxies at redshift 3. 74, nicknamed \"The Bazaar.\" Just 1. 7 billion years after the Big Bang, this group appears to be assembling into a brightest cluster galaxy (BCG). Observed with the James Webb Space Telescope (JWST), the system contains a massive central galaxy and several close companions, including a gas-rich merging galaxy hosting an active black hole. The discovery paper was posted to the arXiv preprint server on Dec. 8.",
-        "As the name suggests, the brightest cluster galaxy is the brightest and most massive galaxy in a cluster. It sits at the center of the cluster, and its properties are directly linked to its host cluster's mass and provide information about how evolved the cluster is.",
-        "A question remains about how a brightest cluster galaxy forms, because it is not necessarily massive from early on. Much of its mass forms in separate galaxies that later merge. So any changes in those individual galaxies (or the central one) before they merge affect the final BCG too.",
-        "These changes may be brought about by energy from supernovae and accreting supermassive black holes , which can heat or remove the star-forming gas. Loss of star-forming gas limits how many stars can form in a galaxy before it joins the BCG. Environmental processes such as gas heating or tidal stripping can also act when the clumps of galaxies are crowded together.",
-        "In this new study led by Richard Pan of Tufts University, researchers report what may be a young brightest cluster galaxy in the making. They discovered it serendipitously in JWST's near-infrared images of the field of the Abell S1063 cluster, whose gravity acts as a natural lens , magnifying the distant assembly of galaxies."
+        "Our Neanderthal cousins have a somewhat grim reputation for eating their own kind. While they may well have done so in some instances, the view of them as occasional cannibals could be due for a rethink following the findings of a new study published in the journal Science Advances .",
+        "Researchers led by Marie-Cécile Soulier of the French National Centre for Scientific Research (CNRS) have been picking over the bones of Neanderthals and reindeer recovered from an ancient hunting camp at Les Pradelles in southwestern France.",
+        "In particular, the team studied cut marks on 1,889 reindeer long-bone fragments recovered from a sediment layer dating back about 57,000 years. The researchers also examined 13 Neanderthal long-bone fragments recovered from several layers at the site. They recorded the number, length, location and orientation of the cut marks and examined how the bones were broken.",
+        "The idea was to see whether Neanderthals removed flesh from the bodies of their own kind in the same way they did from animals they hunted for food.",
+        "It turns out that the Neanderthals had quite different ways of removing flesh from the two species. For example, around one-fifth of the cut marks on the reindeer bones ran along their length, a pattern associated with removing large sections of muscle for meat drying. However, no single cut of this type appeared on the Neanderthal bones."
       ],
       "external": true,
-      "order": 0
+      "order": 2
     },
     {
-      "id": "phys-custom-protein-scaffolds-guide-crystal-growth-with-atomic-",
-      "title": "Custom protein scaffolds guide crystal growth with atomic precision",
+      "id": "phys-new-mouse-brain-map-offers-a-clearer-picture-of-how-mammal",
+      "title": "New mouse brain map offers a clearer picture of how mammalian brains are wired",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "健康",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-25T16:00:02.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "An anatomical atlas of the mouse brain integrates single-neuron morphology and projections with connectivity between brain regions. It links cellular architecture to brain-wide circuitry without mapping every neuronal connection.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Scientists have spent decades working to understand how billions of interconnected brain cells produce everything from movement and memory to thought and behavior. Now, an international team that includes George Mason University researchers in a leading role has taken a major step toward that goal.",
+        "The team produced the most comprehensive anatomical map to date of neuronal circuitry in the mouse brain, integrating information about individual nerve cells and the larger networks they form. The achievement is detailed in two papers published in Nature .",
+        "George Mason Distinguished University Professor Giorgio Ascoli, a faculty member in the Department of Bioengineering and director of the Center for Neural Informatics, Structures, and Plasticity, steered the international effort. Ascoli served as co-chair of the anatomy and connectivity working group within the National Institutes of Health's BRAIN Initiative Cell Census Network, or BICCN.",
+        "The collaboration brought together dozens of laboratories to study the brain at unprecedented levels of detail. Ascoli is the corresponding last author of both featured publications.",
+        "The research marks an important milestone in a scientific undertaking Ascoli compares to the Human Genome Project."
+      ],
+      "external": true,
+      "order": 3
+    },
+    {
+      "id": "scitechdaily-quantum-physics-reveals-a-shortcut-to-breaking-chemical-bo",
+      "title": "Quantum Physics Reveals a Shortcut to Breaking Chemical Bonds",
+      "dek": "A theoretical study has uncovered a way to weaken chemical bonds by harnessing the quantum fluctuations of seemingly empty space.",
+      "category": "科学",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T15:02:24.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/quantum-physics-reveals-a-shortcut-to-breaking-chemical-bonds/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "A theoretical study has uncovered a way to weaken chemical bonds by harnessing the quantum fluctuations of seemingly empty space.",
+        "Even in the apparent emptiness of a vacuum, quantum activity never entirely stops. Tiny fluctuations in electromagnetic fields occur naturally, and researchers have now found a way to harness them to break chemical bonds using considerably less energy than would normally be required.",
+        "The theoretical discovery suggests that controlling the environment surrounding a molecule could be as important as controlling the energy delivered to it. The research was led by Felipe Herrera, a professor at the University of Santiago and researcher at the Millennium Institute for Research in Optics (MIRO), and was published in Physical Review Letters under the title Enhancing Infrared-Laser Dissociation of Molecules with the Electromagnetic Vacuum .",
+        "Chemical bonds can be broken using infrared light, which excites molecular vibrations. Using computer simulations, the researchers found that this process becomes considerably more efficient when molecules are confined within specially designed structures called nanocavities.",
+        "These nanometer-scale structures enhance the interaction between molecules and the electromagnetic vacuum. Under specific confinement conditions, vacuum fluctuations modify molecular vibrations, reducing the energy an infrared laser must supply to break chemical bonds.",
+        "“We demonstrated that under conditions of electrodynamic confinement of a molecule inside a nanocavity, molecular vibrations are modified in such a way that chemical bonds become much easier to break, due to the interaction between molecules and vacuum fluctuations,” explains Felipe Herrera.",
+        "Nanocavities have been widely studied for their ability to manipulate light, but their potential to control chemical reactions remains relatively unexplored. Harnessing quantum effects within these structures could eventually offer a means of improving industrial processes while reducing energy consumption and chemical waste.",
+        "“In this work, we demonstrate for the first time how purely quantum effects, such as electromagnetic vacuum fluctuations, can be exploited to significantly stimulate the reactivity of small molecules of broad interest in chemistry. Examples include electrochemical carbon dioxide capture reactions and water electrolysis for hydrogen production,” Herrera adds.",
+        "The research took approximately two and a half years and relied on specialized molecular modeling and quantum physics calculations. Rather than conducting physical experiments, the scientists simulated how confined molecules interact with infrared radiation and electromagnetic vacuum fluctuations.",
+        "Herrera directed the theoretical development of the study, while Johan Triana, a researcher at Universidad Católica del Norte, led the numerical calculations and contributed to interpreting the results.",
+        "Although the proposed mechanism has yet to be experimentally demonstrated in this study, the findings establish a theoretical framework for using quantum fluctuations to control molecular reactivity, with potential applications in chemistry, energy technology, and nanotechnology.",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "Save my name, email, and website in this browser for the next time I comment.",
+        "Type above and press Enter to search. Press Esc to cancel."
+      ],
+      "external": true,
+      "order": 4
+    },
+    {
+      "id": "phys-two-intensely-star-forming-galaxies-confirmed-in-the-unive",
+      "title": "Two intensely star-forming galaxies confirmed in the universe's first billion years",
       "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
       "category": "科学",
       "tags": [
         "Phys.org"
       ],
       "date": "2026-12-25",
-      "publishedAt": "2026-12-24T19:00:05.000Z",
+      "publishedAt": "2026-12-25T14:30:01.000Z",
       "source": {
         "name": "Phys.org",
         "license": "Free daily science news",
         "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html"
+        "url": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html"
       },
       "cover": "bulb",
       "accent": "yellow",
@@ -66,164 +214,200 @@
         "Phys. org can't send alerts until you allow them in your browser.",
         "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
         "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Designed protein scaffolds confined hydroxyapatite crystal growth to cavities, controlling the size and shape of bone-like mineral deposits. Designed proteins also promoted zinc oxide and hematite formation under conditions where control proteins failed and confined growth within self-assembling nanocages.",
+        "Millimeter spectroscopy confirmed two dust-obscured galaxies within the universe’s first billion years, with estimated star formation rates of 1,000 and 2,300 solar masses per year. Without fresh gas, they would exhaust their reservoirs in 40–60 million years, consistent with being precursors of early massive quiescent galaxies.",
         "This summary was automatically generated using AI. Full disclaimer",
-        "Researchers at the UW Medicine Institute for Protein Design have taken a major step toward programming the assembly of inorganic materials: They've created proteins that can guide the growth of minerals and do so with atomic-level precision.",
-        "This achievement, documented in papers published Dec. 24 in Science , demonstrates how protein designers can grow substances mimicking those seen in nature, like bone, as well as inorganic compounds like the metal oxides found in semiconductors.",
-        "This capability will create a field of atomic manufacturing: developing customizable, reproducible processes that orchestrate the construction of materials, atom by atom.",
-        "\"Proteins in nature help to guide the creation of various materials. Now, we have demonstrated the ability to do that, programming matter and shaping new materials at the atomic level. These studies open the door to scalable, protein-guided manufacturing of existing materials and ones that nature never created,\" said David Baker, director of the IPD, professor of biochemistry at the University of Washington School of Medicine and a Howard Hughes Medical Institute investigator.",
-        "Bone and similar natural materials owe their strength to an intricate partnership: Tiny crystals grow inside a scaffold of collagen, the most abundant structural protein in human bodies, which dictates the crystals' shape, size and orientation. Materials scientists have long aimed to recreate these organic structures. Controlling the size and location of crystallization, however, has proved challenging."
-      ],
-      "external": true,
-      "order": 1
-    },
-    {
-      "id": "phys-europes-love-hate-relationship-with-foie-gras-and-why-its-",
-      "title": "Europe's love‑hate relationship with foie gras and why it's still on the Christmas menu",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "科学",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-12-25",
-      "publishedAt": "2026-12-24T18:00:04.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-europe-lovehate-relationship-foie-gras.html"
-      },
-      "cover": "star",
-      "accent": "blue",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Among shoppers in two French cities, quality labels and certification most improved perceptions of the foie gras industry. Explaining production methods was better received than dismissing criticism, while representation by a single industry body reduced approval. The findings suggest that acceptance is conditional rather than polarized.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "Most French people eat foie gras , but for many, the once-revered delicacy comes with a side of doubt. Our research , published in the European Management Review , shows that the controversy is not just about the product itself but also about how the industry represents it.",
-        "Foie gras is the fattened liver of a duck or goose, obtained by force-feeding the birds with corn, a practice the French call gavage . Gavage lasts 10 to 12 days for ducks and 18 to 20 for geese, at the end of the birds' lives. Its origins go back millennia. Ancient Egyptian artwork shows geese being force-fed, and Homer's \"Odyssey\" mentions fattened geese.",
-        "France makes around 60% of the world's foie gras . Since 2006, French law has protected it as part of the country's national cultural and gastronomic heritage. The same law defines foie gras as the liver of a duck or goose \"specially fattened by force-feeding,\" so a liver produced any other way cannot carry the name. However, since 2015, the French civil code has also recognized animals as sentient beings , a status whose practical effects still vary widely.",
-        "A European Commission scientific committee concluded in 1998 that force-feeding is detrimental to birds' welfare. French researchers at INRA contested this , reporting no clear stress response in force-fed ducks. Later reviews, including one by welfare scientists in Cambridge, sided with the committee . Producers counter that the birds do not suffer when trained professionals carry out the gavage properly.",
-        "Wild ducks and geese naturally gorge before migrating, they argue, and gavage mimics this in the final days of birds that have spent weeks outdoors , unlike most broiler chickens (Gallus gallus domesticus), which never leave the barn."
-      ],
-      "external": true,
-      "order": 2
-    },
-    {
-      "id": "phys-how-a-parasite-rewrites-the-rules-of-protein-production",
-      "title": "How a parasite rewrites the rules of protein production",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "科学",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-12-25",
-      "publishedAt": "2026-12-24T18:00:02.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-parasite-rewrites-protein-production.html"
-      },
-      "cover": "star",
-      "accent": "blue",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "by Alice McCarthy, Whitehead Institute for Biomedical Research",
-        "In Toxoplasma gondii, upstream AUGs cumulatively reduce downstream protein production, whereas a single upstream AUG can strongly suppress it in human cells. Parasite ribosomes assemble at many upstream AUGs but rarely proceed to elongation. Reporter assays identified RNA sequence features that predicted translation efficiency.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "The molecular machinery that cells use to make proteins is remarkably similar across living organisms. Yet researchers at Whitehead Institute have found that a single-celled parasite regulates protein production quite differently from human cells, revealing a previously unrecognized way organisms control gene expression.",
-        "In a study published in Molecular Cell on Dec. 24, Whitehead Institute Member Sebastian Lourido and colleagues, in collaboration with the lab of Whitehead Institute Member David Bartel, describe an unusual way the parasite Toxoplasma gondii regulates its protein production. Certain RNA sequences that strongly suppress protein production in human cells have a more gradual effect in the parasite, allowing it to fine-tune protein production. The researchers also deciphered the rules governing this process and used them to design new RNA sequences that regulate protein production in predictable ways.",
-        "The research grew out of the Lourido lab's interest in how Toxoplasma transitions between different stages of its life cycle. Estimated to chronically infect about one-third of the world's population, the parasite can switch from a rapidly multiplying form to a more dormant form that persists within tissue cysts. Previous research from Lourido's lab had established that the regulation of protein production, a process known as translation, plays an important role in this transition.",
-        "\"Translation is such an energy-intensive process, and it's really important for it to be highly regulated in the cell,\" says first author and former Lourido lab graduate student Michelle Peters, now an APHL-CDC Public Health Laboratory fellow at the Hawaii Department of Health State Laboratories."
-      ],
-      "external": true,
-      "order": 3
-    },
-    {
-      "id": "phys-why-do-some-mammals-have-vertical-pupils-a-study-of-over-7",
-      "title": "Why do some mammals have vertical pupils? A study of over 700 species challenges old explanations",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "科学",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-12-25",
-      "publishedAt": "2026-12-24T17:40:04.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-mammals-vertical-pupils-species-explanations.html"
-      },
-      "cover": "star",
-      "accent": "blue",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Across 721 terrestrial mammal species, vertical pupils were not linked to ambush predation or bright-light exposure. Among nocturnal mammals, they were associated with smaller body size and more vertically oriented eye sockets. In a cat-eye model, vertical pupils admitted more peripheral light at twilight than round pupils, a potential advantage not yet tested in living animals.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "We may have to rethink our ideas about why some mammals have vertical pupils. For decades, scientists have suggested that they help protect the sensitive retinas of nocturnal animals from bright light. Some have also proposed that vertical pupils help ambush predators, such as domestic cats, judge the distance to their prey. However, a new study of more than 700 mammal species found little evidence supporting either explanation, and the researchers have another idea.",
-        "The two older explanations were based on relatively small animal samples, so Jesse J. Parsons, an independent researcher based in Sydney, Australia, and John G. L. Morris of Westmead Hospital in New South Wales decided to test them across a much broader range of mammal species.",
-        "They examined photographs and published descriptions of 721 species of land-dwelling mammals and classified their pupils into four categories: circles, vertical slits, horizontal shapes and vertically elongated ovals.",
-        "Their next step was to try to understand what might account for these differences in pupil shape. To do this, they gathered information about the animals' diets, foraging habits, activity patterns, body size and the orientation of their eye sockets.",
-        "When the researchers analyzed the data, they found no evidence that vertical pupils were more common among ambush predators. Many plant-eating mammals also had them. \"We found no support for proposed associations between vertical pupils and ambush predation or exposure to bright light,\" wrote Parsons and Morris in a paper published in the journal Proceedings of the Royal Society B ."
-      ],
-      "external": true,
-      "order": 4
-    },
-    {
-      "id": "phys-changing-laser-color-redirects-electrons-from-a-single-mol",
-      "title": "Changing laser color redirects electrons from a single molecule without moving the beam",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "科学",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-12-25",
-      "publishedAt": "2026-12-24T17:20:01.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html"
-      },
-      "cover": "star",
-      "accent": "blue",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Changing the laser wavelength from 415 to 390 nm without moving the beam reversibly switched the electron emission pattern of a single C₆₀ molecule from an oval ring to two lobes. Simulations linked the lobes to emission regions about 0. 6 nm apart, indicating that wavelength can control where electrons escape at subnanometer scales.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "Researchers led by Hirofumi Yanagisawa at Shizuoka University have found a way to control where electrons escape from a single molecule using the color of light. The team included Hirotaka Kitoh-Nishioka of Kindai University and Neill Lambert of the RIKEN Center for Quantum Computing. The team kept the laser focused on the same spot. Yet a slight change in wavelength switched the pattern of electrons arriving at a detector from an oval ring to two distinct lobes. Switching back to the original wavelength restored the ring. The study is published in Nature Communications .",
-        "Shining light on a material can cause it to release electrons. Ultrashort pulses of light can trigger that release at precisely controlled times, opening the possibility of switches operating 1,000 to 1 million times faster than those used in today's computers. To pack many such switches into a tiny space, researchers also need to control where the electrons come out.",
-        "One way to control where electrons are emitted is to move the spot where light is most intense. But that approach offers little control over where electrons escape within that spot. The new method uses the quantum properties of the molecule itself.",
-        "Changing the color (wavelength) of the light changes the energy of the electrons before they are emitted, favoring different quantum states through which they can pass. Because those quantum states have different shapes, electrons are more likely to emerge from different parts of the molecule.",
-        "In the experiment, the team aimed laser pulses at a single fullerene molecule (C₆₀) sitting at the apex of a sharp metal tip. C₆₀ is made up of 60 carbon atoms arranged in the shape of a soccer ball. At a wavelength of 415 nanometers, the electrons formed an oval ring on the detector. At 390 nanometers, they formed a two-lobed pattern."
+        "In a new study led by Shuowen Jin of the Institut d'Astrophysique Spatiale—Université Paris-Saclay, astronomers have confirmed two exceptionally luminous, dust-obscured galaxies from when the universe was less than a billion years old. The two galaxies, AzTECC63 and S2COS-84, are forming stars at exceptional rates of around 1,000 and 2,300 times the sun's mass every year, respectively. Their paper was posted to the arXiv preprint server on Nov. 22.",
+        "There is a class of galaxies called hyperluminous infrared galaxies, whose infrared brightness can exceed 10 trillion times the total output of the sun. They form stars at a furious rate. Despite their extreme luminosity, these galaxies are hard to detect because they are wrapped in thick dust, which absorbs the light from young stars and re-emits it as infrared. That's why they are very faint or sometimes impossible to see with ordinary visible-light telescopes.",
+        "Detecting them requires instruments that work at millimeter and submillimeter wavelengths because the universe's expansion stretches the infrared glow to longer wavelengths.",
+        "AzTECC63 was detected by the AzTEC camera mounted on the Atacama Submillimeter Telescope Experiment (ASTE), and S2COS-84 was detected in an 850-micrometer galaxy survey using the SCUBA-2 camera on the James Clerk Maxwell Telescope.",
+        "In this study, the team used data from millimeter-wavelength instruments such as the Atacama Large Millimeter/submillimeter Array (ALMA) and the Northern Extended Millimeter Array (NOEMA) to pin down their redshifts further."
       ],
       "external": true,
       "order": 5
+    },
+    {
+      "id": "scitechdaily-cern-physicists-close-in-on-one-of-the-higgs-bosons-best-k",
+      "title": "CERN Physicists Close In on One of the Higgs Boson’s Best-Kept Secrets",
+      "dek": "An exceptionally rare Higgs boson decay is bringing CERN physicists closer to confirming a fundamental mechanism behind particle mass.",
+      "category": "科学",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T13:51:43.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/cern-physicists-close-in-on-one-of-the-higgs-bosons-best-kept-secrets/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "An exceptionally rare Higgs boson decay is bringing CERN physicists closer to confirming a fundamental mechanism behind particle mass.",
+        "Physicists at CERN’s Large Hadron Collider have uncovered their strongest evidence yet for an extraordinarily rare decay of the Higgs boson into two particles called muons. The ATLAS Collaboration achieved its most precise measurement of the process so far by combining the complete datasets from LHC Run-2 and Run-3 (collected between 2015-2018 and 2022-2026, respectively). The findings reached a statistical significance of 4. 3 standard deviations, bringing researchers closer to understanding how lighter fundamental particles acquire their mass.",
+        "Ever since the discovery of the Higgs boson in 2012, physicists working on the ATLAS experiment have sought to understand how this remarkable particle interacts with the other fundamental building blocks of nature. According to the Standard Model of particle physics, elementary matter particles known as fermions acquire their masses through interactions with the Higgs field. The strengths of these interactions are known as “Yukawa couplings.” Particles with greater mass interact more strongly with the field.",
+        "Researchers have already verified this relationship to a precision of approximately 10% for the heaviest fermions, which belong to the third generation of matter particles. These include the top quark, bottom quark, and tau lepton. However, investigating the corresponding interactions for lighter, second-generation fermions has proved considerably more difficult.",
+        "The transformation of a Higgs boson into two muons (H→μμ) provides physicists at the LHC with their best opportunity to measure the Yukawa coupling of a second-generation fermion. Muons are elementary particles similar to electrons but roughly 207 times more massive. According to the Brout–Englert–Higgs mechanism , the muon acquires its mass through its interaction with the Higgs field. Detecting and measuring this decay would therefore offer a direct and independent test of how second-generation particles acquire mass.",
+        "The challenge is that the process occurs extremely infrequently. The Standard Model predicts that just one in every 5,000 Higgs bosons will decay into a pair of muons. This corresponds to a branching fraction , or the probability of a particular decay occurring, of only 0. 02%.",
+        "The new analysis marks the first time the ATLAS Collaboration has used its complete LHC Run-3 dataset in a physics study. Within five months of the run’s conclusion, researchers had examined all 307 fb -1 of collision data collected during Run-3 in search of the elusive H→μμ decay. They supplemented these measurements with the entire Run-2 dataset, which contributed an additional 140 fb -1 of proton-proton collision data.",
+        "These figures describe integrated luminosity, a measure of the amount of collision data accumulated during an experiment. Greater integrated luminosity gives physicists more opportunities to detect exceptionally rare particle interactions.",
+        "Despite having access to this enormous collection of data, researchers faced a formidable challenge. They needed to identify a slight increase in the number of muon pairs with a combined invariant mass near 125 GeV, the mass of the Higgs boson.",
+        "The sought-after signal was hidden among vastly greater numbers of muon pairs generated by unrelated particle interactions. The main source of this background is a process called Drell–Yan production, in which a quark and an antiquark annihilate, producing a virtual photon or Z boson that subsequently decays into two muons. Such processes occur roughly a thousand times more frequently than the Higgs boson decay the researchers were attempting to detect.",
+        "To improve their ability to distinguish the rare decay from background events, the ATLAS team used advanced machine learning methods to divide selected collisions into 23 separate categories. The classifications reflected the mechanisms most likely to have produced the Higgs boson (for example, through gluon–gluon fusion or vector-boson fusion ).",
+        "The relative proportions of potential Higgs boson signals and background events varied across these categories. By analyzing the distribution of muon pair masses across all 23 categories simultaneously, the researchers increased their sensitivity to the exceptionally faint signal.",
+        "Accurately describing the background was equally important. Because the anticipated Higgs boson signal was so small, even minor inaccuracies in the predicted distribution of muon pair masses could create the appearance of a signal that did not actually exist or conceal a real one."
+      ],
+      "external": true,
+      "order": 6
+    },
+    {
+      "id": "phys-which-molecular-properties-allow-us-to-detect-smells-it-de",
+      "title": "Which molecular properties allow us to detect smells? It depends on the smell",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T12:00:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-molecular-properties.html"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Structural, vibrational and electronic features best predicted different odor categories, while some odors were better predicted by a combination. Human olfactory receptor responses showed associations with different feature types, but these associations do not establish which properties receptors directly detect.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Smells are registered in the brain when airborne molecules activate receptors in the nose and the brain interprets the resulting pattern of signals. But scientists have long debated which molecular properties translate into odor signals. According to a new study, published in Physical Review E , different categories of smells rely on different properties for detection—and some rely on a distinct combination of properties.",
+        "Scientists aren't sure whether receptors in the nose distinguish odor molecules mainly by shape, by how they vibrate, by electronic properties like electron arrangement or by a combination of those properties. Initially, it was thought that receptors distinguished odor molecules by shape. Consequently, most odor-prediction studies have focused on molecular structure, assuming molecules fit into certain receptors like puzzle pieces fitting together.",
+        "But structure alone never seemed to provide a complete picture of how smells are detected. The smells of some similarly shaped molecules are very different. Structural research also found that certain receptors have flexible binding pockets, complicating the idea that odor molecules fit like keys in rigid locks. Other experiments showed that one odor molecule can activate several receptors and that one receptor can respond to several molecules.",
+        "Later, researchers suggested that molecules may be distinguished by vibrational or electronic properties, but it wasn't yet clear how that worked either. The researchers involved in the new study say that when some odor molecules bind to an olfactory receptor that's selective for aldehydes, a reversible interaction integrates the bound molecule into the receptor's electronic environment, suggesting that electronic features may be important.",
+        "The study authors write, \"Understanding these molecular mechanisms is a technological challenge with profound implications. The development of artificial olfactory systems, commonly referred to as electronic noses , and bioinspired chemical sensors depends critically on elucidating how natural receptors encode and discriminate chemical information."
+      ],
+      "external": true,
+      "order": 7
+    },
+    {
+      "id": "phys-expert-study-says-venezuelas-twin-quakes-may-have-killed-a",
+      "title": "Expert study says Venezuela's twin quakes may have killed almost 35,000",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T11:40:02.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-expert-venezuela-twin-quakes.html"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "A model based on damage assessments of about 1,000 buildings and 5,000 simulations estimated 34,800 deaths from Venezuela’s twin earthquakes, compared with an official toll of 6,509. Estimates ranged from 27,000 to 40,000, with about two-thirds of deaths attributed to the collapse of residential buildings at least seven stories tall.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "The twin earthquakes that struck Venezuela in June may have killed nearly 35,000 people, about five times the official toll, consulting firm Anova, which examined 1,000 stricken buildings, told AFP on Thursday.",
+        "The back-to-back quakes, registering magnitudes of 7. 2 and 7. 5, caused devastation in the coastal state of La Guaira on June 24, reducing hundreds of buildings to rubble.",
+        "The last official death toll issued by the government of interim President Delcy Rodriguez on Aug. 42 counted 6,509 deaths.",
+        "The government never gave a figure for the number of missing, but local authorities in La Guaira estimated that thousands more were unaccounted for.",
+        "Anova, which produces quantitative studies based on statistical models, ran 5,000 simulations of the earthquakes to determine the most likely outcome."
+      ],
+      "external": true,
+      "order": 8
+    },
+    {
+      "id": "scitechdaily-scientists-develop-electric-gauze-that-heals-wounds-nearly",
+      "title": "Scientists Develop “Electric Gauze” That Heals Wounds Nearly Twice As Fast",
+      "dek": "An innovative fabric could transform everyday wound care by delivering therapeutic electrical pulses without batteries or external power sources.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T10:17:52.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/scientists-develop-electric-gauze-that-heals-wounds-nearly-twice-as-fast/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "An innovative fabric could transform everyday wound care by delivering therapeutic electrical pulses without batteries or external power sources.",
+        "A cotton-like gauze that turns body movement into gentle electrical pulses helped new skin cover wounds in about eight days in comparison tests. With standard cotton gauze, that took 14 days. The experimental dressing matched cotton in strength and absorbency and generated its own electrical stimulation as it flexed.",
+        "Engineers at the University of Wisconsin–Madison and their collaborators designed the disposable dressing to wrap around wounds like ordinary gauze. The team included Xudong Wang, a materials science and engineering professor at UW–Madison; Angela Gibson, an associate professor of surgery at UW–Madison; and Kristyn Masters, a biomedical engineering professor at the University of Colorado Denver | Anschutz. They reported the findings in Science Advances .",
+        "Burns, deep cuts, and surgical wounds can benefit from faster healing to reduce the risk of infection. Treatments such as laser therapy, negative pressure dressings, and cellular matrix coverings can help, though some require clinic visits or are used only for short periods. Cotton gauze remains inexpensive, comfortable, and easy to apply.",
+        "“Our motivation was to make something that can completely mimic or duplicate what cotton gauze gives the patient: comfort, breathability, and moisture management,” says Wang. “And we wanted to make it at a larger scale, so it can be wrapped around wounds like cotton gauze.”",
+        "The researchers started with poly(vinylidene fluoride), or PVDF, a biocompatible plastic that generates an electrical charge when bent, twisted, or stretched. They added one ingredient to link the polymer chains and make the material stronger and stretchier and another to help it absorb moisture. They spun the blend into fine yarn and wove it into thin gauze.",
+        "Depending on where the dressing sits, movements as subtle as breathing, a heartbeat, or blood flow can flex its fibers. Muscle contractions and limb movements can do the same. Each movement generates a small electrical pulse. Together, the pulses provide ongoing stimulation on the order of hundreds of millivolts, too subtle to feel and powered entirely by the body’s motion.",
+        "“We can control the intensity by how we weave the fibers together,” Wang says. “We can do simple orthogonal patterns or hexagonal patterns. We can also enhance control by wrapping multiple layers to multiply the output. This new material will offer a lot of flexibility.”",
+        "The team still needs to check how the gauze works alongside other wound therapies, including antibacterial treatments. Researchers are also looking for simpler ways to make the thread and exploring whether other biocompatible materials could work better. They say the inexpensive materials and compatibility with existing wound care routines could make the dressing practical to produce and use widely.",
+        "The woven dressing grew out of a collaboration that previously produced a plastic bandage with a nanogenerator that sped wound healing . “Making something that is accessible and patient-friendly is always our goal,” Wang says. “And I think that’s one milestone we achieved. I’m very happy to see that this idea really worked.”",
+        "This study was funded by the NIH/National Institute of Arthritis and Musculoskeletal and Skin Diseases.",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "Save my name, email, and website in this browser for the next time I comment.",
+        "Type above and press Enter to search. Press Esc to cancel."
+      ],
+      "external": true,
+      "order": 9
+    },
+    {
+      "id": "scitechdaily-common-medications-like-benadryl-may-increase-your-risk-of",
+      "title": "Common Medications Like Benadryl May Increase Your Risk of a Dangerous Heart Condition",
+      "dek": "New research involving more than 10 million adults reveals a potential link between common medications and atrial fibrillation.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-25",
+      "publishedAt": "2026-12-25T09:06:53.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/common-medications-like-benadryl-may-increase-your-risk-of-a-dangerous-heart-condition/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "New research involving more than 10 million adults reveals a potential link between common medications and atrial fibrillation.",
+        "A major study involving more than 10. 5 million adults has linked high cumulative exposure to anticholinergic medications with a substantially increased risk of atrial fibrillation, the most common sustained heart rhythm disorder in adults.",
+        "Medications with anticholinergic properties include diphenhydramine (Benadryl) for allergies, dimenhydrinate (Dramamine) for motion sickness, oxybutynin for overactive bladder, amitriptyline for depression and nerve pain, and benztropine for Parkinson disease.",
+        "The study, published in CMAJ ( Canadian Medical Association Journal ), found that people with the highest levels of cumulative anticholinergic exposure had a 65% greater risk of developing atrial fibrillation than those with low exposure. The researchers examined the combined effects of these medications rather than the individual risks associated with specific drugs.",
+        "Researchers analyzed health insurance records from Taiwan’s National Health Insurance Research Database, which covers more than 99% of the country’s population. The study included adults aged 40 or older who were followed for an average of more than eight years.",
+        "Compared with people who had low cumulative anticholinergic exposure, those with medium and high exposure had a 6% and 23% higher risk of atrial fibrillation, respectively. However, the researchers considered the increase associated with medium exposure too small to be clinically meaningful. At very high exposure levels, the relative risk increased by 74% among women and 63% among men.",
+        "“Atrial fibrillation is more than an irregular heartbeat. It can allow blood to pool in the heart and form a clot. If a clot travels to the brain, it can cause a stroke, which may lead to disability or death,” says Dr. Sheng-Feng Sung of Chia-Yi Christian Hospital in Taiwan.",
+        "Anticholinergic drugs block the action of acetylcholine at certain receptors. This chemical messenger helps regulate numerous bodily functions, including heart activity, digestion, and bladder contractions. The combined effects of taking medications with these properties are known as the anticholinergic burden.",
+        "“[F]or many drugs, anticholinergic activity is not the primary intended therapeutic effect but is often an adverse effect, producing symptoms such as dry mouth, blurred vision, and constipation,” write Dr. Sung and coauthors.",
+        "Nearly 89% of study participants had received at least one prescription for a medication with anticholinergic activity during the five years preceding the study. Antihistamines and gastrointestinal medications were particularly common, with prescriptions recorded for 67. 8% and 65. 4% of participants, respectively.",
+        "One possible explanation involves the autonomic nervous system, which regulates involuntary functions such as heart rate. Medications with strong anticholinergic properties can suppress parasympathetic activity, potentially disrupting the electrical signals that maintain a regular heartbeat. However, further experimental research is needed to establish a direct link between these effects and the onset of atrial fibrillation.",
+        "Unlike many earlier studies, the researchers accounted for medication potency, dosage, and treatment duration. They recalculated each participant’s cumulative exposure every six months using prescription records from a rolling five-year period.",
+        "Previous research has associated anticholinergic exposure with dementia, pneumonia, acute cardiovascular events, and cardiac arrest.",
+        "“Our study extends the current evidence by demonstrating that cumulative anticholinergic exposure is also associated with an increased risk of atrial fibrillation,” the authors write."
+      ],
+      "external": true,
+      "order": 10
     },
     {
       "id": "nasa-nasas-hubble-telescope-spots-host-star-stripping-planets-a",
@@ -257,7 +441,7 @@
         "The team has a new Hubble program to study additional planetary systems to look for similar signs. “There are some initial indications from this survey we’re conducting with Hubble that a lot of planets have these escaping atmospheres. This might become something of a pattern,” said co-author Parke Loyd, a research scientist at Eureka Scientific."
       ],
       "external": true,
-      "order": 6
+      "order": 11
     },
     {
       "id": "nasa-news-nasas-hubble-telescope-spots-host-star-stripping-planets-a",
@@ -291,44 +475,43 @@
         "The team has a new Hubble program to study additional planetary systems to look for similar signs. “There are some initial indications from this survey we’re conducting with Hubble that a lot of planets have these escaping atmospheres. This might become something of a pattern,” said co-author Parke Loyd, a research scientist at Eureka Scientific."
       ],
       "external": true,
-      "order": 7
+      "order": 12
     },
     {
-      "id": "scitechdaily-nasas-powerful-new-roman-space-telescope-unveils-its-first",
-      "title": "NASA’s Powerful New Roman Space Telescope Unveils Its First Stunning Images",
-      "dek": "NASA’s Roman Space Telescope has unveiled its first stunning images, opening an extraordinary new window into the universe and its deepest mysteries.",
+      "id": "scitechdaily-the-faintest-supernova-ever-seen-just-broke-a-30-year-cosm",
+      "title": "The Faintest Supernova Ever Seen Just Broke a 30-Year Cosmic Rule",
+      "dek": "The faintest supernova ever observed has defied a rule that astronomers have relied on for more than three decades. ",
       "category": "科学",
       "tags": [
         "SciTechDaily"
       ],
       "date": "2026-12-24",
-      "publishedAt": "2026-12-24T00:15:26.000Z",
+      "publishedAt": "2026-12-24T01:26:09.000Z",
       "source": {
         "name": "SciTechDaily",
         "license": "Free daily tech news",
         "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/nasas-powerful-new-roman-space-telescope-unveils-its-first-stunning-images/"
+        "url": "https://scitechdaily.com/the-faintest-supernova-ever-seen-just-broke-a-30-year-cosmic-rule/"
       },
       "cover": "orbit",
       "accent": "lilac",
       "paragraphs": [
-        "NASA’s Roman Space Telescope has unveiled its first stunning images, opening an extraordinary new window into the universe and its deepest mysteries.",
-        "NASA’s Nancy Grace Roman Space Telescope has unveiled its first seven views of the cosmos, offering a remarkable demonstration of how quickly it can capture vast regions of space in extraordinary detail. The observations also confirm that advanced technology designed to directly photograph planets beyond our solar system works in space. NASA presented the first images Monday at the American Geophysical Union Annual Meeting in San Francisco.",
-        "“The Roman team built something extraordinary, and these initial images are the first proof of what it can do,” said NASA Administrator Jared Isaacman. “The teams at Goddard and JPL have given NASA an extraordinary new capability to see the universe in a way we never have before, covering enormous stretches of the sky in remarkable detail. What we are seeing today is only the beginning and hardly demonstrates the full potential of this exquisite instrument of discovery. Now we get to put that capability to work and see what Roman finds.”",
-        "Since its launch on August 30, Roman has been preparing to investigate some of the biggest mysteries in astronomy, including dark energy, dark matter, and planets beyond our solar system. Its mission combines exceptional speed with the ability to survey enormous areas of the sky. The telescope’s first images, the largest of which contains more than 10 billion pixels, demonstrate how this combination can reveal relationships between cosmic objects and their surroundings in unprecedented detail.",
-        "“Roman’s images remind us that humanity’s greatest journeys begin with a simple desire to understand our universe and our place in it,” said Nicky Fox, associate administrator, Science Mission Directorate, NASA Headquarters in Washington. “It is in our DNA to explore, and Roman is tracing the universe’s history to reveal untold cosmic objects and shine a light on dark matter and dark energy. These extraordinary images are the first chapter in a story of unparalleled scientific discovery that I cannot wait to see unfold in the years and generations to come as we explore the vast cosmos together.”",
-        "Containing more than a billion pixels at full resolution, Roman’s portrait of the Carina Nebula Complex demonstrates the telescope’s ability to produce exceptionally large and detailed images of regions within our Milky Way galaxy.",
-        "The panorama spans approximately 19,000 square light-years, much of which had previously been photographed only at lower resolutions or had not been observed in comparable detail. Within this enormous region, stars can be seen at nearly every stage of their lives. Some are exceptionally young and unleash intense bursts of radiation, while others are approaching the end of their existence.",
-        "Observing so many different stages of stellar evolution in one region helps astronomers understand how chemical elements are produced and spread throughout space, how planets take shape, and how the universe changes over time.",
-        "Just beyond the outskirts of the Milky Way lies the Large Magellanic Cloud, an orbiting dwarf satellite galaxy roughly one-tenth the size of our own. Roman’s image focuses on its central bar, an elongated region densely populated with stars.",
-        "Roman observed the galaxy multiple times while calibrating its instruments. These repeated observations also provide a glimpse of how the telescope will investigate cosmic phenomena that change over time.",
-        "Among the objects captured are several varieties of variable stars, whose brightness rises and falls at regular intervals. Different types of these stars can help researchers investigate stellar evolution, learn about planets, and measure astronomical distances.",
-        "By returning to the same regions of the sky, Roman will be able to track vast populations of variable stars and detect other temporary cosmic phenomena, offering astronomers a more dynamic picture of the universe.",
-        "One of Roman’s most impressive early achievements involves making something nearly disappear. A new video features Miaplacidus, better known as Beta Carinae or Beta Car, a relatively nearby star located just 113 light-years from Earth.",
-        "Unlike Roman’s other initial observations, which were captured using its primary Wide Field Instrument, this video was produced with the Coronagraph Instrument. The device is engineered to suppress the intense light from a star so that much fainter planets orbiting nearby can become visible."
+        "The faintest supernova ever observed has defied a rule that astronomers have relied on for more than three decades. Despite producing an unusually weak explosion, supernova SN 2024vjm remained visible far longer than expected, challenging the established relationship between a supernova’s brightness and how quickly it fades.",
+        "An international team led by researchers in Prof. Avishay Gal-Yam’s group at the Weizmann Institute of Science has now identified the physical mechanism behind this unusual behavior. The findings, published in Nature Astronomy , also suggest that the explosion originated in a binary system of two remarkably dim stars.",
+        "The researchers monitored the supernova for nearly a year, collecting repeated measurements of its brightness and light spectrum. Its gradual decline contradicted the Phillips relation, which links the peak brightness of Type Ia supernovae to the rate at which they fade.",
+        "“Because the explosion was so faint, we expected it to fade and disappear quickly, as predicted by a physical principle more than 30 years old known as the Phillips relation,” says Erez Zimmerman, a doctoral student in Gal-Yam’s group who led the study. “Instead, the faint supernova continued to shine for a remarkably long time.”",
+        "Thermonuclear supernovae can remain bright for four to six weeks after the energy from the initial explosion has dissipated. Their prolonged glow is powered by the decay of radioactive nickel produced during the explosion. As radioactive material decays, it releases high-energy radiation that heats the surrounding gas. Eventually, the expanding cloud becomes thin enough for radiation to escape more easily, causing the supernova to fade.",
+        "In SN 2024vjm, the weakness of the explosion slowed the expansion of the debris, allowing radioactive decay to sustain its glow for an unusually long period.",
+        "“We discovered that the slow fading was the result of an explosion too weak to disperse the gas cloud efficiently,” Zimmerman explains. “The cloud only became thin enough for radiation to escape after more than 70 days. The radioactive material was also moving very slowly, and this combination of conditions kept high-energy radiation trapped inside the cloud, continuing to heat the gas and allowing the supernova to keep glowing.”",
+        "The researchers identified this mechanism using two computational methods, including the Katz integral, developed in the 2010s by Weizmann Institute physicist Prof. Boaz Katz. Collaboration between observational and theoretical researchers allowed the team to consult Katz directly while analyzing the incoming measurements.",
+        "Astronomers estimate that supernovae occur approximately once every century in a galaxy like the Milky Way. Detecting them shortly after an explosion requires instruments capable of surveying extensive regions of the sky, rather than observing the relatively narrow fields covered by the Hubble and James Webb space telescopes. BlackGEM, an advanced astronomical survey system operating in Chile’s Atacama Desert since 2023, is designed to detect such fleeting phenomena.",
+        "“One autumn night two years ago, a minute before midnight GMT, BlackGEM recorded a new spot of light in the night sky,” says Zimmerman. “When Prof. Paul Groot of Radboud University in the Netherlands reviewed the images the next morning, he spotted it and quickly alerted the international team through their group chat. The sudden appearance of a bright spot of light 30 million light-years away made us suspect it was a supernova, but it looked fainter than any supernova we had ever seen. Since a supernova is a transient event that reaches peak brightness within days to weeks, researchers around the world mobilized to quickly gather as much information about it as possible.”",
+        "Spectroscopic observations allowed the researchers to determine the chemical composition of the ejected material and measure its expansion speed. The debris was traveling at less than one-third of the velocity typically associated with such stellar explosions.",
+        "“The results astounded us,” Zimmerman says. “In ordinary supernovae, the powerful explosion hurls into space a cloud of gas that expands at about 10,000 kilometers per second, but here the cloud was moving at only 3,000 kilometers per second. For a moment, we wondered whether we were witnessing some other kind of cosmic event.”",
+        "Despite the unusually low velocity (approximately 1,900 miles per second compared with the typical 6,200 miles per second), the chemical composition of the debris confirmed that the researchers were observing a supernova powered by nuclear fusion."
       ],
       "external": true,
-      "order": 8
+      "order": 13
     },
     {
       "id": "nasa-curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-sea",
@@ -362,7 +545,7 @@
         "This rover and its aerial sidekick were assigned to study the geology of Mars and seek signs of ancient microbial…"
       ],
       "external": true,
-      "order": 9
+      "order": 14
     },
     {
       "id": "nasa-news-curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-sea",
@@ -396,118 +579,7 @@
         "This rover and its aerial sidekick were assigned to study the geology of Mars and seek signs of ancient microbial…"
       ],
       "external": true,
-      "order": 10
-    },
-    {
-      "id": "scitechdaily-a-20-year-scientific-assumption-falls-as-mit-unlocks-new-c",
-      "title": "A 20-Year Scientific Assumption Falls as MIT Unlocks New Crystal Structures",
-      "dek": "MIT researchers have discovered a surprising new way to build advanced materials by doing the exact opposite of what scientists have believed for decades.",
-      "category": "科技",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-24",
-      "publishedAt": "2026-12-23T21:33:10.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/a-20-year-scientific-assumption-falls-as-mit-unlocks-new-crystal-structures/"
-      },
-      "cover": "orbit",
-      "accent": "lilac",
-      "paragraphs": [
-        "MIT researchers have discovered a surprising new way to build advanced materials by doing the exact opposite of what scientists have believed for decades.",
-        "MIT researchers have discovered a surprising new way to assemble nanoparticles into advanced materials, challenging a design principle that has guided the field for roughly 20 years. Instead of relying on stiff molecular connections to hold particles in carefully controlled arrangements, the scientists found that extremely flexible connectors can produce entirely new structures.",
-        "The breakthrough could make it easier to design materials with precisely tailored properties for applications in electronics, medicine, energy, and other technologies.",
-        "Nanoparticles are exceptionally small particles whose size and shape can be adjusted to influence how they behave. Scientists already use them in areas ranging from drug delivery to energy storage, but combining them into larger, organized structures has remained a major challenge.",
-        "One of the biggest obstacles is controlling how many neighboring particles each nanoparticle connects with and the directions those connections take. Previous methods have involved changing the shapes of the particles or carefully positioning rigid molecular links between them. Although these techniques can produce organized structures, they restrict the arrangements that are possible and can be difficult to scale up.",
-        "The MIT-led team developed a different strategy. Their method uses highly flexible connector molecules that bend and rearrange in response to nearby particles, helping determine how tightly nanoparticles pack together. In research reported in Nature Materials , the scientists demonstrated that adjusting molecular flexibility and electrical charges can control the resulting structures and produce previously unseen nanoparticle arrangements.",
-        "The approach could eventually support the development of customizable materials for photonics, which involves technologies that generate, control, or detect light, as well as chemical catalysis, medicine, agriculture, and other fields.",
-        "“People are interested in nanoparticle superlattices because of the promise of building designer materials where you have more say in what types of structures they can actually build into,” says Rob Macfarlane, the Richard P. Simmons (1953) Professor in Metallurgy in MIT’s Department of Materials Science and Engineering. “This is a new approach in nanoparticle assembly that hasn’t been investigated before. It’s exciting to have a new tool that is so counterintuitive. It’s the exact opposite of what the dogma has been for 20 years: that you need to make connector ligands rigid, and any deviation causes assembly to fail. We showed if you just crank it all the way to the opposite extreme, it works just as well.”",
-        "The research team also includes MIT PhD candidate Nicholas Sbalbi, University of Delaware doctoral student Stephen Kronenberger, MIT undergraduate Hana Shinzawa, Matthew Ye PhD ’26, and former University of Delaware professor Arthi Jayaraman.",
-        "The discovery builds on a central principle of materials science: The way a material’s components are arranged determines how that material behaves. Even when two materials contain the same basic ingredients, differences in their internal structures can produce very different properties.",
-        "“That means if you know what your building blocks are and how they’re arranged, you can explain what properties materials have,” Macfarlane says. “Controlling that is how you make materials that have new properties.”",
-        "Nanoparticles are particularly appealing building blocks because researchers can adjust their dimensions, shapes, and chemical characteristics. Individual nanoparticles are already used in drug delivery, energy storage, computing, and sensing. However, organizing large numbers of these particles into structures with specific properties is much harder than working with the particles individually.",
-        "A major difficulty is that nanoparticles often cluster into tightly packed arrangements. While these dense structures can be useful, they limit the range of patterns and properties that researchers can create.",
-        "Scientists have traditionally relied on two main strategies to influence how nanoparticles assemble."
-      ],
-      "external": true,
-      "order": 11
-    },
-    {
-      "id": "scitechdaily-dinosaurs-519-foot-trail-reveals-secrets-hidden-for-110-mi",
-      "title": "Dinosaur’s 519-Foot Trail Reveals Secrets Hidden for 110 Million Years",
-      "dek": "An Australian paleontologist has used freely available tourist maps to investigate the movements of a dinosaur that lived 110 million years ago.",
-      "category": "校园",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-24",
-      "publishedAt": "2026-12-23T20:22:34.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/dinosaurs-519-foot-trail-reveals-secrets-hidden-for-110-million-years/"
-      },
-      "cover": "leaf",
-      "accent": "green",
-      "paragraphs": [
-        "An Australian paleontologist has used freely available tourist maps to investigate the movements of a dinosaur that lived 110 million years ago.",
-        "A young meat-eating dinosaur walked across what is now Texas 110 million years ago, leaving behind a 158-meter (519-foot) trail of footprints. An Australian paleontologist has now reconstructed the animal’s movements using freely available tourist maps, without ever visiting the site.",
-        "The Lone Ranger trackway is the longest documented trail of dinosaur footprints in Dinosaur Valley State Park. Its analysis by Dr. Anthony Romilio of the University of Queensland’s Dinosaur Lab has revealed changes in the dinosaur’s walking pattern that could easily have been overlooked in a shorter trackway.",
-        "The footprints are thought to belong to a juvenile Acrocanthosaurus atokensis , a large predatory dinosaur. The young animal had an estimated hip height of 1. 42 meters (4. 7 feet), compared with approximately 4 meters (13 feet) in adulthood.",
-        "The dinosaur followed a nearly straight path while frequently making small directional adjustments. Its stride length varied from 0. 71 to 2. 60 meters (2. 3 to 8. 5 feet), with estimated walking speeds of about 1 to 8 km/h (0. 6 to 5 mph). There was no evidence that it broke into a run.",
-        "Step-by-step analysis of the Lone Ranger trackway, Dinosaur Valley State Park, Texas, USA Credit: Dr Anthony Romilio",
-        "Romilio identified an asymmetry in the dinosaur’s gait along a 26-meter (85-foot) section of the trackway. Steps from left to right were approximately 11 centimeters (4 inches) longer than those from right to left.",
-        "“This pattern is sometimes read as a limp, but the difference wasn’t seen in the first 110 meters,” he said.",
-        "“Had we only examined a short section of the track we might have reached a different conclusion about how this animal walked.",
-        "“Not every trackway will reveal an injury or a change in gait, but we can’t know what information it holds until we test for it.”",
-        "Rather than examining the fossilized footprints in person, Romilio analyzed digital maps produced by the Texas Parks and Wildlife Department. Designed to guide park visitors, the maps were based on scientific documentation collected in 2008 and 2009.",
-        "“The maps were made to help visitors find dinosaur footprints, but are detailed and accurate enough to support serious research,” Dr. Romilio said.",
-        "“I didn’t need to set foot in Texas or even the same hemisphere to get insights into these few moments in the life of a dinosaur.”",
-        "An analysis of the Lone Ranger trackway in the Dinosaur Valley State Park, USA. Credit: Dr Anthony Romilio"
-      ],
-      "external": true,
-      "order": 12
-    },
-    {
-      "id": "scitechdaily-forever-chemicals-may-affect-liver-cancer-risk-differently",
-      "title": "Forever Chemicals May Affect Liver Cancer Risk Differently in Men and Women",
-      "dek": "Emerging research on PFAS exposure reveals unexpected differences in liver cancer risk between men and women.",
-      "category": "健康",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-24",
-      "publishedAt": "2026-12-23T17:18:26.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/forever-chemicals-may-affect-liver-cancer-risk-differently-in-men-and-women/"
-      },
-      "cover": "flower",
-      "accent": "pink",
-      "paragraphs": [
-        "Emerging research on PFAS exposure reveals unexpected differences in liver cancer risk between men and women.",
-        "Some studies have detected elevated concentrations of persistent industrial chemicals in people with liver cancer, but evidence linking exposure to cancer risk remains inconsistent.",
-        "A review published in Hepatobiliary & Pancreatic Diseases International examines how per- and polyfluoroalkyl substances (PFASs) may contribute to hepatocellular carcinoma (HCC), which accounts for 75% to 85% of primary liver cancers.",
-        "Strong carbon-fluorine bonds make PFASs resistant to degradation and useful in nonstick cookware, waterproof fabrics, and firefighting foams. Human exposure occurs through contaminated drinking water, food packaging, and occupational activities.",
-        "Blood serum concentrations of perfluorooctanoic acid (PFOA) and perfluorooctane sulfonic acid (PFOS) typically range from 0. 5 to 10 ng/mL in the general population but can exceed 50 ng/mL among highly exposed individuals.",
-        "Several clinical studies have detected higher PFAS concentrations in patients with HCC than in individuals without the disease. However, an analysis of 12 prospective cohorts found no significant association between overall PFAS exposure and liver cancer incidence in some populations.",
-        "Higher PFOA concentrations were associated with increased HCC risk in men but lower risk in women. Hormonal differences could partly explain these opposing associations, although further investigation is needed.",
-        "Laboratory experiments suggest that PFASs disrupt fat and bile acid metabolism, trigger oxidative stress, and promote chronic inflammation. These effects may accelerate metabolic dysfunction-associated steatotic liver disease (MASLD), an established risk factor for HCC. Earlier research used the terms “nonalcoholic fatty liver disease” or “NAFLD.”",
-        "Experimental studies also implicate peroxisome proliferator-activated receptor alpha (PPARα), a protein involved in regulating fat metabolism, and other signaling pathways that control cellular growth and survival.",
-        "PFASs may also alter gene regulation and inhibit necroptosis, a regulated form of cell death, potentially allowing cancerous cells to survive and multiply.",
-        "Shorter-chain PFAS alternatives may accumulate less readily in the body but remain widespread in water systems. Evidence linking these compounds to human liver cancer remains limited, as does research on chemical mixtures and immune responses.",
-        "As the authors explain, “the dose-response relationship of PFASs remains poorly characterized, particularly at environmentally relevant concentrations.”",
-        "The researchers call for long-term population studies and experiments using realistic exposure levels to clarify cancer risks, improve exposure prevention, and assess the potential benefits of targeted health monitoring.",
-        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News ."
-      ],
-      "external": true,
-      "order": 13
+      "order": 15
     },
     {
       "id": "nasa-nasas-moonfall-lunar-drones-taking-shape-at-jpl",
@@ -540,7 +612,7 @@
         "The MoonFall drones also will carry several science instruments. The Neutron Spectrometer System will help locate ice under the surface by detecting the abundance of hydrogen, while the Linear Energy Transfer Spectrometer II will monitor the radiation environment to collect data to help keep future astronauts safe. The Laser Retroflector Array will be used for navigation, precisely locating the drones, and potential geophysical experiments."
       ],
       "external": true,
-      "order": 14
+      "order": 16
     },
     {
       "id": "nasa-news-nasas-moonfall-lunar-drones-taking-shape-at-jpl",
@@ -573,42 +645,7 @@
         "The MoonFall drones also will carry several science instruments. The Neutron Spectrometer System will help locate ice under the surface by detecting the abundance of hydrogen, while the Linear Energy Transfer Spectrometer II will monitor the radiation environment to collect data to help keep future astronauts safe. The Laser Retroflector Array will be used for navigation, precisely locating the drones, and potential geophysical experiments."
       ],
       "external": true,
-      "order": 15
-    },
-    {
-      "id": "scitechdaily-depression-may-make-the-brain-age-faster-scientists-find",
-      "title": "Depression May Make the Brain Age Faster, Scientists Find",
-      "dek": "Scientists have uncovered a link between brain aging, cognitive difficulties, and antidepressant response that could help reveal distinct biological subtypes of depression.",
-      "category": "健康",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-24",
-      "publishedAt": "2026-12-23T16:07:31.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/depression-may-make-the-brain-age-faster-scientists-find/"
-      },
-      "cover": "flower",
-      "accent": "pink",
-      "paragraphs": [
-        "Scientists have uncovered a link between brain aging, cognitive difficulties, and antidepressant response that could help reveal distinct biological subtypes of depression.",
-        "People with major depression tend to have brains that appear biologically older than their actual age, but the extent of this difference varies considerably among individuals. New research suggests that accelerated brain aging is particularly pronounced in people who experience cognitive difficulties and respond poorly to antidepressants.",
-        "The study, published in Biological Psychiatry by Elsevier, found that people with major depressive disorder (MDD) had an estimated brain age approximately two years older, relative to their actual age, than people with no history of depression. The difference was greater than previous analyses had suggested.",
-        "The researchers found that the disparity in brain aging became increasingly pronounced from the mid-30s onward, with the largest differences observed among older adults. However, because the study compared individuals of different ages rather than tracking changes within individuals over time, it cannot establish how quickly depression causes the brain to age.",
-        "Previous investigations into depression and brain aging have included relatively few older adults. To address this limitation, researchers analyzed brain scans from 1,290 participants across 11 international research sites belonging to the COORDINATE-MDD consortium. Half were experiencing an episode of major depression and were not taking psychiatric medications when scanned, while the other half had no history of depression. The study included a substantial number of adults over age 65.",
-        "The team used machine learning to estimate the biological age of each participant’s brain based on the structure and volume of different brain regions. Comparing these estimates with participants’ actual ages allowed researchers to quantify the difference (corrected brain age gap; cBAG).",
-        "Major depression affects more than 250 million people worldwide, yet its underlying neurobiology remains poorly understood. The association between greater brain age gaps, cognitive impairment, and poorer antidepressant response suggests that structural brain changes may be more pronounced in certain biological subtypes of the disorder.",
-        "“The most intriguing and novel finding of our study is that the brain age gap is not uniform across individuals with depression,” says lead investigator Benicio N. Frey, MD, PhD, Professor in the Department of Psychiatry and Behavioural Neurosciences at McMaster University and researcher at St Joseph’s Healthcare Hamilton in Canada. “These results encourage future longitudinal investigation on interventions that can block and hopefully normalize the impact of depression on brain structure, particularly in a subgroup of individuals with depression who have a history of cognitive impairment and worse antidepressant response.”",
-        "The findings raise questions about whether depression may involve progressive changes in brain structure in some patients, even though the disorder is generally characterized by recurring episodes. Identifying individuals vulnerable to such changes could eventually inform more targeted treatments and long-term clinical care.",
-        "John Krystal, MD, Editor of Biological Psychiatry , comments, “Major depression is typically viewed as an episodic rather than a progressive disorder. However, the evidence that it may be progressive in a subgroup of patients may help to explain the emergence of treatment-resistant symptoms and cognitive impairments across episodes of depression. These data focus our attention on the particular biology and clinical needs of this group of patients, which may lead us to new treatments.”",
-        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
-        "EVERYONE NEEDS SALVATION HERE ARE THE WORDS OF SALVATION PLEASE FORGIVE ME JESUS IM A SINNER COME INTO MY HEART AND SAVE ME FROM MY SIN I NO THAT YOU ARE THE SAVIOR AND I NO THAT YOU DIED FOR ME ON CALVARY AND I NO THAT GOD RAISE YOU FROM THE DEAD AND YOU ARE ALIVE AND I THANKYOU FOR YOUR SALVATION IN JESUS HOLY NAME AMEN AND ITS IMPORTANT TO ALWAYS ASK FOR FORGIVENESS EVERY NIGHT AND HOPE SOMEONE GETS SAVED ITS IMPORTANT"
-      ],
-      "external": true,
-      "order": 16
+      "order": 17
     },
     {
       "id": "nasa-nasas-curiosity-mars-rover-becomes-longest-operating-surfa",
@@ -645,7 +682,7 @@
         "Life and Habitability Determine the astrobiological potential of Mars and the processes that govern the preservation of organic and physical…"
       ],
       "external": true,
-      "order": 17
+      "order": 18
     },
     {
       "id": "nasa-news-nasas-curiosity-mars-rover-becomes-longest-operating-surfa",
@@ -680,43 +717,6 @@
         "This rover and its aerial sidekick were assigned to study the geology of Mars and seek signs of ancient microbial…",
         "NASA’s SkyFall mission to Mars, building on the success of the Ingenuity helicopter, will send a trio of aircraft to…",
         "Life and Habitability Determine the astrobiological potential of Mars and the processes that govern the preservation of organic and physical…"
-      ],
-      "external": true,
-      "order": 18
-    },
-    {
-      "id": "scitechdaily-scientists-break-a-longstanding-barrier-in-quantum-sensing",
-      "title": "Scientists Break a Longstanding Barrier in Quantum Sensing",
-      "dek": "Scientists have developed a quantum sensor that operates directly on the surface of a material, overcoming a longstanding barrier to nanoscale measurements. ",
-      "category": "校园",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-23",
-      "publishedAt": "2026-12-23T12:54:54.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/scientists-break-a-longstanding-barrier-in-quantum-sensing/"
-      },
-      "cover": "leaf",
-      "accent": "green",
-      "paragraphs": [
-        "Scientists have developed a quantum sensor that operates directly on the surface of a material, overcoming a longstanding barrier to nanoscale measurements. Unlike conventional sensors that require a protective crystal, the new device uses organic molecules supported by an ultrathin material.",
-        "Researchers at the University of Chicago Pritzker School of Molecular Engineering (UChicago PME) and Northwestern University demonstrated that their molecular qubits can detect nearby nuclear and electron spins while retaining quantum information for about as long as leading qubits embedded just beneath crystal surfaces.",
-        "“Our research shows for the first time that optically addressable molecular qubits can operate on a surface without the need for a three-dimensional host crystal,” said Peter Maurer, associate professor of molecular engineering and co-senior author of the study, published in Nature Nanotechnology .",
-        "Many quantum sensors rely on spin qubits, which behave like microscopic magnets whose quantum states can be measured using laser light. A prominent example is the nitrogen-vacancy (NV) center, an atomic defect in diamond. However, the surrounding crystal limits how close these sensors can get to their targets.",
-        "“All the existing spin qubits are in crystal hosts, and the best you can do is put them as close to the surface as possible,” said Tian-Xing Zheng, a former UChicago PME PhD student and co-first author. “But you can never put them on the surface, because the host material is protecting, or defining, the qubit itself.”",
-        "“The signals that you measure with qubit sensors decrease rapidly with distance,” said co-first author M. Iqbal Bakti Utama, a former postdoctoral fellow at Northwestern. “So it’s really important to bring the qubit as close as possible to the sample or the analytes.”",
-        "The researchers deposited pentacene, a small organic molecule with established quantum properties, onto hexagonal boron nitride (hBN). The molecules assembled into upright formations resembling rows of dominoes. Microscopic defects appeared to encourage this arrangement, and deliberately introducing more defects increased the number of functioning qubits.",
-        "“The interdisciplinary collaboration between molecular engineering and materials science was essential to achieving our surface-scaffolded molecular qubit,” said co-senior author Mark Hersam, a professor of materials science and engineering at Northwestern.",
-        "By replacing hydrogen atoms in pentacene with deuterium, a heavier hydrogen isotope, and applying specialized pulse sequences to suppress noise, the researchers achieved a quantum coherence time of 214 microseconds at cryogenic temperatures. This rivals the performance of nitrogen-vacancy centers closest to diamond surfaces. The molecular qubits also functioned at room temperature, although for shorter periods.",
-        "“That’s why the system is interesting,” Zheng said. “It’s not even that it’s close to the surface and achieving this coherence. It’s right on the surface.”",
-        "Surface molecular qubits could eventually reveal nanoscale structures that emerge when two-dimensional materials are stacked and twisted. They could also be incorporated into scanning microscopes to improve the resolution of biological imaging.",
-        "“Hexagonal boron nitride is an extremely versatile substrate that has been integrated into many different device architectures,” Maurer said. “Being now able to connect a molecular qubit with this host opens up a new class of applications.”",
-        "The researchers now aim to control the arrangement of pentacene molecules and explore other combinations of organic molecules and two-dimensional materials.",
-        "The work was supported by the Center for Molecular Quantum Transduction (CMQT), a U. S. Department of Energy Energy Frontier Research Center; the sensing work was part of the National Science Foundation’s QuBBE Quantum Leap Challenge Institute."
       ],
       "external": true,
       "order": 19
