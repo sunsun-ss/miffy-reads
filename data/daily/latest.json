@@ -1,23 +1,97 @@
 {
-  "generatedAt": "2026-12-25T22:31:51.902Z",
-  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T21:27:02.528Z",
+  "date": "2026-12-27",
   "failedSources": [],
   "articles": [
     {
-      "id": "phys-fossils-reveal-a-tiny-hoofed-mammal-that-roamed-india-mill",
-      "title": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago",
+      "id": "phys-brazil-swelters-under-intense-christmas-day-heat-wave",
+      "title": "Brazil swelters under intense Christmas Day heat wave",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "环境",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-26T21:10:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-brazil-swelters-intense-christmas-day.html"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "A Christmas Day heat wave pushed temperatures to 36. 7°C in Rio de Janeiro and 36. 6°C in São Paulo, the latter a Christmas record. In Rio, 4,086 people were treated for possibly heat-related complications since the heat wave began, 31% more than expected. Several major cities issued heat alerts.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Residents of Brazil's major cities celebrated Christmas on Friday by visiting beaches and seeking to cool off amid a heat wave that has prompted authorities to issue public health warnings.",
+        "In Rio de Janeiro, temperatures reached 36. 7C (98F) at midday, according to the National Institute of Meteorology (Inmet). The city was under its highest heat alert for a third day.",
+        "Since Saturday, when the heat wave began, 4,086 people have been treated for complications \"possibly related to the heat,\" Rio de Janeiro's health department told AFP.",
+        "The figure is 31% higher than the department had expected for the period.",
+        "City authorities set up dozens of cooling stations offering shade and drinking water. They also urged residents to avoid direct exposure to the sun."
+      ],
+      "external": true,
+      "order": 0
+    },
+    {
+      "id": "phys-el-nin-o-linked-flooding-landslides-kill-17-in-ecuador",
+      "title": "El Niño–linked flooding, landslides kill 17 in Ecuador",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "环境",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-26T20:52:43.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html"
+      },
+      "cover": "wave",
+      "accent": "blue",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Torrential rains linked to El Niño triggered floods and landslides in northwestern Ecuador, killing at least 17 people in Esmeraldas and Atacames. Flooding displaced families, blocked roads, and forced Ecuador’s largest oil refinery to suspend operations. El Niño–linked rains also caused deadly flooding and landslides in Peru and Paraguay.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Powerful floods and landslides have killed at least 17 people in Ecuador, government officials said Friday, after torrential rains linked to the El Niño weather phenomenon.",
+        "Landslides swept away homes and buried people in Ecuador's northwestern coastal region of Esmeraldas, where rescue teams have been dispatched.",
+        "Residents were seen searching through rubble and wading through waist-deep mud and water in images posted on social media.",
+        "\"With deep sorrow, I report that 17 people have died as a result of landslides caused by heavy rains in the cantons of Esmeraldas and Atacames,\" Infrastructure and Technology Minister Roberto Luque said on X.",
+        "Luque said first-response teams will remain active in the region \"in order to address the emergency, provide humanitarian assistance and restore affected infrastructure.\""
+      ],
+      "external": true,
+      "order": 1
+    },
+    {
+      "id": "phys-astronauts-to-take-second-spacewalk-to-replace-iss-cooling",
+      "title": "Astronauts to take second spacewalk to replace ISS cooling pump",
       "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
       "category": "科学",
       "tags": [
         "Phys.org"
       ],
-      "date": "2026-12-26",
-      "publishedAt": "2026-12-25T20:20:01.000Z",
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-26T20:52:03.000Z",
       "source": {
         "name": "Phys.org",
         "license": "Free daily science news",
         "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-fossils-reveal-tiny-hoofed-mammal.html"
+        "url": "https://phys.org/news/2026-12-astronauts-spacewalk-iss-cooling.html"
       },
       "cover": "orbit",
       "accent": "lilac",
@@ -29,69 +103,32 @@
         "Phys. org can't send alerts until you allow them in your browser.",
         "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
         "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Eocene jaw fossils from northwestern India identify Lilliputia gujjarorum, an early even-toed mammal estimated to weigh 300–500 g, making it one of the smallest known artiodactyls. Dental comparisons place it near the base of the artiodactyl evolutionary tree, closer to some European and North American forms than to other Asian species.",
+        "Two astronauts will conduct a second spacewalk to replace a failed pump in one of the International Space Station’s two external cooling loops. They will attempt to disconnect the remaining ammonia lines and install a spare pump. The second loop is operating normally, and the crew is safe.",
         "This summary was automatically generated using AI. Full disclaimer",
-        "Deer, pigs, cattle and various other hoofed animals belong to a group of mammals called artiodactyls. While most living artiodactyls are medium-sized or large animals, some of their extinct relatives were exceptionally small.",
-        "Researchers at the Royal Belgian Institute of Natural Sciences, HNB Garhwal University and other institutions recently identified a new, exceptionally small artiodactyl species by studying jaw fossils from the Subathu Formation in northwestern India. The species, dubbed Lilliputia gujjarorum and estimated to weigh just 300–500 g (11–18 ounces), was reported in a paper published in Proceedings of the Royal Society B: Biological Sciences .",
-        "\"This study is part of our long-standing research into the early evolution of artiodactyls (the group of even-toed mammals that includes pigs, deer, camels, hippos and whales),\" Romain Weppe, first author of the paper, told Phys. org. \"For many years, this research has been made possible through a close collaboration between the Royal Belgian Institute of Natural Sciences (RBINS) and Hemvati Nandan Bahuguna Garhwal University (HNBGU), focusing on the exceptionally rich fossil deposits of the Indian Himalayas, in Kashmir.\"",
-        "The many fossils discovered in the Indian Himalayas have been crucial to the understanding of artiodactyls and their early evolutionary history. In this region, paleontologists have uncovered some of the oldest known cetacean fossils, which helped shed light on how the ancestors of whales transitioned from terrestrial to aquatic lifestyles.",
-        "\"Against this background, the discovery of this new artiodactyl fossil was particularly exciting,\" said Weppe. \"Its exceptionally small size, combined with a distinctive set of dental characteristics, immediately caught our attention. Our main objectives were to describe this new species, investigate its evolutionary relationships with other early artiodactyls, and estimate its body mass.\""
+        "Two astronauts aboard the International Space Station will take a second spacewalk on Sunday to continue the replacement of a failed cooling pump on the orbiting laboratory.",
+        "Canadian Joshua Kutryk and NASA's Anil Menon will begin the spacewalk at 7:30 a. m. (12:30 p. m. GMT), the U. S. space agency said, to replace the pump in the external cooling loop, which shut down unexpectedly on Monday.",
+        "NASA has stressed that the seven-person crew aboard the ISS is safe and that a second external cooling loop, which helps regulate temperatures on board, is operating normally.",
+        "Sunday's spacewalk—dubbed U. S. spacewalk 103—follows a Christmas Eve sortie in which Kutryk and Menon successfully detached two of four fluid lines that carry ammonia from the failed pump module.",
+        "But the pair encountered a problem trying to disconnect one of the remaining lines because of a balky clamp, and after several hours Mission Control in Houston told them to move on to other tasks."
       ],
       "external": true,
-      "order": 0
+      "order": 2
     },
     {
-      "id": "scitechdaily-the-last-great-cosmic-firework-of-the-milky-way-may-have-l",
-      "title": "The Last Great Cosmic Firework of the Milky Way May Have Left Behind a Stunning Secret",
-      "dek": "Ancient star clusters have revealed compelling evidence of a dramatic event that reshaped the Milky Way some 11 billion years ago.",
-      "category": "校园",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-26",
-      "publishedAt": "2026-12-25T18:22:08.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/the-last-great-cosmic-firework-of-the-milky-way-may-have-left-behind-a-stunning-secret/"
-      },
-      "cover": "leaf",
-      "accent": "green",
-      "paragraphs": [
-        "Ancient star clusters have revealed compelling evidence of a dramatic event that reshaped the Milky Way some 11 billion years ago.",
-        "A collection of ancient star clusters near the center of the Milky Way has preserved evidence of one of the most violent episodes in our galaxy’s history. Astronomers have discovered that a collision with a smaller galaxy approximately 11 billion years ago triggered an intense burst of star formation that lasted only a few hundred million years.",
-        "The findings may also resolve a decades-old mystery surrounding Omega Centauri, the Milky Way’s largest and most massive globular cluster. Long suspected of being the surviving core of an ancient galaxy, the object may be a remnant of the very same collision.",
-        "The Milky Way assembled over billions of years by absorbing smaller galaxies. One of its most significant encounters involved a galaxy known as Gaia–Sausage–Enceladus (GSE). Although debris from this merger remains scattered throughout the Milky Way, direct evidence of its impact on star formation has proved difficult to establish.",
-        "In a study published in Monthly Notices of the Royal Astronomical Society , researchers combined stellar motion measurements from the Gaia satellite with information about the ages, chemical compositions, and orbits of ancient star clusters. Their analysis allowed them to determine when the two galaxies first passed close to one another with unprecedented precision.",
-        "“It has long been thought that a massive galactic merger would trigger a fantastic explosion of star formation, but now we have the first direct evidence that this happened in the Milky Way,” notes Matthew Orkney, a researcher at the Institute of Cosmos Sciences of the University of Barcelona (ICCUB) and the Institute for Space Studies of Catalonia (IEEC).",
-        "Much of the evidence comes from globular clusters, tightly packed, roughly spherical collections that can contain hundreds of thousands or even millions of stars. Many of these clusters formed during the early history of the universe, preserving information about the conditions under which galaxies developed.",
-        "The researchers identified a distinct population of globular clusters near the galactic center that formed within a remarkably narrow period approximately 11 billion years ago. The timing suggests that the passage of GSE through the Milky Way compressed enormous reservoirs of gas, creating conditions favorable for rapid star and cluster formation.",
-        "The team named this population Tainá , a Tupí-Guaraní term meaning star or morning star . The precise age measurements distinguish this relatively brief episode from the generally elevated rates of star formation that characterized the early universe.",
-        "Unlike typical globular clusters, Omega Centauri contains multiple stellar populations with different chemical compositions. Its exceptional size, mass, and chemical diversity have fueled speculation that it is not an ordinary star cluster but the exposed nucleus of a galaxy stripped of its outer regions by the Milky Way.",
-        "“Omega Centauri’s origin has been a mystery and subject of debate for almost 40 years, but we think we might have cracked the code,” notes study leader Chervin Laporte, affiliated with the ICCUB, the IEEC, and the Paris Observatory (French National Centre for Scientific Research, CNRS).",
-        "The researchers discovered striking similarities between the ages and chemical characteristics of Omega Centauri’s stars and those of globular clusters associated with GSE. These findings support the hypothesis that Omega Centauri is the surviving central core of the galaxy, which was largely dismantled during its merger with the Milky Way.",
-        "A major challenge to reconstructing Omega Centauri’s history has been its retrograde orbit, which carries it around the Milky Way in the opposite direction to the galaxy’s rotation.",
-        "The researchers propose that the Milky Way’s central bar, an elongated, rotating concentration of stars, gradually altered the cluster’s trajectory through gravitational interactions. Gaia observations lend support to this explanation by revealing a trail of stars extending from the inner regions of the GSE debris toward Omega Centauri’s orbit."
-      ],
-      "external": true,
-      "order": 1
-    },
-    {
-      "id": "phys-ancient-bones-suggest-neanderthals-may-not-have-been-the-c",
-      "title": "Ancient bones suggest Neanderthals may not have been the cannibals we thought they were",
+      "id": "phys-antelope-skull-found-by-villager-30-years-ago-suggests-two",
+      "title": "Antelope skull found by villager 30 years ago suggests two extinct species were actually one",
       "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
       "category": "科学",
       "tags": [
         "Phys.org"
       ],
-      "date": "2026-12-26",
-      "publishedAt": "2026-12-25T17:20:01.000Z",
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-26T19:40:01.000Z",
       "source": {
         "name": "Phys.org",
         "license": "Free daily science news",
         "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-ancient-bones-neanderthals-cannibals-thought.html"
+        "url": "https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html"
       },
       "cover": "star",
       "accent": "blue",
@@ -103,109 +140,68 @@
         "Phys. org can't send alerts until you allow them in your browser.",
         "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
         "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "At Les Pradelles, Neanderthal long-bone fragments had more frequent cut marks than reindeer fragments, but lacked the lengthwise cuts linked to meat removal for drying. Evidence of marrow extraction was also less clear in Neanderthal bones. These differences suggest distinct processing goals; defleshing alone does not establish cannibalism.",
+        "A fossil skull from northern China likely represents one of the oldest known specimens of Spirocerus kiakhtensis. Differences previously used to distinguish S. peii may reflect variation between males and females of the same species. The fossil’s probable Early Pleistocene age suggests S. kiakhtensis coexisted with S. wongi.",
         "This summary was automatically generated using AI. Full disclaimer",
-        "Our Neanderthal cousins have a somewhat grim reputation for eating their own kind. While they may well have done so in some instances, the view of them as occasional cannibals could be due for a rethink following the findings of a new study published in the journal Science Advances .",
-        "Researchers led by Marie-Cécile Soulier of the French National Centre for Scientific Research (CNRS) have been picking over the bones of Neanderthals and reindeer recovered from an ancient hunting camp at Les Pradelles in southwestern France.",
-        "In particular, the team studied cut marks on 1,889 reindeer long-bone fragments recovered from a sediment layer dating back about 57,000 years. The researchers also examined 13 Neanderthal long-bone fragments recovered from several layers at the site. They recorded the number, length, location and orientation of the cut marks and examined how the bones were broken.",
-        "The idea was to see whether Neanderthals removed flesh from the bodies of their own kind in the same way they did from animals they hunted for food.",
-        "It turns out that the Neanderthals had quite different ways of removing flesh from the two species. For example, around one-fifth of the cut marks on the reindeer bones ran along their length, a pattern associated with removing large sections of muscle for meat drying. However, no single cut of this type appeared on the Neanderthal bones."
-      ],
-      "external": true,
-      "order": 2
-    },
-    {
-      "id": "phys-new-mouse-brain-map-offers-a-clearer-picture-of-how-mammal",
-      "title": "New mouse brain map offers a clearer picture of how mammalian brains are wired",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "健康",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-12-26",
-      "publishedAt": "2026-12-25T16:00:02.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html"
-      },
-      "cover": "flower",
-      "accent": "pink",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "An anatomical atlas of the mouse brain integrates single-neuron morphology and projections with connectivity between brain regions. It links cellular architecture to brain-wide circuitry without mapping every neuronal connection.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "Scientists have spent decades working to understand how billions of interconnected brain cells produce everything from movement and memory to thought and behavior. Now, an international team that includes George Mason University researchers in a leading role has taken a major step toward that goal.",
-        "The team produced the most comprehensive anatomical map to date of neuronal circuitry in the mouse brain, integrating information about individual nerve cells and the larger networks they form. The achievement is detailed in two papers published in Nature .",
-        "George Mason Distinguished University Professor Giorgio Ascoli, a faculty member in the Department of Bioengineering and director of the Center for Neural Informatics, Structures, and Plasticity, steered the international effort. Ascoli served as co-chair of the anatomy and connectivity working group within the National Institutes of Health's BRAIN Initiative Cell Census Network, or BICCN.",
-        "The collaboration brought together dozens of laboratories to study the brain at unprecedented levels of detail. Ascoli is the corresponding last author of both featured publications.",
-        "The research marks an important milestone in a scientific undertaking Ascoli compares to the Human Genome Project."
+        "In the summer of 1996, local villager Zhang Yongsheng was digging for sand near his home in Dazhai village in northern China to build his house when he came across a chunk of sand. When he broke it open, he discovered the remains of an extinct antelope known for its straight, corkscrew-like horns: Spirocerus kiakhtensis.",
+        "Now a new study published in Quaternary International has described the fossil. Not only may it be one of the oldest S. kiakhtensis fossils, but the study also suggests that two previously separate species may actually be one and the same, while another fossil species may have lived alongside it.",
+        "\"What surprised me most was that Spirocerus wongi and Spirocerus kiakhtensis appear to have coexisted in East and Northeast Asia over a very long period during the Pleistocene,\" said study co-author Qin-Qin Shi, a paleontologist at the Chinese Academy of Sciences.",
+        "When Zhang found the fossilized skull, he promptly reported it to the local museum, which quickly came to collect it. However, deciding on his reward took some discussion: \"The museum director at the time, Mr. Wang Taiming, eventually suggested giving him the equivalent of the price of a bag of flour, which was 60 Chinese yuan at the time,\" Shi said. Thirty years later, that same skull would overturn longstanding assumptions about the species it belonged to.",
+        "According to the study, researchers described the first Spirocerus fossil, S. kiakhtensis, from Russia in 1910. Since then, researchers have described two other species, S. peii and S. wongi, adding them to the list."
       ],
       "external": true,
       "order": 3
     },
     {
-      "id": "scitechdaily-quantum-physics-reveals-a-shortcut-to-breaking-chemical-bo",
-      "title": "Quantum Physics Reveals a Shortcut to Breaking Chemical Bonds",
-      "dek": "A theoretical study has uncovered a way to weaken chemical bonds by harnessing the quantum fluctuations of seemingly empty space.",
-      "category": "科学",
+      "id": "scitechdaily-feeding-cancer-cells-what-they-crave-could-be-their-undoin",
+      "title": "Feeding Cancer Cells What They Crave Could Be Their Undoing",
+      "dek": "Scientists are exploring whether feeding certain cancer cells more of a nutrient they depend on could cause them to collapse from within. ",
+      "category": "健康",
       "tags": [
         "SciTechDaily"
       ],
-      "date": "2026-12-25",
-      "publishedAt": "2026-12-25T15:02:24.000Z",
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-26T17:19:50.000Z",
       "source": {
         "name": "SciTechDaily",
         "license": "Free daily tech news",
         "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/quantum-physics-reveals-a-shortcut-to-breaking-chemical-bonds/"
+        "url": "https://scitechdaily.com/feeding-cancer-cells-what-they-crave-could-be-their-undoing/"
       },
-      "cover": "orbit",
-      "accent": "lilac",
+      "cover": "flower",
+      "accent": "pink",
       "paragraphs": [
-        "A theoretical study has uncovered a way to weaken chemical bonds by harnessing the quantum fluctuations of seemingly empty space.",
-        "Even in the apparent emptiness of a vacuum, quantum activity never entirely stops. Tiny fluctuations in electromagnetic fields occur naturally, and researchers have now found a way to harness them to break chemical bonds using considerably less energy than would normally be required.",
-        "The theoretical discovery suggests that controlling the environment surrounding a molecule could be as important as controlling the energy delivered to it. The research was led by Felipe Herrera, a professor at the University of Santiago and researcher at the Millennium Institute for Research in Optics (MIRO), and was published in Physical Review Letters under the title Enhancing Infrared-Laser Dissociation of Molecules with the Electromagnetic Vacuum .",
-        "Chemical bonds can be broken using infrared light, which excites molecular vibrations. Using computer simulations, the researchers found that this process becomes considerably more efficient when molecules are confined within specially designed structures called nanocavities.",
-        "These nanometer-scale structures enhance the interaction between molecules and the electromagnetic vacuum. Under specific confinement conditions, vacuum fluctuations modify molecular vibrations, reducing the energy an infrared laser must supply to break chemical bonds.",
-        "“We demonstrated that under conditions of electrodynamic confinement of a molecule inside a nanocavity, molecular vibrations are modified in such a way that chemical bonds become much easier to break, due to the interaction between molecules and vacuum fluctuations,” explains Felipe Herrera.",
-        "Nanocavities have been widely studied for their ability to manipulate light, but their potential to control chemical reactions remains relatively unexplored. Harnessing quantum effects within these structures could eventually offer a means of improving industrial processes while reducing energy consumption and chemical waste.",
-        "“In this work, we demonstrate for the first time how purely quantum effects, such as electromagnetic vacuum fluctuations, can be exploited to significantly stimulate the reactivity of small molecules of broad interest in chemistry. Examples include electrochemical carbon dioxide capture reactions and water electrolysis for hydrogen production,” Herrera adds.",
-        "The research took approximately two and a half years and relied on specialized molecular modeling and quantum physics calculations. Rather than conducting physical experiments, the scientists simulated how confined molecules interact with infrared radiation and electromagnetic vacuum fluctuations.",
-        "Herrera directed the theoretical development of the study, while Johan Triana, a researcher at Universidad Católica del Norte, led the numerical calculations and contributed to interpreting the results.",
-        "Although the proposed mechanism has yet to be experimentally demonstrated in this study, the findings establish a theoretical framework for using quantum fluctuations to control molecular reactivity, with potential applications in chemistry, energy technology, and nanotechnology.",
-        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
-        "Save my name, email, and website in this browser for the next time I comment.",
-        "Type above and press Enter to search. Press Esc to cancel."
+        "Scientists are exploring whether feeding certain cancer cells more of a nutrient they depend on could cause them to collapse from within. When some cancer cells run low on sugar, a nutrient that normally helps them survive can end up killing them. Researchers at Henan University in China have examined whether this weakness could offer a way to treat cancer while sparing healthy tissue, in a review published in Genes & Diseases .",
+        "Some tumor cells absorb large amounts of this nutrient, called cystine. To process it, they need a molecule known as NADPH, which they produce with the help of glucose, a type of sugar. When glucose becomes scarce, the cells can take in cystine faster than they can process it.",
+        "Harmful chemical bonds known as disulfide bonds can then accumulate and damage the actin cytoskeleton, a network of tiny fibers that gives each cell its shape and keeps its contents organized. Its collapse triggers disulfidptosis, a recently recognized form of cell death distinct from two others known as apoptosis and ferroptosis.",
+        "Researchers could deliberately trigger this collapse by restricting how much glucose cancer cells absorb or, under the right conditions, giving them more cystine. Interfering with the cells’ natural defenses against harmful disulfide bonds could have a similar effect.",
+        "Even within a single tumor, cells can carry different amounts of SLC7A11, the protein responsible for bringing cystine inside. This could leave some cells more vulnerable than others. Certain cells may also escape treatment by finding alternative ways to replenish their supply of NADPH.",
+        "Patterns of gene activity associated with disulfidptosis could eventually help doctors classify tumors, predict how the disease will progress, and identify patients most likely to benefit from treatment. Researchers would first need to define these patterns consistently and confirm their reliability in independent studies.",
+        "To protect healthy cells that rely on many of the same chemical processes, scientists could package drugs in tiny particles called nanocarriers. Concentrating the drugs inside tumors could improve their effectiveness while reducing exposure elsewhere in the body.",
+        "Researchers are also considering combining this approach with immunotherapy or other cancer treatments. Whether these strategies would be safe and effective in patients remains uncertain.",
+        "This work was supported by grants from the National Natural Science Foundation of China (No. 32570850), the Foundation of Science & Technology Department of Henan Province, China (No. 252102310338), the Natural Science Foundation of Education Department of Henan Province, China (No. 24B310001), the National College Students Innovation and Entrepreneurship Training Program, China (No. 202510475019), and Henan University School of Stomatology Research Grant for Young Scholar (China) (No. HUSSYS2024001).",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News ."
       ],
       "external": true,
       "order": 4
     },
     {
-      "id": "phys-two-intensely-star-forming-galaxies-confirmed-in-the-unive",
-      "title": "Two intensely star-forming galaxies confirmed in the universe's first billion years",
+      "id": "phys-people-give-up-money-for-a-chance-at-feedback-that-challen",
+      "title": "People give up money for a chance at feedback that challenges their self-image, study finds",
       "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
       "category": "科学",
       "tags": [
         "Phys.org"
       ],
-      "date": "2026-12-25",
-      "publishedAt": "2026-12-25T14:30:01.000Z",
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-26T17:00:01.000Z",
       "source": {
         "name": "Phys.org",
         "license": "Free daily science news",
         "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html"
+        "url": "https://phys.org/news/2026-12-people-money-chance-feedback-image.html"
       },
-      "cover": "bulb",
-      "accent": "yellow",
+      "cover": "star",
+      "accent": "blue",
       "paragraphs": [
         "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
         "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
@@ -214,68 +210,69 @@
         "Phys. org can't send alerts until you allow them in your browser.",
         "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
         "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Millimeter spectroscopy confirmed two dust-obscured galaxies within the universe’s first billion years, with estimated star formation rates of 1,000 and 2,300 solar masses per year. Without fresh gas, they would exhaust their reservoirs in 40–60 million years, consistent with being precursors of early massive quiescent galaxies.",
+        "Across six preregistered studies, participants often gave up money for a chance to retake questionnaires that challenged their self-image or to receive potentially challenging algorithmic feedback. The experiments did not establish whether participants accepted the feedback or revised their self-beliefs.",
         "This summary was automatically generated using AI. Full disclaimer",
-        "In a new study led by Shuowen Jin of the Institut d'Astrophysique Spatiale—Université Paris-Saclay, astronomers have confirmed two exceptionally luminous, dust-obscured galaxies from when the universe was less than a billion years old. The two galaxies, AzTECC63 and S2COS-84, are forming stars at exceptional rates of around 1,000 and 2,300 times the sun's mass every year, respectively. Their paper was posted to the arXiv preprint server on Nov. 22.",
-        "There is a class of galaxies called hyperluminous infrared galaxies, whose infrared brightness can exceed 10 trillion times the total output of the sun. They form stars at a furious rate. Despite their extreme luminosity, these galaxies are hard to detect because they are wrapped in thick dust, which absorbs the light from young stars and re-emits it as infrared. That's why they are very faint or sometimes impossible to see with ordinary visible-light telescopes.",
-        "Detecting them requires instruments that work at millimeter and submillimeter wavelengths because the universe's expansion stretches the infrared glow to longer wavelengths.",
-        "AzTECC63 was detected by the AzTEC camera mounted on the Atacama Submillimeter Telescope Experiment (ASTE), and S2COS-84 was detected in an 850-micrometer galaxy survey using the SCUBA-2 camera on the James Clerk Maxwell Telescope.",
-        "In this study, the team used data from millimeter-wavelength instruments such as the Atacama Large Millimeter/submillimeter Array (ALMA) and the Northern Extended Millimeter Array (NOEMA) to pin down their redshifts further."
+        "What people believe about themselves, also referred to as their self-image or self-concept, can greatly influence decisions and behavior. A rigid or unhelpful self-image has also been linked to various psychiatric and personality disorders, including depression, borderline personality disorder, narcissistic personality disorder and avoidant personality disorder.",
+        "Psychological theories suggest that people are highly motivated to maintain their existing beliefs about themselves or develop a more positive self-image. As a result, they often seek praise, feedback that confirms their beliefs or other information that is aligned with their self-image.",
+        "Sometimes, however, feedback that challenges one's self-image could also be valuable. For instance, it may provide learning opportunities, helping people to view aspects of themselves in a different light or discover new ones that they were not aware of.",
+        "Researchers at Ben-Gurion University of the Negev recently carried out a study investigating the extent to which people are motivated to seek information that may challenge their own self-image. The results of their experiments, published in Communications Psychology , suggest that many people are willing to forgo financial rewards to retake questionnaires that had challenged their self-perceptions or receive potentially challenging evaluations from algorithms.",
+        "\"To date, self-concept maintenance has been portrayed mainly as the result of self-verification and self-enhancement motivations,\" Aviv Mokady, Gideon E. Anholt and Niv Reggev wrote in their paper."
       ],
       "external": true,
       "order": 5
     },
     {
-      "id": "scitechdaily-cern-physicists-close-in-on-one-of-the-higgs-bosons-best-k",
-      "title": "CERN Physicists Close In on One of the Higgs Boson’s Best-Kept Secrets",
-      "dek": "An exceptionally rare Higgs boson decay is bringing CERN physicists closer to confirming a fundamental mechanism behind particle mass.",
-      "category": "科学",
+      "id": "scitechdaily-scientists-discover-cancer-linked-forever-chemical-in-ever",
+      "title": "Scientists Discover Cancer-Linked “Forever Chemical” in Everyday Bandages",
+      "dek": "Bandages already sold as “PFAS-free” are prompting researchers to question why manufacturers still use “forever chemicals” in such an everyday first aid product.",
+      "category": "环境",
       "tags": [
         "SciTechDaily"
       ],
-      "date": "2026-12-25",
-      "publishedAt": "2026-12-25T13:51:43.000Z",
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-26T16:08:05.000Z",
       "source": {
         "name": "SciTechDaily",
         "license": "Free daily tech news",
         "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/cern-physicists-close-in-on-one-of-the-higgs-bosons-best-kept-secrets/"
+        "url": "https://scitechdaily.com/scientists-discover-cancer-linked-forever-chemical-in-everyday-bandages/"
       },
-      "cover": "orbit",
-      "accent": "lilac",
+      "cover": "wave",
+      "accent": "blue",
       "paragraphs": [
-        "An exceptionally rare Higgs boson decay is bringing CERN physicists closer to confirming a fundamental mechanism behind particle mass.",
-        "Physicists at CERN’s Large Hadron Collider have uncovered their strongest evidence yet for an extraordinarily rare decay of the Higgs boson into two particles called muons. The ATLAS Collaboration achieved its most precise measurement of the process so far by combining the complete datasets from LHC Run-2 and Run-3 (collected between 2015-2018 and 2022-2026, respectively). The findings reached a statistical significance of 4. 3 standard deviations, bringing researchers closer to understanding how lighter fundamental particles acquire their mass.",
-        "Ever since the discovery of the Higgs boson in 2012, physicists working on the ATLAS experiment have sought to understand how this remarkable particle interacts with the other fundamental building blocks of nature. According to the Standard Model of particle physics, elementary matter particles known as fermions acquire their masses through interactions with the Higgs field. The strengths of these interactions are known as “Yukawa couplings.” Particles with greater mass interact more strongly with the field.",
-        "Researchers have already verified this relationship to a precision of approximately 10% for the heaviest fermions, which belong to the third generation of matter particles. These include the top quark, bottom quark, and tau lepton. However, investigating the corresponding interactions for lighter, second-generation fermions has proved considerably more difficult.",
-        "The transformation of a Higgs boson into two muons (H→μμ) provides physicists at the LHC with their best opportunity to measure the Yukawa coupling of a second-generation fermion. Muons are elementary particles similar to electrons but roughly 207 times more massive. According to the Brout–Englert–Higgs mechanism , the muon acquires its mass through its interaction with the Higgs field. Detecting and measuring this decay would therefore offer a direct and independent test of how second-generation particles acquire mass.",
-        "The challenge is that the process occurs extremely infrequently. The Standard Model predicts that just one in every 5,000 Higgs bosons will decay into a pair of muons. This corresponds to a branching fraction , or the probability of a particular decay occurring, of only 0. 02%.",
-        "The new analysis marks the first time the ATLAS Collaboration has used its complete LHC Run-3 dataset in a physics study. Within five months of the run’s conclusion, researchers had examined all 307 fb -1 of collision data collected during Run-3 in search of the elusive H→μμ decay. They supplemented these measurements with the entire Run-2 dataset, which contributed an additional 140 fb -1 of proton-proton collision data.",
-        "These figures describe integrated luminosity, a measure of the amount of collision data accumulated during an experiment. Greater integrated luminosity gives physicists more opportunities to detect exceptionally rare particle interactions.",
-        "Despite having access to this enormous collection of data, researchers faced a formidable challenge. They needed to identify a slight increase in the number of muon pairs with a combined invariant mass near 125 GeV, the mass of the Higgs boson.",
-        "The sought-after signal was hidden among vastly greater numbers of muon pairs generated by unrelated particle interactions. The main source of this background is a process called Drell–Yan production, in which a quark and an antiquark annihilate, producing a virtual photon or Z boson that subsequently decays into two muons. Such processes occur roughly a thousand times more frequently than the Higgs boson decay the researchers were attempting to detect.",
-        "To improve their ability to distinguish the rare decay from background events, the ATLAS team used advanced machine learning methods to divide selected collisions into 23 separate categories. The classifications reflected the mechanisms most likely to have produced the Higgs boson (for example, through gluon–gluon fusion or vector-boson fusion ).",
-        "The relative proportions of potential Higgs boson signals and background events varied across these categories. By analyzing the distribution of muon pair masses across all 23 categories simultaneously, the researchers increased their sensitivity to the exceptionally faint signal.",
-        "Accurately describing the background was equally important. Because the anticipated Higgs boson signal was so small, even minor inaccuracies in the predicted distribution of muon pair masses could create the appearance of a signal that did not actually exist or conceal a real one."
+        "Bandages already sold as “PFAS-free” are prompting researchers to question why manufacturers still use “forever chemicals” in such an everyday first aid product.",
+        "Researchers at the University of Notre Dame found a heavily restricted “forever chemical” in the part of a bandage that rests directly against a cut. In tests of 10 adhesive bandages, they detected perfluorooctanoic acid (PFOA) in 80 percent of the absorbent pads and 90 percent of the adhesive flaps.",
+        "PFOA belongs to a family of potentially toxic compounds known as perfluoroalkyl and polyfluoroalkyl substances, or PFAS. Exposure to PFOA can increase the risk of certain cancers , and the chemical is heavily restricted for use in U. S. manufacturing . PFOA alone accounted for 40 percent of all the PFAS researchers measured in the adhesive flaps.",
+        "“The presence of PFOA at high concentrations in these bandages is particularly concerning, as this compound is supposed to be largely phased out of global manufacturing,” said Esmee Belzer, lead author of the study and a graduate student in the Department of Chemistry and Biochemistry at Notre Dame. “PFOA is a known carcinogen, and its discovery here presents both a direct exposure route for the wearer and an indirect exposure route once the bandage is disposed of and enters the landfill.”",
+        "How much PFOA, if any, can pass from a bandage into the body through a wound remains unclear.",
+        "The 10 bandages came from a larger collection of 38 that Belzer and her colleagues examined for the study, published in Environmental Research Communications . Individual donors supplied fabric and plastic bandages from several brands and manufacturers, including printed designs for children, bandages made to match different skin tones, and products labeled “PFAS-free.”",
+        "Before testing for individual compounds, the researchers separated the absorbent pads from the adhesive flaps and measured the total fluorine in each part. Fluorine serves as a useful marker for PFAS, allowing scientists to screen products quickly. Detecting fluorine alone, however, cannot confirm the presence of PFAS.",
+        "All 38 bandages contained fluorine, with levels high enough in 34 percent of the samples to suggest that manufacturers had deliberately treated them with fluorinated compounds. The remaining two-thirds showed much lower levels, consistent with accidental exposure to PFAS during manufacturing. Bandages labeled “PFAS-free” had some of the lowest readings.",
+        "“This is another example of PFAS turning up unexpectedly in products we all use regularly, and in this case we identify a pretty clear route to human exposure through open wounds where bandages are used. But the good news is that we did observe some bandages labeled PFAS-free in stores as well, which means that there are alternatives available. This begs the question of why PFAS are still being used if they clearly are not essential for these bandages,” said Graham Peaslee, professor emeritus in the Department of Physics and Astronomy at Notre Dame, study co-author, and director of the research project.",
+        "The small sample size limited the researchers to identifying trends across groups of bandages. The study’s supporting information lists the brands, manufacturers, and countries of manufacture without linking individual test results to specific brands or manufacturers.",
+        "The researchers concluded that PFAS, including PFOA, are not “functionally necessary” in adhesive bandages and that their continued use poses an unnecessary risk to public health and the environment worldwide.",
+        "PFAS can accumulate in the bloodstream and have been linked to reproductive problems, low birth weight, thyroid disorders, high blood pressure, weakened immune systems, and some cancers. Their persistence in the environment also means that discarded products can contribute to groundwater contamination.",
+        "“I want this study to make the public more conscientious of the complete life cycle of the products they use, not just what the products do in the short term. But I firmly believe that it is not the consumer’s responsibility to research what products are best for their health or the environment. Industries should be held to higher standards that include considering their product’s end-of-life and their product’s impacts on global health,” Belzer said.",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News ."
       ],
       "external": true,
       "order": 6
     },
     {
-      "id": "phys-which-molecular-properties-allow-us-to-detect-smells-it-de",
-      "title": "Which molecular properties allow us to detect smells? It depends on the smell",
+      "id": "phys-computer-simulations-challenge-the-idea-that-the-womb-is-c",
+      "title": "Computer simulations challenge the idea that the womb is completely dark",
       "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
       "category": "科学",
       "tags": [
         "Phys.org"
       ],
-      "date": "2026-12-25",
-      "publishedAt": "2026-12-25T12:00:01.000Z",
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T15:00:01.000Z",
       "source": {
         "name": "Phys.org",
         "license": "Free daily science news",
         "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-molecular-properties.html"
+        "url": "https://phys.org/news/2026-12-simulations-idea-womb-dark.html"
       },
       "cover": "orbit",
       "accent": "lilac",
@@ -287,127 +284,201 @@
         "Phys. org can't send alerts until you allow them in your browser.",
         "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
         "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Structural, vibrational and electronic features best predicted different odor categories, while some odors were better predicted by a combination. Human olfactory receptor responses showed associations with different feature types, but these associations do not establish which properties receptors directly detect.",
+        "Computer simulations indicate that visible light can reach the womb, predominantly at red wavelengths (650–700 nm). Under simulated bright midday sunlight, illuminance reached 0. 138 lux with a bare abdomen and was much lower with a thin shirt. These estimates do not establish what a fetus can see.",
         "This summary was automatically generated using AI. Full disclaimer",
-        "Smells are registered in the brain when airborne molecules activate receptors in the nose and the brain interprets the resulting pattern of signals. But scientists have long debated which molecular properties translate into odor signals. According to a new study, published in Physical Review E , different categories of smells rely on different properties for detection—and some rely on a distinct combination of properties.",
-        "Scientists aren't sure whether receptors in the nose distinguish odor molecules mainly by shape, by how they vibrate, by electronic properties like electron arrangement or by a combination of those properties. Initially, it was thought that receptors distinguished odor molecules by shape. Consequently, most odor-prediction studies have focused on molecular structure, assuming molecules fit into certain receptors like puzzle pieces fitting together.",
-        "But structure alone never seemed to provide a complete picture of how smells are detected. The smells of some similarly shaped molecules are very different. Structural research also found that certain receptors have flexible binding pockets, complicating the idea that odor molecules fit like keys in rigid locks. Other experiments showed that one odor molecule can activate several receptors and that one receptor can respond to several molecules.",
-        "Later, researchers suggested that molecules may be distinguished by vibrational or electronic properties, but it wasn't yet clear how that worked either. The researchers involved in the new study say that when some odor molecules bind to an olfactory receptor that's selective for aldehydes, a reversible interaction integrates the bound molecule into the receptor's electronic environment, suggesting that electronic features may be important.",
-        "The study authors write, \"Understanding these molecular mechanisms is a technological challenge with profound implications. The development of artificial olfactory systems, commonly referred to as electronic noses , and bioinspired chemical sensors depends critically on elucidating how natural receptors encode and discriminate chemical information."
+        "The human womb may not be the completely dark environment we once assumed it to be. Given the layers of skin, fat and muscle that light must pass through to reach the womb, it was thought that very little, if any, would make it that far.",
+        "Now, Zac Isaac, Jacob Heerikhuisen and Vincent M. Reid at the University of Waikato in New Zealand have shed some new light on the subject, though not literally. They used computer simulations to model how much external light can penetrate the maternal abdomen and reach the womb.",
+        "The scientists wanted to understand better the extent to which external light might influence the development of the fetal visual system.",
+        "As the team details in their paper published in the Journal of the Royal Society Interface , they created a three-dimensional computer model of a pregnant woman's abdomen. This digital representation included skin, fat, muscle, the uterine wall and amniotic fluid. They also placed a virtual detector inside the amniotic fluid to record how much light reached the region where the fetus would be.",
+        "For their simulations, the researchers studied seven wavelengths of light spanning the visible spectrum, from violet light at 400 nanometers to red light at 700 nanometers. For each wavelength, they tracked the paths of around 1 billion packets of light, simulating how the light was absorbed and scattered as it traveled through the maternal tissues."
       ],
       "external": true,
       "order": 7
     },
     {
-      "id": "phys-expert-study-says-venezuelas-twin-quakes-may-have-killed-a",
-      "title": "Expert study says Venezuela's twin quakes may have killed almost 35,000",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "科学",
+      "id": "scitechdaily-archaeologists-uncover-2-600-year-old-phoenician-fortress-",
+      "title": "Archaeologists Uncover 2,600-Year-Old Phoenician Fortress Beneath Spanish Sand Dune",
+      "dek": "Archaeologists in Spain have uncovered remarkably well-preserved Phoenician fortifications that offer a rare glimpse into how an ancient Mediterranean trading city protected…",
+      "category": "文化",
       "tags": [
-        "Phys.org"
+        "SciTechDaily"
       ],
-      "date": "2026-12-25",
-      "publishedAt": "2026-12-25T11:40:02.000Z",
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T12:57:36.000Z",
       "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-expert-venezuela-twin-quakes.html"
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/archaeologists-uncover-2600-year-old-phoenician-fortress-beneath-spanish-sand-dune/"
       },
-      "cover": "orbit",
-      "accent": "lilac",
+      "cover": "cup",
+      "accent": "orange",
       "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "A model based on damage assessments of about 1,000 buildings and 5,000 simulations estimated 34,800 deaths from Venezuela’s twin earthquakes, compared with an official toll of 6,509. Estimates ranged from 27,000 to 40,000, with about two-thirds of deaths attributed to the collapse of residential buildings at least seven stories tall.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "The twin earthquakes that struck Venezuela in June may have killed nearly 35,000 people, about five times the official toll, consulting firm Anova, which examined 1,000 stricken buildings, told AFP on Thursday.",
-        "The back-to-back quakes, registering magnitudes of 7. 2 and 7. 5, caused devastation in the coastal state of La Guaira on June 24, reducing hundreds of buildings to rubble.",
-        "The last official death toll issued by the government of interim President Delcy Rodriguez on Aug. 42 counted 6,509 deaths.",
-        "The government never gave a figure for the number of missing, but local authorities in La Guaira estimated that thousands more were unaccounted for.",
-        "Anova, which produces quantitative studies based on statistical models, ran 5,000 simulations of the earthquakes to determine the most likely outcome."
+        "Archaeologists in Spain have uncovered remarkably well-preserved Phoenician fortifications that offer a rare glimpse into how an ancient Mediterranean trading city protected itself.",
+        "Two square towers buried for centuries beneath a sand dune in Spain may help archaeologists locate the main entrance to La Fonteta, an ancient Phoenician trading city.",
+        "Along roughly 90 meters (295 feet) of the city’s southeastern wall, archaeologists had found just one tower, built to reinforce a corner. In October, a team from the University of Alicante and the Guardamar del Segura Town Council uncovered a much shorter stretch of wall on the southwestern side of the city. Here, the two towers stand just 12. 48 meters (41 feet) apart.",
+        "Alberto Lorrio, professor of prehistory at the University of Alicante, suspects the towers may have stood so close together because of their proximity to the main gate. Their placement gives archaeologists new grounds to reconsider how the Phoenicians designed and defended the city’s entrances.",
+        "In the units the ancient builders used, the distance between the towers comes to exactly 24 cubits. Each of the solid, boxlike masonry compartments that make up the newly uncovered 52-meter (171-foot) stretch of wall measures eight cubits. The same eastern unit of measurement, equivalent to 52 centimeters (20. 5 inches), also appears in the dimensions of homes at La Fonteta.",
+        "The sand protected so much of the original stonework that parts of the wall still stand 2. 68 meters (nearly 9 feet) tall. Each square tower measures about 5 meters (16 feet) on a side, with sections surviving to a height of 2. 30 meters (7. 5 feet).",
+        "In places, the wall is as thick as the towers are wide. The builders reinforced a central section measuring 2. 40 to 3 meters across with a sloping outer face just over 70 centimeters wide at its base. On the inside, they added a vertical wall between 1. 35 and 2. 80 meters thick.",
+        "A sloping embankment, an outer wall of sun-dried adobe bricks, and three ditches provided additional layers of defense. Lorrio considers the scale and engineering of the fortifications among the most impressive examples from the Iberian Peninsula’s protohistory. Their preservation also gives archaeologists a rare opportunity to examine how Phoenician builders put the defenses together.",
+        "Some of the stones in the western tower may have belonged to a much older building. Its builders reused numerous carefully cut stone blocks, known as ashlars, that Lorrio believes could have come from an earlier monumental structure.",
+        "Beneath the wall and beyond it, archaeologists found evidence that people had lived in this part of La Fonteta during the eighth and seventh centuries BC. Radiocarbon dating places the city’s founding in the first half of the eighth century BC, well over a century before construction of the fortifications began around 600–590 BC.",
+        "The new defenses were part of a major transformation of La Fonteta. Residents modified them several times throughout the sixth century BC before abandoning the settlement around 530–525 BC.",
+        "During its time as a trading center, La Fonteta was the northernmost Phoenician settlement on the Mediterranean coast of the Iberian Peninsula. It occupied a strategic position along sea routes connecting the Phoenician settlements of the Andalusian coast, particularly the major center of Malaga, with Ibiza and the central Mediterranean.",
+        "Trade and metalworking fueled the city’s growth. Archaeologists have found evidence that residents processed iron, copper, lead, and a silver-bearing mineral called galena. Excavations have also yielded oil lamps, ostrich eggs, scarabs, ivory objects, numerous metal items, and Phoenician storage jars and tableware, many from the Malaga area.",
+        "Among the imports from the central and eastern Mediterranean, Lorrio singled out Greek and Italic amphorae and tableware associated with drinking wine. Archaeologists have found none of these goods in nearby Indigenous settlements. According to Lorrio, their distribution reflects both the reach of La Fonteta’s trading connections and the exclusive access its ruling elites enjoyed to certain luxury goods."
       ],
       "external": true,
       "order": 8
     },
     {
-      "id": "scitechdaily-scientists-develop-electric-gauze-that-heals-wounds-nearly",
-      "title": "Scientists Develop “Electric Gauze” That Heals Wounds Nearly Twice As Fast",
-      "dek": "An innovative fabric could transform everyday wound care by delivering therapeutic electrical pulses without batteries or external power sources.",
-      "category": "健康",
+      "id": "scitechdaily-ancient-red-mineral-reveals-a-hidden-secret-of-neanderthal",
+      "title": "Ancient Red Mineral Reveals a Hidden Secret of Neanderthal Survival",
+      "dek": "Traces of red ochre on ancient bone tools reveal a Neanderthal hide-working technique that may help explain the timing of Ice Age reindeer hunts.",
+      "category": "校园",
       "tags": [
         "SciTechDaily"
       ],
-      "date": "2026-12-25",
-      "publishedAt": "2026-12-25T10:17:52.000Z",
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T11:46:26.000Z",
       "source": {
         "name": "SciTechDaily",
         "license": "Free daily tech news",
         "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/scientists-develop-electric-gauze-that-heals-wounds-nearly-twice-as-fast/"
+        "url": "https://scitechdaily.com/ancient-red-mineral-reveals-a-hidden-secret-of-neanderthal-survival/"
       },
-      "cover": "flower",
-      "accent": "pink",
+      "cover": "leaf",
+      "accent": "green",
       "paragraphs": [
-        "An innovative fabric could transform everyday wound care by delivering therapeutic electrical pulses without batteries or external power sources.",
-        "A cotton-like gauze that turns body movement into gentle electrical pulses helped new skin cover wounds in about eight days in comparison tests. With standard cotton gauze, that took 14 days. The experimental dressing matched cotton in strength and absorbency and generated its own electrical stimulation as it flexed.",
-        "Engineers at the University of Wisconsin–Madison and their collaborators designed the disposable dressing to wrap around wounds like ordinary gauze. The team included Xudong Wang, a materials science and engineering professor at UW–Madison; Angela Gibson, an associate professor of surgery at UW–Madison; and Kristyn Masters, a biomedical engineering professor at the University of Colorado Denver | Anschutz. They reported the findings in Science Advances .",
-        "Burns, deep cuts, and surgical wounds can benefit from faster healing to reduce the risk of infection. Treatments such as laser therapy, negative pressure dressings, and cellular matrix coverings can help, though some require clinic visits or are used only for short periods. Cotton gauze remains inexpensive, comfortable, and easy to apply.",
-        "“Our motivation was to make something that can completely mimic or duplicate what cotton gauze gives the patient: comfort, breathability, and moisture management,” says Wang. “And we wanted to make it at a larger scale, so it can be wrapped around wounds like cotton gauze.”",
-        "The researchers started with poly(vinylidene fluoride), or PVDF, a biocompatible plastic that generates an electrical charge when bent, twisted, or stretched. They added one ingredient to link the polymer chains and make the material stronger and stretchier and another to help it absorb moisture. They spun the blend into fine yarn and wove it into thin gauze.",
-        "Depending on where the dressing sits, movements as subtle as breathing, a heartbeat, or blood flow can flex its fibers. Muscle contractions and limb movements can do the same. Each movement generates a small electrical pulse. Together, the pulses provide ongoing stimulation on the order of hundreds of millivolts, too subtle to feel and powered entirely by the body’s motion.",
-        "“We can control the intensity by how we weave the fibers together,” Wang says. “We can do simple orthogonal patterns or hexagonal patterns. We can also enhance control by wrapping multiple layers to multiply the output. This new material will offer a lot of flexibility.”",
-        "The team still needs to check how the gauze works alongside other wound therapies, including antibacterial treatments. Researchers are also looking for simpler ways to make the thread and exploring whether other biocompatible materials could work better. They say the inexpensive materials and compatibility with existing wound care routines could make the dressing practical to produce and use widely.",
-        "The woven dressing grew out of a collaboration that previously produced a plastic bandage with a nanogenerator that sped wound healing . “Making something that is accessible and patient-friendly is always our goal,” Wang says. “And I think that’s one milestone we achieved. I’m very happy to see that this idea really worked.”",
-        "This study was funded by the NIH/National Institute of Arthritis and Musculoskeletal and Skin Diseases.",
-        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
-        "Save my name, email, and website in this browser for the next time I comment.",
-        "Type above and press Enter to search. Press Esc to cancel."
+        "Traces of red ochre on ancient bone tools reveal a Neanderthal hide-working technique that may help explain the timing of Ice Age reindeer hunts.",
+        "Long before humans developed woven fabrics, animal hides were essential to survival in cold climates. Yet the techniques Neanderthals used to transform raw skins into durable materials have left few recognizable traces in the archaeological record.",
+        "Now, three horse rib tools dating back at least 51,000 years from Salzgitter-Lebenstedt in northern Germany have provided the first direct archaeological evidence that Neanderthals used red ochre to process animal hides, resolving part of a long-standing mystery surrounding one of humanity’s oldest mineral resources.",
+        "Archaeologists have found ochre, an iron-rich earth material, at Neanderthal sites dating back at least 250,000 years. Proposed uses have ranged from making adhesives and preparing hides to body painting and symbolic expression. Until now, researchers have largely relied on experiments and accounts of modern and recent hunter-gatherer cultures to support these interpretations.",
+        "Archaeologists recovered the ribs in 1952 alongside hundreds of flint artifacts and the remains of at least 86 butchered reindeer. Only recently did an international research team led by Professor Sabine Gaudzinski-Windheuser of Johannes Gutenberg University Mainz (JGU) recognize them as tools.",
+        "Gaudzinski-Windheuser works at JGU’s Institute of Ancient Studies and directs the MONREPOS Archaeological Research Center and Museum for Human Behavioral Evolution in Neuwied, an institution of the Leibniz-Zentrum für Archäologie (LEIZA) in Mainz, Germany. The team published its findings in Science Advances .",
+        "Despite the abundance of reindeer bones, Neanderthals chose ribs from horses, whose remains represent just eight animals at the site. They specifically selected ribs that did not connect directly to the breastbone. These tend to be longer and more curved, and the researchers suspect that the greater strength and flexibility of horse ribs made them particularly suitable for working animal hides.",
+        "Neanderthals used these tools, known as lissoirs , to smooth hides by repeatedly rubbing them under pressure. Under a microscope, the researchers identified rounded working edges, polished surfaces, and fine scratches consistent with prolonged contact with soft organic material. These marks differed from those produced by cutting, striking, or breaking bones.",
+        "All three tools carried reddish mineral residues along their working surfaces. The material had accumulated in small cracks, grooves, and exposed internal structures rather than forming an even coating across the bone.",
+        "At the MONREPOS/LEIZA laboratories and the Leibniz-Institut für Verbundwerkstoffe (IVW) in Kaiserslautern, Germany, the team used scanning electron microscopy and energy-dispersive X-ray spectroscopy to examine the residues and identify their chemical composition. They detected iron-rich material within protected microscopic structures on one of the tools.",
+        "The location of the residues, their relationship to the wear marks, and comparisons with other modified and unmodified bones from the site indicate that the material entered the bone during use.",
+        "“Taken together, these findings convincingly link the use of red ochre to the processing of animal hides,” said Gaudzinski-Windheuser. “Our current study demonstrates a direct connection between tools, their use-wear traces and ochre residues. Our discovery therefore represents an important advance in research on Neanderthal technology.”",
+        "“Our microscopic analyses allow us to reconstruct how these tools were handled and used. This brings us remarkably close to the everyday activities of people who lived so long ago,” said Dr. Jérôme Robitaille, a research associate in Gaudzinski-Windheuser’s team at MONREPOS who played a leading role in the study.",
+        "“Sometimes the smallest traces tell us the most about the past. A microscopic scratch or an ochre particle trapped in the bone surface can reveal actions that have remained invisible for tens of thousands of years.”"
       ],
       "external": true,
       "order": 9
     },
     {
-      "id": "scitechdaily-common-medications-like-benadryl-may-increase-your-risk-of",
-      "title": "Common Medications Like Benadryl May Increase Your Risk of a Dangerous Heart Condition",
-      "dek": "New research involving more than 10 million adults reveals a potential link between common medications and atrial fibrillation.",
-      "category": "健康",
+      "id": "scitechdaily-this-ancient-seaweed-survived-500-million-years-climate-ch",
+      "title": "This Ancient Seaweed Survived 500 Million Years. Climate Change May Be Its Greatest Test",
+      "dek": "An ancient seaweed that has endured dramatic geological transformations may now be unusually vulnerable to climate change.",
+      "category": "环境",
       "tags": [
         "SciTechDaily"
       ],
-      "date": "2026-12-25",
-      "publishedAt": "2026-12-25T09:06:53.000Z",
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T01:42:45.000Z",
       "source": {
         "name": "SciTechDaily",
         "license": "Free daily tech news",
         "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/common-medications-like-benadryl-may-increase-your-risk-of-a-dangerous-heart-condition/"
+        "url": "https://scitechdaily.com/this-ancient-seaweed-survived-500-million-years-climate-change-may-be-its-greatest-test/"
       },
-      "cover": "flower",
-      "accent": "pink",
+      "cover": "wave",
+      "accent": "blue",
       "paragraphs": [
-        "New research involving more than 10 million adults reveals a potential link between common medications and atrial fibrillation.",
-        "A major study involving more than 10. 5 million adults has linked high cumulative exposure to anticholinergic medications with a substantially increased risk of atrial fibrillation, the most common sustained heart rhythm disorder in adults.",
-        "Medications with anticholinergic properties include diphenhydramine (Benadryl) for allergies, dimenhydrinate (Dramamine) for motion sickness, oxybutynin for overactive bladder, amitriptyline for depression and nerve pain, and benztropine for Parkinson disease.",
-        "The study, published in CMAJ ( Canadian Medical Association Journal ), found that people with the highest levels of cumulative anticholinergic exposure had a 65% greater risk of developing atrial fibrillation than those with low exposure. The researchers examined the combined effects of these medications rather than the individual risks associated with specific drugs.",
-        "Researchers analyzed health insurance records from Taiwan’s National Health Insurance Research Database, which covers more than 99% of the country’s population. The study included adults aged 40 or older who were followed for an average of more than eight years.",
-        "Compared with people who had low cumulative anticholinergic exposure, those with medium and high exposure had a 6% and 23% higher risk of atrial fibrillation, respectively. However, the researchers considered the increase associated with medium exposure too small to be clinically meaningful. At very high exposure levels, the relative risk increased by 74% among women and 63% among men.",
-        "“Atrial fibrillation is more than an irregular heartbeat. It can allow blood to pool in the heart and form a clot. If a clot travels to the brain, it can cause a stroke, which may lead to disability or death,” says Dr. Sheng-Feng Sung of Chia-Yi Christian Hospital in Taiwan.",
-        "Anticholinergic drugs block the action of acetylcholine at certain receptors. This chemical messenger helps regulate numerous bodily functions, including heart activity, digestion, and bladder contractions. The combined effects of taking medications with these properties are known as the anticholinergic burden.",
-        "“[F]or many drugs, anticholinergic activity is not the primary intended therapeutic effect but is often an adverse effect, producing symptoms such as dry mouth, blurred vision, and constipation,” write Dr. Sung and coauthors.",
-        "Nearly 89% of study participants had received at least one prescription for a medication with anticholinergic activity during the five years preceding the study. Antihistamines and gastrointestinal medications were particularly common, with prescriptions recorded for 67. 8% and 65. 4% of participants, respectively.",
-        "One possible explanation involves the autonomic nervous system, which regulates involuntary functions such as heart rate. Medications with strong anticholinergic properties can suppress parasympathetic activity, potentially disrupting the electrical signals that maintain a regular heartbeat. However, further experimental research is needed to establish a direct link between these effects and the onset of atrial fibrillation.",
-        "Unlike many earlier studies, the researchers accounted for medication potency, dosage, and treatment duration. They recalculated each participant’s cumulative exposure every six months using prescription records from a rolling five-year period.",
-        "Previous research has associated anticholinergic exposure with dementia, pneumonia, acute cardiovascular events, and cardiac arrest.",
-        "“Our study extends the current evidence by demonstrating that cumulative anticholinergic exposure is also associated with an increased risk of atrial fibrillation,” the authors write."
+        "An ancient seaweed that has endured dramatic geological transformations may now be unusually vulnerable to climate change.",
+        "For roughly 500 million years, a lineage of red seaweed has survived shifting continents, changing oceans, and dramatic fluctuations in Earth’s climate. Yet despite its extraordinary evolutionary history and worldwide distribution, the genus Ahnfeltia contains just three recognized species, all of which look remarkably alike.",
+        "An international research team led by the University of East Anglia (UEA) in the UK and Sungkyunkwan University in South Korea has identified factors that may explain this prolonged evolutionary standstill. The findings also suggest that the characteristics that helped these seaweeds survive for hundreds of millions of years could leave them poorly equipped to withstand modern climate change.",
+        "By combining genetic analyses with reconstructions of ancient climates and continental movements, researchers investigated how Ahnfeltia achieved evolutionary stasis, a phenomenon in which organisms undergo remarkably little physical or ecological change over vast stretches of geological time.",
+        "The seaweeds exhibited unusually high genetic stability, even among populations that had been geographically separated for extended periods. The researchers attribute this limited diversification to low genetic variation and a persistent ecological niche. Ahnfeltia typically inhabits rocky coastlines at higher latitudes, where average annual seawater temperatures remain below 14 °C (57. 2 °F).",
+        "“Because its preferred habitat remained available, there was little evolutionary pressure for Ahnfeltia to change. Strong natural selection is thought to have preserved the genetic traits that already worked well, preventing major diversification, making it a striking example of a living fossil,” said Professor Thomas Mock, of UEA’s School of Environmental Sciences, who co-led the study.",
+        "Instead of evolving to occupy unfamiliar environments, Ahnfeltia appears to have expanded its geographical range by following suitable habitats as Earth’s continents shifted. The breakup of the supercontinent Pangaea approximately 200 million years ago helped shape its modern distribution.",
+        "The genetic analysis also provides evidence that today’s species may descend from an ancient “super” seaweed lineage distributed across prehistoric oceans. Although no fossil evidence confirms this hypothesis, the genetic findings suggest that once loosely connected populations gradually became separated by continental drift.",
+        "“While many species evolve rapidly in response to changing conditions, Ahnfeltia appears to have survived by sticking to a successful formula, tracking its favorite habitat around the world for half a billion years,” said Mock.",
+        "Today, the three species occupy rocky coastlines across both hemispheres. Ahnfeltia plicata has an extensive distribution that includes northern Europe, Canada, Chile, and Tasmania. Ahnfeltia fastigiata inhabits parts of the Pacific coast, including eastern Russia, Korea, and the western United States, while Ahnfeltia borealis occurs along the shores of northern Canada, Alaska, and eastern Russia.",
+        "“What makes Ahnfeltia unusual is that, even after becoming isolated from one another, its populations changed very little. Over hundreds of millions of years, they accumulated only small genetic differences and remained strikingly similar,” Mock explained.",
+        "“We suggest this evolutionary standstill happened because the seaweed had very little genetic variation to begin with and was already extremely well adapted to a specific environment: cold, rocky coastlines.",
+        "“As Earth cooled about 200 million years ago, this habitat became more widespread, allowing Ahnfeltia to expand without needing to evolve into new forms or species.”",
+        "The evolutionary stability that has sustained Ahnfeltia for so long may now limit its ability to respond to rapidly changing ocean conditions. Low genetic diversity and reproduction within small, isolated populations could restrict the seaweeds’ capacity to adapt as global warming reduces the availability of suitable cold-water habitats."
       ],
       "external": true,
       "order": 10
+    },
+    {
+      "id": "scitechdaily-white-tailed-deer-glow-in-ways-humans-normally-dont-notice",
+      "title": "White-Tailed Deer Glow in Ways Humans Normally Don’t Notice",
+      "dek": "White-tailed deer glow under ultraviolet light, offering a glimpse into a world of animal communication that may largely escape human notice.",
+      "category": "校园",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-26T00:31:25.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/white-tailed-deer-glow-in-ways-humans-normally-dont-notice/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "White-tailed deer glow under ultraviolet light, offering a glimpse into a world of animal communication that may largely escape human notice.",
+        "A glowing nose comes in handy when you’re leading Santa’s sleigh on a foggy Christmas Eve. If you’re the reindeer right behind Rudolph, though, you might appreciate a little more light at the other end.",
+        "In white-tailed deer, the tail really does glow under ultraviolet (UV) light. At dawn and dusk, when deer are most active, that glow may be particularly easy for other deer to see.",
+        "“It probably looks much, much brighter to them. When whichever deer is in front is running through the woods, their tail being up and super bright helps enhance the ability of others to follow them through the escape route, especially in low light conditions,” said Daniel DeRose-Broeckert, corresponding author of the new study and a graduate research associate in the UGA Deer Lab at the University of Georgia.",
+        "Researchers at UGA’s Warnell School of Forestry and Natural Resources examined 48 white-tailed deer from Georgia under UV light. Along with the tail, glands on the hind legs and between the toes glowed more brightly than the deer’s brown coat. Fur color alone couldn’t explain the difference, as the pale patches around the eyes gave off a weaker glow than the tail.",
+        "When a deer stomps its foot or flashes its tail, the glow could make those warnings of danger easier for nearby deer to spot throughout the year. Whether deer actually use the glow to communicate remains an open question.",
+        "“They could be using ultraviolet components of their life to enhance the visibility of things that maybe they don’t want us to see but want each other to see,” DeRose-Broeckert said. “They’ve got body parts that visually are enhanced by UV light, that could increase a kind of ecological efficiency.”",
+        "Previous UGA research found that deer communicate through the scent they leave behind in rubs on trees and scrapes in the ground. Other deer may also recognize those markings by sight.",
+        "“If we know that they use scent to communicate those messages to one another, what’s the point of it being visible?” DeRose-Broeckert said. “If you’re looking at your favorite meal in front of you at the dinner table, does the fact that you can see it make it better than just the fact that you can smell it? It’s both of those things put together.”",
+        "The glow itself comes from compounds that absorb invisible UV light and release some of that energy as visible light. The UGA study is the first in any mammal to measure how this phenomenon, called photoluminescence, varies by body part, season, age, and sex.",
+        "“It’s important to know that glow doesn’t happen with everything. You can take a UV light and you can shine it, but the majority of objects that you would shine it at would not photoluminesce,” said Gino D’Angelo, a study co-author and associate professor at the Warnell School. “So even if we just have this general question about how deer use UV in their everyday lives, we’re going to come back with a truckload of information about other species and how their glow changes by season and age.”",
+        "Older deer glowed more brightly than younger ones, possibly because the compounds responsible accumulate as the tail, hind legs, and toes grow and change.",
+        "“As an animal transitions from being a fawn to a reproductive adult, we expect different glandular activity at different ages,” D’Angelo said. “When they’re first born, their goal is to stay hidden and not move. They have a while before the glow is needed for some larger, riskier movements. I think it could play a role in that.”",
+        "Deer examined in the fall glowed brightest, perhaps thanks in part to the reserves they had built up over months of foraging. The glow was faint during the rest of the year and weakest in winter, when food is scarce."
+      ],
+      "external": true,
+      "order": 11
+    },
+    {
+      "id": "scitechdaily-venus-may-have-lost-its-chance-at-life-billions-of-years-a",
+      "title": "Venus May Have Lost Its Chance at Life Billions of Years Ago",
+      "dek": "Venus may have lost its chance to remain habitable billions of years ago, and simulations suggest the length of its day could help explain why.",
+      "category": "校园",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-26",
+      "publishedAt": "2026-12-25T19:33:27.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/venus-may-have-lost-its-chance-at-life-billions-of-years-ago/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "Venus may have lost its chance to remain habitable billions of years ago, and simulations suggest the length of its day could help explain why.",
+        "Venus is often called Earth’s “ evil twin ,” a nickname that seems fair enough for a planet with clouds of sulfuric acid and a surface hot enough to melt lead. The two rocky worlds are nearly identical in size, and there’s a tantalizing possibility that the family resemblance once extended to the oceans that make Earth such a hospitable place for life.",
+        "So when did things go so wrong for Venus? By some estimates, liquid water could have survived on its surface until about half a billion years ago. A new Harvard study puts that possibility much further in the past, if Venus ever had oceans at all.",
+        "“Understanding why such similar planets can end up so different in their climates, I think, is fundamental to our understanding of what makes planets habitable, and it will help us understand the likelihood of finding planets like Earth,” said Andrea Salazar, who led the research as a Ph. D. student at Harvard and is now a postdoctoral researcher at MIT.",
+        "What drew Salazar to Venus in the first place was an interest in how planets spin. On Venus, the second planet from the sun, you’d have to wait 117 Earth days to see the sun rise twice. Earlier studies that gave Venus a long stretch of habitable weather assumed its days had always been that long.",
+        "There’s a good reason to think a long day would have been especially welcome on a young, water-rich Venus. With the sun lingering over the same part of the planet, clouds could have built up and reflected enough sunlight back into space to keep a runaway greenhouse effect at bay.",
+        "The trouble is that the atmosphere itself has a hand in setting the length of the day.",
+        "“No study had ever tried to consider the fact that spin and climate are evolving together,” Salazar said.",
+        "Much as the moon raises tides on Earth, gravity creates tides that tend to slow a planet’s rotation. Uneven heating of the atmosphere by the sun creates another kind of tide that can speed it up. Salazar suspects the two may be in balance on Venus today. Under a different climate, the atmospheric tides could have been considerably stronger.",
+        "To find out, the team used detailed three-dimensional climate models to calculate how the strength of those tides varied with climate. From there, they developed a faster, simpler climate model that could run alongside a model of planetary rotation for billions of simulated years.",
+        "“We find that a habitable Venus would have experienced atmospheric tides that made it spin faster until its reflecting clouds broke up, causing the oceans to heat up and boil away,” said Robin Wordsworth. “As a result, Venus must have become hot and inhospitable long ago, likely over three billion years ago.”",
+        "That leaves Venus with at most about 300 million years of potentially habitable conditions, roughly a tenth of what earlier estimates allowed. Those years likely fell between 3 billion and 4 billion years ago, so early in our solar system’s 4. 5-billion-year history that evidence of them will be hard to come by.",
+        "Published in Nature Astronomy , the research was conducted at Harvard’s John A. Paulson School of Engineering and Applied Sciences (SEAS) and Faculty of Arts and Sciences. Salazar was co-advised by Wordsworth, Gordon McKay Professor of Environmental Science and Engineering and Professor of Earth and Planetary Sciences, and Eli Tziperman, the Pamela and Vaco McCoy, Jr. Professor of Oceanography and Applied Physics and Professor of Environmental Science and Engineering.",
+        "Elsewhere in the galaxy, a planet much like Venus might have better luck hanging on to its oceans. Tidal forces are particularly sensitive to how far a planet orbits from its star. Around a different kind of star, the interplay between rotation and cloud cover could give two otherwise similar worlds very different climates."
+      ],
+      "external": true,
+      "order": 12
     },
     {
       "id": "nasa-nasas-hubble-telescope-spots-host-star-stripping-planets-a",
@@ -441,7 +512,7 @@
         "The team has a new Hubble program to study additional planetary systems to look for similar signs. “There are some initial indications from this survey we’re conducting with Hubble that a lot of planets have these escaping atmospheres. This might become something of a pattern,” said co-author Parke Loyd, a research scientist at Eureka Scientific."
       ],
       "external": true,
-      "order": 11
+      "order": 13
     },
     {
       "id": "nasa-news-nasas-hubble-telescope-spots-host-star-stripping-planets-a",
@@ -475,43 +546,7 @@
         "The team has a new Hubble program to study additional planetary systems to look for similar signs. “There are some initial indications from this survey we’re conducting with Hubble that a lot of planets have these escaping atmospheres. This might become something of a pattern,” said co-author Parke Loyd, a research scientist at Eureka Scientific."
       ],
       "external": true,
-      "order": 12
-    },
-    {
-      "id": "scitechdaily-the-faintest-supernova-ever-seen-just-broke-a-30-year-cosm",
-      "title": "The Faintest Supernova Ever Seen Just Broke a 30-Year Cosmic Rule",
-      "dek": "The faintest supernova ever observed has defied a rule that astronomers have relied on for more than three decades. ",
-      "category": "科学",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-24",
-      "publishedAt": "2026-12-24T01:26:09.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/the-faintest-supernova-ever-seen-just-broke-a-30-year-cosmic-rule/"
-      },
-      "cover": "orbit",
-      "accent": "lilac",
-      "paragraphs": [
-        "The faintest supernova ever observed has defied a rule that astronomers have relied on for more than three decades. Despite producing an unusually weak explosion, supernova SN 2024vjm remained visible far longer than expected, challenging the established relationship between a supernova’s brightness and how quickly it fades.",
-        "An international team led by researchers in Prof. Avishay Gal-Yam’s group at the Weizmann Institute of Science has now identified the physical mechanism behind this unusual behavior. The findings, published in Nature Astronomy , also suggest that the explosion originated in a binary system of two remarkably dim stars.",
-        "The researchers monitored the supernova for nearly a year, collecting repeated measurements of its brightness and light spectrum. Its gradual decline contradicted the Phillips relation, which links the peak brightness of Type Ia supernovae to the rate at which they fade.",
-        "“Because the explosion was so faint, we expected it to fade and disappear quickly, as predicted by a physical principle more than 30 years old known as the Phillips relation,” says Erez Zimmerman, a doctoral student in Gal-Yam’s group who led the study. “Instead, the faint supernova continued to shine for a remarkably long time.”",
-        "Thermonuclear supernovae can remain bright for four to six weeks after the energy from the initial explosion has dissipated. Their prolonged glow is powered by the decay of radioactive nickel produced during the explosion. As radioactive material decays, it releases high-energy radiation that heats the surrounding gas. Eventually, the expanding cloud becomes thin enough for radiation to escape more easily, causing the supernova to fade.",
-        "In SN 2024vjm, the weakness of the explosion slowed the expansion of the debris, allowing radioactive decay to sustain its glow for an unusually long period.",
-        "“We discovered that the slow fading was the result of an explosion too weak to disperse the gas cloud efficiently,” Zimmerman explains. “The cloud only became thin enough for radiation to escape after more than 70 days. The radioactive material was also moving very slowly, and this combination of conditions kept high-energy radiation trapped inside the cloud, continuing to heat the gas and allowing the supernova to keep glowing.”",
-        "The researchers identified this mechanism using two computational methods, including the Katz integral, developed in the 2010s by Weizmann Institute physicist Prof. Boaz Katz. Collaboration between observational and theoretical researchers allowed the team to consult Katz directly while analyzing the incoming measurements.",
-        "Astronomers estimate that supernovae occur approximately once every century in a galaxy like the Milky Way. Detecting them shortly after an explosion requires instruments capable of surveying extensive regions of the sky, rather than observing the relatively narrow fields covered by the Hubble and James Webb space telescopes. BlackGEM, an advanced astronomical survey system operating in Chile’s Atacama Desert since 2023, is designed to detect such fleeting phenomena.",
-        "“One autumn night two years ago, a minute before midnight GMT, BlackGEM recorded a new spot of light in the night sky,” says Zimmerman. “When Prof. Paul Groot of Radboud University in the Netherlands reviewed the images the next morning, he spotted it and quickly alerted the international team through their group chat. The sudden appearance of a bright spot of light 30 million light-years away made us suspect it was a supernova, but it looked fainter than any supernova we had ever seen. Since a supernova is a transient event that reaches peak brightness within days to weeks, researchers around the world mobilized to quickly gather as much information about it as possible.”",
-        "Spectroscopic observations allowed the researchers to determine the chemical composition of the ejected material and measure its expansion speed. The debris was traveling at less than one-third of the velocity typically associated with such stellar explosions.",
-        "“The results astounded us,” Zimmerman says. “In ordinary supernovae, the powerful explosion hurls into space a cloud of gas that expands at about 10,000 kilometers per second, but here the cloud was moving at only 3,000 kilometers per second. For a moment, we wondered whether we were witnessing some other kind of cosmic event.”",
-        "Despite the unusually low velocity (approximately 1,900 miles per second compared with the typical 6,200 miles per second), the chemical composition of the debris confirmed that the researchers were observing a supernova powered by nuclear fusion."
-      ],
-      "external": true,
-      "order": 13
+      "order": 14
     },
     {
       "id": "nasa-curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-sea",
@@ -545,7 +580,7 @@
         "This rover and its aerial sidekick were assigned to study the geology of Mars and seek signs of ancient microbial…"
       ],
       "external": true,
-      "order": 14
+      "order": 15
     },
     {
       "id": "nasa-news-curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-sea",
@@ -579,7 +614,7 @@
         "This rover and its aerial sidekick were assigned to study the geology of Mars and seek signs of ancient microbial…"
       ],
       "external": true,
-      "order": 15
+      "order": 16
     },
     {
       "id": "nasa-nasas-moonfall-lunar-drones-taking-shape-at-jpl",
@@ -612,7 +647,7 @@
         "The MoonFall drones also will carry several science instruments. The Neutron Spectrometer System will help locate ice under the surface by detecting the abundance of hydrogen, while the Linear Energy Transfer Spectrometer II will monitor the radiation environment to collect data to help keep future astronauts safe. The Laser Retroflector Array will be used for navigation, precisely locating the drones, and potential geophysical experiments."
       ],
       "external": true,
-      "order": 16
+      "order": 17
     },
     {
       "id": "nasa-news-nasas-moonfall-lunar-drones-taking-shape-at-jpl",
@@ -645,7 +680,7 @@
         "The MoonFall drones also will carry several science instruments. The Neutron Spectrometer System will help locate ice under the surface by detecting the abundance of hydrogen, while the Linear Energy Transfer Spectrometer II will monitor the radiation environment to collect data to help keep future astronauts safe. The Laser Retroflector Array will be used for navigation, precisely locating the drones, and potential geophysical experiments."
       ],
       "external": true,
-      "order": 17
+      "order": 18
     },
     {
       "id": "nasa-nasas-curiosity-mars-rover-becomes-longest-operating-surfa",
@@ -682,7 +717,7 @@
         "Life and Habitability Determine the astrobiological potential of Mars and the processes that govern the preservation of organic and physical…"
       ],
       "external": true,
-      "order": 18
+      "order": 19
     },
     {
       "id": "nasa-news-nasas-curiosity-mars-rover-becomes-longest-operating-surfa",
@@ -719,7 +754,7 @@
         "Life and Habitability Determine the astrobiological potential of Mars and the processes that govern the preservation of organic and physical…"
       ],
       "external": true,
-      "order": 19
+      "order": 20
     },
     {
       "id": "nasa-nasa-sets-artemis-iii-short-stack-rollout-tanking-test-cov",
@@ -755,7 +790,7 @@
         "Tiffany Fairley Kennedy Space Center, Fla. 321-747-8306 tiffany. l. fairley@nasa. gov"
       ],
       "external": true,
-      "order": 20
+      "order": 21
     },
     {
       "id": "nasa-news-nasa-sets-artemis-iii-short-stack-rollout-tanking-test-cov",
@@ -791,77 +826,7 @@
         "Tiffany Fairley Kennedy Space Center, Fla. 321-747-8306 tiffany. l. fairley@nasa. gov"
       ],
       "external": true,
-      "order": 21
-    },
-    {
-      "id": "nasa-nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-p",
-      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-      "dek": "NASA will provide coverage of a series of U. S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help…",
-      "category": "科学",
-      "tags": [
-        "NASA"
-      ],
-      "date": "2026-12-23",
-      "publishedAt": "2026-12-22T21:57:06.000Z",
-      "source": {
-        "name": "NASA",
-        "license": "Public Domain",
-        "licenseLabel": "公有领域",
-        "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/"
-      },
-      "cover": "bulb",
-      "accent": "yellow",
-      "paragraphs": [
-        "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U. S. spacewalk 102 start times.",
-        "NASA will provide coverage of a series of U. S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The first spacewalk is scheduled to begin at 7:30 a. m. EST on Thursday, Dec. 24, with coverage starting at 6 a. m.",
-        "The crew is safe, and the station remains in a stable operational configuration with a second cooling loop, Loop A, operating normally. Restoring both loops to full operations provide critical redundancy for safe operations. During the spacewalks, the crew will replace a faulty pump on the station’s truss with a spare already at the space station.",
-        "NASA will stream its spacewalk coverage through a variety of platforms. Learn where to watch online:",
-        "During the Dec. 24 spacewalk, known as U. S. spacewalk 102, NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk will exit the space station’s Quest airlock to begin work to replace the failed pump module. The spacewalkers will prepare the faulty pump for replacement by removing fluid connections and electrical cables, as well as install jumper cables. The crew then will prepare the spare for installation on the second spacewalk.",
-        "Menon will serve as spacewalk crew member 1 and wear a suit with red stripes. Kutryk will serve as spacewalk crew member 2 and wear an unmarked suit. This spacewalk will be the sixth for Menon and the third for Kutryk.",
-        "On Saturday, Dec. 26, NASA will schedule a follow-on spacewalk, U. S. spacewalk 103, where two astronauts will remove the failed pump module and temporarily stow the unit. The crew then will install the spare pump module by hooking up bolts and electrical connectors. If time permits, the crew also will store the failed pump in its permanent storage location on the space station.",
-        "A third potential spacewalk is possible on Tuesday, Dec. 29, which would be U. S. spacewalk 104, to complete storage of the failed pump module and any final clean-up tasks required.",
-        "NASA will share additional details for U. S. spacewalks 102, 103, and 104, including coverage times, dates, and crew assignments, closer to each operation on the agency’s website and space station blog . The spacewalks will be the 287th and 288th, and, if needed, the 289th conducted in support of space station assembly, maintenance, and upgrades.",
-        "To learn more about International Space Station research, operations, and its crews, visit:",
-        "Joshua Finch / Jimi Russell Headquarters, Washington 202-358-1100 joshua. a. finch@nasa. gov / james. j. russell@nasa. gov",
-        "Sandra Jones / Anna Schneider Johnson Space Center, Houston 281-483-5111 sandra. p. jones@nasa. gov / anna. c. schneider@nasa. gov"
-      ],
-      "external": true,
       "order": 22
-    },
-    {
-      "id": "nasa-news-nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-p",
-      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-      "dek": "NASA will provide coverage of a series of U. S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help…",
-      "category": "科学",
-      "tags": [
-        "NASA News"
-      ],
-      "date": "2026-12-23",
-      "publishedAt": "2026-12-22T21:57:06.000Z",
-      "source": {
-        "name": "NASA News",
-        "license": "Public Domain",
-        "licenseLabel": "公有领域",
-        "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/"
-      },
-      "cover": "bulb",
-      "accent": "yellow",
-      "paragraphs": [
-        "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U. S. spacewalk 102 start times.",
-        "NASA will provide coverage of a series of U. S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The first spacewalk is scheduled to begin at 7:30 a. m. EST on Thursday, Dec. 24, with coverage starting at 6 a. m.",
-        "The crew is safe, and the station remains in a stable operational configuration with a second cooling loop, Loop A, operating normally. Restoring both loops to full operations provide critical redundancy for safe operations. During the spacewalks, the crew will replace a faulty pump on the station’s truss with a spare already at the space station.",
-        "NASA will stream its spacewalk coverage through a variety of platforms. Learn where to watch online:",
-        "During the Dec. 24 spacewalk, known as U. S. spacewalk 102, NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk will exit the space station’s Quest airlock to begin work to replace the failed pump module. The spacewalkers will prepare the faulty pump for replacement by removing fluid connections and electrical cables, as well as install jumper cables. The crew then will prepare the spare for installation on the second spacewalk.",
-        "Menon will serve as spacewalk crew member 1 and wear a suit with red stripes. Kutryk will serve as spacewalk crew member 2 and wear an unmarked suit. This spacewalk will be the sixth for Menon and the third for Kutryk.",
-        "On Saturday, Dec. 26, NASA will schedule a follow-on spacewalk, U. S. spacewalk 103, where two astronauts will remove the failed pump module and temporarily stow the unit. The crew then will install the spare pump module by hooking up bolts and electrical connectors. If time permits, the crew also will store the failed pump in its permanent storage location on the space station.",
-        "A third potential spacewalk is possible on Tuesday, Dec. 29, which would be U. S. spacewalk 104, to complete storage of the failed pump module and any final clean-up tasks required.",
-        "NASA will share additional details for U. S. spacewalks 102, 103, and 104, including coverage times, dates, and crew assignments, closer to each operation on the agency’s website and space station blog . The spacewalks will be the 287th and 288th, and, if needed, the 289th conducted in support of space station assembly, maintenance, and upgrades.",
-        "To learn more about International Space Station research, operations, and its crews, visit:",
-        "Joshua Finch / Jimi Russell Headquarters, Washington 202-358-1100 joshua. a. finch@nasa. gov / james. j. russell@nasa. gov",
-        "Sandra Jones / Anna Schneider Johnson Space Center, Houston 281-483-5111 sandra. p. jones@nasa. gov / anna. c. schneider@nasa. gov"
-      ],
-      "external": true,
-      "order": 23
     },
     {
       "id": "conversation-british-pm-andy-burnham-wants-to-abolish-the-house-of-lord",
@@ -905,7 +870,7 @@
         "Garret Martin receives funding from the European Union for the Transatlantic Policy Center, which he co-directs at American University."
       ],
       "external": true,
-      "order": 24
+      "order": 23
     },
     {
       "id": "conversation-what-congress-can-and-cant-do-to-investigate-the-trump-adm",
@@ -952,7 +917,7 @@
         "Congress also can direct its focus where it can anticipate less resistance."
       ],
       "external": true,
-      "order": 25
+      "order": 24
     },
     {
       "id": "conversation-is-the-un-still-fit-for-purpose-and-how-do-we-fix-it",
@@ -983,7 +948,7 @@
         "Gisela Hirschmann and Luisa María Lozano Díaz do not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and have disclosed no relevant affiliations beyond their academic appointment."
       ],
       "external": true,
-      "order": 26
+      "order": 25
     },
     {
       "id": "conversation-a-year-ago-protests-rocked-iran-despite-a-turbulent-12-mon",
@@ -1030,7 +995,7 @@
         "Many Iranians appear to understand that distinction. Their choice is in no doubt shaped less by fear than by calculation: The cost of collective action on a national scale remains high, and its returns uncertain."
       ],
       "external": true,
-      "order": 27
+      "order": 26
     },
     {
       "id": "conversation-the-next-private-us-moon-mission-will-study-lunar-dust-and",
@@ -1072,7 +1037,7 @@
         "Jud Ready has never received funding from Astrobotic or Voyager. However, he did fact-check information for this article with colleagues involved with the mission."
       ],
       "external": true,
-      "order": 28
+      "order": 27
     },
     {
       "id": "conversation-11-must-read-books-of-2026-curated-by-experts",
@@ -1116,6 +1081,53 @@
         "Naomi Schalit, politics and legal affairs editor, The Conversation U. S.",
         "It’s a wonderful spoof of campus life, of modern parenting, conspiracy theorists, creator culture and much more. It’s the rare novel that’s full of ideas while still remaining zany and fun.",
         "Joel Abrams, chief audience officer, The Conversation U. S."
+      ],
+      "external": true,
+      "order": 28
+    },
+    {
+      "id": "conversation-how-congressional-communication-has-become-overwhelmingly-",
+      "title": "How congressional communication has become overwhelmingly partisan and dictated by party leadership",
+      "dek": "Rank-and-file members of Congress have always been eager to communicate with their constituents. ",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T14:14:23.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/how-congressional-communication-has-become-overwhelmingly-partisan-and-dictated-by-party-leadership-297255"
+      },
+      "cover": "books",
+      "accent": "blue",
+      "paragraphs": [
+        "Rank-and-file members of Congress have always been eager to communicate with their constituents. One of the first bills passed by the first Congress established the franking authority, which members still use today to send out snail mail and e-newsletters at no cost.",
+        "In that early era of limited government, these constituent communications took the form of personal letters to family and constituents or government updates to local newspapers.",
+        "But today, that communication is overwhelmingly partisan, focused on national issues and dictated by party leadership. Rather than focusing on individual members of Congress and their districts’ needs, communication often follows a party line established by leadership.",
+        "Where did this change come from? The answer, I argue in my new book, “ Echo Chambers: How Partisan Communication Took Over Congress ,” is one of an evolving Congress, party leaders seeking advantage, and rising partisanship.",
+        "In some ways, relying on party leadership for supplying language is understandable: By many measures, today’s Congress is overwhelmed .",
+        "Legislators are facing larger and more diverse constituencies than at any point in history, with House members representing nearly 800,000 constituents, each of whom may have individual needs and requests.",
+        "And not only has the number of potential requests grown, but the scope of policy demands has too. Today, Congress – and the federal government at large – is expected to tackle more policy issues than ever before, for more people, under an expectation of rapid turnaround.",
+        "Yet despite this rise in workload, the resources available for problem-solving have declined.",
+        "Today, the average rank-and-file office has fewer staff than it did in the 1970s, and among these staff, turnover is rampant . Committees, too, face declining resources, with fewer staff today than at any point in the modern Congress.",
+        "This hasn’t been the case for party leaders such as the speaker of the House or party whips. In fact, while the staff and budgets of much of Congress have been on a steady decline over the past three decades, party leadership offices have swelled in size . Since the 103rd Congress that began in 1995 under the leadership of Speaker Newt Gingrich, a Georgia Republican, the number of staff in rank-and-file offices has stalled and committee staff has declined by about 8%. Meanwhile, party leadership offices have grown by 185% .",
+        "This imbalance of staff and resources means leaders have the bandwidth to manage much of the legislative process, utilizing their vast procedural knowledge and expansive view of the congressional landscape to develop large legislative packages , while rank-and-file members become more reliant on their party.",
+        "I find this well-documented legislative advantage translates to a powerful messaging advantage, too.",
+        "Expansive teams of communications professionals, from graphic designers to television bookers to press secretaries and speechwriters, fill the offices of leadership. And the information advantage provided by leaders’ policy and procedural experts further accentuates this reliance on leadership.",
+        "So, although rank-and-file members remain eager to communicate with their constituents, they often lack the information or capacity to develop individualized constituent communication – particularly when it comes to major legislation developed by party leaders.",
+        "Party leaders, on the other hand, have the time, the knowledge and, importantly, the resources to develop party-specific messages, distribute them throughout the chamber, and even pressure their members to adopt the party line.",
+        "In my book , I rely on dozens of interviews with members of Congress and their staff, my own experience working on Capitol Hill and quantitative analysis of the messages that members send.",
+        "I found there are multiple ways that party leaders not only control and cultivate party-specific policy messages but also encourage rank-and-file members to adopt them.",
+        "Committee hearings can be strategically developed to emphasize partisan policy goals. Witnesses in these hearings are often selected – and vetted – by committee staff for their contribution to a policy narrative.",
+        "For instance, would it be better to have a fact-oriented scientist talking about vaccine hesitancy or a mom whose baby died of measles? Would a hearing benefit from a teacher who can pull at the heartstrings about her students’ hunger rather than a nutritionist reciting statistics? Is a former sheriff from a border town best for a hearing on immigration reform?",
+        "In the past, congressional hearings were held to help lawmakers make informed decisions about policy or perform meaningful oversight. But across the hearings I watched, the transcripts I examined and the congressional members and staff I spoke with, the public relations value of committee hearings was the most common motivation for having one. This PR motivation determines the topics discussed and the voices that are amplified.",
+        "As one committee staffer told me: “I view preparing for hearings and selecting witnesses as building a case. The hearing is set, the trial is set, so you want to pick which witnesses you want to build your case. Who is going to be the most compelling witness?”",
+        "And these hearings are just a starting point. Party leaders and their large staff develop and distribute to the rank and file one-page information sheets, talking points, graphics for social media, YouTube videos and sample op-eds.",
+        "Leaders will use procedural advantages to schedule “on-message” floor speeches, reserve rooms for weekly party meetings and even coordinate bill introduction and development around messaging. As one long-serving staffer told me, “Once legislation enters that floor-time conversation, it’s so defined by the comms game, we are pushed aside.”",
+        "Finally, party leaders are increasingly willing to use carrots and sticks to get their members to adopt and stick to the message."
       ],
       "external": true,
       "order": 29
