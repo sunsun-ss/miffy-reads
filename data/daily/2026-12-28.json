@@ -1,0 +1,1151 @@
+{
+  "generatedAt": "2026-12-27T21:55:04.606Z",
+  "date": "2026-12-28",
+  "failedSources": [],
+  "articles": [
+    {
+      "id": "scitechdaily-scientists-are-harnessing-the-quantum-fluctuations-of-empt",
+      "title": "Scientists Are Harnessing the Quantum Fluctuations of Empty Space",
+      "dek": "Recent experiments suggest that tailoring a material’s electromagnetic environment could unlock new ways to control quantum states without a continuous external energy supply.",
+      "category": "校园",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-28",
+      "publishedAt": "2026-12-27T20:41:29.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/scientists-are-harnessing-the-quantum-fluctuations-of-empty-space/"
+      },
+      "cover": "pencil",
+      "accent": "blue",
+      "paragraphs": [
+        "Recent experiments suggest that tailoring a material’s electromagnetic environment could unlock new ways to control quantum states without a continuous external energy supply.",
+        "Even in complete darkness, electromagnetic fields fluctuate according to the laws of quantum mechanics. Scientists are learning to harness these fluctuations to change the physical properties of quantum materials without relying on conventional methods such as heating, applying pressure, or firing laser pulses.",
+        "The emerging field, known as fluctuation engineering, is the subject of a new review published in Nature Physics . An international team of researchers, including Columbia University physicists Dmitri Basov and James McIver, examines recent experimental breakthroughs and the potential to create materials with entirely new properties.",
+        "“Ultimately, fluctuation engineering will allow us to design and manipulate the physical properties of quantum materials simply by tailoring their electromagnetic environment,” said Michael Sentef, professor of theoretical solid-state physics at the University of Bremen and co-lead author of the review, along with Hope Bretscher of Boston College and Dante Kennes of RWTH Aachen University.",
+        "According to quantum mechanics, electromagnetic fields undergo fluctuations even in the absence of light from an external source. Within materials, atoms, electrons, and quasiparticles also exhibit characteristic fluctuations that influence properties such as magnetism, electrical conductivity, and heat transport.",
+        "Fluctuation engineering seeks to modify the interactions between these two sets of fluctuations. Researchers primarily accomplish this using structures called electromagnetic cavities, which confine electromagnetic fields and can enhance fluctuations at particular frequencies.",
+        "Cavities can be constructed from opposing mirrors, structures patterned directly onto a material, or even the boundaries of sufficiently small materials. By adjusting a cavity’s geometry, researchers can modify the frequencies, energies, and strengths of electromagnetic fluctuations that interact with a nearby quantum material.",
+        "Bretscher compares the technique to the way a guitar’s body shapes its sound. Although a vibrating string determines the fundamental note, the instrument’s body amplifies or suppresses certain overtones.",
+        "“Rather than slightly modifying the timbre or volume of a note, we want to drastically change the music,” she said. “Like making an acoustic guitar sound electric, purely by a passive design.”",
+        "A carefully designed cavity could similarly transform a material’s behavior without requiring a continuous supply of energy from an external source.",
+        "“In only the past few years, we’ve seen notable experimental results that indicate cavities can alter quantum Hall states, shift materials between metallic and insulating states, and even control superconductivity,” said Kennes. “Theory predicts additional possibilities to create quantum magnets, excitonic systems, topological platforms, ferroelectrics, and even more unique quantum phases with fluctuation engineering.”",
+        "The review, which was also featured in an accompanying Nature Physics editorial, evaluates the growing experimental evidence and provides researchers with a toolbox of cavity designs suited to different scientific objectives.",
+        "Many theoretical predictions still await experimental confirmation. Researchers are working to resolve discrepancies between theory and observation and establish how reliably cavities can produce specific changes in quantum materials.",
+        "If these capabilities can be developed further, fluctuation engineering could enable smaller, more resilient, and more sustainable electronic devices while opening new possibilities for quantum communication."
+      ],
+      "external": true,
+      "order": 0
+    },
+    {
+      "id": "phys-sex-change-could-protect-anemonefish-populations-against-e",
+      "title": "Sex change could protect anemonefish populations against extinction risk, study finds",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-28",
+      "publishedAt": "2026-12-27T20:20:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "In simulations, anemonefish populations able to change sex had lower extinction risk than populations with fixed sexes because they could replace lost breeders and maintain reproduction. Thermal bleaching mainly reduced reproduction, whereas cyclones reduced survival across life stages. Extinction risk rose sharply when the population growth rate fell below 1.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Anemonefish, also known as clownfish, are small, brightly colored fish that inhabit coral reefs in the Indo-Pacific. These fish live in organized social hierarchies, where only the two highest-ranking individuals breed.",
+        "The largest fish in anemonefish colonies is typically the breeding female, followed by the breeding male and then the other nonbreeding individuals. A peculiarity of these fish is that if a female dies or disappears, the male changes sex and takes her place, while the largest nonbreeding individual becomes the breeding male. This ability to change sex is known as protandry, an example of sequential hermaphroditism.",
+        "Researchers at Pontificia Universidad Católica de Chile, UAR 3278 (CNRS) and PSL Université Paris-EPHE recently explored the possibility that sequential hermaphroditism helps anemonefish to withstand environmental disturbances. The results of their study, published in Proceedings of the Royal Society B: Biological Sciences , suggest that sex-changing anemonefish populations have a lower predicted probability of extinction than hypothetical nonhermaphroditic populations.",
+        "\"The main question we addressed is: How do environmental disturbances, demographic processes and reproductive strategies interact to influence the resistance and extinction risk of anemonefish populations?\" Ricardo Beldade, co-senior author of the paper, told Phys. org.",
+        "The recent work by Beldade and his colleagues builds on almost two decades of research into anemonefish population dynamics. During this time, the researchers monitored populations and recorded demographic data, such as mortality rates, survival, growth and fecundity."
+      ],
+      "external": true,
+      "order": 1
+    },
+    {
+      "id": "scitechdaily-new-imaging-technique-reveals-what-happens-when-materials-",
+      "title": "New Imaging Technique Reveals What Happens When Materials Capture CO2",
+      "dek": "Scientists have developed a powerful new technique that reveals how porous materials change at the atomic level as they absorb gases.",
+      "category": "科技",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-28",
+      "publishedAt": "2026-12-27T17:26:22.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/new-imaging-technique-reveals-what-happens-when-materials-capture-co2/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "Scientists have developed a powerful new technique that reveals how porous materials change at the atomic level as they absorb gases.",
+        "Two porous materials can absorb carbon dioxide in nearly identical ways while undergoing dramatically different changes at the atomic level. Some maintain their original structure, while others deform or even repair partially broken frameworks as gas molecules enter their pores. These differences have largely remained hidden from conventional experimental techniques.",
+        "Researchers have now developed a method that exposes these microscopic changes using three-dimensional electron diffraction (3D ED). The approach allows scientists to determine where gas molecules accumulate, how ions move within crystalline materials, and how their internal structures respond to changes in gas pressure.",
+        "The study, published in Science , was led by Associate Professor Nana Yan and Professors Peng Guo and Zhongmin Liu of the Dalian Institute of Chemical Physics (DICP) of the Chinese Academy of Sciences (CAS).",
+        "Zeolites are crystalline materials containing microscopic pores and cavities that make them useful for chemical separation and catalysis. Their ability to capture particular molecules depends on the size, shape, and chemical environment of these internal spaces. In flexible zeolites, however, these features can change as molecules enter the material.",
+        "Scientists typically investigate gas adsorption using measurements known as adsorption isotherms, which describe how much gas a material takes up at different pressures at a constant temperature. Combined with theoretical models, these measurements can provide information about surface area, pore volume, and pore size distribution. However, they cannot directly reveal how individual atoms rearrange or precisely where adsorbed molecules reside.",
+        "To overcome this limitation, the researchers built an integrated experimental system combining sample activation, gas adsorption, cryogenic cooling, and sealed transfer. By analyzing electron diffraction data from nanocrystals exposed to different carbon dioxide pressures, the team reconstructed changes in their atomic structures.",
+        "One of the study’s findings challenges the widespread assumption that a Type I adsorption isotherm generally indicates a rigid crystalline framework. Several STI zeolites containing different inorganic cations exhibited this same type of carbon dioxide adsorption behavior despite responding very differently at the atomic level.",
+        "STI-Ca, which contains calcium ions, exhibited the greatest structural flexibility. Its initially distorted and partially broken framework gradually recovered as it took up carbon dioxide. The potassium-containing STI-K remained rigid throughout adsorption, while STI-Sr, containing strontium ions, displayed an intermediate degree of flexibility.",
+        "These differences were closely associated with the positions of the cations within the zeolite framework, demonstrating how conventional adsorption measurements can conceal substantial structural variation.",
+        "The researchers also identified the mechanism behind an unusual pattern of carbon dioxide uptake in a potassium-containing zeolite called DNL-6-K. At low gas pressures, potassium ions occupy sites within double eight-membered rings ( d8rs ), distorting and blocking pore openings. This restricts access to the internal cavities and limits the amount of carbon dioxide the material can capture.",
+        "As pressure rises, interactions between carbon dioxide molecules and potassium ions cause the ions to migrate and the crystalline unit cell to expand. The resulting enlargement of the pore openings allows carbon dioxide to enter rapidly, producing the characteristic behavior of a Type V adsorption isotherm.",
+        "At low pressures, the researchers also observed the coexistence of two distinct structural phases among different crystals. The activated and gas-loaded structures have comparable thermodynamic stability under these conditions, accounting for their simultaneous presence.",
+        "Identifying how framework deformation, ion migration, and molecular adsorption influence one another could help scientists develop zeolites better suited to separating complex gas mixtures. The experimental approach may also advance investigations into the atomic mechanisms governing catalytic reactions."
+      ],
+      "external": true,
+      "order": 2
+    },
+    {
+      "id": "scitechdaily-a-single-grain-of-sand-holds-a-secret-from-earths-ancient-",
+      "title": "A Single Grain of Sand Holds a Secret From Earth’s Ancient Past",
+      "dek": "In a single handful of sand, scientists can uncover pieces of Earth’s history, including traces of mountains and rivers that vanished millions of years ago.",
+      "category": "环境",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-28",
+      "publishedAt": "2026-12-27T16:15:41.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/a-single-grain-of-sand-holds-a-secret-from-earths-ancient-past/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "In a single handful of sand, scientists can uncover pieces of Earth’s history, including traces of mountains and rivers that vanished millions of years ago.",
+        "A grain of sand can be hundreds of millions of years old and still be on its first trip down a river. By the time it reaches the beach, it may settle beside a grain that’s already gone from loose sand to solid rock and back again several times.",
+        "Geologists can work out when a mineral grain formed by measuring naturally occurring radioactive elements inside it. That date offers clues about the rock the grain came from, but it tells them little about how far the grain has traveled or how many times it’s been recycled.",
+        "“Our approach bridges that gap by combining a grain’s age with evidence preserved in its shape and the diversity of minerals found alongside it,” said lead author Dr. Yousef Zoleikhaei of Adelaide University’s School of Physics, Chemistry and Earth Sciences .",
+        "For the study, a team led by Adelaide University and including researchers from Monash University examined thousands of mineral grains from layers of ancient sandstone in Iran. Together, those layers span about 350 million years of Earth’s history. The findings appeared on December 8, 2026, in Communications Earth & Environment .",
+        "“Most people walk across a beach without giving much thought to the sand beneath their feet. What we’ve shown is that every grain has its own history,” Dr. Zoleikhaei said. “Some grains have traveled through several ancient landscapes and sedimentary basins, preserving evidence of geological events that happened hundreds of millions of years ago.”",
+        "Sedimentary basins are low-lying areas where sand and other material gradually accumulate in layers. Over time, buried grains can become cemented together to form sandstone. As continents shift and mountains rise, rock once buried deep in a basin can reach the surface, where weathering and erosion may free those same grains millions of years later.",
+        "Each time the grains are on the move, rivers, wind, glaciers, and ocean waves can carry them vast distances, wearing them down and gradually changing their shape.",
+        "“Not all minerals survive the journey,” Dr. Zoleikhaei said. “Some are destroyed quickly and disappear from the sediment record, while others can persist through repeated cycles of geological processes.”",
+        "The researchers focused on three minerals commonly found in sand, each with a different tolerance for wear and tear. Of the three, zircon, rutile, and apatite, zircon is exceptionally durable. It can withstand hundreds of millions of years of repeated erosion, transport, and burial. Apatite wears away much more easily, so the mix of minerals that ends up in a layer of sandstone can look quite different from the one that started the journey.",
+        "For geologists trying to piece together what Earth looked like hundreds of millions of years ago, a surviving grain of zircon may be among the few traces left of an entire mountain.",
+        "“Erosion has removed a large portion of Earth’s geological record. The rocks themselves may be gone, but some mineral grains survive and continue to carry information about their original sources,” said Professor Alan Collins, the study’s senior author and an ARC Australian Laureate Fellow at Adelaide University. “By reading those signals, we can reconstruct landscapes, basins, and geological processes that would otherwise be erased from history.”",
+        "“Earth’s biggest stories can sometimes be found in its smallest fragments,” Professor Collins said.",
+        "This study was supported by Australian Research Council grants FL160100168 and FL240100114."
+      ],
+      "external": true,
+      "order": 3
+    },
+    {
+      "id": "phys-vanishing-beavers-may-have-helped-spread-the-ancestral-lan",
+      "title": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "文化",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-27T15:00:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Cooling and drying around 4,200 years ago may have reduced beaver wetlands in the Irtysh basin, prompting ancestral Uralic speakers to move west. Loanwords suggest contact with herders and farmers, while archaeological evidence points to bronze trade as another possible route for language spread.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Around 4,200 years ago, a climate event known as the 4. 2 ka event reshaped landscapes and cultures across Eurasia. It may also help explain the early spread of the ancestral Uralic languages that would give rise to Finnish, Hungarian and dozens of other languages.",
+        "A new study published in the journal Quaternary Environments and Humans has proposed a link between the 4. 2 ka event and the early spread of the Uralic languages through three threads: habitat change, animal husbandry and trade.",
+        "\"It is surprising that there indeed are several interconnected issues in the results of different fields of research (climate data, archaeology and linguistics) that can be used to present an explanation for the spread of Uralic,\" study co-author Sampsa Holopainen, a linguist at the University of Helsinki, said.",
+        "Proto-Uralic, the ancestor of all Uralic languages, emerged somewhere east of the Ural Mountains before it began spreading westward and splitting into various branches around 4,000 years ago, the study authors wrote.",
+        "The timing coincides with the 4. 2 ka event, which caused widespread droughts from Mesopotamia to China and cold spells farther north. However, the event was not uniform, and some places became wetter. People responded to these changes differently depending on where they lived, the study authors wrote."
+      ],
+      "external": true,
+      "order": 4
+    },
+    {
+      "id": "scitechdaily-hidden-cells-in-breast-tumors-could-predict-whether-cancer",
+      "title": "Hidden Cells in Breast Tumors Could Predict Whether Cancer Will Return",
+      "dek": "A new blood test has identified early-stage breast cancer with 95 percent accuracy and helped predict whether the disease will return after treatment. ",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-27T13:05:06.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/hidden-cells-in-breast-tumors-could-predict-whether-cancer-will-return/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "A new blood test has identified early-stage breast cancer with 95 percent accuracy and helped predict whether the disease will return after treatment. Rather than searching for genetic mutations, the test analyzes molecular markers that regulate cancer cell behavior.",
+        "Researchers also discovered that seemingly nonaggressive breast tumors can harbor rare, highly invasive cells whose molecular signatures may reveal a patient’s risk of recurrence.",
+        "The study, published in Nature , was led by Prof. Efrat Shema of the Weizmann Institute of Science and Prof. Guy Ron of the Hebrew University of Jerusalem, in collaboration with Kaplan Medical Center.",
+        "Blood tests known as liquid biopsies detect molecular traces of cancer in circulation. However, small tumors release relatively little genetic material, making early detection difficult without generating false positives.",
+        "The researchers instead focused on epigenetics, the mechanisms that regulate gene activity without altering the underlying DNA sequence. Dr. Noa Furth, Dr. Christina Riemenschneider and Yishai Arieli began by mapping the epigenetic signatures of freshly removed breast tumors.",
+        "“We recruited 12 women who were scheduled to have their tumors surgically removed,” Furth recalls. “Once a tumor is removed, there’s only a short window of opportunity before its epigenetic tags begin to deteriorate. So as each surgery began, the doctors would alert me. I would rush the tissue sample from the hospital to our lab on ice, and we’d start analyzing it that very day.”",
+        "Dying cells release nucleosomes, structures consisting of DNA wrapped around proteins, into the bloodstream. Using single-molecule microscopy and fluorescent labels, the researchers analyzed epigenetic markers on millions of these structures. The technology had previously shown promise in detecting colorectal and pancreatic cancers.",
+        "The team trained artificial intelligence models using blood samples from 77 breast cancer patients monitored for at least five years and 30 healthy women. The method achieved 95 percent accuracy in detecting tumors confined to the breast and measuring no more than two centimeters (0. 8 inches).",
+        "“Breast cancer screening saves lives,” Shema says. “Regular mammograms reduce the risk of dying from the disease by 22 percent, but the denser the breast tissue, the easier it is for a tumor to ‘hide’ in the image. Our blood test showed strong diagnostic performance regardless of breast density. It performed just as well across different types of breast cancer, and also when we expanded the number of patient blood samples to 188 with the help of Sheba and Kaplan medical centers.”",
+        "The test’s effectiveness as a screening tool for the general population has yet to be established.",
+        "Breast cancer can return in 20 to 40 percent of cases despite apparently successful treatment. One possible explanation is that tumors contain distinct cell populations, some of which may survive treatment.",
+        "The researchers identified rare, highly invasive cells with distinctive epigenetic signatures, even in relatively nonaggressive tumors. Laboratory experiments suggested that cancer cells could acquire aggressive characteristics without developing additional genetic mutations.",
+        "“The differences appear to be mainly epigenetic,” Shema explains. “When we grew breast cancer models in the lab starting with nonaggressive cells, an aggressive population always emerged eventually.”",
+        "The blood test outperformed conventional tissue biopsies in assessing recurrence risk. Patients with higher levels of epigenetic markers associated with aggressive cells were more likely to experience a recurrence."
+      ],
+      "external": true,
+      "order": 5
+    },
+    {
+      "id": "scitechdaily-30-year-study-challenges-what-we-know-about-ultra-processe",
+      "title": "30-Year Study Challenges What We Know About Ultra-Processed Foods",
+      "dek": "A large, long-term study suggests that the health effects of ultra-processed foods may depend on the nutritional quality of the overall diet.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-27T11:54:49.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/30-year-study-challenges-what-we-know-about-ultra-processed-foods/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "A large, long-term study suggests that the health effects of ultra-processed foods may depend on the nutritional quality of the overall diet.",
+        "A diet rich in highly nutritious plant-based foods may be associated with a lower risk of chronic disease and premature death, even when it contains significant amounts of ultra-processed foods (UPFs). New research suggests that nutritional quality may be more important than the degree of food processing alone.",
+        "The study, published in the European Heart Journal , analyzed dietary habits and health outcomes among more than 203,000 adults over three decades. The findings challenge the assumption that all ultra-processed foods carry similar health risks.",
+        "People who most closely followed a healthy plant-based diet had a 14% to 18% lower risk of cardiovascular disease, a 33% to 34% lower risk of type 2 diabetes, and a 7% to 11% lower risk of premature death. These associations persisted even when participants consumed relatively high amounts of nutritious UPFs, including whole-grain bread and breakfast cereals.",
+        "Dr. Xiaowen Wang, who led the research at the Harvard T. H. Chan School of Public Health in Boston, USA, said: “We know that a diet high in fruit, vegetables and whole grains and low in red and processes meat, and sugary food and drink can lower the risk of disease and death. A lot of research is now showing that diets high in ultra-processed foods can also increase these risks.",
+        "“However, ultra-processed foods can be anything from sugary drinks and candy through to whole grain bread and flavored yogurts. So, the question is whether the harmful effects of ultra-processed foods are largely due to poor-quality food or due to processing per se. Our study is designed to answer this question explicitly by looking at the impacts of healthy plant-based diets and UPF intake.”",
+        "The study involved 203,275 U. S. adults enrolled in long-term health studies beginning in 1976. Participants provided information about their medical history and lifestyle every two years and completed detailed dietary questionnaires every four years.",
+        "Researchers assessed participants’ adherence to four dietary patterns:",
+        "Over approximately 30 years, the researchers tracked cases of cardiovascular disease, type 2 diabetes, and deaths from all causes.",
+        "Participants who most closely followed unhealthy plant-based diets had a 17% to 21% higher risk of cardiovascular disease and an 11% to 14% higher risk of type 2 diabetes, regardless of how much ultra-processed food they consumed. Mortality risk was highest among those whose diets combined poor nutritional quality with high consumption of UPFs.",
+        "Senior study author Dr. Qi Sun explained: “In this study we were able to categorize people according to diet quality and ultra-processed food intake so that we have two groups who both eat healthy plant-based diets but one group had more UPFs than the other, and two other groups who both eat unhealthy plant-based diets but one group had more UPFs than the other. What we found is that, as long as people eat a high-quality healthy plant-based diet, the amount of UPF no longer predicts the risk of developing cardiovascular disease or diabetes, or mortality.”",
+        "Food processing classifications can group products with substantially different nutritional profiles into the same category. For example, whole-grain bread can provide dietary fiber and essential nutrients, while sugary soft drinks offer little nutritional value, despite both potentially being classified as ultra-processed.",
+        "“For me, the take-home message is ‘do not throw the baby out with the bathwater’. Not all UPFs are created equal and not all UPFs are necessarily unhealthy. The typical UPFs that are high in sugar, fat, and artificial colors and sweeteners are no doubt unhealthy and should be avoided. UPF versions of whole grain products, breakfast cereals, yogurt, and products based on fruits and vegetables are nutritious and associated with lower risk of developing chronic diseases. If people avoid the healthy UPFs, they may limit their choices of healthy foods,” Sun said.",
+        "“On the other hand, not all unprocessed or minimally [processed] foods are healthy. Foods like red meat, butter, animal fat, and juices, are linked with higher risks of chronic diseases and weight gain."
+      ],
+      "external": true,
+      "order": 6
+    },
+    {
+      "id": "scitechdaily-ancient-star-with-bizarre-chemistry-defies-astronomers-exp",
+      "title": "Ancient Star With Bizarre Chemistry Defies Astronomers’ Expectations",
+      "dek": "Astronomers have discovered an ancient star with an unprecedented chemical composition that challenges existing models of stellar evolution.",
+      "category": "科学",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-27T02:14:17.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/ancient-star-with-bizarre-chemistry-defies-astronomers-expectations/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "Astronomers have discovered an ancient star with an unprecedented chemical composition that challenges existing models of stellar evolution.",
+        "Researchers have discovered a star that defies conventional explanations of how the first generations of stars produced chemical elements. Known as DESI 1917, it has less than one-millionth of the Sun’s iron abundance, yet contains surprisingly high concentrations of heavier elements, particularly strontium and barium. No other known star exhibits this combination.",
+        "Observations made using several telescopes, including the European Southern Observatory’s Very Large Telescope (ESO’s VLT), suggest that DESI 1917 formed from material expelled by one of the earliest stars in the Universe.",
+        "“We cannot yet determine exactly when DESI 1917 was born, but its extraordinary chemical composition suggests that it may be more than 13 billion years old,” says David Aguado, an astronomer at the Instituto de Astrofísica de Canarias in Spain and lead author of the study published in The Astrophysical Journal Letters .",
+        "When the Universe emerged some 13. 8 billion years ago, hydrogen and helium accounted for nearly all ordinary matter. The first stars formed from these primordial gases, producing elements such as carbon, oxygen, and iron through nuclear reactions and dispersing them into space when they exploded as supernovae.",
+        "Subsequent generations of stars incorporated these elements during their formation. Extremely low iron abundances generally indicate that a star was born before previous generations had substantially enriched its surrounding gas. DESI 1917 ranks among the most iron-poor stars ever discovered.",
+        "“What makes stars like DESI 1917 so amazing is that their atmospheres may still preserve the chemical fingerprints of the first stars in the Universe,” says Carlos Allende Prieto, an astronomer at the Instituto de Astrofísica de Canarias and co-author of the study.",
+        "Unlike lighter elements, strontium and barium cannot be produced through ordinary stellar fusion. Instead, they can form through a process called neutron capture, in which atomic nuclei absorb neutrons, some of which subsequently transform into protons through radioactive decay.",
+        "Although neutron capture can occur during supernova explosions, existing models cannot account for the concentrations of strontium and barium measured in DESI 1917 given its extremely low iron abundance.",
+        "“I never saw a star with such chemical signatures,” comments Francesca Primas, an astronomer at the European Southern Observatory (ESO) who was not involved in the research. “This result is super exciting!”",
+        "One possible explanation involves unconventional nuclear reactions in the outer layers of the primordial star that supplied the material from which DESI 1917 formed. Alternatively, a companion star may have transferred material enriched with heavy elements onto its surface. Neither scenario has been confirmed.",
+        "The researchers initially identified DESI 1917 in observations from the Dark Energy Spectroscopic Instrument (DESI). They then examined its chemical composition using the UVES instrument on ESO’s VLT in Chile’s Atacama Desert and the OSIRIS instrument on the Gran Telescopio Canarias in Spain.",
+        "“Only a handful of stars are known with as little iron as DESI 1917. In the future, we will almost certainly find more, perhaps even more extreme ones,” says Sergey Koposov, a professor at the University of Edinburgh in the United Kingdom and a co-author of the study.",
+        "ESO’s 4MOST instrument, mounted on the VISTA telescope in Chile, now collects data on hundreds of stars each night. Alongside large spectroscopic surveys such as DESI and WEAVE, it could uncover additional stars that preserve evidence of chemical processes operating in the early Universe."
+      ],
+      "external": true,
+      "order": 7
+    },
+    {
+      "id": "scitechdaily-asteroid-bennu-sample-reveals-a-missing-chemical-ingredien",
+      "title": "Asteroid Bennu Sample Reveals a Missing Chemical Ingredient for Life",
+      "dek": "Scientists studying samples from asteroid Bennu have uncovered a previously missing piece of the chemical puzzle surrounding the origins of life.",
+      "category": "校园",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-27T01:03:28.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/asteroid-bennu-sample-reveals-a-missing-chemical-ingredient-for-life/"
+      },
+      "cover": "pencil",
+      "accent": "blue",
+      "paragraphs": [
+        "Scientists studying samples from asteroid Bennu have uncovered a previously missing piece of the chemical puzzle surrounding the origins of life.",
+        "Scientists studying asteroid Bennu have discovered chemical structures essential to the genetic and energy systems of living organisms. The findings suggest that key components of modern biochemistry could have formed inside asteroids long before life emerged on Earth.",
+        "Two studies published in Nature and Nature Astronomy report the first extraterrestrial detection of triphosphate and organic molecules containing carbon-oxygen-phosphorus (C-O-P) bonds. These structures are fundamental to DNA, RNA, and adenosine triphosphate (ATP), which powers cellular processes.",
+        "NASA’s OSIRIS-REx mission , led by the University of Arizona , returned 121. 6 grams (4. 29 ounces) of material from Bennu. Previous analyses identified 14 of the 20 amino acids used to build proteins, all five nucleobases found in DNA and RNA, and sugars including ribose and glucose. Phosphorus incorporated into organic molecules had remained a missing ingredient.",
+        "“The detection of triphosphate, organophosphates and a host of other interesting compounds completes the prebiotic molecular inventory for modern biochemistry,” said Dante Lauretta, a Regents Professor at the University of Arizona and director of the Arizona Astrobiology Center. “With nucleobases, ribose and organophosphates, we have all the ingredients for RNA, thought by many to be the first biomolecule at the origin of life. The amino acids allow for early protein synthesis, providing a complete set of chemicals for the genetic code to arise.",
+        "“This may be the biggest discovery of the mission,” he said.",
+        "Hiroshi Naraoka, now at the Japan Aerospace Exploration Agency (JAXA), discovered phosphate chains containing up to seven units, according to the Nature Astronomy study. Among them was triphosphate, a component of ATP. Although its other ingredients, adenine and ribose, were previously identified on Bennu, ATP itself has not been detected.",
+        "In a separate Nature study, researchers led by Yuta Hirakawa identified methyl and ethyl phosphoesters. These compounds contain the same type of chemical bonds that help form the backbone of DNA and RNA and are essential to cellular membranes.",
+        "Both research teams propose that the compounds formed as phosphate-rich fluids evaporated inside Bennu’s now-destroyed parent body, which previously contained salty liquid water .",
+        "Lauretta began investigating extraterrestrial phosphorus as a graduate student in the 1990s. His experiments revealed that phosphorus accumulated at the boundary between meteorite metal and newly formed sulfide minerals.",
+        "“This finding made me wonder what happens to meteoritic phosphorus when it meets water instead of gas,” Lauretta said. “If it was that mobile, it might have been an important source of reactive phosphorus for the chemistry that led to life.”",
+        "Subsequent experiments with Matthew Pasek and Jason Dworkin demonstrated how schreibersite, a mineral found in meteorites, can release reactive phosphorus compounds when exposed to water, enabling the formation of phosphate chains and organophosphates. Although Bennu’s compounds likely formed through a different process, both mechanisms illustrate how extraterrestrial environments can generate ingredients for prebiotic chemistry.",
+        "Radioactive heating melted ice inside Bennu’s parent body, creating salty fluids that may have persisted for approximately 3 million years. NASA Goddard scientist Daniel Glavin suggests that this period may have been too short for life to emerge, or that a collision interrupted the process. Similar environments may still exist elsewhere in the solar system.",
+        "“This discovery traces back to a graduate student’s experiment and grew through a graduate student’s thesis here at the U of A,” Lauretta said. “That is how this work moves forward: We give students hard questions and the freedom to follow them.”"
+      ],
+      "external": true,
+      "order": 8
+    },
+    {
+      "id": "phys-brazil-swelters-under-intense-christmas-day-heat-wave",
+      "title": "Brazil swelters under intense Christmas Day heat wave",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "环境",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-26T21:10:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-brazil-swelters-intense-christmas-day.html"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "A Christmas Day heat wave pushed temperatures to 36. 7°C in Rio de Janeiro and 36. 6°C in São Paulo, the latter a Christmas record. In Rio, 4,086 people were treated for possibly heat-related complications since the heat wave began, 31% more than expected. Several major cities issued heat alerts.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Residents of Brazil's major cities celebrated Christmas on Friday by visiting beaches and seeking to cool off amid a heat wave that has prompted authorities to issue public health warnings.",
+        "In Rio de Janeiro, temperatures reached 36. 7C (98F) at midday, according to the National Institute of Meteorology (Inmet). The city was under its highest heat alert for a third day.",
+        "Since Saturday, when the heat wave began, 4,086 people have been treated for complications \"possibly related to the heat,\" Rio de Janeiro's health department told AFP.",
+        "The figure is 31% higher than the department had expected for the period.",
+        "City authorities set up dozens of cooling stations offering shade and drinking water. They also urged residents to avoid direct exposure to the sun."
+      ],
+      "external": true,
+      "order": 9
+    },
+    {
+      "id": "phys-el-nin-o-linked-flooding-landslides-kill-17-in-ecuador",
+      "title": "El Niño–linked flooding, landslides kill 17 in Ecuador",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "环境",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-26T20:52:43.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-el-niolinked-landslides-ecuador.html"
+      },
+      "cover": "wave",
+      "accent": "blue",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Torrential rains linked to El Niño triggered floods and landslides in northwestern Ecuador, killing at least 17 people in Esmeraldas and Atacames. Flooding displaced families, blocked roads, and forced Ecuador’s largest oil refinery to suspend operations. El Niño–linked rains also caused deadly flooding and landslides in Peru and Paraguay.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Powerful floods and landslides have killed at least 17 people in Ecuador, government officials said Friday, after torrential rains linked to the El Niño weather phenomenon.",
+        "Landslides swept away homes and buried people in Ecuador's northwestern coastal region of Esmeraldas, where rescue teams have been dispatched.",
+        "Residents were seen searching through rubble and wading through waist-deep mud and water in images posted on social media.",
+        "\"With deep sorrow, I report that 17 people have died as a result of landslides caused by heavy rains in the cantons of Esmeraldas and Atacames,\" Infrastructure and Technology Minister Roberto Luque said on X.",
+        "Luque said first-response teams will remain active in the region \"in order to address the emergency, provide humanitarian assistance and restore affected infrastructure.\""
+      ],
+      "external": true,
+      "order": 10
+    },
+    {
+      "id": "phys-astronauts-to-take-second-spacewalk-to-replace-iss-cooling",
+      "title": "Astronauts to take second spacewalk to replace ISS cooling pump",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-26T20:52:03.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-astronauts-spacewalk-iss-cooling.html"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Two astronauts will conduct a second spacewalk to replace a failed pump in one of the International Space Station’s two external cooling loops. They will attempt to disconnect the remaining ammonia lines and install a spare pump. The second loop is operating normally, and the crew is safe.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Two astronauts aboard the International Space Station will take a second spacewalk on Sunday to continue the replacement of a failed cooling pump on the orbiting laboratory.",
+        "Canadian Joshua Kutryk and NASA's Anil Menon will begin the spacewalk at 7:30 a. m. (12:30 p. m. GMT), the U. S. space agency said, to replace the pump in the external cooling loop, which shut down unexpectedly on Monday.",
+        "NASA has stressed that the seven-person crew aboard the ISS is safe and that a second external cooling loop, which helps regulate temperatures on board, is operating normally.",
+        "Sunday's spacewalk—dubbed U. S. spacewalk 103—follows a Christmas Eve sortie in which Kutryk and Menon successfully detached two of four fluid lines that carry ammonia from the failed pump module.",
+        "But the pair encountered a problem trying to disconnect one of the remaining lines because of a balky clamp, and after several hours Mission Control in Houston told them to move on to other tasks."
+      ],
+      "external": true,
+      "order": 11
+    },
+    {
+      "id": "phys-antelope-skull-found-by-villager-30-years-ago-suggests-two",
+      "title": "Antelope skull found by villager 30 years ago suggests two extinct species were actually one",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-26T19:40:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-antelope-skull-villager-years-extinct.html"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "A fossil skull from northern China likely represents one of the oldest known specimens of Spirocerus kiakhtensis. Differences previously used to distinguish S. peii may reflect variation between males and females of the same species. The fossil’s probable Early Pleistocene age suggests S. kiakhtensis coexisted with S. wongi.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "In the summer of 1996, local villager Zhang Yongsheng was digging for sand near his home in Dazhai village in northern China to build his house when he came across a chunk of sand. When he broke it open, he discovered the remains of an extinct antelope known for its straight, corkscrew-like horns: Spirocerus kiakhtensis.",
+        "Now a new study published in Quaternary International has described the fossil. Not only may it be one of the oldest S. kiakhtensis fossils, but the study also suggests that two previously separate species may actually be one and the same, while another fossil species may have lived alongside it.",
+        "\"What surprised me most was that Spirocerus wongi and Spirocerus kiakhtensis appear to have coexisted in East and Northeast Asia over a very long period during the Pleistocene,\" said study co-author Qin-Qin Shi, a paleontologist at the Chinese Academy of Sciences.",
+        "When Zhang found the fossilized skull, he promptly reported it to the local museum, which quickly came to collect it. However, deciding on his reward took some discussion: \"The museum director at the time, Mr. Wang Taiming, eventually suggested giving him the equivalent of the price of a bag of flour, which was 60 Chinese yuan at the time,\" Shi said. Thirty years later, that same skull would overturn longstanding assumptions about the species it belonged to.",
+        "According to the study, researchers described the first Spirocerus fossil, S. kiakhtensis, from Russia in 1910. Since then, researchers have described two other species, S. peii and S. wongi, adding them to the list."
+      ],
+      "external": true,
+      "order": 12
+    },
+    {
+      "id": "phys-people-give-up-money-for-a-chance-at-feedback-that-challen",
+      "title": "People give up money for a chance at feedback that challenges their self-image, study finds",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-26T17:00:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-people-money-chance-feedback-image.html"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Across six preregistered studies, participants often gave up money for a chance to retake questionnaires that challenged their self-image or to receive potentially challenging algorithmic feedback. The experiments did not establish whether participants accepted the feedback or revised their self-beliefs.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "What people believe about themselves, also referred to as their self-image or self-concept, can greatly influence decisions and behavior. A rigid or unhelpful self-image has also been linked to various psychiatric and personality disorders, including depression, borderline personality disorder, narcissistic personality disorder and avoidant personality disorder.",
+        "Psychological theories suggest that people are highly motivated to maintain their existing beliefs about themselves or develop a more positive self-image. As a result, they often seek praise, feedback that confirms their beliefs or other information that is aligned with their self-image.",
+        "Sometimes, however, feedback that challenges one's self-image could also be valuable. For instance, it may provide learning opportunities, helping people to view aspects of themselves in a different light or discover new ones that they were not aware of.",
+        "Researchers at Ben-Gurion University of the Negev recently carried out a study investigating the extent to which people are motivated to seek information that may challenge their own self-image. The results of their experiments, published in Communications Psychology , suggest that many people are willing to forgo financial rewards to retake questionnaires that had challenged their self-perceptions or receive potentially challenging evaluations from algorithms.",
+        "\"To date, self-concept maintenance has been portrayed mainly as the result of self-verification and self-enhancement motivations,\" Aviv Mokady, Gideon E. Anholt and Niv Reggev wrote in their paper."
+      ],
+      "external": true,
+      "order": 13
+    },
+    {
+      "id": "nasa-nasas-hubble-telescope-spots-host-star-stripping-planets-a",
+      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+      "dek": "Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close…",
+      "category": "环境",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star’s powerful winds and strong radiation can strip the planet’s atmosphere, blowing it away into space. Astronomers using NASA’s Hubble Space Telescope have found a planet whose atmosphere is not only being removed, but also is being funneled toward the star by the star’s magnetic field. This represents a never-before-seen example of magnetic siphoning, a type of phenomenon known as magnetic star-planet interaction.",
+        "The finding, published Thursday in Nature Astronomy , illustrates the extreme environments that planets can be exposed to in their early lives. It also demonstrates the role that stellar magnetic fields can play in shaping the early evolution of some planetary systems.",
+        "The planet, DS Tucanae A b, is a warm, Neptune-sized world that orbits its star every eight days at a distance of less than 8 million miles (13 million kilometers). Its host star, DS Tuc A, is a young, Sun-like star located only about 140 light-years from Earth. When NASA’s TESS (Transiting Exoplanet Survey Satellite) discovered DS Tuc A b in 2019 through the transit method , astronomers recognized that it would be a perfect target to look for signs of atmospheric escape due to its close orbit around an active star.",
+        "A team led by lead author Leonardo dos Santos, associate astronomer at the Space Telescope Science Institute, first observed DS Tuc A b with Hubble in 2020. Hubble’s ability to observe ultraviolet light and obtain high-resolution spectra were critical to the study. Ultraviolet light allowed the team to study the planet’s upper atmosphere and determine the motion of any escaping hydrogen gas.",
+        "“When I analyzed that data, I realized that there was something interesting happening, but we didn’t know exactly what it was. So, we applied for more Hubble time to observe more transits. And with more observations came more questions. We spent a few years trying to make heads or tails of what we were observing,” said dos Santos.",
+        "The puzzle was that the observations showed hydrogen gas streaming toward the star at high speeds, between 60 and 250 miles per second (100 to 400 kilometers per second). The team expected to see gas flowing outward under the influence of the star’s winds, not inward.",
+        "They also detected signs of hydrogen gas both preceding and following the planet. After comparing the data to models created by co-author Andres Presa of Leiden University, Netherlands, the team concluded that the best way to explain the observations was if the planet’s escaping atmosphere was being trapped by the star’s magnetic field lines and funneled toward the star. Much like Earth’s magnetic field, stars like DS Tuc A have both a north and south magnetic pole. But because the star is made of plasma, and is young and active, its magnetic field gets more complicated.",
+        "Some of its magnetic field lines loop from one pole to the other, some make smaller loops on its surface, and other lines curve outward into space.",
+        "“You need a strong atmospheric outflow from the planet to make its way inward until it intersects and is captured by the star’s magnetic field,” said dos Santos. The gas then streams along those field lines and is swallowed into the star.",
+        "Researchers estimate that the planet may be losing material at a rate of more than four Earth masses per 1 billion years. Considering that the planet is less than 15 times the mass of Earth, this might suggest an eventual total evaporation of the massive atmosphere, leaving only a dense, rocky core. However, the evaporation rate is likely to slow down as the star ages and becomes less active, and the planet’s atmosphere gets more metal -rich due to the loss of hydrogen.",
+        "The team has a new Hubble program to study additional planetary systems to look for similar signs. “There are some initial indications from this survey we’re conducting with Hubble that a lot of planets have these escaping atmospheres. This might become something of a pattern,” said co-author Parke Loyd, a research scientist at Eureka Scientific."
+      ],
+      "external": true,
+      "order": 14
+    },
+    {
+      "id": "nasa-news-nasas-hubble-telescope-spots-host-star-stripping-planets-a",
+      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+      "dek": "Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close…",
+      "category": "环境",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-24T10:00:00.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star’s powerful winds and strong radiation can strip the planet’s atmosphere, blowing it away into space. Astronomers using NASA’s Hubble Space Telescope have found a planet whose atmosphere is not only being removed, but also is being funneled toward the star by the star’s magnetic field. This represents a never-before-seen example of magnetic siphoning, a type of phenomenon known as magnetic star-planet interaction.",
+        "The finding, published Thursday in Nature Astronomy , illustrates the extreme environments that planets can be exposed to in their early lives. It also demonstrates the role that stellar magnetic fields can play in shaping the early evolution of some planetary systems.",
+        "The planet, DS Tucanae A b, is a warm, Neptune-sized world that orbits its star every eight days at a distance of less than 8 million miles (13 million kilometers). Its host star, DS Tuc A, is a young, Sun-like star located only about 140 light-years from Earth. When NASA’s TESS (Transiting Exoplanet Survey Satellite) discovered DS Tuc A b in 2019 through the transit method , astronomers recognized that it would be a perfect target to look for signs of atmospheric escape due to its close orbit around an active star.",
+        "A team led by lead author Leonardo dos Santos, associate astronomer at the Space Telescope Science Institute, first observed DS Tuc A b with Hubble in 2020. Hubble’s ability to observe ultraviolet light and obtain high-resolution spectra were critical to the study. Ultraviolet light allowed the team to study the planet’s upper atmosphere and determine the motion of any escaping hydrogen gas.",
+        "“When I analyzed that data, I realized that there was something interesting happening, but we didn’t know exactly what it was. So, we applied for more Hubble time to observe more transits. And with more observations came more questions. We spent a few years trying to make heads or tails of what we were observing,” said dos Santos.",
+        "The puzzle was that the observations showed hydrogen gas streaming toward the star at high speeds, between 60 and 250 miles per second (100 to 400 kilometers per second). The team expected to see gas flowing outward under the influence of the star’s winds, not inward.",
+        "They also detected signs of hydrogen gas both preceding and following the planet. After comparing the data to models created by co-author Andres Presa of Leiden University, Netherlands, the team concluded that the best way to explain the observations was if the planet’s escaping atmosphere was being trapped by the star’s magnetic field lines and funneled toward the star. Much like Earth’s magnetic field, stars like DS Tuc A have both a north and south magnetic pole. But because the star is made of plasma, and is young and active, its magnetic field gets more complicated.",
+        "Some of its magnetic field lines loop from one pole to the other, some make smaller loops on its surface, and other lines curve outward into space.",
+        "“You need a strong atmospheric outflow from the planet to make its way inward until it intersects and is captured by the star’s magnetic field,” said dos Santos. The gas then streams along those field lines and is swallowed into the star.",
+        "Researchers estimate that the planet may be losing material at a rate of more than four Earth masses per 1 billion years. Considering that the planet is less than 15 times the mass of Earth, this might suggest an eventual total evaporation of the massive atmosphere, leaving only a dense, rocky core. However, the evaporation rate is likely to slow down as the star ages and becomes less active, and the planet’s atmosphere gets more metal -rich due to the loss of hydrogen.",
+        "The team has a new Hubble program to study additional planetary systems to look for similar signs. “There are some initial indications from this survey we’re conducting with Hubble that a lot of planets have these escaping atmospheres. This might become something of a pattern,” said co-author Parke Loyd, a research scientist at Eureka Scientific."
+      ],
+      "external": true,
+      "order": 15
+    },
+    {
+      "id": "nasa-curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-sea",
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "dek": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada",
+      "category": "科学",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-23T22:42:08.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada",
+        "I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. We celebrated 15 years since launch, 14 years roving in Gale crater, more than 0. 6 miles (1 kilometer) of elevation climbed, more than 5000 sols planned and 49 rock samples drilled on Mars. During this holiday plan, we should achieve another major milestone. On sol 5112 (Dec. 23rd), Curiosity will officially become the longest running spacecraft on the surface of another world. That title is currently held by the Opportunity, Mars Exploration Rover, which sent its final communication on sol 5111.",
+        "This milestone marks a moment to reflect on the amazing engineering and science that has enabled rover exploration of Mars and the accomplishments of these two rovers in particular. I have been lucky enough to be a member of the Curiosity science and APXS teams since launch, and I continue to be excited by every new workspace and drive direction image and the prospect of what we still have to discover.",
+        "After all these achievements, Curiosity will get to take a bit of a hard-earned rest over the 14 sols, with 10 sols of REMS only activities. However, we are also planning a number of science observations and a drive to set us up for the New Year. Fittingly, we are currently at a very interesting exposure of darker toned, more resistant bedrock which forms a layer that can be traced over hundreds of meters from orbit, and in Mastcam and Navcam images. We are investigating the texture, sedimentary structures, context and chemistry to determine its relationship to the bedrock we have been driving over. Are we looking at a change in depositional environment and/or alteration?",
+        "We will get ChemCam LIBS and APXS chemistry on examples of the bedrock and apparent nodules, and MAHLI close up imaging and Mastcam imaging to examine the textures in more detail.",
+        "As well as looking in the nearfield, there are several large Mastcam mosaics planned to capture the spectacular scenery around us. This helps us to place our current location in the larger scale context, as well as plan for future observations and drives.",
+        "Navcam and Mastcam imaging is planned to allow continued monitoring of environmental and atmospheric conditions in Gale crater. We will also capture combined observations of the atmosphere with APXS and ChemCam passive mode.",
+        "Curiosity will drive away on sol 5123, along the resistant ridge to another block of interest derived from this ridge. We will all be rover-joyed to return in the New Year to another record broken on Mars, and the prospect of another year ahead of amazing science, engineering achievements and milestones in Gale crater.",
+        "Mars is the fourth planet from the Sun, and the seventh largest. It’s the only planet we know of inhabited…",
+        "NASA’s SkyFall mission to Mars, building on the success of the Ingenuity helicopter, will send a trio of aircraft to…",
+        "This rover and its aerial sidekick were assigned to study the geology of Mars and seek signs of ancient microbial…"
+      ],
+      "external": true,
+      "order": 16
+    },
+    {
+      "id": "nasa-news-curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-sea",
+      "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+      "dek": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada",
+      "category": "科学",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-23T22:42:08.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada",
+        "I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. We celebrated 15 years since launch, 14 years roving in Gale crater, more than 0. 6 miles (1 kilometer) of elevation climbed, more than 5000 sols planned and 49 rock samples drilled on Mars. During this holiday plan, we should achieve another major milestone. On sol 5112 (Dec. 23rd), Curiosity will officially become the longest running spacecraft on the surface of another world. That title is currently held by the Opportunity, Mars Exploration Rover, which sent its final communication on sol 5111.",
+        "This milestone marks a moment to reflect on the amazing engineering and science that has enabled rover exploration of Mars and the accomplishments of these two rovers in particular. I have been lucky enough to be a member of the Curiosity science and APXS teams since launch, and I continue to be excited by every new workspace and drive direction image and the prospect of what we still have to discover.",
+        "After all these achievements, Curiosity will get to take a bit of a hard-earned rest over the 14 sols, with 10 sols of REMS only activities. However, we are also planning a number of science observations and a drive to set us up for the New Year. Fittingly, we are currently at a very interesting exposure of darker toned, more resistant bedrock which forms a layer that can be traced over hundreds of meters from orbit, and in Mastcam and Navcam images. We are investigating the texture, sedimentary structures, context and chemistry to determine its relationship to the bedrock we have been driving over. Are we looking at a change in depositional environment and/or alteration?",
+        "We will get ChemCam LIBS and APXS chemistry on examples of the bedrock and apparent nodules, and MAHLI close up imaging and Mastcam imaging to examine the textures in more detail.",
+        "As well as looking in the nearfield, there are several large Mastcam mosaics planned to capture the spectacular scenery around us. This helps us to place our current location in the larger scale context, as well as plan for future observations and drives.",
+        "Navcam and Mastcam imaging is planned to allow continued monitoring of environmental and atmospheric conditions in Gale crater. We will also capture combined observations of the atmosphere with APXS and ChemCam passive mode.",
+        "Curiosity will drive away on sol 5123, along the resistant ridge to another block of interest derived from this ridge. We will all be rover-joyed to return in the New Year to another record broken on Mars, and the prospect of another year ahead of amazing science, engineering achievements and milestones in Gale crater.",
+        "Mars is the fourth planet from the Sun, and the seventh largest. It’s the only planet we know of inhabited…",
+        "NASA’s SkyFall mission to Mars, building on the success of the Ingenuity helicopter, will send a trio of aircraft to…",
+        "This rover and its aerial sidekick were assigned to study the geology of Mars and seek signs of ancient microbial…"
+      ],
+      "external": true,
+      "order": 17
+    },
+    {
+      "id": "nasa-nasas-moonfall-lunar-drones-taking-shape-at-jpl",
+      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+      "dek": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole…",
+      "category": "环境",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-23T17:00:09.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s first lunar outpost.",
+        "Since NASA announced MoonFall in March 2026, a team of about 140 JPL engineers and specialists has worked to refine the mission concept and drone design, construct prototypes, test systems in real and simulated environments, and plan the build-out of hardware. They’re currently field-testing flight software using a commercial drone. About a year from now, the first MoonFall drone will be complete and ready for environmental testing to ensure it can withstand the rigors of launch and landing.",
+        "“It’s been a whirlwind. We went from something that was barely a concept back in February to preliminary design to building hardware in such a short amount of time,” said Ray Baker, project manager for the MoonFall mission at JPL. “Now we’re entering a critical period, and we’re pumped to begin cutting metal.”",
+        "By the end of 2028, a trio of three-legged drones — each about 6. 6 feet (2 meters) in diameter and 3. 8 feet (1. 2 meters) tall — will fly to the Moon (a fourth drone will stay on Earth as a spare). The mission will launch from Cape Canaveral Space Force Station in Florida aboard a Blue Origin New Glenn rocket. A customized version of Firefly Aerospace’s Elytra Dark spacecraft will separate from the rocket and transport the drones from Earth orbit to the Moon, then deploy them about 22 miles (35 kilometers) above the lunar surface. Each 550-pound (250-kilogram) drone will employ six small rocket engines to autonomously land in separate, strategically important locations.",
+        "Then, during the daylight hours of a single lunar day (about 14 Earth days), the drones will make up to four parabolic hops, with each drone aiming to cover about 3. 1 miles (5 kilometers) in total. (Their total range will depend on the amount of fuel they expend on their initial descent to the surface. ) The goal is to demonstrate the viability of MoonFall drones for future exploration and science endeavors while also transmitting never-before-seen images and other science data back to Earth.",
+        "“They’ll fly over and survey the terrain we can’t access with astronauts or rovers — doing reconnaissance for the Moon Base ,” said Autumn Lui, deputy project manager for the mission at JPL. “We’re calling them drones because they’ll perform a similar function to terrestrial drones, but really these are small spacecraft in their own right.”",
+        "While route planning will be completed before the mission launches, the drones will rely on software and algorithms like those Ingenuity relied on to take off and land autonomously, using their navigation and hazard-avoidance cameras as well as other sensors to make adjustments in flight and pinpoint safe landing spots.",
+        "To get up-close views of the Moon’s surface, the mission will feature a new camera system called Lunar Dashcam, developed at JPL and based on the entry, descent, and landing camera system that captured the arrival of NASA’s Perseverance rover at Mars. Lunar Dashcam features 10 ultrahigh-definition (24-megapixel) cameras for taking time-lapse images of the landscape, making maps, and documenting the effects of drones’ thrusters and footpads on lunar regolith — data that could support future Moon landings.",
+        "There also will be a seismometer developed and provided by Caltech, which manages JPL for NASA, part of a survive-the-night-payload called the Cold Avionics Survival Technology Lunar Experiment, or CASTLE. This self-contained system can withstand the Moon’s extreme overnight temperatures, unlike the drones’ other instruments and electronics.",
+        "The MoonFall drones also will carry several science instruments. The Neutron Spectrometer System will help locate ice under the surface by detecting the abundance of hydrogen, while the Linear Energy Transfer Spectrometer II will monitor the radiation environment to collect data to help keep future astronauts safe. The Laser Retroflector Array will be used for navigation, precisely locating the drones, and potential geophysical experiments."
+      ],
+      "external": true,
+      "order": 18
+    },
+    {
+      "id": "nasa-news-nasas-moonfall-lunar-drones-taking-shape-at-jpl",
+      "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+      "dek": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole…",
+      "category": "环境",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-23T17:00:09.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s first lunar outpost.",
+        "Since NASA announced MoonFall in March 2026, a team of about 140 JPL engineers and specialists has worked to refine the mission concept and drone design, construct prototypes, test systems in real and simulated environments, and plan the build-out of hardware. They’re currently field-testing flight software using a commercial drone. About a year from now, the first MoonFall drone will be complete and ready for environmental testing to ensure it can withstand the rigors of launch and landing.",
+        "“It’s been a whirlwind. We went from something that was barely a concept back in February to preliminary design to building hardware in such a short amount of time,” said Ray Baker, project manager for the MoonFall mission at JPL. “Now we’re entering a critical period, and we’re pumped to begin cutting metal.”",
+        "By the end of 2028, a trio of three-legged drones — each about 6. 6 feet (2 meters) in diameter and 3. 8 feet (1. 2 meters) tall — will fly to the Moon (a fourth drone will stay on Earth as a spare). The mission will launch from Cape Canaveral Space Force Station in Florida aboard a Blue Origin New Glenn rocket. A customized version of Firefly Aerospace’s Elytra Dark spacecraft will separate from the rocket and transport the drones from Earth orbit to the Moon, then deploy them about 22 miles (35 kilometers) above the lunar surface. Each 550-pound (250-kilogram) drone will employ six small rocket engines to autonomously land in separate, strategically important locations.",
+        "Then, during the daylight hours of a single lunar day (about 14 Earth days), the drones will make up to four parabolic hops, with each drone aiming to cover about 3. 1 miles (5 kilometers) in total. (Their total range will depend on the amount of fuel they expend on their initial descent to the surface. ) The goal is to demonstrate the viability of MoonFall drones for future exploration and science endeavors while also transmitting never-before-seen images and other science data back to Earth.",
+        "“They’ll fly over and survey the terrain we can’t access with astronauts or rovers — doing reconnaissance for the Moon Base ,” said Autumn Lui, deputy project manager for the mission at JPL. “We’re calling them drones because they’ll perform a similar function to terrestrial drones, but really these are small spacecraft in their own right.”",
+        "While route planning will be completed before the mission launches, the drones will rely on software and algorithms like those Ingenuity relied on to take off and land autonomously, using their navigation and hazard-avoidance cameras as well as other sensors to make adjustments in flight and pinpoint safe landing spots.",
+        "To get up-close views of the Moon’s surface, the mission will feature a new camera system called Lunar Dashcam, developed at JPL and based on the entry, descent, and landing camera system that captured the arrival of NASA’s Perseverance rover at Mars. Lunar Dashcam features 10 ultrahigh-definition (24-megapixel) cameras for taking time-lapse images of the landscape, making maps, and documenting the effects of drones’ thrusters and footpads on lunar regolith — data that could support future Moon landings.",
+        "There also will be a seismometer developed and provided by Caltech, which manages JPL for NASA, part of a survive-the-night-payload called the Cold Avionics Survival Technology Lunar Experiment, or CASTLE. This self-contained system can withstand the Moon’s extreme overnight temperatures, unlike the drones’ other instruments and electronics.",
+        "The MoonFall drones also will carry several science instruments. The Neutron Spectrometer System will help locate ice under the surface by detecting the abundance of hydrogen, while the Linear Energy Transfer Spectrometer II will monitor the radiation environment to collect data to help keep future astronauts safe. The Laser Retroflector Array will be used for navigation, precisely locating the drones, and potential geophysical experiments."
+      ],
+      "external": true,
+      "order": 19
+    },
+    {
+      "id": "nasa-nasas-curiosity-mars-rover-becomes-longest-operating-surfa",
+      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "dek": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. ",
+      "category": "科学",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-23T16:02:41.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more day than NASA’s Opportunity rover operated on Mars.",
+        "Snapped on Dec. 11 and Dec. 17, the 5,101st and 5,106th sols of Curiosity’s mission, the selfie shows the dust-covered rover in a valley nicknamed “Valle Grande,” with a butte nicknamed “Cordillera” looming behind. Curiosity recently drilled a rock sample in this location, where scientists noticed rice-grain-size flakes made from crystallized sediment.",
+        "Two years after landing, Curiosity began ascending the foothills of Mount Sharp, which rises up 3 miles (5 kilometers) from the floor of Gale Crater. Visible in the selfie’s distant background, the crater’s northern rim peeks through a dusty haze on the horizon. On Aug. 26, 2026, Curiosity set another record when its ascent reached 3,281 feet (1 kilometer).",
+        "Rover selfies are no simple affair. Curiosity’s are taken with the Mars Hand Lens Imager, or MAHLI, a camera on the end of the rover’s 7-foot-long (2. 5-meter-long) robotic arm. Think of it as a selfie stick, albeit one that requires dozens of positions to capture different angles of the rover, as shown in this video taken by one of the black-and-white cameras on Curiosity’s mast, or “head.”",
+        "The new selfie consists of an initial 57 images — each requiring an arm movement — captured on Dec. 11 by MAHLI and stitched together on Earth. The rover’s Mast Camera, or Mastcam, took a second series of images on Dec. 17 to fill in scenery at the top of the selfie. The color in the images was adjusted to match lighting conditions as the human eye would see them on Earth.",
+        "The arm relies on braking mechanisms to help control its movements, and in recent years, engineers at NASA’s Jet Propulsion Laboratory in Southern California have minimized wear on those brakes by reserving arm movements primarily for science activities. It’s been five years since the rover has taken a selfie .",
+        "Joseph Carsten, the rover driver at NASA JPL who choreographed the arm motions for Curiosity’s very first selfie back in 2012, adapted that process to reduce wear on a rover arm for this latest selfie, reducing demand on the brakes to an amount similar to a day of normal science operations.",
+        "“The rover self-portrait is such an iconic and inspiring set of images. It’s a highlight of my career that I’ve been able to follow it from inception through its various iterations on Curiosity, adapt it for Perseverance, and now be part of this latest version,” Carsten said. “It’s a testament to all the people who built and operated Curiosity that it is still collecting valuable science data, now longer than any other Mars surface mission.”",
+        "Managed by Caltech in Pasadena, California, JPL built the rover and leads the mission on behalf of NASA’s Science Mission Directorate in Washington as part of the agency’s Mars Exploration Program portfolio. Malin Space Science Systems in San Diego built and operates both MAHLI and Mastcam.",
+        "Andrew Good Jet Propulsion Laboratory, Pasadena, Calif. 818-393-2433 andrew. c. good@jpl. nasa. gov",
+        "Karen Fox / Molly Wasser Headquarters, Washington 240-285-5155 / 240-419-1732 karen. c. fox@nasa. gov / molly. l. wasser@nasa. gov",
+        "This rover and its aerial sidekick were assigned to study the geology of Mars and seek signs of ancient microbial…",
+        "NASA’s SkyFall mission to Mars, building on the success of the Ingenuity helicopter, will send a trio of aircraft to…",
+        "Life and Habitability Determine the astrobiological potential of Mars and the processes that govern the preservation of organic and physical…"
+      ],
+      "external": true,
+      "order": 20
+    },
+    {
+      "id": "nasa-news-nasas-curiosity-mars-rover-becomes-longest-operating-surfa",
+      "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+      "dek": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. ",
+      "category": "科学",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2026-12-24",
+      "publishedAt": "2026-12-23T16:02:41.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more day than NASA’s Opportunity rover operated on Mars.",
+        "Snapped on Dec. 11 and Dec. 17, the 5,101st and 5,106th sols of Curiosity’s mission, the selfie shows the dust-covered rover in a valley nicknamed “Valle Grande,” with a butte nicknamed “Cordillera” looming behind. Curiosity recently drilled a rock sample in this location, where scientists noticed rice-grain-size flakes made from crystallized sediment.",
+        "Two years after landing, Curiosity began ascending the foothills of Mount Sharp, which rises up 3 miles (5 kilometers) from the floor of Gale Crater. Visible in the selfie’s distant background, the crater’s northern rim peeks through a dusty haze on the horizon. On Aug. 26, 2026, Curiosity set another record when its ascent reached 3,281 feet (1 kilometer).",
+        "Rover selfies are no simple affair. Curiosity’s are taken with the Mars Hand Lens Imager, or MAHLI, a camera on the end of the rover’s 7-foot-long (2. 5-meter-long) robotic arm. Think of it as a selfie stick, albeit one that requires dozens of positions to capture different angles of the rover, as shown in this video taken by one of the black-and-white cameras on Curiosity’s mast, or “head.”",
+        "The new selfie consists of an initial 57 images — each requiring an arm movement — captured on Dec. 11 by MAHLI and stitched together on Earth. The rover’s Mast Camera, or Mastcam, took a second series of images on Dec. 17 to fill in scenery at the top of the selfie. The color in the images was adjusted to match lighting conditions as the human eye would see them on Earth.",
+        "The arm relies on braking mechanisms to help control its movements, and in recent years, engineers at NASA’s Jet Propulsion Laboratory in Southern California have minimized wear on those brakes by reserving arm movements primarily for science activities. It’s been five years since the rover has taken a selfie .",
+        "Joseph Carsten, the rover driver at NASA JPL who choreographed the arm motions for Curiosity’s very first selfie back in 2012, adapted that process to reduce wear on a rover arm for this latest selfie, reducing demand on the brakes to an amount similar to a day of normal science operations.",
+        "“The rover self-portrait is such an iconic and inspiring set of images. It’s a highlight of my career that I’ve been able to follow it from inception through its various iterations on Curiosity, adapt it for Perseverance, and now be part of this latest version,” Carsten said. “It’s a testament to all the people who built and operated Curiosity that it is still collecting valuable science data, now longer than any other Mars surface mission.”",
+        "Managed by Caltech in Pasadena, California, JPL built the rover and leads the mission on behalf of NASA’s Science Mission Directorate in Washington as part of the agency’s Mars Exploration Program portfolio. Malin Space Science Systems in San Diego built and operates both MAHLI and Mastcam.",
+        "Andrew Good Jet Propulsion Laboratory, Pasadena, Calif. 818-393-2433 andrew. c. good@jpl. nasa. gov",
+        "Karen Fox / Molly Wasser Headquarters, Washington 240-285-5155 / 240-419-1732 karen. c. fox@nasa. gov / molly. l. wasser@nasa. gov",
+        "This rover and its aerial sidekick were assigned to study the geology of Mars and seek signs of ancient microbial…",
+        "NASA’s SkyFall mission to Mars, building on the success of the Ingenuity helicopter, will send a trio of aircraft to…",
+        "Life and Habitability Determine the astrobiological potential of Mars and the processes that govern the preservation of organic and physical…"
+      ],
+      "external": true,
+      "order": 21
+    },
+    {
+      "id": "conversation-british-pm-andy-burnham-wants-to-abolish-the-house-of-lord",
+      "title": "British PM Andy Burnham wants to abolish the House of Lords — but what exactly is the 700-year-old body, and can his plan work?",
+      "dek": "That’s how the British rump parliament that followed the English Civil War derided the House of Lords in 1649 as it abolished the chamber.",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-22T21:18:57.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/british-pm-andy-burnham-wants-to-abolish-the-house-of-lords-but-what-exactly-is-the-700-year-old-body-and-can-his-plan-work-299402"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "That’s how the British rump parliament that followed the English Civil War derided the House of Lords in 1649 as it abolished the chamber.",
+        "The House of Lords, one of two chambers that make up the U. K. Parliament, survived that ordeal – it was restored 11 years later, along with the monarchy. But for some parliamentarians and British citizens, the sentiment has never gone away.",
+        "And so nearly 400 years later, the House of Lords’ existence is at stake yet again. On Dec. 17, 2026, British Prime Minister Andy Burnham pledged to replace the House with a “senate of the nations and regions” by 2030. If successful, it would mark a drastic political shift in the United Kingdom, ending a centuries-old unelected institution and finally achieving a long-standing goal of the now governing Labour Party.",
+        "The upper house of the British Parliament is a deeply entrenched tradition in the U. K. ’s political landscape, tracing its origins over 700 years ago. The House of Lords emerged initially as a medieval council of nobles to advise the monarch . But its role and influence have shifted quite a bit over the centuries.",
+        "At present, the House of Lords is the second chamber in the U. K. Parliament. That means it still plays an important role insofar as legislation and providing scrutiny of the government’s policies . Like the primary chamber, the House of Commons, the House of Lords is allowed to initiate a bill and propose amendments to the text of proposed laws. Its agreement is needed before a bill can become law.",
+        "But it plays second fiddle when it comes to influence, recognizing the primacy of the House of Commons in regard to legislation. The 1911 Parliamentary Act removed the House of Lords’ veto over parliamentary bills, meaning it could only delay but not stop new laws.",
+        "In other words, the House of Commons would ultimately prevail in any case of disagreement over legislation with the House of Lords.",
+        "The House of Lords stands out by virtue of its size and selection process. It has around 800 members – the vast majority of which are “ life peers ,” although some 26 archbishops and bishops also sit in the chamber.",
+        "It not only dwarfs the size of the House of Commons – which has 650 elected representatives – but is, by some accounts, the largest legislative chamber in the world outside of China .",
+        "Moreover, none of the House of Lords’ peers are currently elected; they are typically appointed for life. One can become a peer through three different pathways : a political appointment, a nonpolitical appointment or by virtue of occupying a specific spiritual role. Political appointments are made by parties for a variety of reasons , including to increase the size of their membership in the House of Lords or to reward aides and colleagues who have just stepped down.",
+        "The House of Lords Appointments Commission can also appoint nonpolitical figures as peers in order to ensure a greater variety of expertise and backgrounds in the chamber . Yet recent research underlines that the very wealthy and the elite-educated are still very overrepresented among peers.",
+        "Burnham’s proposal to end the House of Lords is part of an ambitious 10-year plan, “ Hope for Britain ,” that includes a broad blueprint to revitalize the moribund British economy with more housing, a shift in power away from London to regions and communities , and other big initiatives. And it is in that same plan that Burnham zeroed in on the House of Lord’s unelected membership, stating it “ should no longer be part of our democracy .”",
+        "Burnham’s proposal is a part of long-standing skeptical tradition that views the House of Lords as unwieldy and ineffective due to its size. The body also remains rather unrepresentative of the U. K. public – the average age of peers is 70, and women only account for 35% of the total.",
+        "Burnham’s focus on the House of Lords is also echoing long-standing policy of the Labour Party to reduce the House of Lords’s influence in politics. In 1999, the government of then-Prime Minister Tony Blair significantly shrank the number of hereditary peers in the House of Lords – those with titles passed down from their family. And in 2026, the Labour government abolished hereditary peerage altogether .",
+        "It remains to be seen, however, whether Burnham can achieve his far more drastic political shift. Initial polls suggest a plurality of support for this measure, but hardly a clear-cut mandate. As of now, 43% are in favor, 27% are opposed, and 30% are unsure.",
+        "Additionally, Burnham’s sudden proposal has already drawn strong opposition in some quarters, especially among the conservative opposition. The Speaker of the House of Lords, Michael Forsyth, formerly associated with the Conservative opposition before taking on this apolitical role, has unsurprisingly spoken strongly against dissolving the chamber that he presides over, warning of a dangerous “U. S. style gridlock” if Burnham’s proposal were to pass.",
+        "Even Buckingham Palace, normally wary of weighing in on major political debates, has signaled some discomfort with the plan. The spokesman for King Charles III expressed some reservations, underlining the need to examine “how the existing strengths of the upper chamber” would be safeguarded in any new institution.",
+        "Yet whether the House of Lords is able to survive Burnham’s proposal may ultimately draw more success from logistics than ideology. Indeed, past scrutiny has often not translated to a major change due to the difficulty of reaching agreement on what should replace the House of Lords.",
+        "Burnham will need to provide clarity there on several key questions . Those include identifying what would be the role of this new senate of the nations and regions, how its membership would be elected, and how the primacy of the House of Commons would be ensured. And he will need to so without a clear written constitutional process for such a major change.",
+        "Unlike in the United States, there is no written constitutional provision in the U. K. that spells out the mechanism for major constitutional revisions. Instead, an ordinary act of Parliament backed by a majority has been sufficient.",
+        "Garret Martin receives funding from the European Union for the Transatlantic Policy Center, which he co-directs at American University."
+      ],
+      "external": true,
+      "order": 22
+    },
+    {
+      "id": "conversation-what-congress-can-and-cant-do-to-investigate-the-trump-adm",
+      "title": "What Congress can – and can’t – do to investigate the Trump administration",
+      "dek": "Starting in January 2027, the new Democratic majority in Congress will be able to use its oversight powers. ",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-22T16:31:46.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/what-congress-can-and-cant-do-to-investigate-the-trump-administration-297042"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "Starting in January 2027, the new Democratic majority in Congress will be able to use its oversight powers. Expectations have been raised by calls from incoming Democratic representatives that Trump administration officials, the president’s family members and associates should “ lawyer up ” and that “ new forests ” would be required for all the subpoenas that will be issued.",
+        "But what can oversight in a Democratic-majority Congress reasonably be expected to accomplish?",
+        "I’m a former federal prosecutor and now teach and research criminal law, evidence and legal ethics. Based on my experience, I believe the answer depends on how the Democratic leadership deploys its power and whether it prioritizes substance over theatrics.",
+        "First, to help you understand the context, here’s a primer on Congress’ oversight authority and how it might be exercised over a presidential administration that has signaled it will fight such investigations, claiming aggressive Democratic-led investigations “ may cross the line into blatant criminality .”",
+        "The U. S. Constitution gives Congress the power to pass legislation and spend money, among other powers. The authority to investigate is not one of these enumerated powers .",
+        "That said, the U. S. Supreme Court has long recognized that Congress has the implied power to gather facts necessary to determine what laws it should pass and how it should appropriate funds.",
+        "Congress’ oversight authority is broad, reaching any matter on which legislative branch action may be taken. Unlike prosecutors who generally can air evidence of wrongdoing only in connection with filed criminal charges , Congress can build a record to create a shared understanding of past events, enact laws to prevent their repetition and provide accountability for those at fault, including as a precursor to exercising its impeachment power.",
+        "But at the end of the day, Congress’ oversight authority is limited by a practical reality: Although Congress can issue subpoenas that impose a legal duty on the recipient to comply, it lacks a speedy mechanism to enforce them. Most disputes over congressional demands for information are resolved through negotiation. But when they are not, Congress has few options, especially in the face of a recalcitrant executive branch.",
+        "In theory, Congress has the inherent power to hold a party in contempt on its own and impose sanctions, such as imprisonment and fines. This power has not been used in nearly a century and would be subject to legal challenge.",
+        "Congress can seek prosecution for criminal contempt for willful failure to comply with its subpoenas . For example, former Trump advisers Stephen Bannon and Peter Navarro were indicted by the Department of Justice during the Biden administration, and sentenced to months in prison for defying congressional subpoenas related to its investigation of the Jan. 6 attack on the U. S. Capitol.",
+        "However, the Department of Justice – part of the executive branch – retains the discretion not to prosecute, making Congress dependent on the executive branch for this sanction. The president’s power to pardon , even before a future administration could bring charges, further undermines the threat of a criminal contempt prosecution to deter noncompliance.",
+        "Congress also can seek to enforce its subpoenas in federal court. If Congress prevails, the recipient is subject to court sanctions for violating its order.",
+        "But that litigation can take years, notably when the dispute is between Congress and the president. Federal courts are loath to hear such disputes, preferring that the branches work out their differences through a process of accommodation and noting that Congress has other ways to exert leverage, such as withholding funds and refusing to confirm presidential appointments.",
+        "When courts do consider such disputes, tricky preliminary legal questions often delay their reaching the merits.",
+        "For example, during the first Trump administration, a House committee sued former White House counsel Don McGahn to compel his testimony about alleged obstruction of justice . That litigation took two years and still left unresolved whether the president’s closest advisers enjoy immunity from compelled testimony and whether the House can sue to enforce its subpoenas.",
+        "So where does this leave the 120th Congress that will be sworn in on Jan. 3, 2027? It must choose its targets and witnesses carefully if it will get anything done.",
+        "Consider some of the subjects at the top of the incoming leadership’s oversight agenda , several of which address possible corruption and conflicts of interest:",
+        "· Trump family members’ business interests, including cryptocurrency assets.",
+        "· The business interests of Trump’s son-in-law and special envoy Jared Kushner and Commerce Secretary Howard Lutnick and his family’s investment firm .",
+        "· Private donations for the construction of the new White House ballroom and other Trump projects.",
+        "· Department of Homeland Security immigration and procurement policies.",
+        "Efforts to obtain information from senior administration officials on these and other matters are likely to meet with assertions of executive privilege , a qualified privilege that allows the president to keep certain communications and documents confidential to protect candid advice and internal deliberations within the executive branch. The administration will also likely object that these efforts exceed Congress’ oversight authority. The White House has made clear that it will come out swinging and will assert executive privilege broadly .",
+        "If Congress keeps its requests narrow and tied to a clear legislative purpose, such as enacting new ethics, disclosure, immigration or government contracting laws, and lowers the temperature of its rhetoric, it will improve its chances of success in court if it has to litigate these claims. It might even get some information voluntarily through the accommodations process.",
+        "Congress also can direct its focus where it can anticipate less resistance."
+      ],
+      "external": true,
+      "order": 23
+    },
+    {
+      "id": "conversation-is-the-un-still-fit-for-purpose-and-how-do-we-fix-it",
+      "title": "Is the UN still fit for purpose, and how do we fix it?",
+      "dek": "Having failed to agree a permanent secretary-general to replace outgoing chief António Guterres, the United Nations has been forced into appointing a caretaker leader.",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-23",
+      "publishedAt": "2026-12-22T16:15:43.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/is-the-un-still-fit-for-purpose-and-how-do-we-fix-it-297220"
+      },
+      "cover": "books",
+      "accent": "blue",
+      "paragraphs": [
+        "Having failed to agree a permanent secretary-general to replace outgoing chief António Guterres, the United Nations has been forced into appointing a caretaker leader.",
+        "Guyanese diplomat Catherine Pollard will take over for an two-month period from Jan. 1, 2027, after being recommended by the UN Security Council and appointed by the General Assembly.",
+        "The to-do list awaiting both Pollard and whoever eventually takes on the permanent role is daunting. The UN is strapped for cash and hampered with an organizational structure that many see as outdated and prone to stifling action on some of the world’s most pressing matters. The difficulty the body has faced in selecting a leader ahead of Guterres’s term ending on Dec. 31, 2026, only underscores these issues.",
+        "To assess the many challenges facing the UN and its next leader, The Conversation turned to leading experts across five continents and asked them a deceptively straightforward quesion: what needs to be fixed and how should one go about that?",
+        "Anjali Dayal has previously received research funding from the US Institute of Peace.",
+        "Danny Bradlow, in addition to his academic affiliations with the University of Pretoria and Boston University, is a Senior Fellow with the South African Institute of International Affairs.",
+        "Ramesh Thakur is a former United Nations Assistant Secretary-General and principal author of Kofi Annan’s 2002 UN reform report.",
+        "Gisela Hirschmann and Luisa María Lozano Díaz do not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and have disclosed no relevant affiliations beyond their academic appointment."
+      ],
+      "external": true,
+      "order": 24
+    },
+    {
+      "id": "conversation-a-year-ago-protests-rocked-iran-despite-a-turbulent-12-mon",
+      "title": "A year ago, protests rocked Iran – despite a turbulent 12 months, Islamic Republic exudes control",
+      "dek": "On Dec. 28, 2025, shopkeepers in Tehran’s Grand Bazaar pulled down their shutters. ",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T14:53:48.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/a-year-ago-protests-rocked-iran-despite-a-turbulent-12-months-islamic-republic-exudes-control-299067"
+      },
+      "cover": "books",
+      "accent": "blue",
+      "paragraphs": [
+        "On Dec. 28, 2025, shopkeepers in Tehran’s Grand Bazaar pulled down their shutters. The Iranian rial had fallen to a new low of 1. 45 million to the American dollar , and soaring prices and the cost of living pushed small business proprietors into action.",
+        "Their strike was the opening act in what has become one of the most turbulent years in modern Iranian history. Protests soon spread far and wide across the nation, only to be swiftly and forcefully contained. Then, in late February, the U. S. and Israel launched a war in the country and assassinated Supreme Leader Ayatollah Ali Khamenei.",
+        "Iran’s economy has suffered further decline under the pressure of a devastating war that is yet to be resolved. Indeed, 12 months on from that first protest, the same dollar now costs around 3 million rials – double what it was a year ago. By the very measure that brought people onto the streets last winter, life in Iran has become considerably more challenging.",
+        "Yet the nationwide demonstrations of a year ago have not returned. As an expert on protest persistence and Iran, I believe that’s largely a result of the consolidation of political domestic power by the country’s security services, particularly by the powerful Islamic Revolutionary Guard Corps . That has allowed a government buffeted by multiple crises to retain extensive control, particularly with a populace more concerned with daily economic hardship than political agitation.",
+        "The protests of late 2025 to early 2026 spread from the bazaar to university campuses and then to all of Iran’s 31 provinces. What began as a strike over economic grievances developed into a broader movement, with political demands including women’s rights , an end to austerity measures and the desire for stability in the aftermath of years of regional conflict and isolation .",
+        "The state’s security response, accompanied by a nationwide internet blackout , brought the unrest to an end within weeks – but at significant human cost.",
+        "Just how significant remains disputed. The government’s official figure is 3,117 dead , of whom it says 2,427 were civilians and members of the security forces, with the remainder described as “ terrorists .” Rights groups and the families of those killed tell a different story, reporting a far higher toll and describe most of the dead as ordinary citizens .",
+        "Narratives over the crackdown notwithstanding, subsequent foreign and domestic shocks have posed fundamental questions to the sustainability of the Islamic Republic.",
+        "The war and death of the ayatollah in February saw the succession of Mojtaba Khamenei , his son, as the new supreme leader of Iran. Meanwhile, Iranians have seen the country’s economy suffer deeply. U. S. -imposed sanctions have translated into higher prices and inflation, and a U. S. naval blockade has prevented the vital export of Iranian oil to partners in East Asia.",
+        "Extensive academic research describes how periods of leadership transition often coincide with a loss of power for the ruling authorities, making them vulnerable.",
+        "Yet the Islamic Revolution has persisted. It has lasted well beyond the tenure of any single leader, and the latest transition of power has not resulted in the infighting and challenges that many had predicted.",
+        "While major economic and political grievances clearly remain, the willingness for people to act on them in the streets appears to have fallen sharply.",
+        "As for why, one reason is due to the effect of war itself. External attack has a long history of drawing Iranians together. Iraq’s invasion in 1980 helped consolidate a revolutionary state that was then less than two years old and helped push Iranians — even critics — to unite under existing leadership. In 2026, the conflict with the U. S. and Israel appears to have produced a similar rally-around-the-flag effect.",
+        "Crucially, this sentiment is not confined to the government’s traditional supporters. In Persian language media and in conversations inside the country, many who were critical of the authorities last winter now describe the conflict as a defense of Iran itself.",
+        "The state, meanwhile, has turned that sentiment into organization. The government’s Janfada campaign , meaning “those who sacrifice their lives for Iran,” has registered 33 million people , according to government figures. It’s aim is to promote unity and national preparedness among citizens.",
+        "In September, the authorities reported that 313,000 people joined a rally in Tehran , where men, women and young people pledged to defend the country and volunteer military training was put on public display.",
+        "Beyond its borders, Iran has continued to assert itself, including with an effective closure of the Strait of Hormuz that has demonstrated the Islamic Republic’s significant regional leverage.",
+        "Yet while national unity explains part of the picture of a lack of widespread protests, another reason is that the risks are too high for most people – and with little obvious reward.",
+        "For many Iranians, national survival now appears to come before domestic grievance, and expressions of discontent have remained small and local rather than national.",
+        "People have also drawn lessons from last winter. The large-scale protests resolved little, despite predictions from some quarters that the government would fall .",
+        "At the same time, the government appears to have strategically allowed small expressions of discontent before they snowball into something larger.",
+        "Analyzing data from the Armed Conflict Location and Event Data project for six countries in the Middle East and North Africa, I found that between January 2016 and April 2026, 90. 9% of protests in Iran ended with no recorded state response – even when I included last winter’s unrest. That is a higher rate of nonintervention by authorities than seen at protests in Turkey, Iraq, Egypt and Saudi Arabia, and close to Morocco’s.",
+        "Small, local and economic protests have generally been tolerated; it is large-scale, nationwide disruptive mobilization that carries real risk.",
+        "Many Iranians appear to understand that distinction. Their choice is in no doubt shaped less by fear than by calculation: The cost of collective action on a national scale remains high, and its returns uncertain."
+      ],
+      "external": true,
+      "order": 25
+    },
+    {
+      "id": "conversation-the-next-private-us-moon-mission-will-study-lunar-dust-and",
+      "title": "The next private US Moon mission will study lunar dust and bring a historical archive to the Moon",
+      "dek": "In 2027, a series of low-cost commercial exploration missions will launch to the Moon. ",
+      "category": "科学",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T14:32:20.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/the-next-private-us-moon-mission-will-study-lunar-dust-and-bring-a-historical-archive-to-the-moon-296634"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "In 2027, a series of low-cost commercial exploration missions will launch to the Moon. The first, planned for no earlier than January, will deliver a load of science experiments, two rovers and a portable historical archive.",
+        "This uncrewed mission will fly on a 1,433-pound (650-kilogram) lander named Griffin-1 , developed by the aerospace company Astrobotic, now part of Voyager Technologies. Depending upon where the Moon is at the exact launch time, Griffin-1’s journey from launch to landing could be anywhere from 11 to 29 days.",
+        "When it arrives at Mons Mouton , a high, flat-topped mountain near the Nobile Crater at the lunar south pole , the mission will deliver the largest commercial payload ever sent to the lunar surface. It includes almost a dozen experimental payloads from a half-dozen countries, several companies and NASA itself.",
+        "At Georgia Tech, where I direct our Space Research Institute , we are eagerly awaiting Griffin-1’s launch. If successful, the mission will lay important groundwork for NASA’s crewed return to the Moon.",
+        "The mission is part of the NASA-funded Commercial Lunar Payload Services , or CLPS, program, that will attempt to land on the Moon dozens of times over the coming years. NASA is using several commercial companies to facilitate these missions.",
+        "The findings from the Griffin-1 mission’s observations could lay the foundation for long-term infrastructure, including lunar power plants that can support growth of a habitable Moon base .",
+        "But first Griffin-1 must land safely on the lunar surface, something that has proved extremely challenging for several CLPS missions thus far. Only one CLPS mission has fully succeeded out of four landing attempts to date.",
+        "To land successfully on the Moon, where there is no GPS, Griffin-1 brings together several advanced technologies. One is terrain relative navigation , which compares real-time imagery of the ground against a catalog of lunar features to help determine the lander’s location. This technology is coupled to multiple remote sensing systems, which map the surface and help pinpoint a safe landing zone. These components must function together seamlessly to guide the spacecraft safely to the surface.",
+        "Should it be successful, Griffin-1 would serve as a cornerstone mission for NASA’s future Moon base . Two of the payloads Griffin-1 will transport are the golf-cart-size FLIP rover , developed by Astrolab, and Voyager’s shoebox-size CubeRover . Both of these rovers will traverse the lunar terrain around Griffin-1 within Nobile Crater.",
+        "One of the key findings of the Apollo manned missions is that the dust from the lunar regolith is a terrible problem for landers and astronauts. Lunar regolith , or Moon “dirt” – though it doesn’t contain organic matter like Earth’s dirt – consists primarily of microscopic glasslike shards of rock that can cut spacesuits and electrical cables. It is electrostatically charged and immediately coats everything, aggravating a person’s eyes, nose and throat in the process.",
+        "Griffin-1 will look into the many problems with lunar regolith through several experiments. First, upon touchdown, a multicamera system will capture how Griffin-1’s rocket exhaust plume kicks up lunar regolith during descent.",
+        "Then, as everything settles down, a lunar dust experiment will measure lunar dust accumulation and its effects on thermal radiators. Another experiment mounted to FLIP is designed to analyze lunar regolith’s chemical composition and estimate its concentrations of helium-3. These results could help scientists understand how abundant this material, which has potential applications for fusion energy , is within the lunar regolith.",
+        "Griffin-1 is timed to land just after “dawn” of the two-week-long lunar day. It will then operate on the lunar surface while the Sun is above the horizon. But the lunar night is similarly 14 days long and brutally cold.",
+        "Despite several layers of insulation that cover the majority of the spacecraft to insulate its components against the harsh lunar environment, Griffin-1 is not expected to survive the night’s temperatures, which reach negative 328 degrees Fahrenheit (negative 200 degrees Celsius).",
+        "The FLIP rover, however, just might. It is specifically designed to find a safe hibernation spot for the night and return to operations when the Sun rises again two weeks later.",
+        "Even if the rovers and lander never “wake up” and phone home again, other experiments on Griffin-1 will continue to represent humankind for eternity. For instance, the Galactic Library to Preserve Humanity is a nickel-based, nano-engraved archival vault storing literature, art and historical records. It is built to survive for millions of years on the Moon.",
+        "In addition, the Lunar Codex will persist . It consists of digital and analog time capsules curating contemporary art, music, poetry and literature from creators across the globe, split between Griffin-1 and FLIP.",
+        "As NASA prepares for a future Moon base, this mission will be followed by additional CLPS missions, with a half-dozen landers expected in 2027 alone.",
+        "Jud Ready has never received funding from Astrobotic or Voyager. However, he did fact-check information for this article with colleagues involved with the mission."
+      ],
+      "external": true,
+      "order": 26
+    },
+    {
+      "id": "conversation-11-must-read-books-of-2026-curated-by-experts",
+      "title": "11 must-read books of 2026, curated by experts",
+      "dek": "We asked some of our regular contributors and members of The Conversation’s staff to name one of the best new books they read in 2026. Here’s a list of their must-reads,…",
+      "category": "文化",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T14:25:52.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/11-must-read-books-of-2026-curated-by-experts-281103"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "We asked some of our regular contributors and members of The Conversation’s staff to name one of the best new books they read in 2026. Here’s a list of their must-reads, along with excerpts from their interviews explaining why. The interviews have been lightly edited for clarity and brevity.",
+        "This book really brings to life the efforts at the dawn of the 20th century to protect and preserve wild places. … This book felt especially timely, given the ways in which we’re now, more than a century later, grappling with the impacts of our activities and the threats that these wild places are experiencing.",
+        "Scott Solomon, teaching professor of biosciences, Rice University",
+        "What makes this book really stand out to me is it brings together Buddhist sources from across Asia and across different Buddhist traditions that address what happens when difficulties arise. Should they be considered part of the learning process, or are they something that really need to be addressed?",
+        "Ronald S. Green, professor and chair of the department of philosophy and religious studies, Coastal Carolina University",
+        "Who is Benjamin Graham? He taught Warren Buffett, the legendary investor, how to make money picking stocks and bonds. … If the book was good enough to teach Warren Buffett, it hopefully is good enough to teach you and I how to invest our money.",
+        "Jay L. Zagorsky, associate professor of business, Boston University",
+        "The book focuses on how other animals experience their world through their senses. So sometimes it focuses on the senses that we share, like vision and hearing, but also other senses that we don’t have, like the ability to detect electric fields or magnetic fields. So, to me, this book was just a beautiful reminder that our experience of reality as humans is just one of many in this world.",
+        "Arryn Robbins, assistant professor of psychology, University of Richmond",
+        "This book examines how small social interactions with family members, friends, even strangers, influence our psychological and physical well-being. But most importantly, it describes how we can all make small changes in our daily lives that lead to greater happiness and health.",
+        "Catherine A. Sanderson, Poler family professor of psychology, Amherst College",
+        "What makes this book particularly interesting to me is that it humanizes the scientific experience, the process, exploring competition, ethical dilemmas, and the societal impacts of groundbreaking discoveries. It’s a powerful reminder to me that science is not simply about what we can do, but also what we should do.",
+        "André O. Hudson, dean of the college of science, professor of biochemistry, Rochester Institute of Technology",
+        "Hao’s very comprehensive book spends time intimately profiling those at the top of OpenAI. It also looks beyond Silicon Valley at both the environmental and labor costs of this technology, and provides a great primer on how large language models work.",
+        "Mary Magnuson, associate science editor, The Conversation U. S.",
+        "This particular book explores yoga, Kriya Yoga, meditation and deeper wisdom behind ancient Indian spiritual traditions. It’s quite a profound and philosophical book.",
+        "Sumalitaa Bhuyyaan, director of people and culture, The Conversation U. S.",
+        "The whole book is one sentence, so you have to be prepared for something that’s a little experimental. I promise it’s less a gimmick and more a strategy to show you how breathless and relentless being on a World War One battlefield is.",
+        "Stacy Thompson, chief marketing officer, The Conversation U. S.",
+        "It’s about the Iranian Revolution, how U. S. foreign policy specialists completely blundered in their understanding of how the corruption and profligacy of the Shah of Iran was playing in his own country, and how the Shah’s own blindness to the needs of his country conspired to end in a revolution.",
+        "Naomi Schalit, politics and legal affairs editor, The Conversation U. S.",
+        "It’s a wonderful spoof of campus life, of modern parenting, conspiracy theorists, creator culture and much more. It’s the rare novel that’s full of ideas while still remaining zany and fun.",
+        "Joel Abrams, chief audience officer, The Conversation U. S."
+      ],
+      "external": true,
+      "order": 27
+    },
+    {
+      "id": "conversation-how-congressional-communication-has-become-overwhelmingly-",
+      "title": "How congressional communication has become overwhelmingly partisan and dictated by party leadership",
+      "dek": "Rank-and-file members of Congress have always been eager to communicate with their constituents. ",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T14:14:23.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/how-congressional-communication-has-become-overwhelmingly-partisan-and-dictated-by-party-leadership-297255"
+      },
+      "cover": "books",
+      "accent": "blue",
+      "paragraphs": [
+        "Rank-and-file members of Congress have always been eager to communicate with their constituents. One of the first bills passed by the first Congress established the franking authority, which members still use today to send out snail mail and e-newsletters at no cost.",
+        "In that early era of limited government, these constituent communications took the form of personal letters to family and constituents or government updates to local newspapers.",
+        "But today, that communication is overwhelmingly partisan, focused on national issues and dictated by party leadership. Rather than focusing on individual members of Congress and their districts’ needs, communication often follows a party line established by leadership.",
+        "Where did this change come from? The answer, I argue in my new book, “ Echo Chambers: How Partisan Communication Took Over Congress ,” is one of an evolving Congress, party leaders seeking advantage, and rising partisanship.",
+        "In some ways, relying on party leadership for supplying language is understandable: By many measures, today’s Congress is overwhelmed .",
+        "Legislators are facing larger and more diverse constituencies than at any point in history, with House members representing nearly 800,000 constituents, each of whom may have individual needs and requests.",
+        "And not only has the number of potential requests grown, but the scope of policy demands has too. Today, Congress – and the federal government at large – is expected to tackle more policy issues than ever before, for more people, under an expectation of rapid turnaround.",
+        "Yet despite this rise in workload, the resources available for problem-solving have declined.",
+        "Today, the average rank-and-file office has fewer staff than it did in the 1970s, and among these staff, turnover is rampant . Committees, too, face declining resources, with fewer staff today than at any point in the modern Congress.",
+        "This hasn’t been the case for party leaders such as the speaker of the House or party whips. In fact, while the staff and budgets of much of Congress have been on a steady decline over the past three decades, party leadership offices have swelled in size . Since the 103rd Congress that began in 1995 under the leadership of Speaker Newt Gingrich, a Georgia Republican, the number of staff in rank-and-file offices has stalled and committee staff has declined by about 8%. Meanwhile, party leadership offices have grown by 185% .",
+        "This imbalance of staff and resources means leaders have the bandwidth to manage much of the legislative process, utilizing their vast procedural knowledge and expansive view of the congressional landscape to develop large legislative packages , while rank-and-file members become more reliant on their party.",
+        "I find this well-documented legislative advantage translates to a powerful messaging advantage, too.",
+        "Expansive teams of communications professionals, from graphic designers to television bookers to press secretaries and speechwriters, fill the offices of leadership. And the information advantage provided by leaders’ policy and procedural experts further accentuates this reliance on leadership.",
+        "So, although rank-and-file members remain eager to communicate with their constituents, they often lack the information or capacity to develop individualized constituent communication – particularly when it comes to major legislation developed by party leaders.",
+        "Party leaders, on the other hand, have the time, the knowledge and, importantly, the resources to develop party-specific messages, distribute them throughout the chamber, and even pressure their members to adopt the party line.",
+        "In my book , I rely on dozens of interviews with members of Congress and their staff, my own experience working on Capitol Hill and quantitative analysis of the messages that members send.",
+        "I found there are multiple ways that party leaders not only control and cultivate party-specific policy messages but also encourage rank-and-file members to adopt them.",
+        "Committee hearings can be strategically developed to emphasize partisan policy goals. Witnesses in these hearings are often selected – and vetted – by committee staff for their contribution to a policy narrative.",
+        "For instance, would it be better to have a fact-oriented scientist talking about vaccine hesitancy or a mom whose baby died of measles? Would a hearing benefit from a teacher who can pull at the heartstrings about her students’ hunger rather than a nutritionist reciting statistics? Is a former sheriff from a border town best for a hearing on immigration reform?",
+        "In the past, congressional hearings were held to help lawmakers make informed decisions about policy or perform meaningful oversight. But across the hearings I watched, the transcripts I examined and the congressional members and staff I spoke with, the public relations value of committee hearings was the most common motivation for having one. This PR motivation determines the topics discussed and the voices that are amplified.",
+        "As one committee staffer told me: “I view preparing for hearings and selecting witnesses as building a case. The hearing is set, the trial is set, so you want to pick which witnesses you want to build your case. Who is going to be the most compelling witness?”",
+        "And these hearings are just a starting point. Party leaders and their large staff develop and distribute to the rank and file one-page information sheets, talking points, graphics for social media, YouTube videos and sample op-eds.",
+        "Leaders will use procedural advantages to schedule “on-message” floor speeches, reserve rooms for weekly party meetings and even coordinate bill introduction and development around messaging. As one long-serving staffer told me, “Once legislation enters that floor-time conversation, it’s so defined by the comms game, we are pushed aside.”",
+        "Finally, party leaders are increasingly willing to use carrots and sticks to get their members to adopt and stick to the message."
+      ],
+      "external": true,
+      "order": 28
+    },
+    {
+      "id": "conversation-no-food-is-good-or-bad-but-putting-morality-on-the-dinner-",
+      "title": "No food is good or bad, but putting morality on the dinner table can be harmful for everyone’s health",
+      "dek": "For many people, the holiday season can raise many questions about food and eating. Which food-based rituals should you participate in? ",
+      "category": "健康",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T14:11:18.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/no-food-is-good-or-bad-but-putting-morality-on-the-dinner-table-can-be-harmful-for-everyones-health-297162"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "For many people, the holiday season can raise many questions about food and eating. Which food-based rituals should you participate in? Should you share a festive family meal or exchange sweets with your neighbors? What foods should you prepare? How much should you eat? Should you maintain the dietary rules you normally follow? These dilemmas are often tied up with concerns about health and weight gain, particularly in societies where thin body ideals and diet culture are pervasive.",
+        "As a medical anthropologist and a clinical psychologist , we have spent our careers studying the sociocultural factors that influence how people understand health, body size and weight, and how these factors can leave people vulnerable to developing eating disorders.",
+        "The question of “what to eat” is more complicated than it seems. Humans are omnivores capable of consuming a remarkably wide variety of foods. Journalist Michael Pollan observed that considering how to prioritize so many options may cause deep anxiety in light of constantly changing and often contradictory expert advice on what to eat.",
+        "The question of what to eat is built on systems of biological classifications that determine which foods can sustain you and which ones can make you sick or kill you. These categories are then refracted through sensory preferences like taste, texture and smell; socioeconomic systems like what is available and affordable; and cultural meanings like religious taboos, social belonging and body ideals.",
+        "All these meanings make food choice not just a survival issue, but also an ideological issue.",
+        "The connection between food and morality has a long-standing history in religion .",
+        "In many religious traditions, how food is consumed has often been linked to indulgence, sin or piety . For example, the Kashrut rules of Judaism include the separation of meat and dairy. Hindu and Islamic dietary rules prohibit the consumption of certain types of meat. American Christian traditions of bodily discipline have intersected with contemporary diet culture, making thinness a marker of spiritual commitment and godly devotion.",
+        "Contemporary discourse on food draws heavily on religious and moral language , even when presented as secular health guidance. For example, certain foods are often described in popular media across cultures around the world as pure, sinful or guilty, while avoiding these foods is associated with sacrifice and discipline.",
+        "With the development of nutritional science, health became a dominant framework through which food and eating are morally evaluated. For many Americans today, food-related dilemmas are closely connected to the moral imperative to maintain health through daily individual choices. This might look like choosing between a salad or fries, contemplating having dessert or deciding what to buy in the grocery store. All of these examples can be evidence of self-discipline and willpower, or the converse, of weakness or moral failure.",
+        "A 2020 study analyzing Instagram posts with the hashtags #cleaneating and #eatclean described how “ clean” eating – that is, consuming whole, fresh and minimally processed foods – is seen as symbolizing purity and order , while “dirty” or “bad” foods threaten those boundaries. Abstaining from certain foods, the researchers concluded, becomes a way of demonstrating moral commitment to one’s health.",
+        "Interestingly, the researchers also found that many of the clean eating posts did not present food images at all. Rather, these posts showed images of the bodies of those presumed to engage in clean eating. In this way, the slender, contained and athletic body type associated with clean eating symbolizes the person’s self-discipline and self-control.",
+        "Body size is perceived as evidence of both a person’s health and their eating behaviors. In this way, food choices become expressions of someone’s moral character.",
+        "Commitments to self-control may also be expressed in casual comments about someone’s need to “earn” their meals , to compensate for eating through exercise, or to “beware” of desserts and sweets. Diets characterized by restraint and restriction are considered morally acceptable, while foods that are considered “nonhealthy” can be consumed only under special conditions, such as treating oneself on “ cheat days .”",
+        "Similarly, morally valued self-control can be expressed through gender-specific diets that are labeled in a humorous or playful ways, such as the viral trend “ girldinner ” – featuring young women eating small, low-effort snack plates in lieu of a meal – or “ boy kibble ,” consisting of simple, repetitive bowls of rice and minced meat.",
+        "These diets reproduce gendered ideals , such as a small frame for young women or the self-controlled masculine ideal that prioritizes protein intake and muscle building over pleasure or variety.",
+        "Foods that are given moral qualities serve as a symbolic representation of the person consuming them. Losing weight and thinness become symbols of good dietary choices and moral virtue. The projection of morality onto people’s bodies also works in reverse: Larger bodies are interpreted as morally compromised , or as evidence of poor choices, self-neglect or a lack of control.",
+        "The moral judgments attached to people’s eating habits and body size may extend beyond the individuals themselves. For parents, the eating patterns and weight of their children are often attributed to their parenting style and whether it is permissive or restrictive. Parents feel responsible for educating their children about health and nutrition. But research has shown that controlling and restrictive practices around food may be damaging for children and adolescents, potentially undermining their innate ability to recognize and respond to their own internal hunger and fullness cues.",
+        "These restrictive dieting practices may instead backfire, encouraging people to crave and overconsume “forbidden” foods .",
+        "Food, eating and body size ideals have shifted throughout human history , as have moral ideals. What individuals and communities consider morally acceptable or unacceptable depends, in part, on collective understanding and implicit acceptance of social norms.",
+        "Seemingly harmless comments associating food and eating with discipline, sinfulness, and guilt or shame may have harmful consequences for all people, no matter their body size or how they eat. Commenting on someone’s weight or using weight to describe someone can be emotionally harmful for children even when they aren’t the person being targeted. Judging another person’s appearance can contribute to feelings of stigmatization . And moralizing food and eating reinforces harmful beliefs that people with eating disorders struggle to overcome, even years after recovery.",
+        "Rejecting the attachment of moral labels to food, refusing to participate in body shaming, or resisting the urge to judge how people eat can be beneficial for not only the well-being of individuals but also society as a whole. Researchers have shown that interventions that focus on body acceptance and nonjudgmental approaches to weight can boost self-esteem and improve mental health.",
+        "Everyone has the power to challenge the moral undertones associated with food, eating and body size. At holiday gatherings, looking inward and exploring unspoken cultural norms that we might have accepted by default can help us improve acceptance of ourselves and those around us.",
+        "Hilla Nehushtan does not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment."
+      ],
+      "external": true,
+      "order": 29
+    }
+  ]
+}

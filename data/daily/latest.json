@@ -1,8 +1,341 @@
 {
-  "generatedAt": "2026-12-26T21:27:02.528Z",
-  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T21:55:04.606Z",
+  "date": "2026-12-28",
   "failedSources": [],
   "articles": [
+    {
+      "id": "scitechdaily-scientists-are-harnessing-the-quantum-fluctuations-of-empt",
+      "title": "Scientists Are Harnessing the Quantum Fluctuations of Empty Space",
+      "dek": "Recent experiments suggest that tailoring a material’s electromagnetic environment could unlock new ways to control quantum states without a continuous external energy supply.",
+      "category": "校园",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-28",
+      "publishedAt": "2026-12-27T20:41:29.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/scientists-are-harnessing-the-quantum-fluctuations-of-empty-space/"
+      },
+      "cover": "pencil",
+      "accent": "blue",
+      "paragraphs": [
+        "Recent experiments suggest that tailoring a material’s electromagnetic environment could unlock new ways to control quantum states without a continuous external energy supply.",
+        "Even in complete darkness, electromagnetic fields fluctuate according to the laws of quantum mechanics. Scientists are learning to harness these fluctuations to change the physical properties of quantum materials without relying on conventional methods such as heating, applying pressure, or firing laser pulses.",
+        "The emerging field, known as fluctuation engineering, is the subject of a new review published in Nature Physics . An international team of researchers, including Columbia University physicists Dmitri Basov and James McIver, examines recent experimental breakthroughs and the potential to create materials with entirely new properties.",
+        "“Ultimately, fluctuation engineering will allow us to design and manipulate the physical properties of quantum materials simply by tailoring their electromagnetic environment,” said Michael Sentef, professor of theoretical solid-state physics at the University of Bremen and co-lead author of the review, along with Hope Bretscher of Boston College and Dante Kennes of RWTH Aachen University.",
+        "According to quantum mechanics, electromagnetic fields undergo fluctuations even in the absence of light from an external source. Within materials, atoms, electrons, and quasiparticles also exhibit characteristic fluctuations that influence properties such as magnetism, electrical conductivity, and heat transport.",
+        "Fluctuation engineering seeks to modify the interactions between these two sets of fluctuations. Researchers primarily accomplish this using structures called electromagnetic cavities, which confine electromagnetic fields and can enhance fluctuations at particular frequencies.",
+        "Cavities can be constructed from opposing mirrors, structures patterned directly onto a material, or even the boundaries of sufficiently small materials. By adjusting a cavity’s geometry, researchers can modify the frequencies, energies, and strengths of electromagnetic fluctuations that interact with a nearby quantum material.",
+        "Bretscher compares the technique to the way a guitar’s body shapes its sound. Although a vibrating string determines the fundamental note, the instrument’s body amplifies or suppresses certain overtones.",
+        "“Rather than slightly modifying the timbre or volume of a note, we want to drastically change the music,” she said. “Like making an acoustic guitar sound electric, purely by a passive design.”",
+        "A carefully designed cavity could similarly transform a material’s behavior without requiring a continuous supply of energy from an external source.",
+        "“In only the past few years, we’ve seen notable experimental results that indicate cavities can alter quantum Hall states, shift materials between metallic and insulating states, and even control superconductivity,” said Kennes. “Theory predicts additional possibilities to create quantum magnets, excitonic systems, topological platforms, ferroelectrics, and even more unique quantum phases with fluctuation engineering.”",
+        "The review, which was also featured in an accompanying Nature Physics editorial, evaluates the growing experimental evidence and provides researchers with a toolbox of cavity designs suited to different scientific objectives.",
+        "Many theoretical predictions still await experimental confirmation. Researchers are working to resolve discrepancies between theory and observation and establish how reliably cavities can produce specific changes in quantum materials.",
+        "If these capabilities can be developed further, fluctuation engineering could enable smaller, more resilient, and more sustainable electronic devices while opening new possibilities for quantum communication."
+      ],
+      "external": true,
+      "order": 0
+    },
+    {
+      "id": "phys-sex-change-could-protect-anemonefish-populations-against-e",
+      "title": "Sex change could protect anemonefish populations against extinction risk, study finds",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-28",
+      "publishedAt": "2026-12-27T20:20:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-sex-anemonefish-populations-extinction.html"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "In simulations, anemonefish populations able to change sex had lower extinction risk than populations with fixed sexes because they could replace lost breeders and maintain reproduction. Thermal bleaching mainly reduced reproduction, whereas cyclones reduced survival across life stages. Extinction risk rose sharply when the population growth rate fell below 1.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Anemonefish, also known as clownfish, are small, brightly colored fish that inhabit coral reefs in the Indo-Pacific. These fish live in organized social hierarchies, where only the two highest-ranking individuals breed.",
+        "The largest fish in anemonefish colonies is typically the breeding female, followed by the breeding male and then the other nonbreeding individuals. A peculiarity of these fish is that if a female dies or disappears, the male changes sex and takes her place, while the largest nonbreeding individual becomes the breeding male. This ability to change sex is known as protandry, an example of sequential hermaphroditism.",
+        "Researchers at Pontificia Universidad Católica de Chile, UAR 3278 (CNRS) and PSL Université Paris-EPHE recently explored the possibility that sequential hermaphroditism helps anemonefish to withstand environmental disturbances. The results of their study, published in Proceedings of the Royal Society B: Biological Sciences , suggest that sex-changing anemonefish populations have a lower predicted probability of extinction than hypothetical nonhermaphroditic populations.",
+        "\"The main question we addressed is: How do environmental disturbances, demographic processes and reproductive strategies interact to influence the resistance and extinction risk of anemonefish populations?\" Ricardo Beldade, co-senior author of the paper, told Phys. org.",
+        "The recent work by Beldade and his colleagues builds on almost two decades of research into anemonefish population dynamics. During this time, the researchers monitored populations and recorded demographic data, such as mortality rates, survival, growth and fecundity."
+      ],
+      "external": true,
+      "order": 1
+    },
+    {
+      "id": "scitechdaily-new-imaging-technique-reveals-what-happens-when-materials-",
+      "title": "New Imaging Technique Reveals What Happens When Materials Capture CO2",
+      "dek": "Scientists have developed a powerful new technique that reveals how porous materials change at the atomic level as they absorb gases.",
+      "category": "科技",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-28",
+      "publishedAt": "2026-12-27T17:26:22.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/new-imaging-technique-reveals-what-happens-when-materials-capture-co2/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "Scientists have developed a powerful new technique that reveals how porous materials change at the atomic level as they absorb gases.",
+        "Two porous materials can absorb carbon dioxide in nearly identical ways while undergoing dramatically different changes at the atomic level. Some maintain their original structure, while others deform or even repair partially broken frameworks as gas molecules enter their pores. These differences have largely remained hidden from conventional experimental techniques.",
+        "Researchers have now developed a method that exposes these microscopic changes using three-dimensional electron diffraction (3D ED). The approach allows scientists to determine where gas molecules accumulate, how ions move within crystalline materials, and how their internal structures respond to changes in gas pressure.",
+        "The study, published in Science , was led by Associate Professor Nana Yan and Professors Peng Guo and Zhongmin Liu of the Dalian Institute of Chemical Physics (DICP) of the Chinese Academy of Sciences (CAS).",
+        "Zeolites are crystalline materials containing microscopic pores and cavities that make them useful for chemical separation and catalysis. Their ability to capture particular molecules depends on the size, shape, and chemical environment of these internal spaces. In flexible zeolites, however, these features can change as molecules enter the material.",
+        "Scientists typically investigate gas adsorption using measurements known as adsorption isotherms, which describe how much gas a material takes up at different pressures at a constant temperature. Combined with theoretical models, these measurements can provide information about surface area, pore volume, and pore size distribution. However, they cannot directly reveal how individual atoms rearrange or precisely where adsorbed molecules reside.",
+        "To overcome this limitation, the researchers built an integrated experimental system combining sample activation, gas adsorption, cryogenic cooling, and sealed transfer. By analyzing electron diffraction data from nanocrystals exposed to different carbon dioxide pressures, the team reconstructed changes in their atomic structures.",
+        "One of the study’s findings challenges the widespread assumption that a Type I adsorption isotherm generally indicates a rigid crystalline framework. Several STI zeolites containing different inorganic cations exhibited this same type of carbon dioxide adsorption behavior despite responding very differently at the atomic level.",
+        "STI-Ca, which contains calcium ions, exhibited the greatest structural flexibility. Its initially distorted and partially broken framework gradually recovered as it took up carbon dioxide. The potassium-containing STI-K remained rigid throughout adsorption, while STI-Sr, containing strontium ions, displayed an intermediate degree of flexibility.",
+        "These differences were closely associated with the positions of the cations within the zeolite framework, demonstrating how conventional adsorption measurements can conceal substantial structural variation.",
+        "The researchers also identified the mechanism behind an unusual pattern of carbon dioxide uptake in a potassium-containing zeolite called DNL-6-K. At low gas pressures, potassium ions occupy sites within double eight-membered rings ( d8rs ), distorting and blocking pore openings. This restricts access to the internal cavities and limits the amount of carbon dioxide the material can capture.",
+        "As pressure rises, interactions between carbon dioxide molecules and potassium ions cause the ions to migrate and the crystalline unit cell to expand. The resulting enlargement of the pore openings allows carbon dioxide to enter rapidly, producing the characteristic behavior of a Type V adsorption isotherm.",
+        "At low pressures, the researchers also observed the coexistence of two distinct structural phases among different crystals. The activated and gas-loaded structures have comparable thermodynamic stability under these conditions, accounting for their simultaneous presence.",
+        "Identifying how framework deformation, ion migration, and molecular adsorption influence one another could help scientists develop zeolites better suited to separating complex gas mixtures. The experimental approach may also advance investigations into the atomic mechanisms governing catalytic reactions."
+      ],
+      "external": true,
+      "order": 2
+    },
+    {
+      "id": "scitechdaily-a-single-grain-of-sand-holds-a-secret-from-earths-ancient-",
+      "title": "A Single Grain of Sand Holds a Secret From Earth’s Ancient Past",
+      "dek": "In a single handful of sand, scientists can uncover pieces of Earth’s history, including traces of mountains and rivers that vanished millions of years ago.",
+      "category": "环境",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-28",
+      "publishedAt": "2026-12-27T16:15:41.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/a-single-grain-of-sand-holds-a-secret-from-earths-ancient-past/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "In a single handful of sand, scientists can uncover pieces of Earth’s history, including traces of mountains and rivers that vanished millions of years ago.",
+        "A grain of sand can be hundreds of millions of years old and still be on its first trip down a river. By the time it reaches the beach, it may settle beside a grain that’s already gone from loose sand to solid rock and back again several times.",
+        "Geologists can work out when a mineral grain formed by measuring naturally occurring radioactive elements inside it. That date offers clues about the rock the grain came from, but it tells them little about how far the grain has traveled or how many times it’s been recycled.",
+        "“Our approach bridges that gap by combining a grain’s age with evidence preserved in its shape and the diversity of minerals found alongside it,” said lead author Dr. Yousef Zoleikhaei of Adelaide University’s School of Physics, Chemistry and Earth Sciences .",
+        "For the study, a team led by Adelaide University and including researchers from Monash University examined thousands of mineral grains from layers of ancient sandstone in Iran. Together, those layers span about 350 million years of Earth’s history. The findings appeared on December 8, 2026, in Communications Earth & Environment .",
+        "“Most people walk across a beach without giving much thought to the sand beneath their feet. What we’ve shown is that every grain has its own history,” Dr. Zoleikhaei said. “Some grains have traveled through several ancient landscapes and sedimentary basins, preserving evidence of geological events that happened hundreds of millions of years ago.”",
+        "Sedimentary basins are low-lying areas where sand and other material gradually accumulate in layers. Over time, buried grains can become cemented together to form sandstone. As continents shift and mountains rise, rock once buried deep in a basin can reach the surface, where weathering and erosion may free those same grains millions of years later.",
+        "Each time the grains are on the move, rivers, wind, glaciers, and ocean waves can carry them vast distances, wearing them down and gradually changing their shape.",
+        "“Not all minerals survive the journey,” Dr. Zoleikhaei said. “Some are destroyed quickly and disappear from the sediment record, while others can persist through repeated cycles of geological processes.”",
+        "The researchers focused on three minerals commonly found in sand, each with a different tolerance for wear and tear. Of the three, zircon, rutile, and apatite, zircon is exceptionally durable. It can withstand hundreds of millions of years of repeated erosion, transport, and burial. Apatite wears away much more easily, so the mix of minerals that ends up in a layer of sandstone can look quite different from the one that started the journey.",
+        "For geologists trying to piece together what Earth looked like hundreds of millions of years ago, a surviving grain of zircon may be among the few traces left of an entire mountain.",
+        "“Erosion has removed a large portion of Earth’s geological record. The rocks themselves may be gone, but some mineral grains survive and continue to carry information about their original sources,” said Professor Alan Collins, the study’s senior author and an ARC Australian Laureate Fellow at Adelaide University. “By reading those signals, we can reconstruct landscapes, basins, and geological processes that would otherwise be erased from history.”",
+        "“Earth’s biggest stories can sometimes be found in its smallest fragments,” Professor Collins said.",
+        "This study was supported by Australian Research Council grants FL160100168 and FL240100114."
+      ],
+      "external": true,
+      "order": 3
+    },
+    {
+      "id": "phys-vanishing-beavers-may-have-helped-spread-the-ancestral-lan",
+      "title": "Vanishing beavers may have helped spread the ancestral language of Finnish and Hungarian",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "文化",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-27T15:00:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-beavers-ancestral-language-finnish-hungarian.html"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Cooling and drying around 4,200 years ago may have reduced beaver wetlands in the Irtysh basin, prompting ancestral Uralic speakers to move west. Loanwords suggest contact with herders and farmers, while archaeological evidence points to bronze trade as another possible route for language spread.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Around 4,200 years ago, a climate event known as the 4. 2 ka event reshaped landscapes and cultures across Eurasia. It may also help explain the early spread of the ancestral Uralic languages that would give rise to Finnish, Hungarian and dozens of other languages.",
+        "A new study published in the journal Quaternary Environments and Humans has proposed a link between the 4. 2 ka event and the early spread of the Uralic languages through three threads: habitat change, animal husbandry and trade.",
+        "\"It is surprising that there indeed are several interconnected issues in the results of different fields of research (climate data, archaeology and linguistics) that can be used to present an explanation for the spread of Uralic,\" study co-author Sampsa Holopainen, a linguist at the University of Helsinki, said.",
+        "Proto-Uralic, the ancestor of all Uralic languages, emerged somewhere east of the Ural Mountains before it began spreading westward and splitting into various branches around 4,000 years ago, the study authors wrote.",
+        "The timing coincides with the 4. 2 ka event, which caused widespread droughts from Mesopotamia to China and cold spells farther north. However, the event was not uniform, and some places became wetter. People responded to these changes differently depending on where they lived, the study authors wrote."
+      ],
+      "external": true,
+      "order": 4
+    },
+    {
+      "id": "scitechdaily-hidden-cells-in-breast-tumors-could-predict-whether-cancer",
+      "title": "Hidden Cells in Breast Tumors Could Predict Whether Cancer Will Return",
+      "dek": "A new blood test has identified early-stage breast cancer with 95 percent accuracy and helped predict whether the disease will return after treatment. ",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-27T13:05:06.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/hidden-cells-in-breast-tumors-could-predict-whether-cancer-will-return/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "A new blood test has identified early-stage breast cancer with 95 percent accuracy and helped predict whether the disease will return after treatment. Rather than searching for genetic mutations, the test analyzes molecular markers that regulate cancer cell behavior.",
+        "Researchers also discovered that seemingly nonaggressive breast tumors can harbor rare, highly invasive cells whose molecular signatures may reveal a patient’s risk of recurrence.",
+        "The study, published in Nature , was led by Prof. Efrat Shema of the Weizmann Institute of Science and Prof. Guy Ron of the Hebrew University of Jerusalem, in collaboration with Kaplan Medical Center.",
+        "Blood tests known as liquid biopsies detect molecular traces of cancer in circulation. However, small tumors release relatively little genetic material, making early detection difficult without generating false positives.",
+        "The researchers instead focused on epigenetics, the mechanisms that regulate gene activity without altering the underlying DNA sequence. Dr. Noa Furth, Dr. Christina Riemenschneider and Yishai Arieli began by mapping the epigenetic signatures of freshly removed breast tumors.",
+        "“We recruited 12 women who were scheduled to have their tumors surgically removed,” Furth recalls. “Once a tumor is removed, there’s only a short window of opportunity before its epigenetic tags begin to deteriorate. So as each surgery began, the doctors would alert me. I would rush the tissue sample from the hospital to our lab on ice, and we’d start analyzing it that very day.”",
+        "Dying cells release nucleosomes, structures consisting of DNA wrapped around proteins, into the bloodstream. Using single-molecule microscopy and fluorescent labels, the researchers analyzed epigenetic markers on millions of these structures. The technology had previously shown promise in detecting colorectal and pancreatic cancers.",
+        "The team trained artificial intelligence models using blood samples from 77 breast cancer patients monitored for at least five years and 30 healthy women. The method achieved 95 percent accuracy in detecting tumors confined to the breast and measuring no more than two centimeters (0. 8 inches).",
+        "“Breast cancer screening saves lives,” Shema says. “Regular mammograms reduce the risk of dying from the disease by 22 percent, but the denser the breast tissue, the easier it is for a tumor to ‘hide’ in the image. Our blood test showed strong diagnostic performance regardless of breast density. It performed just as well across different types of breast cancer, and also when we expanded the number of patient blood samples to 188 with the help of Sheba and Kaplan medical centers.”",
+        "The test’s effectiveness as a screening tool for the general population has yet to be established.",
+        "Breast cancer can return in 20 to 40 percent of cases despite apparently successful treatment. One possible explanation is that tumors contain distinct cell populations, some of which may survive treatment.",
+        "The researchers identified rare, highly invasive cells with distinctive epigenetic signatures, even in relatively nonaggressive tumors. Laboratory experiments suggested that cancer cells could acquire aggressive characteristics without developing additional genetic mutations.",
+        "“The differences appear to be mainly epigenetic,” Shema explains. “When we grew breast cancer models in the lab starting with nonaggressive cells, an aggressive population always emerged eventually.”",
+        "The blood test outperformed conventional tissue biopsies in assessing recurrence risk. Patients with higher levels of epigenetic markers associated with aggressive cells were more likely to experience a recurrence."
+      ],
+      "external": true,
+      "order": 5
+    },
+    {
+      "id": "scitechdaily-30-year-study-challenges-what-we-know-about-ultra-processe",
+      "title": "30-Year Study Challenges What We Know About Ultra-Processed Foods",
+      "dek": "A large, long-term study suggests that the health effects of ultra-processed foods may depend on the nutritional quality of the overall diet.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-27T11:54:49.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/30-year-study-challenges-what-we-know-about-ultra-processed-foods/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "A large, long-term study suggests that the health effects of ultra-processed foods may depend on the nutritional quality of the overall diet.",
+        "A diet rich in highly nutritious plant-based foods may be associated with a lower risk of chronic disease and premature death, even when it contains significant amounts of ultra-processed foods (UPFs). New research suggests that nutritional quality may be more important than the degree of food processing alone.",
+        "The study, published in the European Heart Journal , analyzed dietary habits and health outcomes among more than 203,000 adults over three decades. The findings challenge the assumption that all ultra-processed foods carry similar health risks.",
+        "People who most closely followed a healthy plant-based diet had a 14% to 18% lower risk of cardiovascular disease, a 33% to 34% lower risk of type 2 diabetes, and a 7% to 11% lower risk of premature death. These associations persisted even when participants consumed relatively high amounts of nutritious UPFs, including whole-grain bread and breakfast cereals.",
+        "Dr. Xiaowen Wang, who led the research at the Harvard T. H. Chan School of Public Health in Boston, USA, said: “We know that a diet high in fruit, vegetables and whole grains and low in red and processes meat, and sugary food and drink can lower the risk of disease and death. A lot of research is now showing that diets high in ultra-processed foods can also increase these risks.",
+        "“However, ultra-processed foods can be anything from sugary drinks and candy through to whole grain bread and flavored yogurts. So, the question is whether the harmful effects of ultra-processed foods are largely due to poor-quality food or due to processing per se. Our study is designed to answer this question explicitly by looking at the impacts of healthy plant-based diets and UPF intake.”",
+        "The study involved 203,275 U. S. adults enrolled in long-term health studies beginning in 1976. Participants provided information about their medical history and lifestyle every two years and completed detailed dietary questionnaires every four years.",
+        "Researchers assessed participants’ adherence to four dietary patterns:",
+        "Over approximately 30 years, the researchers tracked cases of cardiovascular disease, type 2 diabetes, and deaths from all causes.",
+        "Participants who most closely followed unhealthy plant-based diets had a 17% to 21% higher risk of cardiovascular disease and an 11% to 14% higher risk of type 2 diabetes, regardless of how much ultra-processed food they consumed. Mortality risk was highest among those whose diets combined poor nutritional quality with high consumption of UPFs.",
+        "Senior study author Dr. Qi Sun explained: “In this study we were able to categorize people according to diet quality and ultra-processed food intake so that we have two groups who both eat healthy plant-based diets but one group had more UPFs than the other, and two other groups who both eat unhealthy plant-based diets but one group had more UPFs than the other. What we found is that, as long as people eat a high-quality healthy plant-based diet, the amount of UPF no longer predicts the risk of developing cardiovascular disease or diabetes, or mortality.”",
+        "Food processing classifications can group products with substantially different nutritional profiles into the same category. For example, whole-grain bread can provide dietary fiber and essential nutrients, while sugary soft drinks offer little nutritional value, despite both potentially being classified as ultra-processed.",
+        "“For me, the take-home message is ‘do not throw the baby out with the bathwater’. Not all UPFs are created equal and not all UPFs are necessarily unhealthy. The typical UPFs that are high in sugar, fat, and artificial colors and sweeteners are no doubt unhealthy and should be avoided. UPF versions of whole grain products, breakfast cereals, yogurt, and products based on fruits and vegetables are nutritious and associated with lower risk of developing chronic diseases. If people avoid the healthy UPFs, they may limit their choices of healthy foods,” Sun said.",
+        "“On the other hand, not all unprocessed or minimally [processed] foods are healthy. Foods like red meat, butter, animal fat, and juices, are linked with higher risks of chronic diseases and weight gain."
+      ],
+      "external": true,
+      "order": 6
+    },
+    {
+      "id": "scitechdaily-ancient-star-with-bizarre-chemistry-defies-astronomers-exp",
+      "title": "Ancient Star With Bizarre Chemistry Defies Astronomers’ Expectations",
+      "dek": "Astronomers have discovered an ancient star with an unprecedented chemical composition that challenges existing models of stellar evolution.",
+      "category": "科学",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-27T02:14:17.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/ancient-star-with-bizarre-chemistry-defies-astronomers-expectations/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "Astronomers have discovered an ancient star with an unprecedented chemical composition that challenges existing models of stellar evolution.",
+        "Researchers have discovered a star that defies conventional explanations of how the first generations of stars produced chemical elements. Known as DESI 1917, it has less than one-millionth of the Sun’s iron abundance, yet contains surprisingly high concentrations of heavier elements, particularly strontium and barium. No other known star exhibits this combination.",
+        "Observations made using several telescopes, including the European Southern Observatory’s Very Large Telescope (ESO’s VLT), suggest that DESI 1917 formed from material expelled by one of the earliest stars in the Universe.",
+        "“We cannot yet determine exactly when DESI 1917 was born, but its extraordinary chemical composition suggests that it may be more than 13 billion years old,” says David Aguado, an astronomer at the Instituto de Astrofísica de Canarias in Spain and lead author of the study published in The Astrophysical Journal Letters .",
+        "When the Universe emerged some 13. 8 billion years ago, hydrogen and helium accounted for nearly all ordinary matter. The first stars formed from these primordial gases, producing elements such as carbon, oxygen, and iron through nuclear reactions and dispersing them into space when they exploded as supernovae.",
+        "Subsequent generations of stars incorporated these elements during their formation. Extremely low iron abundances generally indicate that a star was born before previous generations had substantially enriched its surrounding gas. DESI 1917 ranks among the most iron-poor stars ever discovered.",
+        "“What makes stars like DESI 1917 so amazing is that their atmospheres may still preserve the chemical fingerprints of the first stars in the Universe,” says Carlos Allende Prieto, an astronomer at the Instituto de Astrofísica de Canarias and co-author of the study.",
+        "Unlike lighter elements, strontium and barium cannot be produced through ordinary stellar fusion. Instead, they can form through a process called neutron capture, in which atomic nuclei absorb neutrons, some of which subsequently transform into protons through radioactive decay.",
+        "Although neutron capture can occur during supernova explosions, existing models cannot account for the concentrations of strontium and barium measured in DESI 1917 given its extremely low iron abundance.",
+        "“I never saw a star with such chemical signatures,” comments Francesca Primas, an astronomer at the European Southern Observatory (ESO) who was not involved in the research. “This result is super exciting!”",
+        "One possible explanation involves unconventional nuclear reactions in the outer layers of the primordial star that supplied the material from which DESI 1917 formed. Alternatively, a companion star may have transferred material enriched with heavy elements onto its surface. Neither scenario has been confirmed.",
+        "The researchers initially identified DESI 1917 in observations from the Dark Energy Spectroscopic Instrument (DESI). They then examined its chemical composition using the UVES instrument on ESO’s VLT in Chile’s Atacama Desert and the OSIRIS instrument on the Gran Telescopio Canarias in Spain.",
+        "“Only a handful of stars are known with as little iron as DESI 1917. In the future, we will almost certainly find more, perhaps even more extreme ones,” says Sergey Koposov, a professor at the University of Edinburgh in the United Kingdom and a co-author of the study.",
+        "ESO’s 4MOST instrument, mounted on the VISTA telescope in Chile, now collects data on hundreds of stars each night. Alongside large spectroscopic surveys such as DESI and WEAVE, it could uncover additional stars that preserve evidence of chemical processes operating in the early Universe."
+      ],
+      "external": true,
+      "order": 7
+    },
+    {
+      "id": "scitechdaily-asteroid-bennu-sample-reveals-a-missing-chemical-ingredien",
+      "title": "Asteroid Bennu Sample Reveals a Missing Chemical Ingredient for Life",
+      "dek": "Scientists studying samples from asteroid Bennu have uncovered a previously missing piece of the chemical puzzle surrounding the origins of life.",
+      "category": "校园",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-27",
+      "publishedAt": "2026-12-27T01:03:28.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/asteroid-bennu-sample-reveals-a-missing-chemical-ingredient-for-life/"
+      },
+      "cover": "pencil",
+      "accent": "blue",
+      "paragraphs": [
+        "Scientists studying samples from asteroid Bennu have uncovered a previously missing piece of the chemical puzzle surrounding the origins of life.",
+        "Scientists studying asteroid Bennu have discovered chemical structures essential to the genetic and energy systems of living organisms. The findings suggest that key components of modern biochemistry could have formed inside asteroids long before life emerged on Earth.",
+        "Two studies published in Nature and Nature Astronomy report the first extraterrestrial detection of triphosphate and organic molecules containing carbon-oxygen-phosphorus (C-O-P) bonds. These structures are fundamental to DNA, RNA, and adenosine triphosphate (ATP), which powers cellular processes.",
+        "NASA’s OSIRIS-REx mission , led by the University of Arizona , returned 121. 6 grams (4. 29 ounces) of material from Bennu. Previous analyses identified 14 of the 20 amino acids used to build proteins, all five nucleobases found in DNA and RNA, and sugars including ribose and glucose. Phosphorus incorporated into organic molecules had remained a missing ingredient.",
+        "“The detection of triphosphate, organophosphates and a host of other interesting compounds completes the prebiotic molecular inventory for modern biochemistry,” said Dante Lauretta, a Regents Professor at the University of Arizona and director of the Arizona Astrobiology Center. “With nucleobases, ribose and organophosphates, we have all the ingredients for RNA, thought by many to be the first biomolecule at the origin of life. The amino acids allow for early protein synthesis, providing a complete set of chemicals for the genetic code to arise.",
+        "“This may be the biggest discovery of the mission,” he said.",
+        "Hiroshi Naraoka, now at the Japan Aerospace Exploration Agency (JAXA), discovered phosphate chains containing up to seven units, according to the Nature Astronomy study. Among them was triphosphate, a component of ATP. Although its other ingredients, adenine and ribose, were previously identified on Bennu, ATP itself has not been detected.",
+        "In a separate Nature study, researchers led by Yuta Hirakawa identified methyl and ethyl phosphoesters. These compounds contain the same type of chemical bonds that help form the backbone of DNA and RNA and are essential to cellular membranes.",
+        "Both research teams propose that the compounds formed as phosphate-rich fluids evaporated inside Bennu’s now-destroyed parent body, which previously contained salty liquid water .",
+        "Lauretta began investigating extraterrestrial phosphorus as a graduate student in the 1990s. His experiments revealed that phosphorus accumulated at the boundary between meteorite metal and newly formed sulfide minerals.",
+        "“This finding made me wonder what happens to meteoritic phosphorus when it meets water instead of gas,” Lauretta said. “If it was that mobile, it might have been an important source of reactive phosphorus for the chemistry that led to life.”",
+        "Subsequent experiments with Matthew Pasek and Jason Dworkin demonstrated how schreibersite, a mineral found in meteorites, can release reactive phosphorus compounds when exposed to water, enabling the formation of phosphate chains and organophosphates. Although Bennu’s compounds likely formed through a different process, both mechanisms illustrate how extraterrestrial environments can generate ingredients for prebiotic chemistry.",
+        "Radioactive heating melted ice inside Bennu’s parent body, creating salty fluids that may have persisted for approximately 3 million years. NASA Goddard scientist Daniel Glavin suggests that this period may have been too short for life to emerge, or that a collision interrupted the process. Similar environments may still exist elsewhere in the solar system.",
+        "“This discovery traces back to a graduate student’s experiment and grew through a graduate student’s thesis here at the U of A,” Lauretta said. “That is how this work moves forward: We give students hard questions and the freedom to follow them.”"
+      ],
+      "external": true,
+      "order": 8
+    },
     {
       "id": "phys-brazil-swelters-under-intense-christmas-day-heat-wave",
       "title": "Brazil swelters under intense Christmas Day heat wave",
@@ -38,7 +371,7 @@
         "City authorities set up dozens of cooling stations offering shade and drinking water. They also urged residents to avoid direct exposure to the sun."
       ],
       "external": true,
-      "order": 0
+      "order": 9
     },
     {
       "id": "phys-el-nin-o-linked-flooding-landslides-kill-17-in-ecuador",
@@ -75,7 +408,7 @@
         "Luque said first-response teams will remain active in the region \"in order to address the emergency, provide humanitarian assistance and restore affected infrastructure.\""
       ],
       "external": true,
-      "order": 1
+      "order": 10
     },
     {
       "id": "phys-astronauts-to-take-second-spacewalk-to-replace-iss-cooling",
@@ -112,7 +445,7 @@
         "But the pair encountered a problem trying to disconnect one of the remaining lines because of a balky clamp, and after several hours Mission Control in Houston told them to move on to other tasks."
       ],
       "external": true,
-      "order": 2
+      "order": 11
     },
     {
       "id": "phys-antelope-skull-found-by-villager-30-years-ago-suggests-two",
@@ -149,40 +482,7 @@
         "According to the study, researchers described the first Spirocerus fossil, S. kiakhtensis, from Russia in 1910. Since then, researchers have described two other species, S. peii and S. wongi, adding them to the list."
       ],
       "external": true,
-      "order": 3
-    },
-    {
-      "id": "scitechdaily-feeding-cancer-cells-what-they-crave-could-be-their-undoin",
-      "title": "Feeding Cancer Cells What They Crave Could Be Their Undoing",
-      "dek": "Scientists are exploring whether feeding certain cancer cells more of a nutrient they depend on could cause them to collapse from within. ",
-      "category": "健康",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-27",
-      "publishedAt": "2026-12-26T17:19:50.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/feeding-cancer-cells-what-they-crave-could-be-their-undoing/"
-      },
-      "cover": "flower",
-      "accent": "pink",
-      "paragraphs": [
-        "Scientists are exploring whether feeding certain cancer cells more of a nutrient they depend on could cause them to collapse from within. When some cancer cells run low on sugar, a nutrient that normally helps them survive can end up killing them. Researchers at Henan University in China have examined whether this weakness could offer a way to treat cancer while sparing healthy tissue, in a review published in Genes & Diseases .",
-        "Some tumor cells absorb large amounts of this nutrient, called cystine. To process it, they need a molecule known as NADPH, which they produce with the help of glucose, a type of sugar. When glucose becomes scarce, the cells can take in cystine faster than they can process it.",
-        "Harmful chemical bonds known as disulfide bonds can then accumulate and damage the actin cytoskeleton, a network of tiny fibers that gives each cell its shape and keeps its contents organized. Its collapse triggers disulfidptosis, a recently recognized form of cell death distinct from two others known as apoptosis and ferroptosis.",
-        "Researchers could deliberately trigger this collapse by restricting how much glucose cancer cells absorb or, under the right conditions, giving them more cystine. Interfering with the cells’ natural defenses against harmful disulfide bonds could have a similar effect.",
-        "Even within a single tumor, cells can carry different amounts of SLC7A11, the protein responsible for bringing cystine inside. This could leave some cells more vulnerable than others. Certain cells may also escape treatment by finding alternative ways to replenish their supply of NADPH.",
-        "Patterns of gene activity associated with disulfidptosis could eventually help doctors classify tumors, predict how the disease will progress, and identify patients most likely to benefit from treatment. Researchers would first need to define these patterns consistently and confirm their reliability in independent studies.",
-        "To protect healthy cells that rely on many of the same chemical processes, scientists could package drugs in tiny particles called nanocarriers. Concentrating the drugs inside tumors could improve their effectiveness while reducing exposure elsewhere in the body.",
-        "Researchers are also considering combining this approach with immunotherapy or other cancer treatments. Whether these strategies would be safe and effective in patients remains uncertain.",
-        "This work was supported by grants from the National Natural Science Foundation of China (No. 32570850), the Foundation of Science & Technology Department of Henan Province, China (No. 252102310338), the Natural Science Foundation of Education Department of Henan Province, China (No. 24B310001), the National College Students Innovation and Entrepreneurship Training Program, China (No. 202510475019), and Henan University School of Stomatology Research Grant for Young Scholar (China) (No. HUSSYS2024001).",
-        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News ."
-      ],
-      "external": true,
-      "order": 4
+      "order": 12
     },
     {
       "id": "phys-people-give-up-money-for-a-chance-at-feedback-that-challen",
@@ -219,266 +519,7 @@
         "\"To date, self-concept maintenance has been portrayed mainly as the result of self-verification and self-enhancement motivations,\" Aviv Mokady, Gideon E. Anholt and Niv Reggev wrote in their paper."
       ],
       "external": true,
-      "order": 5
-    },
-    {
-      "id": "scitechdaily-scientists-discover-cancer-linked-forever-chemical-in-ever",
-      "title": "Scientists Discover Cancer-Linked “Forever Chemical” in Everyday Bandages",
-      "dek": "Bandages already sold as “PFAS-free” are prompting researchers to question why manufacturers still use “forever chemicals” in such an everyday first aid product.",
-      "category": "环境",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-27",
-      "publishedAt": "2026-12-26T16:08:05.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/scientists-discover-cancer-linked-forever-chemical-in-everyday-bandages/"
-      },
-      "cover": "wave",
-      "accent": "blue",
-      "paragraphs": [
-        "Bandages already sold as “PFAS-free” are prompting researchers to question why manufacturers still use “forever chemicals” in such an everyday first aid product.",
-        "Researchers at the University of Notre Dame found a heavily restricted “forever chemical” in the part of a bandage that rests directly against a cut. In tests of 10 adhesive bandages, they detected perfluorooctanoic acid (PFOA) in 80 percent of the absorbent pads and 90 percent of the adhesive flaps.",
-        "PFOA belongs to a family of potentially toxic compounds known as perfluoroalkyl and polyfluoroalkyl substances, or PFAS. Exposure to PFOA can increase the risk of certain cancers , and the chemical is heavily restricted for use in U. S. manufacturing . PFOA alone accounted for 40 percent of all the PFAS researchers measured in the adhesive flaps.",
-        "“The presence of PFOA at high concentrations in these bandages is particularly concerning, as this compound is supposed to be largely phased out of global manufacturing,” said Esmee Belzer, lead author of the study and a graduate student in the Department of Chemistry and Biochemistry at Notre Dame. “PFOA is a known carcinogen, and its discovery here presents both a direct exposure route for the wearer and an indirect exposure route once the bandage is disposed of and enters the landfill.”",
-        "How much PFOA, if any, can pass from a bandage into the body through a wound remains unclear.",
-        "The 10 bandages came from a larger collection of 38 that Belzer and her colleagues examined for the study, published in Environmental Research Communications . Individual donors supplied fabric and plastic bandages from several brands and manufacturers, including printed designs for children, bandages made to match different skin tones, and products labeled “PFAS-free.”",
-        "Before testing for individual compounds, the researchers separated the absorbent pads from the adhesive flaps and measured the total fluorine in each part. Fluorine serves as a useful marker for PFAS, allowing scientists to screen products quickly. Detecting fluorine alone, however, cannot confirm the presence of PFAS.",
-        "All 38 bandages contained fluorine, with levels high enough in 34 percent of the samples to suggest that manufacturers had deliberately treated them with fluorinated compounds. The remaining two-thirds showed much lower levels, consistent with accidental exposure to PFAS during manufacturing. Bandages labeled “PFAS-free” had some of the lowest readings.",
-        "“This is another example of PFAS turning up unexpectedly in products we all use regularly, and in this case we identify a pretty clear route to human exposure through open wounds where bandages are used. But the good news is that we did observe some bandages labeled PFAS-free in stores as well, which means that there are alternatives available. This begs the question of why PFAS are still being used if they clearly are not essential for these bandages,” said Graham Peaslee, professor emeritus in the Department of Physics and Astronomy at Notre Dame, study co-author, and director of the research project.",
-        "The small sample size limited the researchers to identifying trends across groups of bandages. The study’s supporting information lists the brands, manufacturers, and countries of manufacture without linking individual test results to specific brands or manufacturers.",
-        "The researchers concluded that PFAS, including PFOA, are not “functionally necessary” in adhesive bandages and that their continued use poses an unnecessary risk to public health and the environment worldwide.",
-        "PFAS can accumulate in the bloodstream and have been linked to reproductive problems, low birth weight, thyroid disorders, high blood pressure, weakened immune systems, and some cancers. Their persistence in the environment also means that discarded products can contribute to groundwater contamination.",
-        "“I want this study to make the public more conscientious of the complete life cycle of the products they use, not just what the products do in the short term. But I firmly believe that it is not the consumer’s responsibility to research what products are best for their health or the environment. Industries should be held to higher standards that include considering their product’s end-of-life and their product’s impacts on global health,” Belzer said.",
-        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News ."
-      ],
-      "external": true,
-      "order": 6
-    },
-    {
-      "id": "phys-computer-simulations-challenge-the-idea-that-the-womb-is-c",
-      "title": "Computer simulations challenge the idea that the womb is completely dark",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "科学",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-12-26",
-      "publishedAt": "2026-12-26T15:00:01.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-simulations-idea-womb-dark.html"
-      },
-      "cover": "orbit",
-      "accent": "lilac",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Computer simulations indicate that visible light can reach the womb, predominantly at red wavelengths (650–700 nm). Under simulated bright midday sunlight, illuminance reached 0. 138 lux with a bare abdomen and was much lower with a thin shirt. These estimates do not establish what a fetus can see.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "The human womb may not be the completely dark environment we once assumed it to be. Given the layers of skin, fat and muscle that light must pass through to reach the womb, it was thought that very little, if any, would make it that far.",
-        "Now, Zac Isaac, Jacob Heerikhuisen and Vincent M. Reid at the University of Waikato in New Zealand have shed some new light on the subject, though not literally. They used computer simulations to model how much external light can penetrate the maternal abdomen and reach the womb.",
-        "The scientists wanted to understand better the extent to which external light might influence the development of the fetal visual system.",
-        "As the team details in their paper published in the Journal of the Royal Society Interface , they created a three-dimensional computer model of a pregnant woman's abdomen. This digital representation included skin, fat, muscle, the uterine wall and amniotic fluid. They also placed a virtual detector inside the amniotic fluid to record how much light reached the region where the fetus would be.",
-        "For their simulations, the researchers studied seven wavelengths of light spanning the visible spectrum, from violet light at 400 nanometers to red light at 700 nanometers. For each wavelength, they tracked the paths of around 1 billion packets of light, simulating how the light was absorbed and scattered as it traveled through the maternal tissues."
-      ],
-      "external": true,
-      "order": 7
-    },
-    {
-      "id": "scitechdaily-archaeologists-uncover-2-600-year-old-phoenician-fortress-",
-      "title": "Archaeologists Uncover 2,600-Year-Old Phoenician Fortress Beneath Spanish Sand Dune",
-      "dek": "Archaeologists in Spain have uncovered remarkably well-preserved Phoenician fortifications that offer a rare glimpse into how an ancient Mediterranean trading city protected…",
-      "category": "文化",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-26",
-      "publishedAt": "2026-12-26T12:57:36.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/archaeologists-uncover-2600-year-old-phoenician-fortress-beneath-spanish-sand-dune/"
-      },
-      "cover": "cup",
-      "accent": "orange",
-      "paragraphs": [
-        "Archaeologists in Spain have uncovered remarkably well-preserved Phoenician fortifications that offer a rare glimpse into how an ancient Mediterranean trading city protected itself.",
-        "Two square towers buried for centuries beneath a sand dune in Spain may help archaeologists locate the main entrance to La Fonteta, an ancient Phoenician trading city.",
-        "Along roughly 90 meters (295 feet) of the city’s southeastern wall, archaeologists had found just one tower, built to reinforce a corner. In October, a team from the University of Alicante and the Guardamar del Segura Town Council uncovered a much shorter stretch of wall on the southwestern side of the city. Here, the two towers stand just 12. 48 meters (41 feet) apart.",
-        "Alberto Lorrio, professor of prehistory at the University of Alicante, suspects the towers may have stood so close together because of their proximity to the main gate. Their placement gives archaeologists new grounds to reconsider how the Phoenicians designed and defended the city’s entrances.",
-        "In the units the ancient builders used, the distance between the towers comes to exactly 24 cubits. Each of the solid, boxlike masonry compartments that make up the newly uncovered 52-meter (171-foot) stretch of wall measures eight cubits. The same eastern unit of measurement, equivalent to 52 centimeters (20. 5 inches), also appears in the dimensions of homes at La Fonteta.",
-        "The sand protected so much of the original stonework that parts of the wall still stand 2. 68 meters (nearly 9 feet) tall. Each square tower measures about 5 meters (16 feet) on a side, with sections surviving to a height of 2. 30 meters (7. 5 feet).",
-        "In places, the wall is as thick as the towers are wide. The builders reinforced a central section measuring 2. 40 to 3 meters across with a sloping outer face just over 70 centimeters wide at its base. On the inside, they added a vertical wall between 1. 35 and 2. 80 meters thick.",
-        "A sloping embankment, an outer wall of sun-dried adobe bricks, and three ditches provided additional layers of defense. Lorrio considers the scale and engineering of the fortifications among the most impressive examples from the Iberian Peninsula’s protohistory. Their preservation also gives archaeologists a rare opportunity to examine how Phoenician builders put the defenses together.",
-        "Some of the stones in the western tower may have belonged to a much older building. Its builders reused numerous carefully cut stone blocks, known as ashlars, that Lorrio believes could have come from an earlier monumental structure.",
-        "Beneath the wall and beyond it, archaeologists found evidence that people had lived in this part of La Fonteta during the eighth and seventh centuries BC. Radiocarbon dating places the city’s founding in the first half of the eighth century BC, well over a century before construction of the fortifications began around 600–590 BC.",
-        "The new defenses were part of a major transformation of La Fonteta. Residents modified them several times throughout the sixth century BC before abandoning the settlement around 530–525 BC.",
-        "During its time as a trading center, La Fonteta was the northernmost Phoenician settlement on the Mediterranean coast of the Iberian Peninsula. It occupied a strategic position along sea routes connecting the Phoenician settlements of the Andalusian coast, particularly the major center of Malaga, with Ibiza and the central Mediterranean.",
-        "Trade and metalworking fueled the city’s growth. Archaeologists have found evidence that residents processed iron, copper, lead, and a silver-bearing mineral called galena. Excavations have also yielded oil lamps, ostrich eggs, scarabs, ivory objects, numerous metal items, and Phoenician storage jars and tableware, many from the Malaga area.",
-        "Among the imports from the central and eastern Mediterranean, Lorrio singled out Greek and Italic amphorae and tableware associated with drinking wine. Archaeologists have found none of these goods in nearby Indigenous settlements. According to Lorrio, their distribution reflects both the reach of La Fonteta’s trading connections and the exclusive access its ruling elites enjoyed to certain luxury goods."
-      ],
-      "external": true,
-      "order": 8
-    },
-    {
-      "id": "scitechdaily-ancient-red-mineral-reveals-a-hidden-secret-of-neanderthal",
-      "title": "Ancient Red Mineral Reveals a Hidden Secret of Neanderthal Survival",
-      "dek": "Traces of red ochre on ancient bone tools reveal a Neanderthal hide-working technique that may help explain the timing of Ice Age reindeer hunts.",
-      "category": "校园",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-26",
-      "publishedAt": "2026-12-26T11:46:26.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/ancient-red-mineral-reveals-a-hidden-secret-of-neanderthal-survival/"
-      },
-      "cover": "leaf",
-      "accent": "green",
-      "paragraphs": [
-        "Traces of red ochre on ancient bone tools reveal a Neanderthal hide-working technique that may help explain the timing of Ice Age reindeer hunts.",
-        "Long before humans developed woven fabrics, animal hides were essential to survival in cold climates. Yet the techniques Neanderthals used to transform raw skins into durable materials have left few recognizable traces in the archaeological record.",
-        "Now, three horse rib tools dating back at least 51,000 years from Salzgitter-Lebenstedt in northern Germany have provided the first direct archaeological evidence that Neanderthals used red ochre to process animal hides, resolving part of a long-standing mystery surrounding one of humanity’s oldest mineral resources.",
-        "Archaeologists have found ochre, an iron-rich earth material, at Neanderthal sites dating back at least 250,000 years. Proposed uses have ranged from making adhesives and preparing hides to body painting and symbolic expression. Until now, researchers have largely relied on experiments and accounts of modern and recent hunter-gatherer cultures to support these interpretations.",
-        "Archaeologists recovered the ribs in 1952 alongside hundreds of flint artifacts and the remains of at least 86 butchered reindeer. Only recently did an international research team led by Professor Sabine Gaudzinski-Windheuser of Johannes Gutenberg University Mainz (JGU) recognize them as tools.",
-        "Gaudzinski-Windheuser works at JGU’s Institute of Ancient Studies and directs the MONREPOS Archaeological Research Center and Museum for Human Behavioral Evolution in Neuwied, an institution of the Leibniz-Zentrum für Archäologie (LEIZA) in Mainz, Germany. The team published its findings in Science Advances .",
-        "Despite the abundance of reindeer bones, Neanderthals chose ribs from horses, whose remains represent just eight animals at the site. They specifically selected ribs that did not connect directly to the breastbone. These tend to be longer and more curved, and the researchers suspect that the greater strength and flexibility of horse ribs made them particularly suitable for working animal hides.",
-        "Neanderthals used these tools, known as lissoirs , to smooth hides by repeatedly rubbing them under pressure. Under a microscope, the researchers identified rounded working edges, polished surfaces, and fine scratches consistent with prolonged contact with soft organic material. These marks differed from those produced by cutting, striking, or breaking bones.",
-        "All three tools carried reddish mineral residues along their working surfaces. The material had accumulated in small cracks, grooves, and exposed internal structures rather than forming an even coating across the bone.",
-        "At the MONREPOS/LEIZA laboratories and the Leibniz-Institut für Verbundwerkstoffe (IVW) in Kaiserslautern, Germany, the team used scanning electron microscopy and energy-dispersive X-ray spectroscopy to examine the residues and identify their chemical composition. They detected iron-rich material within protected microscopic structures on one of the tools.",
-        "The location of the residues, their relationship to the wear marks, and comparisons with other modified and unmodified bones from the site indicate that the material entered the bone during use.",
-        "“Taken together, these findings convincingly link the use of red ochre to the processing of animal hides,” said Gaudzinski-Windheuser. “Our current study demonstrates a direct connection between tools, their use-wear traces and ochre residues. Our discovery therefore represents an important advance in research on Neanderthal technology.”",
-        "“Our microscopic analyses allow us to reconstruct how these tools were handled and used. This brings us remarkably close to the everyday activities of people who lived so long ago,” said Dr. Jérôme Robitaille, a research associate in Gaudzinski-Windheuser’s team at MONREPOS who played a leading role in the study.",
-        "“Sometimes the smallest traces tell us the most about the past. A microscopic scratch or an ochre particle trapped in the bone surface can reveal actions that have remained invisible for tens of thousands of years.”"
-      ],
-      "external": true,
-      "order": 9
-    },
-    {
-      "id": "scitechdaily-this-ancient-seaweed-survived-500-million-years-climate-ch",
-      "title": "This Ancient Seaweed Survived 500 Million Years. Climate Change May Be Its Greatest Test",
-      "dek": "An ancient seaweed that has endured dramatic geological transformations may now be unusually vulnerable to climate change.",
-      "category": "环境",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-26",
-      "publishedAt": "2026-12-26T01:42:45.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/this-ancient-seaweed-survived-500-million-years-climate-change-may-be-its-greatest-test/"
-      },
-      "cover": "wave",
-      "accent": "blue",
-      "paragraphs": [
-        "An ancient seaweed that has endured dramatic geological transformations may now be unusually vulnerable to climate change.",
-        "For roughly 500 million years, a lineage of red seaweed has survived shifting continents, changing oceans, and dramatic fluctuations in Earth’s climate. Yet despite its extraordinary evolutionary history and worldwide distribution, the genus Ahnfeltia contains just three recognized species, all of which look remarkably alike.",
-        "An international research team led by the University of East Anglia (UEA) in the UK and Sungkyunkwan University in South Korea has identified factors that may explain this prolonged evolutionary standstill. The findings also suggest that the characteristics that helped these seaweeds survive for hundreds of millions of years could leave them poorly equipped to withstand modern climate change.",
-        "By combining genetic analyses with reconstructions of ancient climates and continental movements, researchers investigated how Ahnfeltia achieved evolutionary stasis, a phenomenon in which organisms undergo remarkably little physical or ecological change over vast stretches of geological time.",
-        "The seaweeds exhibited unusually high genetic stability, even among populations that had been geographically separated for extended periods. The researchers attribute this limited diversification to low genetic variation and a persistent ecological niche. Ahnfeltia typically inhabits rocky coastlines at higher latitudes, where average annual seawater temperatures remain below 14 °C (57. 2 °F).",
-        "“Because its preferred habitat remained available, there was little evolutionary pressure for Ahnfeltia to change. Strong natural selection is thought to have preserved the genetic traits that already worked well, preventing major diversification, making it a striking example of a living fossil,” said Professor Thomas Mock, of UEA’s School of Environmental Sciences, who co-led the study.",
-        "Instead of evolving to occupy unfamiliar environments, Ahnfeltia appears to have expanded its geographical range by following suitable habitats as Earth’s continents shifted. The breakup of the supercontinent Pangaea approximately 200 million years ago helped shape its modern distribution.",
-        "The genetic analysis also provides evidence that today’s species may descend from an ancient “super” seaweed lineage distributed across prehistoric oceans. Although no fossil evidence confirms this hypothesis, the genetic findings suggest that once loosely connected populations gradually became separated by continental drift.",
-        "“While many species evolve rapidly in response to changing conditions, Ahnfeltia appears to have survived by sticking to a successful formula, tracking its favorite habitat around the world for half a billion years,” said Mock.",
-        "Today, the three species occupy rocky coastlines across both hemispheres. Ahnfeltia plicata has an extensive distribution that includes northern Europe, Canada, Chile, and Tasmania. Ahnfeltia fastigiata inhabits parts of the Pacific coast, including eastern Russia, Korea, and the western United States, while Ahnfeltia borealis occurs along the shores of northern Canada, Alaska, and eastern Russia.",
-        "“What makes Ahnfeltia unusual is that, even after becoming isolated from one another, its populations changed very little. Over hundreds of millions of years, they accumulated only small genetic differences and remained strikingly similar,” Mock explained.",
-        "“We suggest this evolutionary standstill happened because the seaweed had very little genetic variation to begin with and was already extremely well adapted to a specific environment: cold, rocky coastlines.",
-        "“As Earth cooled about 200 million years ago, this habitat became more widespread, allowing Ahnfeltia to expand without needing to evolve into new forms or species.”",
-        "The evolutionary stability that has sustained Ahnfeltia for so long may now limit its ability to respond to rapidly changing ocean conditions. Low genetic diversity and reproduction within small, isolated populations could restrict the seaweeds’ capacity to adapt as global warming reduces the availability of suitable cold-water habitats."
-      ],
-      "external": true,
-      "order": 10
-    },
-    {
-      "id": "scitechdaily-white-tailed-deer-glow-in-ways-humans-normally-dont-notice",
-      "title": "White-Tailed Deer Glow in Ways Humans Normally Don’t Notice",
-      "dek": "White-tailed deer glow under ultraviolet light, offering a glimpse into a world of animal communication that may largely escape human notice.",
-      "category": "校园",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-26",
-      "publishedAt": "2026-12-26T00:31:25.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/white-tailed-deer-glow-in-ways-humans-normally-dont-notice/"
-      },
-      "cover": "leaf",
-      "accent": "green",
-      "paragraphs": [
-        "White-tailed deer glow under ultraviolet light, offering a glimpse into a world of animal communication that may largely escape human notice.",
-        "A glowing nose comes in handy when you’re leading Santa’s sleigh on a foggy Christmas Eve. If you’re the reindeer right behind Rudolph, though, you might appreciate a little more light at the other end.",
-        "In white-tailed deer, the tail really does glow under ultraviolet (UV) light. At dawn and dusk, when deer are most active, that glow may be particularly easy for other deer to see.",
-        "“It probably looks much, much brighter to them. When whichever deer is in front is running through the woods, their tail being up and super bright helps enhance the ability of others to follow them through the escape route, especially in low light conditions,” said Daniel DeRose-Broeckert, corresponding author of the new study and a graduate research associate in the UGA Deer Lab at the University of Georgia.",
-        "Researchers at UGA’s Warnell School of Forestry and Natural Resources examined 48 white-tailed deer from Georgia under UV light. Along with the tail, glands on the hind legs and between the toes glowed more brightly than the deer’s brown coat. Fur color alone couldn’t explain the difference, as the pale patches around the eyes gave off a weaker glow than the tail.",
-        "When a deer stomps its foot or flashes its tail, the glow could make those warnings of danger easier for nearby deer to spot throughout the year. Whether deer actually use the glow to communicate remains an open question.",
-        "“They could be using ultraviolet components of their life to enhance the visibility of things that maybe they don’t want us to see but want each other to see,” DeRose-Broeckert said. “They’ve got body parts that visually are enhanced by UV light, that could increase a kind of ecological efficiency.”",
-        "Previous UGA research found that deer communicate through the scent they leave behind in rubs on trees and scrapes in the ground. Other deer may also recognize those markings by sight.",
-        "“If we know that they use scent to communicate those messages to one another, what’s the point of it being visible?” DeRose-Broeckert said. “If you’re looking at your favorite meal in front of you at the dinner table, does the fact that you can see it make it better than just the fact that you can smell it? It’s both of those things put together.”",
-        "The glow itself comes from compounds that absorb invisible UV light and release some of that energy as visible light. The UGA study is the first in any mammal to measure how this phenomenon, called photoluminescence, varies by body part, season, age, and sex.",
-        "“It’s important to know that glow doesn’t happen with everything. You can take a UV light and you can shine it, but the majority of objects that you would shine it at would not photoluminesce,” said Gino D’Angelo, a study co-author and associate professor at the Warnell School. “So even if we just have this general question about how deer use UV in their everyday lives, we’re going to come back with a truckload of information about other species and how their glow changes by season and age.”",
-        "Older deer glowed more brightly than younger ones, possibly because the compounds responsible accumulate as the tail, hind legs, and toes grow and change.",
-        "“As an animal transitions from being a fawn to a reproductive adult, we expect different glandular activity at different ages,” D’Angelo said. “When they’re first born, their goal is to stay hidden and not move. They have a while before the glow is needed for some larger, riskier movements. I think it could play a role in that.”",
-        "Deer examined in the fall glowed brightest, perhaps thanks in part to the reserves they had built up over months of foraging. The glow was faint during the rest of the year and weakest in winter, when food is scarce."
-      ],
-      "external": true,
-      "order": 11
-    },
-    {
-      "id": "scitechdaily-venus-may-have-lost-its-chance-at-life-billions-of-years-a",
-      "title": "Venus May Have Lost Its Chance at Life Billions of Years Ago",
-      "dek": "Venus may have lost its chance to remain habitable billions of years ago, and simulations suggest the length of its day could help explain why.",
-      "category": "校园",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-26",
-      "publishedAt": "2026-12-25T19:33:27.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/venus-may-have-lost-its-chance-at-life-billions-of-years-ago/"
-      },
-      "cover": "leaf",
-      "accent": "green",
-      "paragraphs": [
-        "Venus may have lost its chance to remain habitable billions of years ago, and simulations suggest the length of its day could help explain why.",
-        "Venus is often called Earth’s “ evil twin ,” a nickname that seems fair enough for a planet with clouds of sulfuric acid and a surface hot enough to melt lead. The two rocky worlds are nearly identical in size, and there’s a tantalizing possibility that the family resemblance once extended to the oceans that make Earth such a hospitable place for life.",
-        "So when did things go so wrong for Venus? By some estimates, liquid water could have survived on its surface until about half a billion years ago. A new Harvard study puts that possibility much further in the past, if Venus ever had oceans at all.",
-        "“Understanding why such similar planets can end up so different in their climates, I think, is fundamental to our understanding of what makes planets habitable, and it will help us understand the likelihood of finding planets like Earth,” said Andrea Salazar, who led the research as a Ph. D. student at Harvard and is now a postdoctoral researcher at MIT.",
-        "What drew Salazar to Venus in the first place was an interest in how planets spin. On Venus, the second planet from the sun, you’d have to wait 117 Earth days to see the sun rise twice. Earlier studies that gave Venus a long stretch of habitable weather assumed its days had always been that long.",
-        "There’s a good reason to think a long day would have been especially welcome on a young, water-rich Venus. With the sun lingering over the same part of the planet, clouds could have built up and reflected enough sunlight back into space to keep a runaway greenhouse effect at bay.",
-        "The trouble is that the atmosphere itself has a hand in setting the length of the day.",
-        "“No study had ever tried to consider the fact that spin and climate are evolving together,” Salazar said.",
-        "Much as the moon raises tides on Earth, gravity creates tides that tend to slow a planet’s rotation. Uneven heating of the atmosphere by the sun creates another kind of tide that can speed it up. Salazar suspects the two may be in balance on Venus today. Under a different climate, the atmospheric tides could have been considerably stronger.",
-        "To find out, the team used detailed three-dimensional climate models to calculate how the strength of those tides varied with climate. From there, they developed a faster, simpler climate model that could run alongside a model of planetary rotation for billions of simulated years.",
-        "“We find that a habitable Venus would have experienced atmospheric tides that made it spin faster until its reflecting clouds broke up, causing the oceans to heat up and boil away,” said Robin Wordsworth. “As a result, Venus must have become hot and inhospitable long ago, likely over three billion years ago.”",
-        "That leaves Venus with at most about 300 million years of potentially habitable conditions, roughly a tenth of what earlier estimates allowed. Those years likely fell between 3 billion and 4 billion years ago, so early in our solar system’s 4. 5-billion-year history that evidence of them will be hard to come by.",
-        "Published in Nature Astronomy , the research was conducted at Harvard’s John A. Paulson School of Engineering and Applied Sciences (SEAS) and Faculty of Arts and Sciences. Salazar was co-advised by Wordsworth, Gordon McKay Professor of Environmental Science and Engineering and Professor of Earth and Planetary Sciences, and Eli Tziperman, the Pamela and Vaco McCoy, Jr. Professor of Oceanography and Applied Physics and Professor of Environmental Science and Engineering.",
-        "Elsewhere in the galaxy, a planet much like Venus might have better luck hanging on to its oceans. Tidal forces are particularly sensitive to how far a planet orbits from its star. Around a different kind of star, the interplay between rotation and cloud cover could give two otherwise similar worlds very different climates."
-      ],
-      "external": true,
-      "order": 12
+      "order": 13
     },
     {
       "id": "nasa-nasas-hubble-telescope-spots-host-star-stripping-planets-a",
@@ -512,7 +553,7 @@
         "The team has a new Hubble program to study additional planetary systems to look for similar signs. “There are some initial indications from this survey we’re conducting with Hubble that a lot of planets have these escaping atmospheres. This might become something of a pattern,” said co-author Parke Loyd, a research scientist at Eureka Scientific."
       ],
       "external": true,
-      "order": 13
+      "order": 14
     },
     {
       "id": "nasa-news-nasas-hubble-telescope-spots-host-star-stripping-planets-a",
@@ -546,7 +587,7 @@
         "The team has a new Hubble program to study additional planetary systems to look for similar signs. “There are some initial indications from this survey we’re conducting with Hubble that a lot of planets have these escaping atmospheres. This might become something of a pattern,” said co-author Parke Loyd, a research scientist at Eureka Scientific."
       ],
       "external": true,
-      "order": 14
+      "order": 15
     },
     {
       "id": "nasa-curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-sea",
@@ -580,7 +621,7 @@
         "This rover and its aerial sidekick were assigned to study the geology of Mars and seek signs of ancient microbial…"
       ],
       "external": true,
-      "order": 15
+      "order": 16
     },
     {
       "id": "nasa-news-curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-sea",
@@ -614,7 +655,7 @@
         "This rover and its aerial sidekick were assigned to study the geology of Mars and seek signs of ancient microbial…"
       ],
       "external": true,
-      "order": 16
+      "order": 17
     },
     {
       "id": "nasa-nasas-moonfall-lunar-drones-taking-shape-at-jpl",
@@ -647,7 +688,7 @@
         "The MoonFall drones also will carry several science instruments. The Neutron Spectrometer System will help locate ice under the surface by detecting the abundance of hydrogen, while the Linear Energy Transfer Spectrometer II will monitor the radiation environment to collect data to help keep future astronauts safe. The Laser Retroflector Array will be used for navigation, precisely locating the drones, and potential geophysical experiments."
       ],
       "external": true,
-      "order": 17
+      "order": 18
     },
     {
       "id": "nasa-news-nasas-moonfall-lunar-drones-taking-shape-at-jpl",
@@ -680,7 +721,7 @@
         "The MoonFall drones also will carry several science instruments. The Neutron Spectrometer System will help locate ice under the surface by detecting the abundance of hydrogen, while the Linear Energy Transfer Spectrometer II will monitor the radiation environment to collect data to help keep future astronauts safe. The Laser Retroflector Array will be used for navigation, precisely locating the drones, and potential geophysical experiments."
       ],
       "external": true,
-      "order": 18
+      "order": 19
     },
     {
       "id": "nasa-nasas-curiosity-mars-rover-becomes-longest-operating-surfa",
@@ -717,7 +758,7 @@
         "Life and Habitability Determine the astrobiological potential of Mars and the processes that govern the preservation of organic and physical…"
       ],
       "external": true,
-      "order": 19
+      "order": 20
     },
     {
       "id": "nasa-news-nasas-curiosity-mars-rover-becomes-longest-operating-surfa",
@@ -754,79 +795,7 @@
         "Life and Habitability Determine the astrobiological potential of Mars and the processes that govern the preservation of organic and physical…"
       ],
       "external": true,
-      "order": 20
-    },
-    {
-      "id": "nasa-nasa-sets-artemis-iii-short-stack-rollout-tanking-test-cov",
-      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-      "dek": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s…",
-      "category": "科学",
-      "tags": [
-        "NASA"
-      ],
-      "date": "2026-12-23",
-      "publishedAt": "2026-12-22T22:28:49.000Z",
-      "source": {
-        "name": "NASA",
-        "license": "Public Domain",
-        "licenseLabel": "公有领域",
-        "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
-      },
-      "cover": "star",
-      "accent": "blue",
-      "paragraphs": [
-        "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida.",
-        "The agency is targeting no earlier than 6 a. m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile trek of its SLS short stack, which consists of the rocket’s core stage and solid rocket boosters without the upper stage.",
-        "A live feed of the rollout, along with the tanking test and a follow-on news conference will stream through a variety of platforms. Learn where to watch at:",
-        "The time of rollout and the tanking test is subject to change, if additional time is needed for technical preparations or weather. All times are Eastern.",
-        "6 a. m. : Live feed of rollout, Artemis III short stack views from NASA Kennedy",
-        "NASA’s crawler-transporter will carry the rocket’s 212-foot core stage and solid rocket boosters, at about 1 mph from the Vehicle Assembly Building to Launch Pad 39B, a journey that will take up to 12 hours. This is the second SLS rocket that will travel to the launch pad this year after the successful Artemis II mission in April. A 24/7 live feed of the rocket will continue while the rocket is in transit to the launch pad.",
-        "NASA will provide a separate feed capturing tanking activities and share real-time blog updates. Teams will load cryogenic propellants into the roughly 733,000-gallon core stage tanks to test newly redesigned, manufactured, and installed quick disconnect hardware that previously experienced hydrogen leaks during Artemis I and II missions.",
-        "The tanking test will include practicing terminal count, the final 10 minutes of the countdown. The countdown will stop just after T-30 seconds, when the ground launch sequencer hands control over to the automated launch sequencer. Teams will then reset the clock to T-10 minutes and conduct a quick disconnect pressurization test of the ground support cryogenic lines, helping prevent any contaminants from entering the system.",
-        "1 p. m. : Artemis III short stack tanking test news conference",
-        "Media previously credentialed for tanking test activities are invited to NASA Kennedy’s Press Site for this event. Additional details for an in-person opportunity to follow. To participate virtually, media must contact the NASA Kennedy newsroom no later than one hour prior to the start of the news conference at: ksc-newsroom@mail. nasa. gov . The agency’s media credentialing policy is available online.",
-        "Artemis III will launch NASA astronauts Randy Bresnik, Frank Rubio, Andre Douglas, and ESA (European Space Agency) astronaut Luca Parmitano aboard the SLS rocket and Orion spacecraft. The mission will demonstrate rendezvous and docking capabilities in low Earth orbit with test versions of commercial human landing systems needed for future lunar landings, beginning with Artemis IV in 2028.",
-        "Amber Jacobson Headquarters, Washington 202-358-1600 amber. c. jacobson@nasa. gov",
-        "Tiffany Fairley Kennedy Space Center, Fla. 321-747-8306 tiffany. l. fairley@nasa. gov"
-      ],
-      "external": true,
       "order": 21
-    },
-    {
-      "id": "nasa-news-nasa-sets-artemis-iii-short-stack-rollout-tanking-test-cov",
-      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-      "dek": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s…",
-      "category": "科学",
-      "tags": [
-        "NASA News"
-      ],
-      "date": "2026-12-23",
-      "publishedAt": "2026-12-22T22:28:49.000Z",
-      "source": {
-        "name": "NASA News",
-        "license": "Public Domain",
-        "licenseLabel": "公有领域",
-        "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
-      },
-      "cover": "star",
-      "accent": "blue",
-      "paragraphs": [
-        "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida.",
-        "The agency is targeting no earlier than 6 a. m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile trek of its SLS short stack, which consists of the rocket’s core stage and solid rocket boosters without the upper stage.",
-        "A live feed of the rollout, along with the tanking test and a follow-on news conference will stream through a variety of platforms. Learn where to watch at:",
-        "The time of rollout and the tanking test is subject to change, if additional time is needed for technical preparations or weather. All times are Eastern.",
-        "6 a. m. : Live feed of rollout, Artemis III short stack views from NASA Kennedy",
-        "NASA’s crawler-transporter will carry the rocket’s 212-foot core stage and solid rocket boosters, at about 1 mph from the Vehicle Assembly Building to Launch Pad 39B, a journey that will take up to 12 hours. This is the second SLS rocket that will travel to the launch pad this year after the successful Artemis II mission in April. A 24/7 live feed of the rocket will continue while the rocket is in transit to the launch pad.",
-        "NASA will provide a separate feed capturing tanking activities and share real-time blog updates. Teams will load cryogenic propellants into the roughly 733,000-gallon core stage tanks to test newly redesigned, manufactured, and installed quick disconnect hardware that previously experienced hydrogen leaks during Artemis I and II missions.",
-        "The tanking test will include practicing terminal count, the final 10 minutes of the countdown. The countdown will stop just after T-30 seconds, when the ground launch sequencer hands control over to the automated launch sequencer. Teams will then reset the clock to T-10 minutes and conduct a quick disconnect pressurization test of the ground support cryogenic lines, helping prevent any contaminants from entering the system.",
-        "1 p. m. : Artemis III short stack tanking test news conference",
-        "Media previously credentialed for tanking test activities are invited to NASA Kennedy’s Press Site for this event. Additional details for an in-person opportunity to follow. To participate virtually, media must contact the NASA Kennedy newsroom no later than one hour prior to the start of the news conference at: ksc-newsroom@mail. nasa. gov . The agency’s media credentialing policy is available online.",
-        "Artemis III will launch NASA astronauts Randy Bresnik, Frank Rubio, Andre Douglas, and ESA (European Space Agency) astronaut Luca Parmitano aboard the SLS rocket and Orion spacecraft. The mission will demonstrate rendezvous and docking capabilities in low Earth orbit with test versions of commercial human landing systems needed for future lunar landings, beginning with Artemis IV in 2028.",
-        "Amber Jacobson Headquarters, Washington 202-358-1600 amber. c. jacobson@nasa. gov",
-        "Tiffany Fairley Kennedy Space Center, Fla. 321-747-8306 tiffany. l. fairley@nasa. gov"
-      ],
-      "external": true,
-      "order": 22
     },
     {
       "id": "conversation-british-pm-andy-burnham-wants-to-abolish-the-house-of-lord",
@@ -870,7 +839,7 @@
         "Garret Martin receives funding from the European Union for the Transatlantic Policy Center, which he co-directs at American University."
       ],
       "external": true,
-      "order": 23
+      "order": 22
     },
     {
       "id": "conversation-what-congress-can-and-cant-do-to-investigate-the-trump-adm",
@@ -917,7 +886,7 @@
         "Congress also can direct its focus where it can anticipate less resistance."
       ],
       "external": true,
-      "order": 24
+      "order": 23
     },
     {
       "id": "conversation-is-the-un-still-fit-for-purpose-and-how-do-we-fix-it",
@@ -948,7 +917,7 @@
         "Gisela Hirschmann and Luisa María Lozano Díaz do not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and have disclosed no relevant affiliations beyond their academic appointment."
       ],
       "external": true,
-      "order": 25
+      "order": 24
     },
     {
       "id": "conversation-a-year-ago-protests-rocked-iran-despite-a-turbulent-12-mon",
@@ -995,7 +964,7 @@
         "Many Iranians appear to understand that distinction. Their choice is in no doubt shaped less by fear than by calculation: The cost of collective action on a national scale remains high, and its returns uncertain."
       ],
       "external": true,
-      "order": 26
+      "order": 25
     },
     {
       "id": "conversation-the-next-private-us-moon-mission-will-study-lunar-dust-and",
@@ -1037,7 +1006,7 @@
         "Jud Ready has never received funding from Astrobotic or Voyager. However, he did fact-check information for this article with colleagues involved with the mission."
       ],
       "external": true,
-      "order": 27
+      "order": 26
     },
     {
       "id": "conversation-11-must-read-books-of-2026-curated-by-experts",
@@ -1083,7 +1052,7 @@
         "Joel Abrams, chief audience officer, The Conversation U. S."
       ],
       "external": true,
-      "order": 28
+      "order": 27
     },
     {
       "id": "conversation-how-congressional-communication-has-become-overwhelmingly-",
@@ -1128,6 +1097,52 @@
         "And these hearings are just a starting point. Party leaders and their large staff develop and distribute to the rank and file one-page information sheets, talking points, graphics for social media, YouTube videos and sample op-eds.",
         "Leaders will use procedural advantages to schedule “on-message” floor speeches, reserve rooms for weekly party meetings and even coordinate bill introduction and development around messaging. As one long-serving staffer told me, “Once legislation enters that floor-time conversation, it’s so defined by the comms game, we are pushed aside.”",
         "Finally, party leaders are increasingly willing to use carrots and sticks to get their members to adopt and stick to the message."
+      ],
+      "external": true,
+      "order": 28
+    },
+    {
+      "id": "conversation-no-food-is-good-or-bad-but-putting-morality-on-the-dinner-",
+      "title": "No food is good or bad, but putting morality on the dinner table can be harmful for everyone’s health",
+      "dek": "For many people, the holiday season can raise many questions about food and eating. Which food-based rituals should you participate in? ",
+      "category": "健康",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-21",
+      "publishedAt": "2026-12-21T14:11:18.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/no-food-is-good-or-bad-but-putting-morality-on-the-dinner-table-can-be-harmful-for-everyones-health-297162"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "For many people, the holiday season can raise many questions about food and eating. Which food-based rituals should you participate in? Should you share a festive family meal or exchange sweets with your neighbors? What foods should you prepare? How much should you eat? Should you maintain the dietary rules you normally follow? These dilemmas are often tied up with concerns about health and weight gain, particularly in societies where thin body ideals and diet culture are pervasive.",
+        "As a medical anthropologist and a clinical psychologist , we have spent our careers studying the sociocultural factors that influence how people understand health, body size and weight, and how these factors can leave people vulnerable to developing eating disorders.",
+        "The question of “what to eat” is more complicated than it seems. Humans are omnivores capable of consuming a remarkably wide variety of foods. Journalist Michael Pollan observed that considering how to prioritize so many options may cause deep anxiety in light of constantly changing and often contradictory expert advice on what to eat.",
+        "The question of what to eat is built on systems of biological classifications that determine which foods can sustain you and which ones can make you sick or kill you. These categories are then refracted through sensory preferences like taste, texture and smell; socioeconomic systems like what is available and affordable; and cultural meanings like religious taboos, social belonging and body ideals.",
+        "All these meanings make food choice not just a survival issue, but also an ideological issue.",
+        "The connection between food and morality has a long-standing history in religion .",
+        "In many religious traditions, how food is consumed has often been linked to indulgence, sin or piety . For example, the Kashrut rules of Judaism include the separation of meat and dairy. Hindu and Islamic dietary rules prohibit the consumption of certain types of meat. American Christian traditions of bodily discipline have intersected with contemporary diet culture, making thinness a marker of spiritual commitment and godly devotion.",
+        "Contemporary discourse on food draws heavily on religious and moral language , even when presented as secular health guidance. For example, certain foods are often described in popular media across cultures around the world as pure, sinful or guilty, while avoiding these foods is associated with sacrifice and discipline.",
+        "With the development of nutritional science, health became a dominant framework through which food and eating are morally evaluated. For many Americans today, food-related dilemmas are closely connected to the moral imperative to maintain health through daily individual choices. This might look like choosing between a salad or fries, contemplating having dessert or deciding what to buy in the grocery store. All of these examples can be evidence of self-discipline and willpower, or the converse, of weakness or moral failure.",
+        "A 2020 study analyzing Instagram posts with the hashtags #cleaneating and #eatclean described how “ clean” eating – that is, consuming whole, fresh and minimally processed foods – is seen as symbolizing purity and order , while “dirty” or “bad” foods threaten those boundaries. Abstaining from certain foods, the researchers concluded, becomes a way of demonstrating moral commitment to one’s health.",
+        "Interestingly, the researchers also found that many of the clean eating posts did not present food images at all. Rather, these posts showed images of the bodies of those presumed to engage in clean eating. In this way, the slender, contained and athletic body type associated with clean eating symbolizes the person’s self-discipline and self-control.",
+        "Body size is perceived as evidence of both a person’s health and their eating behaviors. In this way, food choices become expressions of someone’s moral character.",
+        "Commitments to self-control may also be expressed in casual comments about someone’s need to “earn” their meals , to compensate for eating through exercise, or to “beware” of desserts and sweets. Diets characterized by restraint and restriction are considered morally acceptable, while foods that are considered “nonhealthy” can be consumed only under special conditions, such as treating oneself on “ cheat days .”",
+        "Similarly, morally valued self-control can be expressed through gender-specific diets that are labeled in a humorous or playful ways, such as the viral trend “ girldinner ” – featuring young women eating small, low-effort snack plates in lieu of a meal – or “ boy kibble ,” consisting of simple, repetitive bowls of rice and minced meat.",
+        "These diets reproduce gendered ideals , such as a small frame for young women or the self-controlled masculine ideal that prioritizes protein intake and muscle building over pleasure or variety.",
+        "Foods that are given moral qualities serve as a symbolic representation of the person consuming them. Losing weight and thinness become symbols of good dietary choices and moral virtue. The projection of morality onto people’s bodies also works in reverse: Larger bodies are interpreted as morally compromised , or as evidence of poor choices, self-neglect or a lack of control.",
+        "The moral judgments attached to people’s eating habits and body size may extend beyond the individuals themselves. For parents, the eating patterns and weight of their children are often attributed to their parenting style and whether it is permissive or restrictive. Parents feel responsible for educating their children about health and nutrition. But research has shown that controlling and restrictive practices around food may be damaging for children and adolescents, potentially undermining their innate ability to recognize and respond to their own internal hunger and fullness cues.",
+        "These restrictive dieting practices may instead backfire, encouraging people to crave and overconsume “forbidden” foods .",
+        "Food, eating and body size ideals have shifted throughout human history , as have moral ideals. What individuals and communities consider morally acceptable or unacceptable depends, in part, on collective understanding and implicit acceptance of social norms.",
+        "Seemingly harmless comments associating food and eating with discipline, sinfulness, and guilt or shame may have harmful consequences for all people, no matter their body size or how they eat. Commenting on someone’s weight or using weight to describe someone can be emotionally harmful for children even when they aren’t the person being targeted. Judging another person’s appearance can contribute to feelings of stigmatization . And moralizing food and eating reinforces harmful beliefs that people with eating disorders struggle to overcome, even years after recovery.",
+        "Rejecting the attachment of moral labels to food, refusing to participate in body shaming, or resisting the urge to judge how people eat can be beneficial for not only the well-being of individuals but also society as a whole. Researchers have shown that interventions that focus on body acceptance and nonjudgmental approaches to weight can boost self-esteem and improve mental health.",
+        "Everyone has the power to challenge the moral undertones associated with food, eating and body size. At holiday gatherings, looking inward and exploring unspoken cultural norms that we might have accepted by default can help us improve acceptance of ourselves and those around us.",
+        "Hilla Nehushtan does not work for, consult, own shares in or receive funding from any company or organization that would benefit from this article, and has disclosed no relevant affiliations beyond their academic appointment."
       ],
       "external": true,
       "order": 29
