@@ -1,8 +1,617 @@
 {
-  "generatedAt": "2026-12-31T00:01:50.262Z",
-  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T23:12:52.955Z",
+  "date": "2027-01-01",
   "failedSources": [],
   "articles": [
+    {
+      "id": "scitechdaily-scientists-reveal-how-many-people-actually-keep-their-new-",
+      "title": "Scientists Reveal How Many People Actually Keep Their New Year’s Resolutions",
+      "dek": "A yearlong study challenges the popular belief that most New Year’s resolutions fail and raises questions about the advice we follow to keep them.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2026-12-31T20:41:42.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/scientists-reveal-how-many-people-actually-keep-their-new-years-resolutions/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "A yearlong study challenges the popular belief that most New Year’s resolutions fail and raises questions about the advice we follow to keep them.",
+        "Every January, millions of people promise themselves they will exercise more, eat better, save money, or finally cut back on screen time. Conventional wisdom suggests that most of those promises will be forgotten within weeks. New research suggests otherwise.",
+        "A study led by Stockholm University found that nearly six in ten respondents were still largely keeping their New Year’s resolutions a full year after making them. The findings challenge the widespread assumption that resolutions rarely lead to lasting changes.",
+        "The researchers also uncovered something unexpected about the advice people commonly receive when setting new goals. Several familiar strategies designed to improve the odds of success provided no clear overall benefit.",
+        "“New Year’s resolutions have an undeservedly bad reputation. In our study, we found that as many as six in ten of those who responded after a year were still largely sticking to their resolution,” says Per Carlbring, Professor at the Department of Psychology, Stockholm University.",
+        "The study, published in PLOS One , examined resolutions made for 2024 and 2025. It expands on research the same team conducted in 2020 into the effectiveness of New Year’s resolutions.",
+        "A total of 554 people completed the initial questionnaire. Over the following year, researchers asked participants each month to assess how well they had maintained their resolutions during the previous 30 days, using a scale ranging from 0 to 100 percent.",
+        "At the end of January, 81 percent of respondents said they were following their resolutions either completely or partially. By April, that figure had declined to 67 percent.",
+        "Despite the early drop, a majority continued to report success at the end of the year. Of the 453 people who completed the final survey, 59. 4 percent said they had kept their resolution.",
+        "Exercise (32 percent), weight loss (13 percent) and healthier eating (11 percent) were the most common goals among both men and women. Success rates were also remarkably similar, with 59 percent of women and 60 percent of men reporting that they had followed through.",
+        "To investigate whether certain strategies could improve success rates, researchers divided participants into four groups. Three groups received different types of guidance at the beginning of the year, while the remaining group received no advice.",
+        "The results challenged some familiar assumptions about how people achieve their goals.",
+        "“What surprised us was that the group who received traditional advice at the beginning of the year – such as asking a friend for support, setting intermediate goals or making their goal specific or measurable – did no better than the group who received no advice at all.”",
+        "Among respondents who received no guidance, 57. 8 percent reported success. The figure was just over 53 percent for those who recruited someone to support them and just over 56 percent for those who established intermediate goals."
+      ],
+      "external": true,
+      "order": 0
+    },
+    {
+      "id": "phys-turning-plants-into-efficient-biofactories",
+      "title": "Turning plants into efficient biofactories",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科技",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2026-12-31T18:00:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-efficient-biofactories.html"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Self-cleaving ribozymes processed RNA from synthetic multigene constructs in tobacco chloroplasts without slowing plant growth. The best-performing ribozyme outperformed a plant protein–dependent processing element, with target protein accumulation reaching about 10% of total leaf protein.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "One major advantage of chloroplast genetic engineering is the ability to introduce several synthetic genes into chloroplasts at once as a single piece of DNA. This offers considerable potential for using plants as production platforms for biomaterials, high-value proteins and pharmaceuticals.",
+        "However, the introduced gene sequences must first be transcribed into RNA and processed into smaller, individual RNA pieces, each encoding an individual protein sequence. RNA carries genetic information from DNA and serves as a template for protein production. Processing the RNA into separate molecules ensures that the corresponding proteins can be produced efficiently. This process relies largely on the plant's own proteins, which can become a limiting factor and impair plant growth if overused.",
+        "To overcome this bottleneck, research led by Dr. Zachary Taylor within the group of Professor Dr. Ralph Bock explored self-cleaving ribozymes as an alternative processing pathway, one that works independently of plant proteins. The findings are published in Proceedings of the National Academy of Sciences .",
+        "Ribozymes are RNA sequences capable of self-cleavage at specific sites, making them particularly attractive for synthetic biology because they can function in any organism or cellular compartment. By decoupling the required RNA processing step from the plant's own protein machinery, the team hypothesized that they could achieve even higher expression of their synthetic genes without impacting plant growth.",
+        "The researchers designed seven different gene constructs and introduced them into the chloroplasts of tobacco plants using a gene gun, which physically shoots gold particles coated with genetic material into plant cells."
+      ],
+      "external": true,
+      "order": 1
+    },
+    {
+      "id": "phys-california-storms-force-rose-parade-delay-as-worst-yet-to-",
+      "title": "California storms force Rose Parade delay as worst yet to come",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "环境",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2026-12-31T17:40:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-california-storms-rose-parade-delay.html"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Heavy rain and mountain blizzards caused flooding in Northern California and prompted the first postponement of the Rose Parade. Southern California faced its highest risk of life-threatening flash flooding on Friday, with debris flows possible in recent wildfire burn scars. El Niño favors heavier winter rainfall in California but does not directly cause individual storms.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Heavy rains and blinding mountain blizzards were slamming wide swaths of California on Wednesday, storms that threatened to dampen the New Year's holiday as organizers postponed the state's iconic Rose Parade.",
+        "The strength of the storm series that developed against the backdrop of the El Niño pattern appeared to be growing, the National Weather Service said, and the storms would persist until at least Friday, prompting some cities to scrap New Year's Eve celebrations as warnings from officials grew increasingly dire.",
+        "The Rose Parade, held every New Year's Day near Los Angeles, would be postponed by at least a day over the powerful storm, the first delay in its history.",
+        "\"We have determined that hosting the parade that day is not a safe or viable option,\" organizers said in a statement, adding they were hopeful that they could proceed on Jan. 2 but could not confirm the date until they had forecasts closer to that day.",
+        "The parade in Pasadena, which first took place in 1890, has never before been delayed but has been canceled four times: three times during World War II and in 2021 due to the COVID-19 pandemic."
+      ],
+      "external": true,
+      "order": 2
+    },
+    {
+      "id": "phys-eggs-survive-a-4-story-drop-with-less-than-half-an-inch-of",
+      "title": "Eggs survive a 4-story drop with less than half an inch of gel-soaked sponge",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2026-12-31T17:20:03.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-eggs-survive-story-inch-gel.html"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "A hydrogel that stiffens under rapid loading protected 5 of 6 eggs dropped 13 m when used in a 1-cm sponge lining; all comparison materials failed. In drop-hammer tests, the composite reduced peak force from 13 kN with plain sponge to 3 kN, with almost no rebound. Sealed samples retained about 97% of their impact-reduction performance after six months, but microbial growth remained a limitation.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Impact protection is important for things like packaging for fragile goods, sports equipment, workwear and many industrial applications. And although these materials have improved over the years, hard-enough impacts still cause damage.",
+        "Now, a team of researchers in China seems to have developed an upgrade for impact protection. In their new study, published in Advanced Functional Materials , they describe a new hydrogel that exhibits an impressive impact-hardening ability and outperformed every material they tested it against. When inserted into an ordinary sponge, it even protected an egg in a four-story fall.",
+        "Sponge and foam are widely used to cushion impacts, but they can transmit too much force or cause objects to bounce and then break on the second landing. Some studies have shown that adding certain nanoparticles, fibers or layered materials to soft polymers can make them stiffen during a sudden impact. However, the resulting mixtures can be too thick to soak easily into a porous support, like a sponge.",
+        "Many high-performance cushioning materials also rely on costly ingredients or complicated processing, making them impractical for things like parcel packaging. For example, protein-based materials have also shown strong impact protection, but their cost and complex preparation can make them hard to scale up.",
+        "The team involved in the new study found inspiration for an alternative in biological catch bonds, which can strengthen under force instead of giving way. These bonds show up in biological systems—for example, in bacterial adhesion or in cytoskeletons—and form new dynamic bonds upon impact. The researchers wanted to achieve this kind of strength in a less viscous gel with low-cost materials, ideally in a way that scales up easily."
+      ],
+      "external": true,
+      "order": 3
+    },
+    {
+      "id": "scitechdaily-squid-are-breaking-the-rules-of-how-brains-grow",
+      "title": "Squid Are Breaking the Rules of How Brains Grow",
+      "dek": "Squid are challenging long-held ideas about how complex brains develop, revealing a different evolutionary route to building a sophisticated nervous system.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2026-12-31T17:19:13.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "Squid are challenging long-held ideas about how complex brains develop, revealing a different evolutionary route to building a sophisticated nervous system.",
+        "Within months of hatching, a cephalopod’s brain can grow to more than 200 times its original size. Scientists studying newly hatched bobtail squid have now traced the supply of new neurons to a little-studied organ where the cells are produced before making their way into the brain.",
+        "Squid and other cephalopods are the only animals besides some vertebrates that develop relatively large brains so rapidly. In most vertebrates, however, new neurons are produced in a handful of specialized regions within the brain itself. The discovery, published in Science , reveals a fundamentally different approach to brain development. The research was led by scientists at Johns Hopkins Medicine, Harvard University, and the Marine Biological Laboratory at Woods Hole.",
+        "“This basic research discovery helps us realize that the path that vertebrates took to a large brain is not the only path used to get there,” says Loyal Goff, Ph. D. , the senior study author and associate professor of neuroscience and genetic medicine at the Johns Hopkins University School of Medicine. “Virtually all of the neurons that go into making this brain in squid come from a source that is outside of the central nervous system — and outside of the brain.”",
+        "While previous research had described how neurons develop in the squid retina, much less was known about where the cells that populate the central brain originate. To investigate, Goff’s team collaborated with researchers led by Caroline Albertin, Ph. D. , a co-corresponding study author and assistant professor at Harvard University who conducted the research while a fellow at the Marine Biological Laboratory.",
+        "The researchers added a compound called F-ara-EdU, a synthetic version of the DNA building block thymidine, to water tanks housing newly hatched bobtail squid. The compound becomes incorporated into the DNA of dividing stem cells, allowing scientists to track the cells using fluorescence.",
+        "Initially, no fluorescent signals appeared in the squid brains.",
+        "“We know that squid brains grow fast and there should have been lots of cell division, but there wasn’t,” says Goff.",
+        "This is a rotating three-dimensional view of an optically cleared Euprymna berryi hatchling brain complex, seen from the posterior aspect, after three days of continuous exposure to F-ara-EdU. F-ara-EdU (magenta) marks cells born during the labeling period. The posterior migratory streams emerge from the posterior part of the anterior chamber organ and extend dorsomedially across the posterior surface of the optic lobes. Several substreams merge into a single thicker path that projects toward the optic stalk. This is shown in the supplementary movie S2 of the manuscript. Credit: Jessica Stock, Ph. D. | Science",
+        "By the seventh day, thousands of fluorescently labeled cells that appeared to be developing neurons had become detectable. The researchers traced their origins to the fluffy, light tissue of a structure known as the anterior chamber organ (ACO). From there, two streams of developing neurons traveled to distinct parts of the central brain, the supraesophageal region and the optic lobe.",
+        "“We didn’t know this area was a major source of proliferating neurons,” says Goff.",
+        "Removing the ACO on one side of a squid prevented new neurons from forming in specific parts of its brain.",
+        "“We found this area is required for neurogenesis and different pieces make neurons specific to distinct parts of the central brain,” says Goff.",
+        "The researchers propose calling these neuron-producing sites fontes neurales , meaning neural fountains, a name that reflects how developing neurons flow from their place of origin into the brain."
+      ],
+      "external": true,
+      "order": 4
+    },
+    {
+      "id": "nasa-whats-up-january-2027-skywatching-tips-from-nasa",
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "dek": "Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke!",
+      "category": "环境",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2026-12-31T17:00:05.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
+      },
+      "cover": "wave",
+      "accent": "blue",
+      "paragraphs": [
+        "Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke!",
+        "Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and a chance to see a comet after sunset.",
+        "Before sunrise on January 3rd, look southeast for the crescent Moon. That brilliant point of light nearby? That’s Venus. You may have noticed that Venus is only visible for a few hours before sunrise or after sunset. That’s because it orbits closer to the Sun than Earth does. So from our perspective, it never strays too far from the Sun in the sky. But on January 3rd, Venus reaches what astronomers call its greatest western elongation.",
+        "That’s when the planet appears farthest west of the Sun in our sky, reaching a distance of about 47 degrees. That separation gives Venus plenty of time to rise above the horizon before the Sun comes up, making this a great time to catch our planetary neighbor in the morning sky. If clouds roll in that morning, try again the next clear day. The Moon will have moved on, but Venus will still be shining before sunrise.",
+        "The Quadrantid meteor shower peaks overnight between January 3rd and 4th. The crescent Moon leaves much of the night dark this year, so faint meteors are easier to spot. What makes those meteor streaks? Each January, Earth crosses a trail of dust left by an asteroid called 2003 EH1. As a grain of that debris speeds into our atmosphere, it produces a quick flash of light. To view this shower from the Northern Hemisphere, try the hours before dawn on January 4th. Pick a dark spot with a wide view. Give your eyes a half an hour to adjust and watch for streaks anywhere overhead.",
+        "On January 22nd, look east as the evening sky darkens. The rising full Moon is a supermoon, the closest of 2027. If you have a telescope, wait until the Moon is higher in the sky. Then take a look along its southern edge. There are two particular craters to look for here.",
+        "Start with Kircher in the southwest, then follow the curve of the Moon around to Schomberger near the south pole. See how they look like ovals? Now look at the craters near the middle of the Moon. Those look rounder. It’s all about our view from Earth. Near the edge, we’re looking across the craters at an angle.",
+        "In late January, look for comet Encke low in the western sky after sunset. If you’re in the Northern Hemisphere, the evenings of January 23rd through the 25th are a good time to try spotting it, but you’ll need a telescope for this one. Encke moves a little from night to night, so use this chart for the evening you’re watching. Look for a faint, fuzzy patch among the stars. Encke takes just over three years to go around the Sun. It may brighten as it gets closer to the Sun in early February, but by then it’ll be lower in the twilight and harder to spot.",
+        "You can stay up to date on all of NASA’s missions exploring the solar system and beyond at NASA Science .",
+        "I’m Raquel Villanueva from NASA’s Jet Propulsion Laboratory , and that’s What’s Up this month.",
+        "The Night Sky Network is a nationwide coalition of amateur astronomy clubs bringing the science, technology, and inspiration of NASA’s missions to the general public.",
+        "NASA’s interactive map for observing the Moon each day of the year."
+      ],
+      "external": true,
+      "order": 5
+    },
+    {
+      "id": "nasa-news-whats-up-january-2027-skywatching-tips-from-nasa",
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "dek": "Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke!",
+      "category": "环境",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2026-12-31T17:00:05.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
+      },
+      "cover": "wave",
+      "accent": "blue",
+      "paragraphs": [
+        "Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke!",
+        "Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and a chance to see a comet after sunset.",
+        "Before sunrise on January 3rd, look southeast for the crescent Moon. That brilliant point of light nearby? That’s Venus. You may have noticed that Venus is only visible for a few hours before sunrise or after sunset. That’s because it orbits closer to the Sun than Earth does. So from our perspective, it never strays too far from the Sun in the sky. But on January 3rd, Venus reaches what astronomers call its greatest western elongation.",
+        "That’s when the planet appears farthest west of the Sun in our sky, reaching a distance of about 47 degrees. That separation gives Venus plenty of time to rise above the horizon before the Sun comes up, making this a great time to catch our planetary neighbor in the morning sky. If clouds roll in that morning, try again the next clear day. The Moon will have moved on, but Venus will still be shining before sunrise.",
+        "The Quadrantid meteor shower peaks overnight between January 3rd and 4th. The crescent Moon leaves much of the night dark this year, so faint meteors are easier to spot. What makes those meteor streaks? Each January, Earth crosses a trail of dust left by an asteroid called 2003 EH1. As a grain of that debris speeds into our atmosphere, it produces a quick flash of light. To view this shower from the Northern Hemisphere, try the hours before dawn on January 4th. Pick a dark spot with a wide view. Give your eyes a half an hour to adjust and watch for streaks anywhere overhead.",
+        "On January 22nd, look east as the evening sky darkens. The rising full Moon is a supermoon, the closest of 2027. If you have a telescope, wait until the Moon is higher in the sky. Then take a look along its southern edge. There are two particular craters to look for here.",
+        "Start with Kircher in the southwest, then follow the curve of the Moon around to Schomberger near the south pole. See how they look like ovals? Now look at the craters near the middle of the Moon. Those look rounder. It’s all about our view from Earth. Near the edge, we’re looking across the craters at an angle.",
+        "In late January, look for comet Encke low in the western sky after sunset. If you’re in the Northern Hemisphere, the evenings of January 23rd through the 25th are a good time to try spotting it, but you’ll need a telescope for this one. Encke moves a little from night to night, so use this chart for the evening you’re watching. Look for a faint, fuzzy patch among the stars. Encke takes just over three years to go around the Sun. It may brighten as it gets closer to the Sun in early February, but by then it’ll be lower in the twilight and harder to spot.",
+        "You can stay up to date on all of NASA’s missions exploring the solar system and beyond at NASA Science .",
+        "I’m Raquel Villanueva from NASA’s Jet Propulsion Laboratory , and that’s What’s Up this month.",
+        "The Night Sky Network is a nationwide coalition of amateur astronomy clubs bringing the science, technology, and inspiration of NASA’s missions to the general public.",
+        "NASA’s interactive map for observing the Moon each day of the year."
+      ],
+      "external": true,
+      "order": 6
+    },
+    {
+      "id": "phys-a-cry-of-anger-can-sound-like-fear-from-one-culture-to-ano",
+      "title": "A cry of anger can sound like fear from one culture to another",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "文化",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2026-12-31T16:40:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-cry-anger-culture.html"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Acoustic cues distinguishing acted fear and anger cries varied across French, Hadza, and Darkhad participants. Vowel quality differed by emotion in Hadza and Darkhad cries but not in French cries. French listeners classified French cries most accurately and misidentified Hadza anger as fear 62% of the time.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "In a study of fear and anger vocalizations, when Hadza volunteers in Tanzania imagined charging into battle and gave an angry cry, French listeners often got the scene backward. They had to decide whether the cry came from the attacker or the person afraid of being attacked. They chose fear 62% of the time. When French volunteers played the attacker, the same listeners made that mistake just 25% of the time.",
+        "There wasn't a word to translate in any of the recordings. Yet even in a wordless cry, the clues that distinguish anger from fear can vary from one culture to another, Aitana García Arasco and her colleagues report in Proceedings of the Royal Society B .",
+        "In an earlier experiment , drama students in Britain acted out much the same confrontation. Their screams of distress were higher in pitch than their aggressive roars. A high, piercing cry might sound the alarm, while a low roar could make an attacker sound more intimidating.",
+        "Would people from other cultures make the same distinction?",
+        "García Arasco and her colleagues recorded 137 people. Hadza hunter-gatherers in Tanzania stepped out of earshot of their camps for the recordings. Darkhad herders in northern Mongolia made their cries inside their yurts. The French participants, all from the Saint-Étienne area, used a soundproof booth."
+      ],
+      "external": true,
+      "order": 7
+    },
+    {
+      "id": "scitechdaily-honeybee-semen-holds-the-secret-to-fighting-a-deadly-fungu",
+      "title": "Honeybee Semen Holds the Secret to Fighting a Deadly Fungus",
+      "dek": "A surprising discovery in honeybee semen has revealed a natural chemical defense that could help protect colonies from a deadly fungal parasite.",
+      "category": "科学",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2026-12-31T16:08:35.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/honeybee-semen-holds-the-secret-to-fighting-a-deadly-fungus/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "A surprising discovery in honeybee semen has revealed a natural chemical defense that could help protect colonies from a deadly fungal parasite.",
+        "Honeybees have evolved an unexpected chemical defense against a potentially deadly fungal parasite. Researchers at the University of California, Riverside (UCR) have discovered that a combination of acids in male honeybees’ seminal fluid helps protect the insects from infection. Their experiments also revealed that supplementing the bees’ diet with natural acids found in lemons and rhubarb can strengthen this protection.",
+        "The findings, published in the Proceedings of the National Academy of Sciences , point to a potential new strategy for helping beekeepers protect their colonies against Nosema, a parasite that can kill infected bees.",
+        "“It lives in the midgut of the bee and eats the bee’s gut tissue,” said Boris Baer, UCR entomology professor and paper lead author. “When bees can’t digest their food anymore or absorb nutrients, they can starve from the inside out.”",
+        "Nosema ceranae infects honeybees worldwide. Although infected individuals may appear healthy, the parasite can significantly shorten their lives and undermine the productivity of entire colonies. In one field study conducted in Spain, untreated infected colonies produced approximately half as much honey as those that received treatment.",
+        "Researchers at UCR’s Center for Integrative Bee Research ( CIBER ) identified three acids and a protein in honeybee seminal fluid that help defend against Nosema. Finding these protective substances in reproductive fluid makes evolutionary sense.",
+        "Honeybees can become infected by ingesting parasite spores in contaminated food or water. However, previous research by CIBER also established that infected males can transmit the parasite to queens during mating.",
+        "“Males evolved this defensive system in their ejaculate because the absolute worst thing for the hive is to give the queen this disease,” Baer said.",
+        "Having previously established that the fluid carrying sperm could combat Nosema, the scientists wanted to determine which substances were responsible. An analysis revealed 165 different compounds, among which the team identified three acids already known for their antifungal properties: benzoic acid, citric acid, and oxalic acid.",
+        "However, the bees’ natural chemical defenses appear to take approximately two weeks after infection to begin suppressing the parasite.",
+        "Rather than allowing the infection to progress while the bees mount their own defenses, researchers explored whether providing these compounds through food could offer earlier protection. Some of the acids occur naturally in lemons and rhubarb and can be mixed into the sugar water commonly fed to honeybees.",
+        "In laboratory experiments, bees given the supplemental acids experienced approximately 73% less infection than those receiving plain sugar water.",
+        "The researchers evaluated each acid individually, using concentrations comparable to those measured in male honeybee seminal fluid. Even among worker bees that remained infected after receiving the supplements, the number of parasite spores in their digestive systems was lower. Bees given citric acid also experienced fewer deaths.",
+        "The results suggest that the protective effects involve more than simply creating an acidic environment. Although oxalic acid lowered the pH of the sugar water more than either of the other compounds, bees that consumed it carried more parasite spores than those given citric or benzoic acid. This indicates that the substances may disrupt the parasite through additional biological or chemical mechanisms."
+      ],
+      "external": true,
+      "order": 8
+    },
+    {
+      "id": "phys-molecular-map-reveals-how-a-west-african-plant-hijacks-the",
+      "title": "Molecular map reveals how a West African plant hijacks the biology of sweet taste",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2026-12-31T16:00:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Cryo-electron microscopy showed that thaumatin, a sweet protein from a West African fruit, binds to multiple sites on the outside of the human sweet taste receptor. This binding closes the receptor’s Venus flytrap domain and activates it without thaumatin entering the pocket that binds sugars.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Sweetness isn't just for sugars. Proteins can have a sugary taste as well, including thaumatin, a sweet protein made by a West African fruit. Molecule for molecule, it's more than 100,000 times sweeter than common table sugar.",
+        "Building on work last year that revealed the structure of the human sweet taste receptor, scientists at Columbia's Zuckerman Institute have now uncovered how thaumatin gloms onto this sensor. They detailed their findings in the journal Cell .",
+        "\"People have for many years wondered how thaumatin binds to the sweet receptor to achieve its amazing effects,\" said study co-lead author Zhengyuan Lu, who took part in this work while a graduate student at the lab of Charles Zuker.",
+        "Part of the mystery has stemmed from the immense size of thaumatin, the largest known sweet protein. Natural sugars, such as glucose, sucrose and lactose, are much smaller. So are common artificial sweeteners, such as aspartame and sucralose. These molecules can activate the sweet taste receptor by entering a pocket within it. But thaumatin is far too big to fit in this pocket.",
+        "To explore how thaumatin works its magic, the scientists took a look at the protein while it was stuck to a human sweet taste receptor, using cryo-electron microscopy (cryo-EM)."
+      ],
+      "external": true,
+      "order": 9
+    },
+    {
+      "id": "phys-experiment-finds-first-evidence-of-solar-neutrino-absorpti",
+      "title": "Experiment finds first evidence of solar neutrino absorption on argon",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T14:40:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html"
+      },
+      "cover": "bulb",
+      "accent": "yellow",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Six candidate events in liquid argon, with fewer than one background event expected, provide the first evidence of solar electron-neutrino absorption on argon-40. For neutrino energies of 12. 0–14. 5 MeV, the estimated average cross section was 2. 4 times the reference prediction, with substantial uncertainty.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Neutrinos are elementary particles with no electric charge that interact very weakly with other matter. While the fusion reactions in the sun produce a vast number of neutrinos, detecting their interactions with other matter can be challenging and requires highly sensitive instruments.",
+        "One way to search for signs of these particles entails trying to detect events in which an electron neutrino is absorbed by an atomic nucleus. These events alter the nucleus and prompt the production of an electron, resulting in signals that can be picked up by sensitive detectors.",
+        "The DEAP Collaboration, the large team analyzing data collected by the DEAP-3600 detector, recently gathered the first evidence of solar neutrino absorption in the element argon. Their paper, published in Physical Review Letters , reports six neutrino absorption candidate events in data collected by the DEAP detector.",
+        "\"The concept for the work originated in a very mundane way during a conversation between colleagues in the DEAP collaboration,\" Dr. Andrew Erlandson at Canadian Nuclear Laboratories, Carleton University and SNOLAB told Phys. org. \"In a nutshell, one of us came across R. S. Raghavan's paper from 1986 and asked the question: Can we get our high-energy backgrounds understood to a point where we have sensitivity to this interaction? If so, we might be able to be the first to detect solar neutrinos in liquid argon in this way.\"",
+        "The main goal of the DEAP Collaboration's study was to search for evidence of solar electron-neutrino absorption on argon-40, an interaction that Raghavan proposed could be used to study low-energy neutrinos. More specifically, they wanted to determine whether the interaction between solar neutrinos and liquid argon could be promising for studying neutrino physics."
+      ],
+      "external": true,
+      "order": 10
+    },
+    {
+      "id": "scitechdaily-a-1-000-year-old-viking-sword-may-be-a-medieval-counterfei",
+      "title": "A 1,000-Year-Old Viking Sword May Be a Medieval Counterfeit",
+      "dek": "Hidden chemical signatures in Viking Age swords offer new clues to the extensive trade networks that once connected Finland with the rest of Europe.",
+      "category": "校园",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T12:49:57.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/a-1000-year-old-viking-sword-may-be-a-medieval-counterfeit/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "Hidden chemical signatures in Viking Age swords offer new clues to the extensive trade networks that once connected Finland with the rest of Europe.",
+        "A Viking Age sword discovered in Pöytyä, Finland, may be a thousand-year-old counterfeit. A misspelled inscription on its blade initially raised suspicions, but new scientific analyses have provided physical evidence that the weapon was produced differently from other swords of the period.",
+        "University of Helsinki researchers Elisabeth Holmqvist-Sipilä and Mikko Moilanen examined the chemical and lead isotope compositions of 14 Viking Age swords recovered in Finland. Their findings offer new insights into ancient swordmaking techniques, the circulation of raw materials, and the trade networks that supplied northern Europe with valuable weapons.",
+        "The Pöytyä sword bears a misspelled version of the Ulfberht inscription, a name associated with some of the most desirable weapons of the Viking Age. Its unusual metal composition further supports the possibility that it was an imitation.",
+        "“The Pöytyä sword’s metal composition clearly differed from that of the other swords studied. The findings support the interpretation that it was a copy imitating the original manufacturing traditions,” says Moilanen.",
+        "“It’s possible that it was made in Finland, but we can’t yet confirm its precise origin.”",
+        "Dating largely from the 10th and 11th centuries, Ulfberht swords were most likely manufactured in what is now Germany’s Rhineland region. Their high value and popularity encouraged other swordsmiths to produce cheaper imitations, often using low-carbon iron containing slag impurities.",
+        "The characteristic inscription, +ULFBERH+T, is thought to represent the name of a swordsmith or workshop. However, the weapons were produced over approximately 200 years, ruling out a single individual as their sole manufacturer. The crosses in the inscription may indicate a connection to a religious institution, although the name Ulfberht does not appear in surviving written records from the period.",
+        "Of the approximately 170 Ulfberht swords known across Europe, 31 have been discovered in Finland. The country has yielded around 450 Viking Age swords and sword fragments, the third-highest number globally after Norway and Sweden.",
+        "Chemical analyses of a sword discovered in Hattula, Finland, revealed that the metal used to construct its blade did not come from a single source. Different sections displayed distinct chemical characteristics and lead isotope signatures, indicating that the swordsmith combined iron of different origins.",
+        "“This demonstrates that iron from different sources was combined to make the same sword. The finding highlights the technical complexity and demanding craftsmanship of Viking Age swordmaking,” notes Moilanen.",
+        "Despite considerable differences in their appearance and decoration, several of the swords had remarkably similar lead isotope compositions. Six specimens showed particularly close similarities, suggesting a connection between their raw materials.",
+        "“This suggests that different swords were made from iron originating from the same geological region or from nearby raw material sources, potentially in several workshops,” says Holmqvist-Sipilä.",
+        "The findings challenge the assumption that Viking Age sword blades originated from only a handful of major manufacturing centers. Different workshops may have obtained iron from common sources, although the researchers have not yet identified the metal’s precise geographic origins."
+      ],
+      "external": true,
+      "order": 11
+    },
+    {
+      "id": "scitechdaily-a-30-year-old-idea-could-bring-practical-quantum-computers",
+      "title": "A 30-Year-Old Idea Could Bring Practical Quantum Computers Much Closer",
+      "dek": "A decades-old idea could bring practical quantum computing closer to reality by allowing machines to reduce errors without knowing the correct answer in advance.",
+      "category": "科学",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T11:38:13.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/a-30-year-old-idea-could-bring-practical-quantum-computers-much-closer/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "A decades-old idea could bring practical quantum computing closer to reality by allowing machines to reduce errors without knowing the correct answer in advance.",
+        "When a quantum computer uses the result of one calculation to start the next, it can carry over any errors that crept in along the way. Simply reading the result to check for mistakes can change the very information the computer still needs.",
+        "Physicists at MIT have found a way to reduce those errors without having to know exactly what caused them or even what the correct result should look like. In experiments on IBM quantum processors, the researchers prepared the same quantum information up to five times and combined the imperfect versions into a single, more accurate one.",
+        "“We know there is a theoretical advantage to quantum computing. The only thing keeping us from seeing this advantage in the real world is noise,” says Zhaoyi Li, a graduate student in MIT’s Department of Physics and an author of the study.",
+        "An ordinary computer bit holds either a 0 or a 1. A quantum bit, or qubit, can exist in a combination of the two known as a superposition. Each additional qubit doubles the number of possible patterns of zeros and ones that can coexist in that superposition, a property that could help quantum computers solve certain problems far faster than conventional machines.",
+        "Read a qubit directly, though, and you get either a 0 or a 1. The original superposition is lost.",
+        "Scientists can use properties of electrons, atoms, and particles of light called photons to make qubits. Interactions with their surroundings can disturb the information they hold, introducing what physicists call noise. Even neighboring qubits can interfere with one another, allowing errors to spread in patterns that are difficult to trace.",
+        "“For a system of several thousand atoms, the noise could become extremely complicated,” Li says. “The atoms could talk to each other when you don’t want them to talk to each other, which could cause correlated errors.”",
+        "As far back as the 1990s, physicists were exploring whether they could recover a cleaner quantum state by combining several noisy versions of it. The MIT researchers liken the idea, known as quantum purity amplification (QPA), to layering several grainy photographs of the same scene. In pictures of a tree, for instance, the branches would line up from one image to the next, while the specks of noise would fall in different places. Even someone who had never seen the tree could make out finer details in the combined image.",
+        "“There were indications this protocol would work, but beyond one or two qubits, no one knew the best possible way to do it,” Li says.",
+        "In a paper published in PRX Quantum , Li and his colleagues describe an efficient mathematical procedure for carrying out QPA on quantum systems of any size, in principle. The procedure uses a process called symmetrization, which treats the different preparations of a quantum state as interchangeable.",
+        "“We can quantify what part of the quantum state is the same, what is different,” Li explains. “We just throw away the difference as noise, and we keep a purer snapshot. Crucially, the entire process preserves the quantum nature of the qubits, which can be used in another computation.”",
+        "For their first small-scale demonstration, the researchers accessed IBM’s Marrakesh and Boston quantum processors through the cloud. Each chip contains 156 superconducting qubits called transmons, microscopic circuits that behave much like artificial atoms, with distinct energy levels.",
+        "The team programmed up to five pairs of qubits to follow identical instructions. Each pair was supposed to end up in the same quantum state, although the kinds and severity of errors could vary from pair to pair. The researchers also deliberately introduced different amounts of noise so they could test the procedure under controlled conditions."
+      ],
+      "external": true,
+      "order": 12
+    },
+    {
+      "id": "nasa-counting-down-to-2027-one",
+      "title": "Counting Down to 2027: One",
+      "dek": "New Zealand’s stunning scenery has famously provided the backdrop for fictional worlds in fantasy films. ",
+      "category": "环境",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/"
+      },
+      "cover": "wave",
+      "accent": "blue",
+      "paragraphs": [
+        "Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images of natural phenomena that happen to be shaped like numbers. The image above was cropped from a scene first published on September 13, 2024 . The original content is reposted below. For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat .",
+        "New Zealand’s stunning scenery has famously provided the backdrop for fictional worlds in fantasy films. A unique cloud that forms over the Otago region of the country’s South Island also evokes the otherworldly, while very much existing in reality.",
+        "The elongated lenticular cloud seen here, known locally as the “Taieri Pet,” is a product of the particular weather patterns and topography on the southern part of New Zealand’s South Island. The OLI (Operational Land Imager) on Landsat 8 acquired this image of the phenomenon on September 7, 2024.",
+        "Lenticular clouds form when prevailing winds encounter a topographic barrier, such as a mountain range. Wind that is forced to flow up and over the mountains creates a kind of wave in the atmosphere. Air cools at the crest of the wave, and the water vapor it contains condenses into clouds. Conversely, falling air leads to warming and evaporation.",
+        "“The Taieri Pet is a common feature found in the skies near Middlemarch, Otago,” said meteorologist John Law of New Zealand’s MetService . Here, strong winds from the northwest pour over the steep-sided, flat-topped Rock and Pillar Range, which runs almost perpendicular to those prevailing winds. “As the cloud forms on the crest of this wave, it remains almost stationary in the sky and is shaped by the strong winds blowing through it,” Law said.",
+        "Lenticular clouds appear smooth with well-defined edges. Ground-based and airborne observers have described them as a “huge stack of pancakes” or a “pile of plates” that seem to hover in one place. But those looks can be deceiving. “The appearance of the Taieri Pet is a great indicator of strong winds high in the atmosphere,” Law said. Conditions in and around these types of clouds pose aviation hazards in the form of vertical currents, severe turbulence , and icing. In some settings, lenticulars can signal that precipitation is on the way."
+      ],
+      "external": true,
+      "order": 13
+    },
+    {
+      "id": "nasa-news-counting-down-to-2027-one",
+      "title": "Counting Down to 2027: One",
+      "dek": "New Zealand’s stunning scenery has famously provided the backdrop for fictional worlds in fantasy films. ",
+      "category": "环境",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/"
+      },
+      "cover": "wave",
+      "accent": "blue",
+      "paragraphs": [
+        "Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images of natural phenomena that happen to be shaped like numbers. The image above was cropped from a scene first published on September 13, 2024 . The original content is reposted below. For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat .",
+        "New Zealand’s stunning scenery has famously provided the backdrop for fictional worlds in fantasy films. A unique cloud that forms over the Otago region of the country’s South Island also evokes the otherworldly, while very much existing in reality.",
+        "The elongated lenticular cloud seen here, known locally as the “Taieri Pet,” is a product of the particular weather patterns and topography on the southern part of New Zealand’s South Island. The OLI (Operational Land Imager) on Landsat 8 acquired this image of the phenomenon on September 7, 2024.",
+        "Lenticular clouds form when prevailing winds encounter a topographic barrier, such as a mountain range. Wind that is forced to flow up and over the mountains creates a kind of wave in the atmosphere. Air cools at the crest of the wave, and the water vapor it contains condenses into clouds. Conversely, falling air leads to warming and evaporation.",
+        "“The Taieri Pet is a common feature found in the skies near Middlemarch, Otago,” said meteorologist John Law of New Zealand’s MetService . Here, strong winds from the northwest pour over the steep-sided, flat-topped Rock and Pillar Range, which runs almost perpendicular to those prevailing winds. “As the cloud forms on the crest of this wave, it remains almost stationary in the sky and is shaped by the strong winds blowing through it,” Law said.",
+        "Lenticular clouds appear smooth with well-defined edges. Ground-based and airborne observers have described them as a “huge stack of pancakes” or a “pile of plates” that seem to hover in one place. But those looks can be deceiving. “The appearance of the Taieri Pet is a great indicator of strong winds high in the atmosphere,” Law said. Conditions in and around these types of clouds pose aviation hazards in the form of vertical currents, severe turbulence , and icing. In some settings, lenticulars can signal that precipitation is on the way."
+      ],
+      "external": true,
+      "order": 14
+    },
+    {
+      "id": "scitechdaily-promising-parkinsons-supplement-fails-in-major-clinical-tr",
+      "title": "Promising Parkinson’s Supplement Fails in Major Clinical Trial",
+      "dek": "A major clinical trial has raised new questions about the therapeutic potential of NAD-boosting supplements in Parkinson’s disease.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T00:24:27.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/promising-parkinsons-supplement-fails-in-major-clinical-trial/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "A major clinical trial has raised new questions about the therapeutic potential of NAD-boosting supplements in Parkinson’s disease.",
+        "A supplement once considered a promising candidate for slowing Parkinson’s disease has failed to deliver clinical benefits in a major Phase 3 trial. The study, published in JAMA , found that people taking the supplement experienced slightly greater symptom progression than those receiving a placebo.",
+        "The trial involved 410 people with early Parkinson’s disease and investigated nicotinamide riboside (NR), a compound that increases cellular levels of nicotinamide adenine dinucleotide (NAD). Although the treatment successfully stimulated NAD metabolism, it failed to produce the protective effects scientists had hoped to see.",
+        "NAD plays a central role in cellular energy production, DNA repair, and the regulation of inflammation. Previous laboratory experiments and smaller clinical studies had suggested that increasing NAD availability might help protect nerve cells affected by Parkinson’s disease.",
+        "These findings prompted the launch of NOPARK, the largest clinical trial to date of an NAD-boosting treatment for a neurological disorder. Led by Professor Charalampos Tzoulis at Haukeland University Hospital and the University of Bergen, the study recruited participants across 11 medical centers in Norway.",
+        "Participants were randomly assigned to receive either 500 mg of NR twice daily or an identical placebo for 52 weeks. Neither the patients nor the research teams knew which treatment each participant received.",
+        "Researchers assessed disease progression using the MDS-UPDRS scale, a widely used clinical tool for evaluating Parkinson’s disease symptoms and their impact on daily functioning. Higher scores indicate greater disease severity.",
+        "Over the course of the year, scores increased by an average of 2. 45 points among participants receiving NR, while those in the placebo group remained largely unchanged. The adjusted difference between the groups was 2. 72 points in favor of the placebo. Although statistically significant, the difference fell below the commonly accepted threshold for a clinically meaningful change.",
+        "Brain imaging also revealed no evidence that NR accelerated or slowed changes in the brain’s dopamine system, which is progressively damaged in Parkinson’s disease. Adverse events occurred at similar frequencies in both groups.",
+        "“We had a strong biological rationale for testing this treatment, and earlier, smaller clinical studies had produced encouraging findings. NR clearly increased NAD metabolism, but this did not translate into clinical improvement. Our results therefore do not support NR as a treatment to slow Parkinson’s disease,” says Professor and study director Charalampos Tzoulis.",
+        "Based on the trial results, the researchers advise people with Parkinson’s disease against using NR or other NAD-boosting supplements outside controlled clinical studies.",
+        "However, the findings do not establish whether increasing NAD levels could benefit people with other medical conditions. The biological processes underlying different diseases vary, and potential therapeutic effects must be evaluated through separate clinical trials.",
+        "The research team plans to examine the trial data in greater detail to understand why increased NAD metabolism did not translate into clinical benefits. Scientists will also investigate whether certain patient subgroups responded differently to the treatment, potentially informing the development of future therapies.",
+        "“We are deeply grateful to the participants and their families for their trust, time, and commitment. Although the results were not what we had hoped for, their contribution has answered an important medical question and provided valuable guidance for future research. We also thank our colleagues at all 11 centers, whose dedication made this national study possible,” says Professor Tzoulis."
+      ],
+      "external": true,
+      "order": 15
+    },
+    {
+      "id": "scitechdaily-scientists-discover-a-natural-compound-that-destroys-cance",
+      "title": "Scientists Discover a Natural Compound That Destroys Cancer’s “Survival Switch”",
+      "dek": "A naturally occurring compound found in the medicinal plant Centipeda minima could offer a new way to target a protein that helps breast cancer cells survive and has long…",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-30T23:13:23.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/scientists-discover-a-natural-compound-that-destroys-cancers-survival-switch/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "A naturally occurring compound found in the medicinal plant Centipeda minima could offer a new way to target a protein that helps breast cancer cells survive and has long resisted conventional drug development.",
+        "Researchers from Hubei University of Medicine discovered that Brevilin A (BrA) exploits the cell’s own protein disposal machinery to disrupt cancer cell metabolism and suppress tumor growth. Their findings were published in the Chinese Journal of Natural Medicines .",
+        "Krüppel-like factor 5 (KLF5) is a protein involved in cancer cell proliferation, mitochondrial function, and metastasis. Its irregular molecular structure, however, makes it particularly difficult to target with conventional drugs.",
+        "BrA acts as a “molecular glue,” increasing the binding affinity between KLF5 and an enzyme called WWP2 nearly 70-fold. The enzyme marks KLF5 for destruction through the cell’s natural protein degradation machinery.",
+        "The destruction of KLF5 impaired mitochondrial respiration, reduced cellular energy production, and triggered oxidative stress. It also disrupted the endoplasmic reticulum, a cellular structure responsible for protein synthesis and processing.",
+        "“BrA significantly inhibited BC cell proliferation and induced severe mitochondrial dysfunction and endoplasmic reticulum (ER) stress,” the researchers explain.",
+        "Restoring KLF5 levels reversed these disruptions, confirming the protein’s central role in the compound’s anticancer activity.",
+        "BrA suppressed tumor growth in zebrafish and mice implanted with human breast cancer cells. In mice, its effectiveness under the experimental conditions was comparable to that of cisplatin, a widely used chemotherapy drug.",
+        "No significant toxicity was observed at the tested effective doses, although higher doses caused liver and cardiovascular damage in zebrafish.",
+        "The findings suggest that natural compounds could provide an alternative strategy for targeting cancer-associated proteins that have resisted conventional drug development. Further research is needed to establish BrA’s long-term safety and effectiveness in humans.",
+        "Funding: National Natural Science Foundation of China, Hubei Provincial Natural Science Foundation, Scientific Research Plan of Department of Education of Hubei Province, National Training Program of Innovation and Entrepreneurship for Undergraduates",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "EVERYONE NEEDS SALVATION HERE ARE THE WORDS OF SALVATION PLEASE FORGIVE ME JESUS IM A SINNER COME INTO MY HEART AND SAVE ME FROM MY SIN I NO THAT YOU ARE THE SAVIOR AND I NO THAT YOU DIED FOR ME ON CALVARY AND I NO THAT GOD RAISE YOU FROM THE DEAD AND YOU ARE ALIVE AND I THANKYOU FOR YOUR SALVATION IN JESUS HOLY NAME AMEN AND ITS IMPORTANT TO ALWAYS ASK FOR FORGIVENESS EVERY NIGHT AND HOPE SOMEONE GETS SAVED ITS IMPORTANT",
+        "Based on the core axioms of the Fluidized Absolute Space Theory (FAST) and the Topological Vortex Theory (TVT)—namely, “structure determines existence, and all observables are the interactions of topological vortices and their fractal structures in an ideal fluid”—we conduct a topological sequence evolution analysis of this report on the targeted degradation of the KLF5 protein by Brevilin A (BrA), an extract from the medicinal plantCentipeda minima."
+      ],
+      "external": true,
+      "order": 16
+    },
     {
       "id": "nasa-2026-nasa-engineering-safety-center-honor-awards",
       "title": "2026 NASA Engineering & Safety Center Honor Awards",
@@ -38,7 +647,7 @@
         "In recognition of engineering excellence in advancing NASA contamination‑control and thermal‑chemistry testing, ensuring high‑quality data for mission success."
       ],
       "external": true,
-      "order": 0
+      "order": 17
     },
     {
       "id": "nasa-news-2026-nasa-engineering-safety-center-honor-awards",
@@ -75,81 +684,7 @@
         "In recognition of engineering excellence in advancing NASA contamination‑control and thermal‑chemistry testing, ensuring high‑quality data for mission success."
       ],
       "external": true,
-      "order": 1
-    },
-    {
-      "id": "phys-microscopic-tooth-marks-reveal-mixed-diet-of-mysterious-ex",
-      "title": "Microscopic tooth marks reveal mixed diet of mysterious extinct South African caprin",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "科学",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-12-31",
-      "publishedAt": "2026-12-30T20:00:02.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-microscopic-tooth-reveal-diet-mysterious.html"
-      },
-      "cover": "orbit",
-      "accent": "lilac",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Microscopic wear on 14 fossil teeth indicates that Brink’s caprin ate both grasses and leafy plants, despite tooth shapes associated with grazing. This mixed diet weakens the hypothesis that shrinking grasslands were the main cause of its extinction.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "Thousands of years ago, an extinct goat relative called a caprin roamed the rugged mountains of South Africa. Its teeth had long suggested it ate grasses, but a closer look at microscopic pits and scratches reveals it often ate leaves and shrubs instead.",
-        "Little is known about this enigmatic creature, called Brink's caprin. Previous analyses had suggested it was a grazing species. Now a new study, published in Quaternary Research , suggests it may have switched foods between seasons, much like modern springbok and impala, and shows that tooth shape alone may not always be enough to tell what an animal actually ate.",
-        "\"What an animal is adapted to do and what it actually does can be two different things,\" Kathryn Sokolowski, a researcher in the Department of Anthropology at the University of Utah and the Natural History Museum of Utah and the study's lead author, said.",
-        "Brink's caprin, known mostly from fragmentary teeth and bones, has yet to be formally named. It was first recognized by the late James Brink, the study authors reported.",
-        "It is thought to have lived in the Cape Fold and Drakensberg mountains during the Late Pleistocene and Holocene. What makes it so special is that no other native wild caprins exist south of Ethiopia today, the authors wrote."
-      ],
-      "external": true,
-      "order": 2
-    },
-    {
-      "id": "scitechdaily-this-tiny-worm-deletes-61-of-its-own-dna-and-scientists-do",
-      "title": "This Tiny Worm Deletes 61% of Its Own DNA and Scientists Don’t Know Why",
-      "dek": "A bizarre roundworm deletes most of its own DNA with astonishing precision, and scientists still don’t know why.",
-      "category": "校园",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-31",
-      "publishedAt": "2026-12-30T19:52:07.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/this-tiny-worm-deletes-61-of-its-own-dna-and-scientists-dont-know-why/"
-      },
-      "cover": "pencil",
-      "accent": "blue",
-      "paragraphs": [
-        "A bizarre roundworm deletes most of its own DNA with astonishing precision, and scientists still don’t know why.",
-        "A tiny roundworm is challenging a fundamental principle of genetics by erasing more than 60% of its DNA during the earliest stages of life. Scientists are still trying to understand why it does this, but uncovering the biological machinery behind the process could lead to powerful new tools for manipulating large sections of the genome.",
-        "Nearly every cell in the human body contains the same genetic instructions, regardless of whether it forms part of the brain, skin, or muscles. The roundworm Auanema rhodense , however, takes a dramatically different approach.",
-        "Researchers discovered that the worm systematically eliminates around 61% of its DNA while it is still an embryo. Only the cells believed to eventually produce eggs and sperm retain the complete set of genetic instructions.",
-        "The discovery, published in the Proceedings of the National Academy of Sciences (PNAS) , was made by an international team from the University of Warwick, the Wellcome Sanger Institute, and Stanford University.",
-        "The worm’s extraordinary ability went unnoticed for years because earlier DNA sequencing technologies had difficulty identifying large stretches of repetitive genetic material. More advanced techniques have now revealed the true scale of its genome and how much of it disappears during development.",
-        "Professor Andre Pires da Silva, who leads the Warwick research team at the School of Life Sciences and has been studying these worms since 2006, said: “We first sequenced the genome in 2019, but the technology we used struggled with highly repetitive DNA, so we thought it was unusually small. When Mark Blaxter’s group at the Wellcome Sanger Institute revisited it with modern long-read sequencing, which can read much longer stretches of DNA, we realized how much we had missed. Finding that the worm gets rid of more than 60% of its DNA during embryonic development was a real surprise, and we still don’t know why it does this.”",
-        "Even before this discovery, A. rhodense stood out for its unusual biology. The species exists in three reproductive forms: males, females, and hermaphrodites capable of fertilizing themselves.",
-        "Scientists now know that the worm also maintains two distinct versions of its genome. Cells in the reproductive lineage preserve the complete version, containing approximately 180 million DNA letters, while cells throughout the rest of the body function with roughly 60 million.",
-        "Although other roundworms are known to eliminate genetic material from their body cells, the sheer scale of DNA removal in A. rhodense is remarkable. A related species, Oscheius tipulae , eliminates only 0. 6% of its genome. In three species belonging to the genus Caenorhabditis , the amount ranges from 0. 7% to 2. 3%.",
-        "Using long-read DNA sequencing, researchers determined that most of the eliminated genetic material consists of highly repetitive sequences, some extending across millions of DNA letters.",
-        "Despite the enormous amount of DNA removed, these regions contain only about 3% of the worm’s genes. Most of those genes appear to be rarely active remnants of so-called jumping genes, genetic elements capable of moving or copying themselves to new locations within a genome.",
-        "The elimination process is remarkably precise. Rather than removing DNA randomly, the worm makes coordinated cuts at 28 specific locations. Genetic material is removed from the ends of chromosomes, along with a large section from the middle of each chromosome. This process effectively splits the original seven chromosomes into 14.",
-        "The research team also observed the genetic transformation as it unfolded inside developing embryos."
-      ],
-      "external": true,
-      "order": 3
+      "order": 18
     },
     {
       "id": "nasa-nasas-artemis-iii-short-stack-tanking-test-countdown-expla",
@@ -181,7 +716,7 @@
         "For the short stack tanking test, the countdown stops short of ignition and liftoff, but the work leading up to that point closely mirrors a launch attempt. The data gathered will help teams evaluate the rocket and ground systems under launch-like conditions, while the practice will help keep teams proficient as they prepare for the complex Artemis III launch campaign."
       ],
       "external": true,
-      "order": 4
+      "order": 19
     },
     {
       "id": "nasa-news-nasas-artemis-iii-short-stack-tanking-test-countdown-expla",
@@ -213,117 +748,7 @@
         "For the short stack tanking test, the countdown stops short of ignition and liftoff, but the work leading up to that point closely mirrors a launch attempt. The data gathered will help teams evaluate the rocket and ground systems under launch-like conditions, while the practice will help keep teams proficient as they prepare for the complex Artemis III launch campaign."
       ],
       "external": true,
-      "order": 5
-    },
-    {
-      "id": "scitechdaily-squid-are-hiding-a-far-more-sophisticated-venom-arsenal-th",
-      "title": "Squid Are Hiding a Far More Sophisticated Venom Arsenal Than Scientists Realized",
-      "dek": "New research reveals that squid and cuttlefish possess a far more sophisticated venom system than scientists previously realized.",
-      "category": "校园",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-31",
-      "publishedAt": "2026-12-30T18:41:51.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/squid-are-hiding-a-far-more-sophisticated-venom-arsenal-than-scientists-realized/"
-      },
-      "cover": "leaf",
-      "accent": "green",
-      "paragraphs": [
-        "New research reveals that squid and cuttlefish possess a far more sophisticated venom system than scientists previously realized.",
-        "Scientists have discovered an unexpectedly diverse family of venom proteins in squid and cuttlefish, tracing their evolutionary origins to a single ancestral gene. The discovery exposes a largely unexplored source of molecular diversity that could help researchers understand how animal venoms evolve and identify compounds with potential therapeutic applications.",
-        "An international research team identified 29 related venom protein sequences across 20 species of squid and cuttlefish. The findings, published in EMBO Molecular Systems Biology , suggest that these marine animals possess a considerably more complex chemical arsenal than previously recognized.",
-        "“Venom is one of nature’s most extraordinary laboratories for molecular innovation,” said Holford. “One of the most exciting aspects of this research is seeing how evolution can generate extraordinary molecular diversity from a single ancestral venom gene. Understanding how these molecules evolved and diversified gives us new opportunities to investigate their biological functions and potential therapeutic applications.”",
-        "Venom has evolved independently throughout the animal kingdom, yet its molecular composition remains poorly understood in cephalopods, a group that includes octopuses, squid, and cuttlefish. Before the study, scientists had identified only one cephalopod venom compound with both a known amino acid sequence and confirmed paralytic activity.",
-        "By combining evolutionary analysis, computational protein structure prediction, proteomics, and imaging techniques, researchers uncovered a previously unknown family of venom genes called deca-ctx . These genes are specific to decapod cephalopods, the group that includes squid and cuttlefish, and appear to have diversified from a shared ancestral gene over millions of years.",
-        "The team confirmed the presence of five proteins belonging to this family across three species. Imaging also revealed that the genes were expressed in specialized cells within venom-producing glands, providing further evidence of their involvement in the animals’ venom systems.",
-        "The research was conducted through a collaboration among the CUNY Graduate Center, Hunter College, and Harvard University. It was led by Mandë Holford, now a professor of organismic and evolutionary biology at Harvard, and involved an international team that included CUNY graduate and undergraduate students.",
-        "Although the precise biological functions of the newly identified proteins remain to be established, their evolutionary relationships provide a framework for investigating how individual venom components function and whether they possess medically useful properties.",
-        "“We’re uncovering an entire family of venom molecules that has been hiding in plain sight,” said Praveena Naidu, co-lead author, a recent graduate of the CUNY Graduate Center’s Biology Ph. D. program, and now a postdoctoral researcher at NYU Langone Health. “By combining molecular, structural, and evolutionary approaches, we’ve created a foundation for understanding what these venom proteins do and why they’ve persisted across species.”",
-        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
-        "Save my name, email, and website in this browser for the next time I comment.",
-        "Type above and press Enter to search. Press Esc to cancel."
-      ],
-      "external": true,
-      "order": 6
-    },
-    {
-      "id": "phys-a-simple-model-could-explain-why-some-plant-roots-grow-in-",
-      "title": "A simple model could explain why some plant roots grow in waves",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "科学",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-12-31",
-      "publishedAt": "2026-12-30T18:20:01.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-simple-roots.html"
-      },
-      "cover": "bulb",
-      "accent": "yellow",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "A simple model predicts that delayed correction of root growth toward gravity can produce waves, with an oscillation period four times the response delay. Wavelengths measured in Arabidopsis thaliana roots grown on agar agreed with model predictions within uncertainty.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "As plants develop, their roots do not always grow straight downward. Instead, some roots follow wavy paths, changing directions often as they grow. The reasons why these wavy roots emerge in some plants but not others are not yet fully clear.",
-        "Roots are known to sense gravity and adjust the direction in which they grow accordingly, yet this adjustment often happens over time. One possible explanation for why some plants have wavy roots is that there is a delay between the sensing of an incorrect growth orientation and its correction.",
-        "Researchers at the Niels Bohr Institute in Denmark and Hiroshima University in Japan recently developed a mathematical model that explores this possibility. Their model, presented in a paper published in the Journal of the Royal Society Interface , could predict when delayed responses to gravity could produce straight or wavy root growth.",
-        "\"I visited Koichi Fujimoto in Hiroshima, and we typically talk about all sorts of biological phenomena he's interested in,\" Riz Fernando Noronha, first author of the paper, told Phys. org. \"He mentioned that some roots don't grow vertically down in agar but oscillate. I suggested a delay as a mechanism behind this, which he agreed with.",
-        "\"The objectives of this research are to introduce the delay in a simple form and show what it's capable of on its own and where other more complicated mechanisms are necessary to understand root growth.\""
-      ],
-      "external": true,
-      "order": 7
-    },
-    {
-      "id": "phys-unusual-high-energy-nuclear-recoil-leads-to-a-theory-that-",
-      "title": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "科学",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-12-31",
-      "publishedAt": "2026-12-30T17:00:01.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html"
-      },
-      "cover": "orbit",
-      "accent": "lilac",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "A single 248 keV xenon nuclear recoil had a global significance of 2. 6 sigma, below the discovery threshold. A model in which dark matter scatters into a heavier state via a new force coupling to quarks can account for the recoil while suppressing lower-energy events. Some model parameters also reproduce the cosmic dark matter abundance and satisfy collider limits.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "Dark matter has mostly been an explanation for the universe's excess gravity, which cannot be explained by the observed ordinary matter. So far, no experiments have actually found dark matter particles.",
-        "However, a recent anomalous detection at an underground dark matter detector has researchers scurrying to find an explanation. One theory, described in a new study published in Physical Review D , suggests a dark matter particle may have led to the detection after interacting with a xenon nucleus via a previously unknown force.",
-        "Earlier this year, an underground dark matter experiment in South Dakota called LUX-ZEPLIN (LZ) recorded a single nuclear recoil at 248 keV in its xenon detector. Nuclear recoils caused by dark matter particles were expected to have much lower energies, however. The event's global significance was 2. 6 sigma, well short of the 5-sigma threshold for a discovery.",
-        "Still, researchers were intrigued by this strange high-energy recoil. While most dark matter research has revolved around weakly interacting massive particles (WIMPs) that interact weakly with normal matter, some work suggested that dark matter could produce a high-energy recoil by switching to a slightly heavier state when it strikes a nucleus. But a model that explains this unusually energetic recoil must also explain why it doesn't produce many lower-energy recoils.",
-        "Mattia Di Mauro, the author of the new study, says inelastic dark matter might help explain the high-energy detection and the lack of low-energy detections. Di Mauro writes, \"The resulting kinematics can substantially modify the recoil-energy spectrum observed in (direct detection) experiments. This becomes especially relevant when an experimental event occurs in a recoil-energy region that is difficult to populate efficiently with conventional elastic scattering.\""
-      ],
-      "external": true,
-      "order": 8
+      "order": 20
     },
     {
       "id": "conversation-the-constitutions-framers-all-agreed-on-one-thing-a-presid",
@@ -370,190 +795,7 @@
         "Washington himself had spent eight years learning what it meant to be a commander in chief. His June 1775 commission instructed him “punctually to observe and follow such orders and directions” as Congress might give him."
       ],
       "external": true,
-      "order": 9
-    },
-    {
-      "id": "phys-how-fights-over-mates-may-have-given-walruses-their-tusks",
-      "title": "How fights over mates may have given walruses their tusks",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "科学",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-12-31",
-      "publishedAt": "2026-12-30T16:20:01.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-walruses-tusks.html"
-      },
-      "cover": "orbit",
-      "accent": "lilac",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "The canine growth pattern that enabled walrus tusks evolved before tusks appeared. It filled the tooth crown with dentin, reducing stress in simulations of sideways blows but not bites. Similar reinforcement evolved independently in elephant seals, supporting the hypothesis that fights between males favored this trait.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "One clue to how walruses got their tusks comes from a walrus that didn't have any. Neotherium mirum, known from fossils more than 15 million years old at California's Sharktooth Hill Bonebed, already had an unusual way of growing its canine teeth. It could keep adding dental material to the roots long after most other carnivores' teeth stopped growing.",
-        "In a modern walrus, the upper canines keep growing throughout life. As new material builds up at the base, deep in the jaw, the teeth move down through the gums, exposing more of each tusk.",
-        "But what good was prolonged root growth to an animal without tusks?",
-        "William Parker of Monash University in Australia and his colleagues think the answer lies in the way males fight over mates. The growth pattern that lengthened the roots also reinforced the part of the tooth most likely to take a beating, they conclude in their study published in Biology Letters .",
-        "The team compared how canines grow in 62 living and extinct species of seals, sea lions and walruses. When the teeth were sliced lengthwise, two distinct patterns emerged."
-      ],
-      "external": true,
-      "order": 10
-    },
-    {
-      "id": "scitechdaily-ancient-meteorite-overturns-long-held-theory-about-the-sol",
-      "title": "Ancient Meteorite Overturns Long-Held Theory About the Solar System",
-      "dek": "Long before life appeared on Earth, water may have been reshaping carbon inside ancient asteroids, leaving chemical clues that survive in meteorites today.",
-      "category": "校园",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-31",
-      "publishedAt": "2026-12-30T16:09:27.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/ancient-meteorite-overturns-long-held-theory-about-the-solar-system/"
-      },
-      "cover": "leaf",
-      "accent": "green",
-      "paragraphs": [
-        "Long before life appeared on Earth, water may have been reshaping carbon inside ancient asteroids, leaving chemical clues that survive in meteorites today.",
-        "Asteroids may have delivered some of Earth’s water and carbon, and a meteorite recovered in a Moroccan desert is revealing what happened to those ingredients early in the solar system’s history. A Yale-led study suggests that water inside ancient asteroids reacted with organic matter, producing the unusually heavy carbon found in their carbonate minerals. Scientists had previously thought this carbon came from carbon dioxide ice in the cold outer solar system.",
-        "Carbon occurs in several forms known as isotopes, which differ in mass. Scientists often use variations in the abundance of these isotopes to track biological processes and reconstruct the history of materials.",
-        "Published in Science Advances , the study was led by Yale cosmochemist Damanveer Grewal and Surjyendu Bhattacharjee, a postdoctoral associate in Grewal’s lab and the study’s first author.",
-        "The researchers analyzed Oued Chebeika 002, a meteorite recovered in Morocco in June 2024, a few months after it landed on Earth. Weighing about 14. 8 ounces (418 to 420 grams), the rock belongs to a class of carbon-rich meteorites called CI chondrites, which are the closest in composition to carbon-rich asteroids.",
-        "“Carbonates in these meteorites carry unusually heavy carbon, and that has been read as a fingerprint of where these asteroids formed, far out in the cold outer solar system,” said Grewal, an assistant professor of Earth and planetary sciences in Yale’s Faculty of Arts and Sciences, assistant curator of mineralogy and meteoritics at the Yale Peabody Museum, and senior author of the study.",
-        "“Our results indicate the heavy carbon was made inside the asteroid, as its water reworked carbon from organic matter,” Grewal said. “So, these minerals tell us how the asteroid processed its water and carbon, not where it was born.”",
-        "Bhattacharjee made the discovery possible by developing new analytical standards for a carbonate mineral rich in magnesium and iron.",
-        "“No one had been able to measure carbon and oxygen isotopes in this carbonate crystal because there were no reference materials to calibrate against,” said Bhattacharjee. “Once we developed those standards, we could finally read the last chapter of the record these minerals keep. That let us trace how the water inside the parent asteroid changed over time, much like reading tree rings.”",
-        "Scientists can now compare meteorites with material collected directly from carbon-rich asteroids. In 2023, NASA’s OSIRIS-REx mission returned samples from Bennu, a spinning-top-shaped asteroid that passes close to Earth once every six years. Grewal’s lab is among a handful worldwide studying those samples.",
-        "“Our findings change how we read the carbonates now being studied in the Bennu samples,” Grewal said.",
-        "By examining material from carbon-rich asteroids, researchers hope to better understand the chemistry of the early solar system and potentially uncover clues to the origins of life.",
-        "Funding for the study came from NASA and Yale University.",
-        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News ."
-      ],
-      "external": true,
-      "order": 11
-    },
-    {
-      "id": "phys-from-praise-singers-to-hypemen-how-nigeria-turned-flattery",
-      "title": "From praise‑singers to hypemen: How Nigeria turned flattery into a business",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "文化",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-12-30",
-      "publishedAt": "2026-12-30T15:40:02.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-praisesingers-hypemen-nigeria-flattery-business.html"
-      },
-      "cover": "books",
-      "accent": "yellow",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "by Chikezirim Nwoke, Mathias Iroro Orhero, The Conversation",
-        "Nigerian hypemen adapt traditional praise-singing into a paid service that confers status through conspicuous spending. Selected social media performances portray online fraud as a legitimate hustle and lavish spending as a measure of masculinity. Hyping offers performers a livelihood and patrons a shortcut to recognition amid youth unemployment.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "In a Lagos club, someone orders an expensive bottle of champagne. The music changes to a choir, the lights dim, and a man with a microphone and a booming voice starts to praise the buyer. At Nigerian nightclubs, parties and weddings, there is almost always a hypeman : a performer whose job is to make one person feel like the most important person in the room.",
-        "Hypemen have a long history in U. S. hip-hop, mostly as sidekicks to rap performers, but in Nigeria they have a new role: to praise big spenders.",
-        "They're often paid by young patrons to do just that. And, increasingly, hyping has become a commodity in and of itself—beyond live performances, hypemen produce content for social media , sometimes attracting large followings and brand sponsorships .",
-        "In one Instagram video, for example, a Nigerian hypeman boasts that what online fraudsters spend on a Mercedes-Benz, his client spends feeding his dogs for three months. The comparison is deliberately absurd. It amuses the audience and places the client above other big spenders. This absurdity is precisely where today's practice of hyping thrives."
-      ],
-      "external": true,
-      "order": 12
-    },
-    {
-      "id": "phys-can-a-bellbird-really-kill-a-gum-tree-amazingly-the-answer",
-      "title": "Can a bellbird really kill a gum tree? Amazingly, the answer is 'yes' (with some help)",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "科学",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-12-30",
-      "publishedAt": "2026-12-30T15:20:02.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-bellbird-gum-tree-amazingly.html"
-      },
-      "cover": "bulb",
-      "accent": "yellow",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Bell miners can contribute to eucalypt dieback by excluding birds that eat sap-sucking psyllids, allowing psyllid populations to grow and damage the canopy. Forest disturbance, agricultural runoff and invasive weeds can worsen dieback. Management focuses on reducing these pressures rather than directly controlling bell miners or psyllids.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "The punctuated chiming of a bellbird colony is surely one of the defining experiences of eucalypt woodland in southeastern Australia. If you've walked close to a bellbird colony, you suddenly become aware of the constant pinging calls reverberating back and forth across the canopy.",
-        "These honeyeaters with dull green plumage sport bright yellow beaks, though they're often easier to hear than see, as they forage high up in the top branches of the trees.",
-        "But bellbirds, sometimes called bell miners, can wreak havoc on these eucalypt trees. The link between bellbirds and eucalypt damage is so well recognized that it's been termed bell miner–associated dieback .",
-        "So what's going on—do these native birds really kill off the trees that support them? How do they cause this damage, and what can we do about it?",
-        "Bellbirds (Manorina melanophrys) are closely related to two other common, noisy species: the noisy miner (Manorina melanocephala) and the yellow-throated miner (Manorina flavigula). All these species of honeyeater are widespread across Australian woodland habitats."
-      ],
-      "external": true,
-      "order": 13
-    },
-    {
-      "id": "scitechdaily-astronomers-discover-a-galaxy-made-almost-entirely-of-left",
-      "title": "Astronomers Discover a Galaxy Made Almost Entirely of Leftovers From the Big Bang",
-      "dek": "Astronomers have discovered the most chemically pristine galaxy ever observed, composed almost entirely of elements created during the Big Bang.",
-      "category": "科学",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-30",
-      "publishedAt": "2026-12-30T14:58:10.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/astronomers-discover-a-galaxy-made-almost-entirely-of-leftovers-from-the-big-bang/"
-      },
-      "cover": "orbit",
-      "accent": "lilac",
-      "paragraphs": [
-        "Astronomers have discovered the most chemically pristine galaxy ever observed, composed almost entirely of elements created during the Big Bang.",
-        "An international team of astronomers using the Gemini South telescope in Chile has discovered the most chemically pristine galaxy ever observed. Known as UMP-DLA-1, the galaxy consists almost entirely of hydrogen and helium produced during the Big Bang. It represents the first known example of an entirely new class of galaxies, offering astronomers an unprecedented opportunity to investigate how stars are born in chemically primitive environments.",
-        "The familiar saying, “We are all stardust,” has a surprisingly literal scientific basis. Most of the atoms that make up our bodies were created by nuclear fusion deep inside stars. However, billions of years ago, before stars manufactured heavier elements essential for life, such as carbon, oxygen, and iron, the Universe consisted almost entirely of hydrogen and helium. Astronomers collectively refer to elements heavier than helium as ‘metals. ’ By looking sufficiently far back in cosmic history, researchers expect to encounter galaxies that contain abundant hydrogen and helium but virtually no heavier elements.",
-        "Using the Gemini South telescope in Chile, an international research team co-led by Sarah Bosman (University of Heidelberg and Max Planck Institute for Astronomy) and Frederick Davies (Max Planck Institute for Astronomy) has now identified such a galaxy. Observed as it existed when the Universe was just 1. 1 billion years old, UMP-DLA-1 has the lowest metal abundance ever measured in a galaxy. Its discovery provides the first opportunity to investigate star formation under such extreme chemical conditions.",
-        "Gemini South is one of two telescopes that make up the International Gemini Observatory, a collaboration led by the U. S. National Science Foundation in partnership with Canada, Chile, Brazil, Argentina, and the Republic of Korea. The observatory is operated by NSF NOIRLab. The researchers describe their findings in a paper appearing in Nature .",
-        "Astronomers stumbled upon UMP-DLA-1 while conducting observations for a research program known as GHOSTLy. The program uses the Gemini High-Resolution Optical SpecTrograph (GHOST), an instrument installed on Gemini South, to investigate the vast network of matter known as the cosmic web. By analyzing light from extremely bright, distant objects, including active black holes, researchers can determine where galaxies and galaxy clusters absorb light along the filaments of this enormous cosmic structure.",
-        "“Instead of only passing through the cosmic web, one particular line of sight intersected UMP-DLA-1,” says Bosman. The background light originated from a quasar , an extraordinarily luminous object powered by a supermassive black hole consuming surrounding gas at the center of a galaxy. As light from the quasar traveled through UMP-DLA-1, the intervening galaxy absorbed some of it. Much like a cloud temporarily blocking sunlight, this absorption exposed the otherwise invisible galaxy.",
-        "Researchers estimate that UMP-DLA-1 contains fewer than 10,000 stars. By comparison, the Milky Way is home to an estimated 100–400 billion stars. Even today’s most advanced telescopes cannot detect the faint starlight emitted by such a small, developing galaxy at this distance. Its accidental alignment with a brilliant background object made the discovery possible, while GHOST’s exceptional sensitivity and spectral resolution allowed astronomers to examine its chemical properties in greater detail.",
-        "The extraordinary scarcity of heavy elements in UMP-DLA-1 places it in a previously unobserved category of galaxies. Its concentrations of carbon and oxygen fall below the levels needed for the efficient formation of low-mass stars. [1] Carbon, for example, is 11,000 times less abundant in UMP-DLA-1 than in our Solar System.",
-        "Astronomers predict that stars form through substantially different processes when these heavier elements are almost entirely absent. Until now, however, researchers have lacked a suitable galaxy in which to test those predictions. UMP-DLA-1 provides the first observational opportunity to evaluate models of star formation under such chemically primitive conditions.",
-        "Perhaps even more remarkable is how long this galaxy retained its primitive chemical composition. Astronomers are observing UMP-DLA-1 approximately 1. 1 billion years after the Big Bang, whereas the first stars in the Universe emerged less than 100 million years after the Big Bang.",
-        "Some theories suggest that the explosive deaths of these earliest stars rapidly “polluted” much of the surrounding Universe with newly manufactured heavy elements. Yet the existence of UMP-DLA-1 demonstrates that reservoirs of nearly pristine gas persisted far longer into cosmic history than previously anticipated."
-      ],
-      "external": true,
-      "order": 14
+      "order": 21
     },
     {
       "id": "conversation-im-a-weight-loss-doctor-and-here-are-5-myths-i-wish-my-pat",
@@ -600,7 +842,7 @@
         "The same principle applies to other foods that people automatically label as healthy or unhealthy . A bagel or muffin may seem like a better choice than a doughnut. However, a plain doughnut may contain fewer calories than certain oversized muffins or bagels."
       ],
       "external": true,
-      "order": 15
+      "order": 22
     },
     {
       "id": "conversation-are-you-cheering-them-on-or-driving-them-crazy-how-to-supp",
@@ -647,81 +889,7 @@
         "Maybe late evening feels like the only time that belongs to them. Maybe the plan needs adjusting. Chances are they don’t need your reminder in order to realize that the goal was slipping."
       ],
       "external": true,
-      "order": 16
-    },
-    {
-      "id": "scitechdaily-earths-tropical-clouds-are-changing-their-daily-rhythm-and",
-      "title": "Earth’s Tropical Clouds Are Changing Their Daily Rhythm and Making Global Warming Worse",
-      "dek": "Decades of satellite observations suggest that global warming is changing the daily rhythm of tropical clouds in a way that makes Earth warmer still.",
-      "category": "环境",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-30",
-      "publishedAt": "2026-12-30T12:15:43.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/earths-tropical-clouds-are-changing-their-daily-rhythm-and-making-global-warming-worse/"
-      },
-      "cover": "leaf",
-      "accent": "green",
-      "paragraphs": [
-        "Decades of satellite observations suggest that global warming is changing the daily rhythm of tropical clouds in a way that makes Earth warmer still.",
-        "Whether a towering cloud appears over the tropics at noon or at midnight makes a difference to how much heat Earth retains. At either hour, the cloud slows the escape of heat into space. During the day, it also reflects sunlight that would otherwise warm the land or ocean below.",
-        "While studying computer simulations of a warmer Earth, a team led by Dr. Jakob Deutloff and Prof. Stefan Bühler noticed that rising temperatures could change how often these clouds appeared during daylight hours and after dark. To find out whether tropical clouds were already responding to climate change in this way, the researchers turned to decades of satellite observations.",
-        "“We analyzed the appearance of thick, high clouds in the tropics over 25 years. They now appear more frequently at night and less often during the day,” says Deutloff.",
-        "The findings reveal how global warming can reinforce itself. As rising temperatures change when these clouds appear, the tropics receive less shade during the day and retain more heat at night, further warming the surface.",
-        "How clouds respond to rising temperatures remains the largest source of uncertainty in predicting how much Earth will warm, according to the latest report from the Intergovernmental Panel on Climate Change (IPCC). The report draws particular attention to high clouds over the tropics, a region that covers roughly half the globe.",
-        "At an altitude of about 12 kilometers (7. 5 miles), towering columns of cloud are so common that scientists consider this part of the atmosphere, known as the tropical upper troposphere, the cloudiest place on Earth.",
-        "For all their height, these clouds typically measure just 5 to 15 kilometers (3 to 9 miles) across. Conventional climate models divide the atmosphere into a grid with cells roughly 100 kilometers (62 miles) wide. At that scale, the grid is too “coarse” to accurately capture individual clouds or reproduce the differences in cloud cover between day and night.",
-        "A much finer grid allowed Deutloff and his colleagues to see for the first time how warming might alter the daily pattern of tropical clouds. Finding sufficiently detailed observations to test that prediction presented another difficulty.",
-        "Satellites equipped with radar and lidar can map clouds precisely by sending out pulses of radio waves or laser light and measuring what bounces back. These active scanning systems had provided researchers with only a few years of observations.",
-        "“Too short for a comprehensive analysis,” says Deutloff, who recently began conducting research at the Max Planck Institute for Meteorology. “Though there have been consistent passive satellite observations since the 1970s, they can’t tell us much about the clouds. Through a workaround and with the aid of Machine Learning, a group of researchers from Gothenburg succeeded in decoding the data and filtering out the information on tropical clouds.”",
-        "Using the recovered observations from 2000 through 2024, Deutloff’s team confirmed a substantial change in the daily cycle of tropical clouds. Averaged across Earth’s surface, the additional heating amounts to 0. 11 watts per square meter for every 1°C (1. 8°F) of global warming, the researchers estimate.",
-        "According to Deutloff, “This previously undetected shift in the diurnal cycle of tropical clouds is significant and is amplifying global warming to a similar degree as the known effects of clouds.”",
-        "This research was funded by the Deutsche Forschungsgemeinschaft (DFG, German Research Foundation) under Germany’s Excellence Strategy–EXC 2037 ’CLICCS–Climate, Climatic Change and Society’–project number 390683824."
-      ],
-      "external": true,
-      "order": 17
-    },
-    {
-      "id": "scitechdaily-scientists-discover-part-of-antarctica-was-once-attached-t",
-      "title": "Scientists Discover Part of Antarctica Was Once Attached to Ancient North America",
-      "dek": "Researchers have uncovered an ancient connection between Antarctica and North America that could help redraw the map of Earth long before Pangea existed.",
-      "category": "环境",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-30",
-      "publishedAt": "2026-12-30T11:04:39.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/scientists-discover-part-of-antarctica-was-once-attached-to-ancient-north-america/"
-      },
-      "cover": "leaf",
-      "accent": "green",
-      "paragraphs": [
-        "Researchers have uncovered an ancient connection between Antarctica and North America that could help redraw the map of Earth long before Pangea existed.",
-        "Some of the ancient sea creatures fossilized in Antarctica’s highest mountains belonged to the same species as those found more than 7,000 miles away in Central Texas. Geologists at The University of Texas at Austin think these animals may once have lived side by side.",
-        "About 500 million years ago, the land beneath West Antarctica’s Ellsworth Mountains appears to have been part of a larger landmass off the coast of what is now Texas.",
-        "In a study published in Geosphere , the researchers traced the origins of the Ellsworth region to Laurentia, the ancient continent that formed the core of today’s North America. Parts of West and Central Texas belonged to Laurentia, and earlier research suggested that Coats Land, a neighboring region of East Antarctica, did too. The team suspects the two pieces of Antarctica once formed a single stretch of land along the ancient Texas coast.",
-        "“No one thought of the possibility of the West Antarctic mountains having also originated as part of Laurentia until the data from Coats Land became available. Even then, the hypothesis took a decade to take root,” said lead author Ian Dalziel, a retired Jackson School of Geosciences professor who continues his research at the University of Texas Institute for Geophysics.",
-        "Much of what geologists could learn about the origins of the Ellsworth Mountains lies buried beneath the Antarctic ice sheet, in the ancient rock that forms the foundation of the range. About 100 miles away, at an outcrop called the Haag Nunataks, what geologists believe to be the same rock rises above the ice. Dalziel and an exploration team had already collected samples there.",
-        "When Dalziel and his colleagues compared the roughly 1-billion-year-old samples with Texas rocks of the same period, they found them virtually indistinguishable in age and chemical makeup. The matches came from the Llano Uplift in Central Texas and two locations in West Texas, the Van Horn area and the Franklin Mountains.",
-        "Decades of published research show that even the younger layers of sedimentary rock, deposited between about 750 million and 480 million years ago, stack up in much the same order in Texas and the Ellsworth Mountains. Among the fossils preserved in both the Ellsworths and Central Texas are the same groups of trilobites, mollusks, and brachiopods. Geologists can even follow the same sequence of evolutionary changes in the trilobites through the rock layers in both regions.",
-        "“As we kept finding these pieces of evidence, we kept thinking to ourselves, ‘People are going to think we cooked the data,’” said Staci L. Loewy, a radiogenic isotope geochemist at UT’s Department of Earth and Planetary Sciences. “Everything we looked at just kept lining up.”",
-        "Tiny, durable crystals called zircons helped the team narrow down when the two regions began to drift apart. These crystals retain clues to where sediment originally came from. In 500-million-year-old sediments from the southern Ellsworth Mountains, the closest match for the zircon grains came from sandstone in the Llano Uplift, suggesting that both regions received sediment from the interior of Laurentia.",
-        "Beginning about 495 million years ago, the zircon grains in the Ellsworth Mountains started to differ from those in Texas. Around the same time, the two regions’ fossil records began to diverge.",
-        "The reconstruction also lends support to the idea that a supercontinent called Pannotia existed before Pangea and lasted just 25 million years, a brief span in geological terms. Dalziel and his colleagues suggest that the breakup of Pannotia may have reshaped Earth’s oceans, continents, and climate in ways that helped fuel the Cambrian explosion, a period when multicellular life rapidly diversified.",
-        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
-        "Don’t publish this… uuggghhhh Trump will see this and next thing he’ll do is say he’s taking it back or some crap like that hahahaha"
-      ],
-      "external": true,
-      "order": 18
+      "order": 23
     },
     {
       "id": "nasa-counting-down-to-2027-two",
@@ -751,7 +919,7 @@
         "Additional images taken by astronauts and cosmonauts can be viewed at the NASA/JSC Gateway to Astronaut Photography of Earth . Caption by Sara Schmidt, GeoControl Systems, JETS Contract at NASA-JSC."
       ],
       "external": true,
-      "order": 19
+      "order": 24
     },
     {
       "id": "nasa-news-counting-down-to-2027-two",
@@ -779,159 +947,6 @@
         "As with many large freshwater lakes near cities, many of the native plants and animals in Lake Skadar became endangered due to human activity. Montenegro has since made the western portion of the lake a national park, and Albania declared its section as a nature reserve. Both efforts were made to protect many species of birds, microorganisms, and aquatic life, including eels, snails, and endemic fish species.",
         "Astronaut photograph ISS062-E-40353 was acquired on February 21, 2020, with a Nikon D5 digital camera using a 400 millimeter lens and is provided by the ISS Crew Earth Observations Facility and the Earth Science and Remote Sensing Unit, Johnson Space Center. The image was taken by a member of the Expedition 62 crew. The image has been cropped and enhanced to improve contrast, and lens artifacts have been removed. The International Space Station Program supports the laboratory as part of the ISS National Lab to help astronauts take pictures of Earth that will be of the greatest value to scientists and the public, and to make those images freely available on the Internet.",
         "Additional images taken by astronauts and cosmonauts can be viewed at the NASA/JSC Gateway to Astronaut Photography of Earth . Caption by Sara Schmidt, GeoControl Systems, JETS Contract at NASA-JSC."
-      ],
-      "external": true,
-      "order": 20
-    },
-    {
-      "id": "scitechdaily-twisted-light-has-puzzled-scientists-for-decades-now-they-",
-      "title": "“Twisted” Light Has Puzzled Scientists for Decades – Now They Have Solved the Mystery",
-      "dek": "Physicists at the University of California, Berkeley , have solved a decades-old mystery involving twisted light, an unusual form of light that travels with a…",
-      "category": "科学",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-30",
-      "publishedAt": "2026-12-30T00:42:55.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/twisted-light-has-puzzled-scientists-for-decades-now-they-have-solved-the-mystery/"
-      },
-      "cover": "orbit",
-      "accent": "lilac",
-      "paragraphs": [
-        "Physicists at the University of California, Berkeley , have solved a decades-old mystery involving twisted light, an unusual form of light that travels with a corkscrew-shaped wavefront. Their findings explain why attempts to use it to study individual molecules have largely failed and reveal a potential alternative.",
-        "Using two trapped calcium ions as an “artificial molecule,” researchers demonstrated that twisted light can transfer rotational motion to quantum systems of sufficient size. The discovery could open new avenues for studying molecular structures and chemical reactions.",
-        "The research, led by graduate student Yu-Lung Tang and physics professor Hartmut Häffner, was published in Science on November 19 .",
-        "More than three decades ago, scientists demonstrated that light could be manipulated into helical wavefronts carrying a property known as orbital angular momentum (OAM). These beams can rotate microscopic particles and have applications in optical communications and advanced microscopy.",
-        "Chemists hoped to exploit this property to investigate molecular handedness, a characteristic found in many biological structures, including DNA and proteins. However, decades of experiments failed to demonstrate the expected transfer of orbital angular momentum to individual molecules.",
-        "“People have thought about using orbital angular momentum to trace the handedness of chemical reactions, for example. It could help you predict a lot of things that can be very useful,” said Tang. “But they found no evidence that molecules engaged with OAM. They had been puzzled about it, and our result explains that.”",
-        "Tang and Häffner used electric fields to trap two calcium ions approximately 5 micrometers (5 thousandths of a millimeter), or 0. 0002 inches, apart. Although too widely separated to form a conventional molecule, the electrically repelling ions behaved as a quantum rotor that could be driven by twisted light.",
-        "“This is the first time a quantum rotor has been coupled to angular momentum,” Häffner said. “The two atoms are both positively charged, and they repel each other, and they sit so far apart that they form a lever arm with a size matched to the rotor. If you now start moving one of them, the other one wants to be far away from the other guy. That’s basically how they are connected.”",
-        "The rotor was thousands of times larger than a typical molecule, allowing different portions of the light’s twisted wavefront to exert torque on the system. Ordinary molecules are generally too small for this mechanism to work effectively.",
-        "Unlike orbital angular momentum, the angular momentum associated with light’s polarization can readily interact with matter at atomic and subatomic scales.",
-        "“The intrinsic angular momentum, or spin, can torque objects ranging from macroscopic sizes, such as a piece of glass, down to a molecule or an electron in an atom. It is largely size-insensitive,” Tang said. “But while the orbital angular momentum of light also appears to be size-insensitive, our experiment demonstrates that OAM actually requires a sufficiently large lever arm to exert torque on an object. OAM can only talk to things of a size similar to the wavelength of the light.”",
-        "“We found that the orbital angular momentum of light is mostly transferred to a quantum rotor, two ions circling each other, while the polarization of the light is transferred almost exclusively to the intrinsic angular momentum of the ions, the spin,” Häffner said.",
-        "The researchers also identified and experimentally confirmed conditions under which these normally distinct transfer mechanisms can partially overlap.",
-        "“The new thing here is really to understand this degree of freedom, orbital angular momentum, which is actually much richer than how we typically think about light, and how it interacts with quantum systems,” Häffner said. “Our measurements solidify our understanding of how light interacts with matter, now including rotation.”"
-      ],
-      "external": true,
-      "order": 21
-    },
-    {
-      "id": "nasa-nasa-awards-program-analysis-support-services-contract",
-      "title": "NASA Awards Program Analysis, Support Services Contract",
-      "dek": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract.",
-      "category": "科学",
-      "tags": [
-        "NASA"
-      ],
-      "date": "2026-12-30",
-      "publishedAt": "2026-12-29T21:05:59.000Z",
-      "source": {
-        "name": "NASA",
-        "license": "Public Domain",
-        "licenseLabel": "公有领域",
-        "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/"
-      },
-      "cover": "orbit",
-      "accent": "lilac",
-      "paragraphs": [
-        "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract.",
-        "The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, 2027, following a 45-day phase-in period.",
-        "The contractor will provide project planning and control, financial services, and associated functions to NASA Headquarters in Washington, and the agency’s Goddard Space Flight Center in Greenbelt, Maryland, as well as Langley Research Center in Hampton, Virginia. In addition, the PAAC VI contract will allow work to be performed at the vendor’s facility and other NASA locations as determined under individual task orders.",
-        "Jennifer Dooren Headquarters, Washington 202-358-1600 jennifer. m. dooren@nasa. gov",
-        "Robert Garner Goddard Space Flight Center, Greenbelt, Md. 301-286-5687 rob. garner@nasa. gov"
-      ],
-      "external": true,
-      "order": 22
-    },
-    {
-      "id": "nasa-news-nasa-awards-program-analysis-support-services-contract",
-      "title": "NASA Awards Program Analysis, Support Services Contract",
-      "dek": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract.",
-      "category": "科学",
-      "tags": [
-        "NASA News"
-      ],
-      "date": "2026-12-30",
-      "publishedAt": "2026-12-29T21:05:59.000Z",
-      "source": {
-        "name": "NASA News",
-        "license": "Public Domain",
-        "licenseLabel": "公有领域",
-        "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/"
-      },
-      "cover": "orbit",
-      "accent": "lilac",
-      "paragraphs": [
-        "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract.",
-        "The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’s five-year ordering period is anticipated to begin April 1, 2027, following a 45-day phase-in period.",
-        "The contractor will provide project planning and control, financial services, and associated functions to NASA Headquarters in Washington, and the agency’s Goddard Space Flight Center in Greenbelt, Maryland, as well as Langley Research Center in Hampton, Virginia. In addition, the PAAC VI contract will allow work to be performed at the vendor’s facility and other NASA locations as determined under individual task orders.",
-        "Jennifer Dooren Headquarters, Washington 202-358-1600 jennifer. m. dooren@nasa. gov",
-        "Robert Garner Goddard Space Flight Center, Greenbelt, Md. 301-286-5687 rob. garner@nasa. gov"
-      ],
-      "external": true,
-      "order": 23
-    },
-    {
-      "id": "nasa-counting-down-to-2027-three",
-      "title": "Counting Down to 2027: Three",
-      "dek": "The Operational Land Imager (OLI) on Landsat 8 captured this pair of false-color images of the Holuhraun lava field. ",
-      "category": "环境",
-      "tags": [
-        "NASA"
-      ],
-      "date": "2026-12-29",
-      "publishedAt": "2026-12-29T05:00:00.000Z",
-      "source": {
-        "name": "NASA",
-        "license": "Public Domain",
-        "licenseLabel": "公有领域",
-        "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/"
-      },
-      "cover": "wave",
-      "accent": "blue",
-      "paragraphs": [
-        "Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images of natural phenomena that happen to be shaped like numbers. The image above was cropped from the edge of a scene first published on April 10, 2015 . The original content is reposted below. For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat .",
-        "The Operational Land Imager (OLI) on Landsat 8 captured this pair of false-color images of the Holuhraun lava field. The images combine shortwave infrared, near infrared, and red light (OLI bands 6-5-4) to better show variations in the temperature of the lava. This particular band combination also makes it easier to see through the plume of steam and gas rising from the fissure.",
-        "In the image from April 2, 2015 (left), snow blanketed the surrounding landscape, but the lava field (black) remained warm enough to prevent significant accumulation. For comparison, the second image shows Holuhraun on September 6, 2014, in the early days of the eruption. Newly formed basaltic rock is black. Fresh lava is bright orange.",
-        "On February 28, 2015, Icelandic authorities declared the eruption over. Since August 2014, the eruption has produced a lava field that covers 85 square kilometers (33 square miles). The average thickness of the field is 10 to 14 meters (33 to 46 feet), and nearly 1. 4 cubic kilometers (0. 3 cubic miles) of lava (by volume) extruded from the Earth.",
-        "The eruption created a number of features—the lava field and several craters—that local authorities are now in the process of naming. A new lake will likely form when summer meltwater runs off of nearby Vatnajökull glacier.",
-        "While fresh lava has stopped flowing from Holuhraun, it is possible that activity could resume. One volcanologist monitoring the area has noted that Bardarbunga’s caldera, which fed the Holuhraun eruption, has started rising, a sign that magma may be accumulating in the magma chamber again.",
-        "S. Geological Survey , and adapted for this publication by Michala Garrison."
-      ],
-      "external": true,
-      "order": 24
-    },
-    {
-      "id": "nasa-news-counting-down-to-2027-three",
-      "title": "Counting Down to 2027: Three",
-      "dek": "The Operational Land Imager (OLI) on Landsat 8 captured this pair of false-color images of the Holuhraun lava field. ",
-      "category": "环境",
-      "tags": [
-        "NASA News"
-      ],
-      "date": "2026-12-29",
-      "publishedAt": "2026-12-29T05:00:00.000Z",
-      "source": {
-        "name": "NASA News",
-        "license": "Public Domain",
-        "licenseLabel": "公有领域",
-        "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/"
-      },
-      "cover": "wave",
-      "accent": "blue",
-      "paragraphs": [
-        "Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images of natural phenomena that happen to be shaped like numbers. The image above was cropped from the edge of a scene first published on April 10, 2015 . The original content is reposted below. For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat .",
-        "The Operational Land Imager (OLI) on Landsat 8 captured this pair of false-color images of the Holuhraun lava field. The images combine shortwave infrared, near infrared, and red light (OLI bands 6-5-4) to better show variations in the temperature of the lava. This particular band combination also makes it easier to see through the plume of steam and gas rising from the fissure.",
-        "In the image from April 2, 2015 (left), snow blanketed the surrounding landscape, but the lava field (black) remained warm enough to prevent significant accumulation. For comparison, the second image shows Holuhraun on September 6, 2014, in the early days of the eruption. Newly formed basaltic rock is black. Fresh lava is bright orange.",
-        "On February 28, 2015, Icelandic authorities declared the eruption over. Since August 2014, the eruption has produced a lava field that covers 85 square kilometers (33 square miles). The average thickness of the field is 10 to 14 meters (33 to 46 feet), and nearly 1. 4 cubic kilometers (0. 3 cubic miles) of lava (by volume) extruded from the Earth.",
-        "The eruption created a number of features—the lava field and several craters—that local authorities are now in the process of naming. A new lake will likely form when summer meltwater runs off of nearby Vatnajökull glacier.",
-        "While fresh lava has stopped flowing from Holuhraun, it is possible that activity could resume. One volcanologist monitoring the area has noted that Bardarbunga’s caldera, which fed the Holuhraun eruption, has started rising, a sign that magma may be accumulating in the magma chamber again.",
-        "S. Geological Survey , and adapted for this publication by Michala Garrison."
       ],
       "external": true,
       "order": 25

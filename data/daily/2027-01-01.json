@@ -1,0 +1,1143 @@
+{
+  "generatedAt": "2026-12-31T23:12:52.955Z",
+  "date": "2027-01-01",
+  "failedSources": [],
+  "articles": [
+    {
+      "id": "scitechdaily-scientists-reveal-how-many-people-actually-keep-their-new-",
+      "title": "Scientists Reveal How Many People Actually Keep Their New Year’s Resolutions",
+      "dek": "A yearlong study challenges the popular belief that most New Year’s resolutions fail and raises questions about the advice we follow to keep them.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2026-12-31T20:41:42.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/scientists-reveal-how-many-people-actually-keep-their-new-years-resolutions/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "A yearlong study challenges the popular belief that most New Year’s resolutions fail and raises questions about the advice we follow to keep them.",
+        "Every January, millions of people promise themselves they will exercise more, eat better, save money, or finally cut back on screen time. Conventional wisdom suggests that most of those promises will be forgotten within weeks. New research suggests otherwise.",
+        "A study led by Stockholm University found that nearly six in ten respondents were still largely keeping their New Year’s resolutions a full year after making them. The findings challenge the widespread assumption that resolutions rarely lead to lasting changes.",
+        "The researchers also uncovered something unexpected about the advice people commonly receive when setting new goals. Several familiar strategies designed to improve the odds of success provided no clear overall benefit.",
+        "“New Year’s resolutions have an undeservedly bad reputation. In our study, we found that as many as six in ten of those who responded after a year were still largely sticking to their resolution,” says Per Carlbring, Professor at the Department of Psychology, Stockholm University.",
+        "The study, published in PLOS One , examined resolutions made for 2024 and 2025. It expands on research the same team conducted in 2020 into the effectiveness of New Year’s resolutions.",
+        "A total of 554 people completed the initial questionnaire. Over the following year, researchers asked participants each month to assess how well they had maintained their resolutions during the previous 30 days, using a scale ranging from 0 to 100 percent.",
+        "At the end of January, 81 percent of respondents said they were following their resolutions either completely or partially. By April, that figure had declined to 67 percent.",
+        "Despite the early drop, a majority continued to report success at the end of the year. Of the 453 people who completed the final survey, 59. 4 percent said they had kept their resolution.",
+        "Exercise (32 percent), weight loss (13 percent) and healthier eating (11 percent) were the most common goals among both men and women. Success rates were also remarkably similar, with 59 percent of women and 60 percent of men reporting that they had followed through.",
+        "To investigate whether certain strategies could improve success rates, researchers divided participants into four groups. Three groups received different types of guidance at the beginning of the year, while the remaining group received no advice.",
+        "The results challenged some familiar assumptions about how people achieve their goals.",
+        "“What surprised us was that the group who received traditional advice at the beginning of the year – such as asking a friend for support, setting intermediate goals or making their goal specific or measurable – did no better than the group who received no advice at all.”",
+        "Among respondents who received no guidance, 57. 8 percent reported success. The figure was just over 53 percent for those who recruited someone to support them and just over 56 percent for those who established intermediate goals."
+      ],
+      "external": true,
+      "order": 0
+    },
+    {
+      "id": "phys-turning-plants-into-efficient-biofactories",
+      "title": "Turning plants into efficient biofactories",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科技",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2026-12-31T18:00:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-efficient-biofactories.html"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Self-cleaving ribozymes processed RNA from synthetic multigene constructs in tobacco chloroplasts without slowing plant growth. The best-performing ribozyme outperformed a plant protein–dependent processing element, with target protein accumulation reaching about 10% of total leaf protein.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "One major advantage of chloroplast genetic engineering is the ability to introduce several synthetic genes into chloroplasts at once as a single piece of DNA. This offers considerable potential for using plants as production platforms for biomaterials, high-value proteins and pharmaceuticals.",
+        "However, the introduced gene sequences must first be transcribed into RNA and processed into smaller, individual RNA pieces, each encoding an individual protein sequence. RNA carries genetic information from DNA and serves as a template for protein production. Processing the RNA into separate molecules ensures that the corresponding proteins can be produced efficiently. This process relies largely on the plant's own proteins, which can become a limiting factor and impair plant growth if overused.",
+        "To overcome this bottleneck, research led by Dr. Zachary Taylor within the group of Professor Dr. Ralph Bock explored self-cleaving ribozymes as an alternative processing pathway, one that works independently of plant proteins. The findings are published in Proceedings of the National Academy of Sciences .",
+        "Ribozymes are RNA sequences capable of self-cleavage at specific sites, making them particularly attractive for synthetic biology because they can function in any organism or cellular compartment. By decoupling the required RNA processing step from the plant's own protein machinery, the team hypothesized that they could achieve even higher expression of their synthetic genes without impacting plant growth.",
+        "The researchers designed seven different gene constructs and introduced them into the chloroplasts of tobacco plants using a gene gun, which physically shoots gold particles coated with genetic material into plant cells."
+      ],
+      "external": true,
+      "order": 1
+    },
+    {
+      "id": "phys-california-storms-force-rose-parade-delay-as-worst-yet-to-",
+      "title": "California storms force Rose Parade delay as worst yet to come",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "环境",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2026-12-31T17:40:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-california-storms-rose-parade-delay.html"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Heavy rain and mountain blizzards caused flooding in Northern California and prompted the first postponement of the Rose Parade. Southern California faced its highest risk of life-threatening flash flooding on Friday, with debris flows possible in recent wildfire burn scars. El Niño favors heavier winter rainfall in California but does not directly cause individual storms.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Heavy rains and blinding mountain blizzards were slamming wide swaths of California on Wednesday, storms that threatened to dampen the New Year's holiday as organizers postponed the state's iconic Rose Parade.",
+        "The strength of the storm series that developed against the backdrop of the El Niño pattern appeared to be growing, the National Weather Service said, and the storms would persist until at least Friday, prompting some cities to scrap New Year's Eve celebrations as warnings from officials grew increasingly dire.",
+        "The Rose Parade, held every New Year's Day near Los Angeles, would be postponed by at least a day over the powerful storm, the first delay in its history.",
+        "\"We have determined that hosting the parade that day is not a safe or viable option,\" organizers said in a statement, adding they were hopeful that they could proceed on Jan. 2 but could not confirm the date until they had forecasts closer to that day.",
+        "The parade in Pasadena, which first took place in 1890, has never before been delayed but has been canceled four times: three times during World War II and in 2021 due to the COVID-19 pandemic."
+      ],
+      "external": true,
+      "order": 2
+    },
+    {
+      "id": "phys-eggs-survive-a-4-story-drop-with-less-than-half-an-inch-of",
+      "title": "Eggs survive a 4-story drop with less than half an inch of gel-soaked sponge",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2026-12-31T17:20:03.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-eggs-survive-story-inch-gel.html"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "A hydrogel that stiffens under rapid loading protected 5 of 6 eggs dropped 13 m when used in a 1-cm sponge lining; all comparison materials failed. In drop-hammer tests, the composite reduced peak force from 13 kN with plain sponge to 3 kN, with almost no rebound. Sealed samples retained about 97% of their impact-reduction performance after six months, but microbial growth remained a limitation.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Impact protection is important for things like packaging for fragile goods, sports equipment, workwear and many industrial applications. And although these materials have improved over the years, hard-enough impacts still cause damage.",
+        "Now, a team of researchers in China seems to have developed an upgrade for impact protection. In their new study, published in Advanced Functional Materials , they describe a new hydrogel that exhibits an impressive impact-hardening ability and outperformed every material they tested it against. When inserted into an ordinary sponge, it even protected an egg in a four-story fall.",
+        "Sponge and foam are widely used to cushion impacts, but they can transmit too much force or cause objects to bounce and then break on the second landing. Some studies have shown that adding certain nanoparticles, fibers or layered materials to soft polymers can make them stiffen during a sudden impact. However, the resulting mixtures can be too thick to soak easily into a porous support, like a sponge.",
+        "Many high-performance cushioning materials also rely on costly ingredients or complicated processing, making them impractical for things like parcel packaging. For example, protein-based materials have also shown strong impact protection, but their cost and complex preparation can make them hard to scale up.",
+        "The team involved in the new study found inspiration for an alternative in biological catch bonds, which can strengthen under force instead of giving way. These bonds show up in biological systems—for example, in bacterial adhesion or in cytoskeletons—and form new dynamic bonds upon impact. The researchers wanted to achieve this kind of strength in a less viscous gel with low-cost materials, ideally in a way that scales up easily."
+      ],
+      "external": true,
+      "order": 3
+    },
+    {
+      "id": "scitechdaily-squid-are-breaking-the-rules-of-how-brains-grow",
+      "title": "Squid Are Breaking the Rules of How Brains Grow",
+      "dek": "Squid are challenging long-held ideas about how complex brains develop, revealing a different evolutionary route to building a sophisticated nervous system.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2026-12-31T17:19:13.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "Squid are challenging long-held ideas about how complex brains develop, revealing a different evolutionary route to building a sophisticated nervous system.",
+        "Within months of hatching, a cephalopod’s brain can grow to more than 200 times its original size. Scientists studying newly hatched bobtail squid have now traced the supply of new neurons to a little-studied organ where the cells are produced before making their way into the brain.",
+        "Squid and other cephalopods are the only animals besides some vertebrates that develop relatively large brains so rapidly. In most vertebrates, however, new neurons are produced in a handful of specialized regions within the brain itself. The discovery, published in Science , reveals a fundamentally different approach to brain development. The research was led by scientists at Johns Hopkins Medicine, Harvard University, and the Marine Biological Laboratory at Woods Hole.",
+        "“This basic research discovery helps us realize that the path that vertebrates took to a large brain is not the only path used to get there,” says Loyal Goff, Ph. D. , the senior study author and associate professor of neuroscience and genetic medicine at the Johns Hopkins University School of Medicine. “Virtually all of the neurons that go into making this brain in squid come from a source that is outside of the central nervous system — and outside of the brain.”",
+        "While previous research had described how neurons develop in the squid retina, much less was known about where the cells that populate the central brain originate. To investigate, Goff’s team collaborated with researchers led by Caroline Albertin, Ph. D. , a co-corresponding study author and assistant professor at Harvard University who conducted the research while a fellow at the Marine Biological Laboratory.",
+        "The researchers added a compound called F-ara-EdU, a synthetic version of the DNA building block thymidine, to water tanks housing newly hatched bobtail squid. The compound becomes incorporated into the DNA of dividing stem cells, allowing scientists to track the cells using fluorescence.",
+        "Initially, no fluorescent signals appeared in the squid brains.",
+        "“We know that squid brains grow fast and there should have been lots of cell division, but there wasn’t,” says Goff.",
+        "This is a rotating three-dimensional view of an optically cleared Euprymna berryi hatchling brain complex, seen from the posterior aspect, after three days of continuous exposure to F-ara-EdU. F-ara-EdU (magenta) marks cells born during the labeling period. The posterior migratory streams emerge from the posterior part of the anterior chamber organ and extend dorsomedially across the posterior surface of the optic lobes. Several substreams merge into a single thicker path that projects toward the optic stalk. This is shown in the supplementary movie S2 of the manuscript. Credit: Jessica Stock, Ph. D. | Science",
+        "By the seventh day, thousands of fluorescently labeled cells that appeared to be developing neurons had become detectable. The researchers traced their origins to the fluffy, light tissue of a structure known as the anterior chamber organ (ACO). From there, two streams of developing neurons traveled to distinct parts of the central brain, the supraesophageal region and the optic lobe.",
+        "“We didn’t know this area was a major source of proliferating neurons,” says Goff.",
+        "Removing the ACO on one side of a squid prevented new neurons from forming in specific parts of its brain.",
+        "“We found this area is required for neurogenesis and different pieces make neurons specific to distinct parts of the central brain,” says Goff.",
+        "The researchers propose calling these neuron-producing sites fontes neurales , meaning neural fountains, a name that reflects how developing neurons flow from their place of origin into the brain."
+      ],
+      "external": true,
+      "order": 4
+    },
+    {
+      "id": "nasa-whats-up-january-2027-skywatching-tips-from-nasa",
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "dek": "Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke!",
+      "category": "环境",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2026-12-31T17:00:05.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
+      },
+      "cover": "wave",
+      "accent": "blue",
+      "paragraphs": [
+        "Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke!",
+        "Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and a chance to see a comet after sunset.",
+        "Before sunrise on January 3rd, look southeast for the crescent Moon. That brilliant point of light nearby? That’s Venus. You may have noticed that Venus is only visible for a few hours before sunrise or after sunset. That’s because it orbits closer to the Sun than Earth does. So from our perspective, it never strays too far from the Sun in the sky. But on January 3rd, Venus reaches what astronomers call its greatest western elongation.",
+        "That’s when the planet appears farthest west of the Sun in our sky, reaching a distance of about 47 degrees. That separation gives Venus plenty of time to rise above the horizon before the Sun comes up, making this a great time to catch our planetary neighbor in the morning sky. If clouds roll in that morning, try again the next clear day. The Moon will have moved on, but Venus will still be shining before sunrise.",
+        "The Quadrantid meteor shower peaks overnight between January 3rd and 4th. The crescent Moon leaves much of the night dark this year, so faint meteors are easier to spot. What makes those meteor streaks? Each January, Earth crosses a trail of dust left by an asteroid called 2003 EH1. As a grain of that debris speeds into our atmosphere, it produces a quick flash of light. To view this shower from the Northern Hemisphere, try the hours before dawn on January 4th. Pick a dark spot with a wide view. Give your eyes a half an hour to adjust and watch for streaks anywhere overhead.",
+        "On January 22nd, look east as the evening sky darkens. The rising full Moon is a supermoon, the closest of 2027. If you have a telescope, wait until the Moon is higher in the sky. Then take a look along its southern edge. There are two particular craters to look for here.",
+        "Start with Kircher in the southwest, then follow the curve of the Moon around to Schomberger near the south pole. See how they look like ovals? Now look at the craters near the middle of the Moon. Those look rounder. It’s all about our view from Earth. Near the edge, we’re looking across the craters at an angle.",
+        "In late January, look for comet Encke low in the western sky after sunset. If you’re in the Northern Hemisphere, the evenings of January 23rd through the 25th are a good time to try spotting it, but you’ll need a telescope for this one. Encke moves a little from night to night, so use this chart for the evening you’re watching. Look for a faint, fuzzy patch among the stars. Encke takes just over three years to go around the Sun. It may brighten as it gets closer to the Sun in early February, but by then it’ll be lower in the twilight and harder to spot.",
+        "You can stay up to date on all of NASA’s missions exploring the solar system and beyond at NASA Science .",
+        "I’m Raquel Villanueva from NASA’s Jet Propulsion Laboratory , and that’s What’s Up this month.",
+        "The Night Sky Network is a nationwide coalition of amateur astronomy clubs bringing the science, technology, and inspiration of NASA’s missions to the general public.",
+        "NASA’s interactive map for observing the Moon each day of the year."
+      ],
+      "external": true,
+      "order": 5
+    },
+    {
+      "id": "nasa-news-whats-up-january-2027-skywatching-tips-from-nasa",
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "dek": "Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke!",
+      "category": "环境",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2026-12-31T17:00:05.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
+      },
+      "cover": "wave",
+      "accent": "blue",
+      "paragraphs": [
+        "Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke!",
+        "Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and a chance to see a comet after sunset.",
+        "Before sunrise on January 3rd, look southeast for the crescent Moon. That brilliant point of light nearby? That’s Venus. You may have noticed that Venus is only visible for a few hours before sunrise or after sunset. That’s because it orbits closer to the Sun than Earth does. So from our perspective, it never strays too far from the Sun in the sky. But on January 3rd, Venus reaches what astronomers call its greatest western elongation.",
+        "That’s when the planet appears farthest west of the Sun in our sky, reaching a distance of about 47 degrees. That separation gives Venus plenty of time to rise above the horizon before the Sun comes up, making this a great time to catch our planetary neighbor in the morning sky. If clouds roll in that morning, try again the next clear day. The Moon will have moved on, but Venus will still be shining before sunrise.",
+        "The Quadrantid meteor shower peaks overnight between January 3rd and 4th. The crescent Moon leaves much of the night dark this year, so faint meteors are easier to spot. What makes those meteor streaks? Each January, Earth crosses a trail of dust left by an asteroid called 2003 EH1. As a grain of that debris speeds into our atmosphere, it produces a quick flash of light. To view this shower from the Northern Hemisphere, try the hours before dawn on January 4th. Pick a dark spot with a wide view. Give your eyes a half an hour to adjust and watch for streaks anywhere overhead.",
+        "On January 22nd, look east as the evening sky darkens. The rising full Moon is a supermoon, the closest of 2027. If you have a telescope, wait until the Moon is higher in the sky. Then take a look along its southern edge. There are two particular craters to look for here.",
+        "Start with Kircher in the southwest, then follow the curve of the Moon around to Schomberger near the south pole. See how they look like ovals? Now look at the craters near the middle of the Moon. Those look rounder. It’s all about our view from Earth. Near the edge, we’re looking across the craters at an angle.",
+        "In late January, look for comet Encke low in the western sky after sunset. If you’re in the Northern Hemisphere, the evenings of January 23rd through the 25th are a good time to try spotting it, but you’ll need a telescope for this one. Encke moves a little from night to night, so use this chart for the evening you’re watching. Look for a faint, fuzzy patch among the stars. Encke takes just over three years to go around the Sun. It may brighten as it gets closer to the Sun in early February, but by then it’ll be lower in the twilight and harder to spot.",
+        "You can stay up to date on all of NASA’s missions exploring the solar system and beyond at NASA Science .",
+        "I’m Raquel Villanueva from NASA’s Jet Propulsion Laboratory , and that’s What’s Up this month.",
+        "The Night Sky Network is a nationwide coalition of amateur astronomy clubs bringing the science, technology, and inspiration of NASA’s missions to the general public.",
+        "NASA’s interactive map for observing the Moon each day of the year."
+      ],
+      "external": true,
+      "order": 6
+    },
+    {
+      "id": "phys-a-cry-of-anger-can-sound-like-fear-from-one-culture-to-ano",
+      "title": "A cry of anger can sound like fear from one culture to another",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "文化",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2026-12-31T16:40:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-cry-anger-culture.html"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Acoustic cues distinguishing acted fear and anger cries varied across French, Hadza, and Darkhad participants. Vowel quality differed by emotion in Hadza and Darkhad cries but not in French cries. French listeners classified French cries most accurately and misidentified Hadza anger as fear 62% of the time.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "In a study of fear and anger vocalizations, when Hadza volunteers in Tanzania imagined charging into battle and gave an angry cry, French listeners often got the scene backward. They had to decide whether the cry came from the attacker or the person afraid of being attacked. They chose fear 62% of the time. When French volunteers played the attacker, the same listeners made that mistake just 25% of the time.",
+        "There wasn't a word to translate in any of the recordings. Yet even in a wordless cry, the clues that distinguish anger from fear can vary from one culture to another, Aitana García Arasco and her colleagues report in Proceedings of the Royal Society B .",
+        "In an earlier experiment , drama students in Britain acted out much the same confrontation. Their screams of distress were higher in pitch than their aggressive roars. A high, piercing cry might sound the alarm, while a low roar could make an attacker sound more intimidating.",
+        "Would people from other cultures make the same distinction?",
+        "García Arasco and her colleagues recorded 137 people. Hadza hunter-gatherers in Tanzania stepped out of earshot of their camps for the recordings. Darkhad herders in northern Mongolia made their cries inside their yurts. The French participants, all from the Saint-Étienne area, used a soundproof booth."
+      ],
+      "external": true,
+      "order": 7
+    },
+    {
+      "id": "scitechdaily-honeybee-semen-holds-the-secret-to-fighting-a-deadly-fungu",
+      "title": "Honeybee Semen Holds the Secret to Fighting a Deadly Fungus",
+      "dek": "A surprising discovery in honeybee semen has revealed a natural chemical defense that could help protect colonies from a deadly fungal parasite.",
+      "category": "科学",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2026-12-31T16:08:35.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/honeybee-semen-holds-the-secret-to-fighting-a-deadly-fungus/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "A surprising discovery in honeybee semen has revealed a natural chemical defense that could help protect colonies from a deadly fungal parasite.",
+        "Honeybees have evolved an unexpected chemical defense against a potentially deadly fungal parasite. Researchers at the University of California, Riverside (UCR) have discovered that a combination of acids in male honeybees’ seminal fluid helps protect the insects from infection. Their experiments also revealed that supplementing the bees’ diet with natural acids found in lemons and rhubarb can strengthen this protection.",
+        "The findings, published in the Proceedings of the National Academy of Sciences , point to a potential new strategy for helping beekeepers protect their colonies against Nosema, a parasite that can kill infected bees.",
+        "“It lives in the midgut of the bee and eats the bee’s gut tissue,” said Boris Baer, UCR entomology professor and paper lead author. “When bees can’t digest their food anymore or absorb nutrients, they can starve from the inside out.”",
+        "Nosema ceranae infects honeybees worldwide. Although infected individuals may appear healthy, the parasite can significantly shorten their lives and undermine the productivity of entire colonies. In one field study conducted in Spain, untreated infected colonies produced approximately half as much honey as those that received treatment.",
+        "Researchers at UCR’s Center for Integrative Bee Research ( CIBER ) identified three acids and a protein in honeybee seminal fluid that help defend against Nosema. Finding these protective substances in reproductive fluid makes evolutionary sense.",
+        "Honeybees can become infected by ingesting parasite spores in contaminated food or water. However, previous research by CIBER also established that infected males can transmit the parasite to queens during mating.",
+        "“Males evolved this defensive system in their ejaculate because the absolute worst thing for the hive is to give the queen this disease,” Baer said.",
+        "Having previously established that the fluid carrying sperm could combat Nosema, the scientists wanted to determine which substances were responsible. An analysis revealed 165 different compounds, among which the team identified three acids already known for their antifungal properties: benzoic acid, citric acid, and oxalic acid.",
+        "However, the bees’ natural chemical defenses appear to take approximately two weeks after infection to begin suppressing the parasite.",
+        "Rather than allowing the infection to progress while the bees mount their own defenses, researchers explored whether providing these compounds through food could offer earlier protection. Some of the acids occur naturally in lemons and rhubarb and can be mixed into the sugar water commonly fed to honeybees.",
+        "In laboratory experiments, bees given the supplemental acids experienced approximately 73% less infection than those receiving plain sugar water.",
+        "The researchers evaluated each acid individually, using concentrations comparable to those measured in male honeybee seminal fluid. Even among worker bees that remained infected after receiving the supplements, the number of parasite spores in their digestive systems was lower. Bees given citric acid also experienced fewer deaths.",
+        "The results suggest that the protective effects involve more than simply creating an acidic environment. Although oxalic acid lowered the pH of the sugar water more than either of the other compounds, bees that consumed it carried more parasite spores than those given citric or benzoic acid. This indicates that the substances may disrupt the parasite through additional biological or chemical mechanisms."
+      ],
+      "external": true,
+      "order": 8
+    },
+    {
+      "id": "phys-molecular-map-reveals-how-a-west-african-plant-hijacks-the",
+      "title": "Molecular map reveals how a West African plant hijacks the biology of sweet taste",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2026-12-31T16:00:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Cryo-electron microscopy showed that thaumatin, a sweet protein from a West African fruit, binds to multiple sites on the outside of the human sweet taste receptor. This binding closes the receptor’s Venus flytrap domain and activates it without thaumatin entering the pocket that binds sugars.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Sweetness isn't just for sugars. Proteins can have a sugary taste as well, including thaumatin, a sweet protein made by a West African fruit. Molecule for molecule, it's more than 100,000 times sweeter than common table sugar.",
+        "Building on work last year that revealed the structure of the human sweet taste receptor, scientists at Columbia's Zuckerman Institute have now uncovered how thaumatin gloms onto this sensor. They detailed their findings in the journal Cell .",
+        "\"People have for many years wondered how thaumatin binds to the sweet receptor to achieve its amazing effects,\" said study co-lead author Zhengyuan Lu, who took part in this work while a graduate student at the lab of Charles Zuker.",
+        "Part of the mystery has stemmed from the immense size of thaumatin, the largest known sweet protein. Natural sugars, such as glucose, sucrose and lactose, are much smaller. So are common artificial sweeteners, such as aspartame and sucralose. These molecules can activate the sweet taste receptor by entering a pocket within it. But thaumatin is far too big to fit in this pocket.",
+        "To explore how thaumatin works its magic, the scientists took a look at the protein while it was stuck to a human sweet taste receptor, using cryo-electron microscopy (cryo-EM)."
+      ],
+      "external": true,
+      "order": 9
+    },
+    {
+      "id": "phys-experiment-finds-first-evidence-of-solar-neutrino-absorpti",
+      "title": "Experiment finds first evidence of solar neutrino absorption on argon",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T14:40:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html"
+      },
+      "cover": "bulb",
+      "accent": "yellow",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Six candidate events in liquid argon, with fewer than one background event expected, provide the first evidence of solar electron-neutrino absorption on argon-40. For neutrino energies of 12. 0–14. 5 MeV, the estimated average cross section was 2. 4 times the reference prediction, with substantial uncertainty.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Neutrinos are elementary particles with no electric charge that interact very weakly with other matter. While the fusion reactions in the sun produce a vast number of neutrinos, detecting their interactions with other matter can be challenging and requires highly sensitive instruments.",
+        "One way to search for signs of these particles entails trying to detect events in which an electron neutrino is absorbed by an atomic nucleus. These events alter the nucleus and prompt the production of an electron, resulting in signals that can be picked up by sensitive detectors.",
+        "The DEAP Collaboration, the large team analyzing data collected by the DEAP-3600 detector, recently gathered the first evidence of solar neutrino absorption in the element argon. Their paper, published in Physical Review Letters , reports six neutrino absorption candidate events in data collected by the DEAP detector.",
+        "\"The concept for the work originated in a very mundane way during a conversation between colleagues in the DEAP collaboration,\" Dr. Andrew Erlandson at Canadian Nuclear Laboratories, Carleton University and SNOLAB told Phys. org. \"In a nutshell, one of us came across R. S. Raghavan's paper from 1986 and asked the question: Can we get our high-energy backgrounds understood to a point where we have sensitivity to this interaction? If so, we might be able to be the first to detect solar neutrinos in liquid argon in this way.\"",
+        "The main goal of the DEAP Collaboration's study was to search for evidence of solar electron-neutrino absorption on argon-40, an interaction that Raghavan proposed could be used to study low-energy neutrinos. More specifically, they wanted to determine whether the interaction between solar neutrinos and liquid argon could be promising for studying neutrino physics."
+      ],
+      "external": true,
+      "order": 10
+    },
+    {
+      "id": "scitechdaily-a-1-000-year-old-viking-sword-may-be-a-medieval-counterfei",
+      "title": "A 1,000-Year-Old Viking Sword May Be a Medieval Counterfeit",
+      "dek": "Hidden chemical signatures in Viking Age swords offer new clues to the extensive trade networks that once connected Finland with the rest of Europe.",
+      "category": "校园",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T12:49:57.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/a-1000-year-old-viking-sword-may-be-a-medieval-counterfeit/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "Hidden chemical signatures in Viking Age swords offer new clues to the extensive trade networks that once connected Finland with the rest of Europe.",
+        "A Viking Age sword discovered in Pöytyä, Finland, may be a thousand-year-old counterfeit. A misspelled inscription on its blade initially raised suspicions, but new scientific analyses have provided physical evidence that the weapon was produced differently from other swords of the period.",
+        "University of Helsinki researchers Elisabeth Holmqvist-Sipilä and Mikko Moilanen examined the chemical and lead isotope compositions of 14 Viking Age swords recovered in Finland. Their findings offer new insights into ancient swordmaking techniques, the circulation of raw materials, and the trade networks that supplied northern Europe with valuable weapons.",
+        "The Pöytyä sword bears a misspelled version of the Ulfberht inscription, a name associated with some of the most desirable weapons of the Viking Age. Its unusual metal composition further supports the possibility that it was an imitation.",
+        "“The Pöytyä sword’s metal composition clearly differed from that of the other swords studied. The findings support the interpretation that it was a copy imitating the original manufacturing traditions,” says Moilanen.",
+        "“It’s possible that it was made in Finland, but we can’t yet confirm its precise origin.”",
+        "Dating largely from the 10th and 11th centuries, Ulfberht swords were most likely manufactured in what is now Germany’s Rhineland region. Their high value and popularity encouraged other swordsmiths to produce cheaper imitations, often using low-carbon iron containing slag impurities.",
+        "The characteristic inscription, +ULFBERH+T, is thought to represent the name of a swordsmith or workshop. However, the weapons were produced over approximately 200 years, ruling out a single individual as their sole manufacturer. The crosses in the inscription may indicate a connection to a religious institution, although the name Ulfberht does not appear in surviving written records from the period.",
+        "Of the approximately 170 Ulfberht swords known across Europe, 31 have been discovered in Finland. The country has yielded around 450 Viking Age swords and sword fragments, the third-highest number globally after Norway and Sweden.",
+        "Chemical analyses of a sword discovered in Hattula, Finland, revealed that the metal used to construct its blade did not come from a single source. Different sections displayed distinct chemical characteristics and lead isotope signatures, indicating that the swordsmith combined iron of different origins.",
+        "“This demonstrates that iron from different sources was combined to make the same sword. The finding highlights the technical complexity and demanding craftsmanship of Viking Age swordmaking,” notes Moilanen.",
+        "Despite considerable differences in their appearance and decoration, several of the swords had remarkably similar lead isotope compositions. Six specimens showed particularly close similarities, suggesting a connection between their raw materials.",
+        "“This suggests that different swords were made from iron originating from the same geological region or from nearby raw material sources, potentially in several workshops,” says Holmqvist-Sipilä.",
+        "The findings challenge the assumption that Viking Age sword blades originated from only a handful of major manufacturing centers. Different workshops may have obtained iron from common sources, although the researchers have not yet identified the metal’s precise geographic origins."
+      ],
+      "external": true,
+      "order": 11
+    },
+    {
+      "id": "scitechdaily-a-30-year-old-idea-could-bring-practical-quantum-computers",
+      "title": "A 30-Year-Old Idea Could Bring Practical Quantum Computers Much Closer",
+      "dek": "A decades-old idea could bring practical quantum computing closer to reality by allowing machines to reduce errors without knowing the correct answer in advance.",
+      "category": "科学",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T11:38:13.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/a-30-year-old-idea-could-bring-practical-quantum-computers-much-closer/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "A decades-old idea could bring practical quantum computing closer to reality by allowing machines to reduce errors without knowing the correct answer in advance.",
+        "When a quantum computer uses the result of one calculation to start the next, it can carry over any errors that crept in along the way. Simply reading the result to check for mistakes can change the very information the computer still needs.",
+        "Physicists at MIT have found a way to reduce those errors without having to know exactly what caused them or even what the correct result should look like. In experiments on IBM quantum processors, the researchers prepared the same quantum information up to five times and combined the imperfect versions into a single, more accurate one.",
+        "“We know there is a theoretical advantage to quantum computing. The only thing keeping us from seeing this advantage in the real world is noise,” says Zhaoyi Li, a graduate student in MIT’s Department of Physics and an author of the study.",
+        "An ordinary computer bit holds either a 0 or a 1. A quantum bit, or qubit, can exist in a combination of the two known as a superposition. Each additional qubit doubles the number of possible patterns of zeros and ones that can coexist in that superposition, a property that could help quantum computers solve certain problems far faster than conventional machines.",
+        "Read a qubit directly, though, and you get either a 0 or a 1. The original superposition is lost.",
+        "Scientists can use properties of electrons, atoms, and particles of light called photons to make qubits. Interactions with their surroundings can disturb the information they hold, introducing what physicists call noise. Even neighboring qubits can interfere with one another, allowing errors to spread in patterns that are difficult to trace.",
+        "“For a system of several thousand atoms, the noise could become extremely complicated,” Li says. “The atoms could talk to each other when you don’t want them to talk to each other, which could cause correlated errors.”",
+        "As far back as the 1990s, physicists were exploring whether they could recover a cleaner quantum state by combining several noisy versions of it. The MIT researchers liken the idea, known as quantum purity amplification (QPA), to layering several grainy photographs of the same scene. In pictures of a tree, for instance, the branches would line up from one image to the next, while the specks of noise would fall in different places. Even someone who had never seen the tree could make out finer details in the combined image.",
+        "“There were indications this protocol would work, but beyond one or two qubits, no one knew the best possible way to do it,” Li says.",
+        "In a paper published in PRX Quantum , Li and his colleagues describe an efficient mathematical procedure for carrying out QPA on quantum systems of any size, in principle. The procedure uses a process called symmetrization, which treats the different preparations of a quantum state as interchangeable.",
+        "“We can quantify what part of the quantum state is the same, what is different,” Li explains. “We just throw away the difference as noise, and we keep a purer snapshot. Crucially, the entire process preserves the quantum nature of the qubits, which can be used in another computation.”",
+        "For their first small-scale demonstration, the researchers accessed IBM’s Marrakesh and Boston quantum processors through the cloud. Each chip contains 156 superconducting qubits called transmons, microscopic circuits that behave much like artificial atoms, with distinct energy levels.",
+        "The team programmed up to five pairs of qubits to follow identical instructions. Each pair was supposed to end up in the same quantum state, although the kinds and severity of errors could vary from pair to pair. The researchers also deliberately introduced different amounts of noise so they could test the procedure under controlled conditions."
+      ],
+      "external": true,
+      "order": 12
+    },
+    {
+      "id": "nasa-counting-down-to-2027-one",
+      "title": "Counting Down to 2027: One",
+      "dek": "New Zealand’s stunning scenery has famously provided the backdrop for fictional worlds in fantasy films. ",
+      "category": "环境",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/"
+      },
+      "cover": "wave",
+      "accent": "blue",
+      "paragraphs": [
+        "Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images of natural phenomena that happen to be shaped like numbers. The image above was cropped from a scene first published on September 13, 2024 . The original content is reposted below. For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat .",
+        "New Zealand’s stunning scenery has famously provided the backdrop for fictional worlds in fantasy films. A unique cloud that forms over the Otago region of the country’s South Island also evokes the otherworldly, while very much existing in reality.",
+        "The elongated lenticular cloud seen here, known locally as the “Taieri Pet,” is a product of the particular weather patterns and topography on the southern part of New Zealand’s South Island. The OLI (Operational Land Imager) on Landsat 8 acquired this image of the phenomenon on September 7, 2024.",
+        "Lenticular clouds form when prevailing winds encounter a topographic barrier, such as a mountain range. Wind that is forced to flow up and over the mountains creates a kind of wave in the atmosphere. Air cools at the crest of the wave, and the water vapor it contains condenses into clouds. Conversely, falling air leads to warming and evaporation.",
+        "“The Taieri Pet is a common feature found in the skies near Middlemarch, Otago,” said meteorologist John Law of New Zealand’s MetService . Here, strong winds from the northwest pour over the steep-sided, flat-topped Rock and Pillar Range, which runs almost perpendicular to those prevailing winds. “As the cloud forms on the crest of this wave, it remains almost stationary in the sky and is shaped by the strong winds blowing through it,” Law said.",
+        "Lenticular clouds appear smooth with well-defined edges. Ground-based and airborne observers have described them as a “huge stack of pancakes” or a “pile of plates” that seem to hover in one place. But those looks can be deceiving. “The appearance of the Taieri Pet is a great indicator of strong winds high in the atmosphere,” Law said. Conditions in and around these types of clouds pose aviation hazards in the form of vertical currents, severe turbulence , and icing. In some settings, lenticulars can signal that precipitation is on the way."
+      ],
+      "external": true,
+      "order": 13
+    },
+    {
+      "id": "nasa-news-counting-down-to-2027-one",
+      "title": "Counting Down to 2027: One",
+      "dek": "New Zealand’s stunning scenery has famously provided the backdrop for fictional worlds in fantasy films. ",
+      "category": "环境",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/"
+      },
+      "cover": "wave",
+      "accent": "blue",
+      "paragraphs": [
+        "Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images of natural phenomena that happen to be shaped like numbers. The image above was cropped from a scene first published on September 13, 2024 . The original content is reposted below. For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat .",
+        "New Zealand’s stunning scenery has famously provided the backdrop for fictional worlds in fantasy films. A unique cloud that forms over the Otago region of the country’s South Island also evokes the otherworldly, while very much existing in reality.",
+        "The elongated lenticular cloud seen here, known locally as the “Taieri Pet,” is a product of the particular weather patterns and topography on the southern part of New Zealand’s South Island. The OLI (Operational Land Imager) on Landsat 8 acquired this image of the phenomenon on September 7, 2024.",
+        "Lenticular clouds form when prevailing winds encounter a topographic barrier, such as a mountain range. Wind that is forced to flow up and over the mountains creates a kind of wave in the atmosphere. Air cools at the crest of the wave, and the water vapor it contains condenses into clouds. Conversely, falling air leads to warming and evaporation.",
+        "“The Taieri Pet is a common feature found in the skies near Middlemarch, Otago,” said meteorologist John Law of New Zealand’s MetService . Here, strong winds from the northwest pour over the steep-sided, flat-topped Rock and Pillar Range, which runs almost perpendicular to those prevailing winds. “As the cloud forms on the crest of this wave, it remains almost stationary in the sky and is shaped by the strong winds blowing through it,” Law said.",
+        "Lenticular clouds appear smooth with well-defined edges. Ground-based and airborne observers have described them as a “huge stack of pancakes” or a “pile of plates” that seem to hover in one place. But those looks can be deceiving. “The appearance of the Taieri Pet is a great indicator of strong winds high in the atmosphere,” Law said. Conditions in and around these types of clouds pose aviation hazards in the form of vertical currents, severe turbulence , and icing. In some settings, lenticulars can signal that precipitation is on the way."
+      ],
+      "external": true,
+      "order": 14
+    },
+    {
+      "id": "scitechdaily-promising-parkinsons-supplement-fails-in-major-clinical-tr",
+      "title": "Promising Parkinson’s Supplement Fails in Major Clinical Trial",
+      "dek": "A major clinical trial has raised new questions about the therapeutic potential of NAD-boosting supplements in Parkinson’s disease.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T00:24:27.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/promising-parkinsons-supplement-fails-in-major-clinical-trial/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "A major clinical trial has raised new questions about the therapeutic potential of NAD-boosting supplements in Parkinson’s disease.",
+        "A supplement once considered a promising candidate for slowing Parkinson’s disease has failed to deliver clinical benefits in a major Phase 3 trial. The study, published in JAMA , found that people taking the supplement experienced slightly greater symptom progression than those receiving a placebo.",
+        "The trial involved 410 people with early Parkinson’s disease and investigated nicotinamide riboside (NR), a compound that increases cellular levels of nicotinamide adenine dinucleotide (NAD). Although the treatment successfully stimulated NAD metabolism, it failed to produce the protective effects scientists had hoped to see.",
+        "NAD plays a central role in cellular energy production, DNA repair, and the regulation of inflammation. Previous laboratory experiments and smaller clinical studies had suggested that increasing NAD availability might help protect nerve cells affected by Parkinson’s disease.",
+        "These findings prompted the launch of NOPARK, the largest clinical trial to date of an NAD-boosting treatment for a neurological disorder. Led by Professor Charalampos Tzoulis at Haukeland University Hospital and the University of Bergen, the study recruited participants across 11 medical centers in Norway.",
+        "Participants were randomly assigned to receive either 500 mg of NR twice daily or an identical placebo for 52 weeks. Neither the patients nor the research teams knew which treatment each participant received.",
+        "Researchers assessed disease progression using the MDS-UPDRS scale, a widely used clinical tool for evaluating Parkinson’s disease symptoms and their impact on daily functioning. Higher scores indicate greater disease severity.",
+        "Over the course of the year, scores increased by an average of 2. 45 points among participants receiving NR, while those in the placebo group remained largely unchanged. The adjusted difference between the groups was 2. 72 points in favor of the placebo. Although statistically significant, the difference fell below the commonly accepted threshold for a clinically meaningful change.",
+        "Brain imaging also revealed no evidence that NR accelerated or slowed changes in the brain’s dopamine system, which is progressively damaged in Parkinson’s disease. Adverse events occurred at similar frequencies in both groups.",
+        "“We had a strong biological rationale for testing this treatment, and earlier, smaller clinical studies had produced encouraging findings. NR clearly increased NAD metabolism, but this did not translate into clinical improvement. Our results therefore do not support NR as a treatment to slow Parkinson’s disease,” says Professor and study director Charalampos Tzoulis.",
+        "Based on the trial results, the researchers advise people with Parkinson’s disease against using NR or other NAD-boosting supplements outside controlled clinical studies.",
+        "However, the findings do not establish whether increasing NAD levels could benefit people with other medical conditions. The biological processes underlying different diseases vary, and potential therapeutic effects must be evaluated through separate clinical trials.",
+        "The research team plans to examine the trial data in greater detail to understand why increased NAD metabolism did not translate into clinical benefits. Scientists will also investigate whether certain patient subgroups responded differently to the treatment, potentially informing the development of future therapies.",
+        "“We are deeply grateful to the participants and their families for their trust, time, and commitment. Although the results were not what we had hoped for, their contribution has answered an important medical question and provided valuable guidance for future research. We also thank our colleagues at all 11 centers, whose dedication made this national study possible,” says Professor Tzoulis."
+      ],
+      "external": true,
+      "order": 15
+    },
+    {
+      "id": "scitechdaily-scientists-discover-a-natural-compound-that-destroys-cance",
+      "title": "Scientists Discover a Natural Compound That Destroys Cancer’s “Survival Switch”",
+      "dek": "A naturally occurring compound found in the medicinal plant Centipeda minima could offer a new way to target a protein that helps breast cancer cells survive and has long…",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-30T23:13:23.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/scientists-discover-a-natural-compound-that-destroys-cancers-survival-switch/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "A naturally occurring compound found in the medicinal plant Centipeda minima could offer a new way to target a protein that helps breast cancer cells survive and has long resisted conventional drug development.",
+        "Researchers from Hubei University of Medicine discovered that Brevilin A (BrA) exploits the cell’s own protein disposal machinery to disrupt cancer cell metabolism and suppress tumor growth. Their findings were published in the Chinese Journal of Natural Medicines .",
+        "Krüppel-like factor 5 (KLF5) is a protein involved in cancer cell proliferation, mitochondrial function, and metastasis. Its irregular molecular structure, however, makes it particularly difficult to target with conventional drugs.",
+        "BrA acts as a “molecular glue,” increasing the binding affinity between KLF5 and an enzyme called WWP2 nearly 70-fold. The enzyme marks KLF5 for destruction through the cell’s natural protein degradation machinery.",
+        "The destruction of KLF5 impaired mitochondrial respiration, reduced cellular energy production, and triggered oxidative stress. It also disrupted the endoplasmic reticulum, a cellular structure responsible for protein synthesis and processing.",
+        "“BrA significantly inhibited BC cell proliferation and induced severe mitochondrial dysfunction and endoplasmic reticulum (ER) stress,” the researchers explain.",
+        "Restoring KLF5 levels reversed these disruptions, confirming the protein’s central role in the compound’s anticancer activity.",
+        "BrA suppressed tumor growth in zebrafish and mice implanted with human breast cancer cells. In mice, its effectiveness under the experimental conditions was comparable to that of cisplatin, a widely used chemotherapy drug.",
+        "No significant toxicity was observed at the tested effective doses, although higher doses caused liver and cardiovascular damage in zebrafish.",
+        "The findings suggest that natural compounds could provide an alternative strategy for targeting cancer-associated proteins that have resisted conventional drug development. Further research is needed to establish BrA’s long-term safety and effectiveness in humans.",
+        "Funding: National Natural Science Foundation of China, Hubei Provincial Natural Science Foundation, Scientific Research Plan of Department of Education of Hubei Province, National Training Program of Innovation and Entrepreneurship for Undergraduates",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "EVERYONE NEEDS SALVATION HERE ARE THE WORDS OF SALVATION PLEASE FORGIVE ME JESUS IM A SINNER COME INTO MY HEART AND SAVE ME FROM MY SIN I NO THAT YOU ARE THE SAVIOR AND I NO THAT YOU DIED FOR ME ON CALVARY AND I NO THAT GOD RAISE YOU FROM THE DEAD AND YOU ARE ALIVE AND I THANKYOU FOR YOUR SALVATION IN JESUS HOLY NAME AMEN AND ITS IMPORTANT TO ALWAYS ASK FOR FORGIVENESS EVERY NIGHT AND HOPE SOMEONE GETS SAVED ITS IMPORTANT",
+        "Based on the core axioms of the Fluidized Absolute Space Theory (FAST) and the Topological Vortex Theory (TVT)—namely, “structure determines existence, and all observables are the interactions of topological vortices and their fractal structures in an ideal fluid”—we conduct a topological sequence evolution analysis of this report on the targeted degradation of the KLF5 protein by Brevilin A (BrA), an extract from the medicinal plantCentipeda minima."
+      ],
+      "external": true,
+      "order": 16
+    },
+    {
+      "id": "nasa-2026-nasa-engineering-safety-center-honor-awards",
+      "title": "2026 NASA Engineering & Safety Center Honor Awards",
+      "dek": "In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making.",
+      "category": "科技",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-30T20:20:27.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making.",
+        "In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology.",
+        "In recognition of outstanding leadership, innovation, and collaboration that advanced NESC capabilities, strengthened mission support, and accelerated critical technical progress.",
+        "In recognition of exemplary technical leadership of the Exploration Systems Modeling and Simulation Assessment in support of the Artemis Program.",
+        "In recognition of outstanding innovation in orbital decay analysis and development of tools that reduce uncertainty in reentry predictions.",
+        "In recognition of engineering excellence for modeling and evaluation of docking loads associated with Human Landing System low-g propellant motion.",
+        "In recognition of outstanding engineering rigor contributing to Commercial Crew’s VRIO Anomaly and vital support to the Science Mission Directorate SwiftLY Link Spacecraft.",
+        "In recognition of engineering excellence on the Exploration Systems Independent Modeling and Simulation Assessment, advancing multibody ascent, liftoff clearance, and peer training.",
+        "In recognition of advancing mission assessment efficiency, data-driven decision-making, disposal planning, and agency priorities through exceptional technical excellence.",
+        "In recognition of exceptional technical rigor in spacesuit abrasion and cut resistance testing; and successfully integrating NASA standards into ASTM specification.",
+        "In recognition of engineering rigor in rapid model development and novel fluid property analysis that mitigated a critical safety risk through expedited analytical iteration.",
+        "In recognition of engineering excellence and innovation in developing advanced orbital decay analysis tools that enhance NASA’s mission planning and disposal strategy evaluation.",
+        "In recognition of engineering excellence into understanding thermal protection system material behavior in support of Artemis-I and Crew Dragon anomaly investigations.",
+        "In recognition of engineering excellence in advancing NASA contamination‑control and thermal‑chemistry testing, ensuring high‑quality data for mission success."
+      ],
+      "external": true,
+      "order": 17
+    },
+    {
+      "id": "nasa-news-2026-nasa-engineering-safety-center-honor-awards",
+      "title": "2026 NASA Engineering & Safety Center Honor Awards",
+      "dek": "In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making.",
+      "category": "科技",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-30T20:20:27.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making.",
+        "In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology.",
+        "In recognition of outstanding leadership, innovation, and collaboration that advanced NESC capabilities, strengthened mission support, and accelerated critical technical progress.",
+        "In recognition of exemplary technical leadership of the Exploration Systems Modeling and Simulation Assessment in support of the Artemis Program.",
+        "In recognition of outstanding innovation in orbital decay analysis and development of tools that reduce uncertainty in reentry predictions.",
+        "In recognition of engineering excellence for modeling and evaluation of docking loads associated with Human Landing System low-g propellant motion.",
+        "In recognition of outstanding engineering rigor contributing to Commercial Crew’s VRIO Anomaly and vital support to the Science Mission Directorate SwiftLY Link Spacecraft.",
+        "In recognition of engineering excellence on the Exploration Systems Independent Modeling and Simulation Assessment, advancing multibody ascent, liftoff clearance, and peer training.",
+        "In recognition of advancing mission assessment efficiency, data-driven decision-making, disposal planning, and agency priorities through exceptional technical excellence.",
+        "In recognition of exceptional technical rigor in spacesuit abrasion and cut resistance testing; and successfully integrating NASA standards into ASTM specification.",
+        "In recognition of engineering rigor in rapid model development and novel fluid property analysis that mitigated a critical safety risk through expedited analytical iteration.",
+        "In recognition of engineering excellence and innovation in developing advanced orbital decay analysis tools that enhance NASA’s mission planning and disposal strategy evaluation.",
+        "In recognition of engineering excellence into understanding thermal protection system material behavior in support of Artemis-I and Crew Dragon anomaly investigations.",
+        "In recognition of engineering excellence in advancing NASA contamination‑control and thermal‑chemistry testing, ensuring high‑quality data for mission success."
+      ],
+      "external": true,
+      "order": 18
+    },
+    {
+      "id": "nasa-nasas-artemis-iii-short-stack-tanking-test-countdown-expla",
+      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+      "dek": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of…",
+      "category": "科学",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-30T19:21:39.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting teams across the country will conduct a tanking test no earlier than Wednesday, Jan. 6 of the SLS (Space Launch System) rocket in its short stack configuration. The SLS short stack is comprised of the core stage and twin solid rocket boosters without the spacer and Orion spacecraft.",
+        "Artemis III will require teams to coordinate the launches of three large, complex rockets. The multi-launch approach will continue with future lunar missions, and executing those campaigns will require NASA and its partners to launch reliably while maintaining highly proficient teams. The short stack tanking test provides an early opportunity to check out the SLS rocket and ground systems and sharpen the procedures teams will use during launch operations.",
+        "NASA rolled the SLS short stack on Dec. 28, from Kennedy’s Vehicle Assembly Building to Launch Pad 39B. At the pad, teams will load the core stage with super-cold liquid hydrogen and liquid oxygen to evaluate the new quick disconnect interfaces that NASA teams manufactured and demonstrate updated propellant loading procedures developed for the short stack configuration.",
+        "The tanking test will include practicing terminal count, which is the final ten minutes of the countdown, bringing the core stage tanks to flight pressure and putting the redesigned quick disconnect interfaces through pressures and loads representative of a launch attempt. Engineers will measure leakage at the interfaces to verify it remains within allowable limits as the countdown continues to T-30 seconds, or the final 30 seconds before an actual launch would occur. At that point, the ground launch sequencer transitions to the automated launch sequencer, demonstrating the automated transition and putting the rocket and ground systems in a safe configuration.",
+        "Following cutoff after T-30 seconds, teams recycle the clock to T-10 minutes to complete additional test objectives, including a quick disconnect pressurization test of the ground support cryogenic lines to evaluate a method for preventing contamination from entering. Teams also plan to gather data on the quick disconnects and propellant loading rates of the new interfaces, providing an opportunity to evaluate the performance of their redesign under operational conditions before they are used in future launch operations. Additionally, teams will practice some contingency operations, including scenarios that might require going to secondary or redundant systems.",
+        "The countdown contains “L Minus” and “T Minus” times. “L minus” indicates how far the team is from liftoff in hours and minutes. “T minus” time is a sequence of events that are built into the launch countdown. Pauses in the countdown, or “holds,” are built into the countdown to allow the launch team to target a precise launch window, and to provide a cushion of time for certain tasks and procedures without impacting the overall schedule. During planned holds in the countdown process, the countdown clock is intentionally stopped and the T- time also stops. The L- time, however, continues to advance.",
+        "Below are some of the key events that take place at each milestone after the countdown begins.",
+        "Inside the terminal countdown, teams have a few options to hold the count if needed.",
+        "For the short stack tanking test, the countdown stops short of ignition and liftoff, but the work leading up to that point closely mirrors a launch attempt. The data gathered will help teams evaluate the rocket and ground systems under launch-like conditions, while the practice will help keep teams proficient as they prepare for the complex Artemis III launch campaign."
+      ],
+      "external": true,
+      "order": 19
+    },
+    {
+      "id": "nasa-news-nasas-artemis-iii-short-stack-tanking-test-countdown-expla",
+      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+      "dek": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of…",
+      "category": "科学",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-30T19:21:39.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting teams across the country will conduct a tanking test no earlier than Wednesday, Jan. 6 of the SLS (Space Launch System) rocket in its short stack configuration. The SLS short stack is comprised of the core stage and twin solid rocket boosters without the spacer and Orion spacecraft.",
+        "Artemis III will require teams to coordinate the launches of three large, complex rockets. The multi-launch approach will continue with future lunar missions, and executing those campaigns will require NASA and its partners to launch reliably while maintaining highly proficient teams. The short stack tanking test provides an early opportunity to check out the SLS rocket and ground systems and sharpen the procedures teams will use during launch operations.",
+        "NASA rolled the SLS short stack on Dec. 28, from Kennedy’s Vehicle Assembly Building to Launch Pad 39B. At the pad, teams will load the core stage with super-cold liquid hydrogen and liquid oxygen to evaluate the new quick disconnect interfaces that NASA teams manufactured and demonstrate updated propellant loading procedures developed for the short stack configuration.",
+        "The tanking test will include practicing terminal count, which is the final ten minutes of the countdown, bringing the core stage tanks to flight pressure and putting the redesigned quick disconnect interfaces through pressures and loads representative of a launch attempt. Engineers will measure leakage at the interfaces to verify it remains within allowable limits as the countdown continues to T-30 seconds, or the final 30 seconds before an actual launch would occur. At that point, the ground launch sequencer transitions to the automated launch sequencer, demonstrating the automated transition and putting the rocket and ground systems in a safe configuration.",
+        "Following cutoff after T-30 seconds, teams recycle the clock to T-10 minutes to complete additional test objectives, including a quick disconnect pressurization test of the ground support cryogenic lines to evaluate a method for preventing contamination from entering. Teams also plan to gather data on the quick disconnects and propellant loading rates of the new interfaces, providing an opportunity to evaluate the performance of their redesign under operational conditions before they are used in future launch operations. Additionally, teams will practice some contingency operations, including scenarios that might require going to secondary or redundant systems.",
+        "The countdown contains “L Minus” and “T Minus” times. “L minus” indicates how far the team is from liftoff in hours and minutes. “T minus” time is a sequence of events that are built into the launch countdown. Pauses in the countdown, or “holds,” are built into the countdown to allow the launch team to target a precise launch window, and to provide a cushion of time for certain tasks and procedures without impacting the overall schedule. During planned holds in the countdown process, the countdown clock is intentionally stopped and the T- time also stops. The L- time, however, continues to advance.",
+        "Below are some of the key events that take place at each milestone after the countdown begins.",
+        "Inside the terminal countdown, teams have a few options to hold the count if needed.",
+        "For the short stack tanking test, the countdown stops short of ignition and liftoff, but the work leading up to that point closely mirrors a launch attempt. The data gathered will help teams evaluate the rocket and ground systems under launch-like conditions, while the practice will help keep teams proficient as they prepare for the complex Artemis III launch campaign."
+      ],
+      "external": true,
+      "order": 20
+    },
+    {
+      "id": "conversation-the-constitutions-framers-all-agreed-on-one-thing-a-presid",
+      "title": "The Constitution’s framers all agreed on one thing: A president shouldn’t have the power to start a war",
+      "dek": "President Donald Trump has again ordered the U. S. military to attack another country without first obtaining congressional authorization.",
+      "category": "文化",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-30T16:37:15.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/the-constitutions-framers-all-agreed-on-one-thing-a-president-shouldnt-have-the-power-to-start-a-war-299678"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "President Donald Trump has again ordered the U. S. military to attack another country without first obtaining congressional authorization.",
+        "This time the target was Cuba, which Trump described as a “ direct threat ” to the United States.",
+        "The decision has reignited a familiar controversy over the limits of presidential power . It is a controversy that would have puzzled the men who invented the American presidency.",
+        "The delegates who gathered in Philadelphia in the summer of 1787 to draft the Constitution disagreed about almost everything. But on one question they were remarkably of one mind: No single individual should have the power to take the country to war. By the framers’ standards, Trump effectively declared war when he ordered the strike on Cuba.",
+        "There was one conspicuous dissenter among the delegates debating the war power. On Aug. 17, Pierce Butler of South Carolina suggested entrusting that power to the president, who, in Butler’s estimation , would possess “all the requisite qualities, and will not make war but when the Nation will support it.”",
+        "Elbridge Gerry of Massachusetts could scarcely believe his ears . He “never expected to hear in a republic a motion to empower the Executive alone to declare war.” Nobody seconded Butler’s proposal.",
+        "As a historian of the American founding and the presidency , I find something particularly revealing about this exchange. Presiding over the constitutional convention was George Washington, America’s most celebrated military commander and the man widely expected to become its first president.",
+        "If ever there was an occasion to entrust the power of war and peace to a single individual, this was it.",
+        "The question had troubled the delegates from the outset.",
+        "On May 29, 1787, Virginia Governor Edmund Randolph introduced a plan for a new Constitution . According to this plan, the executive would inherit certain powers exercised by Congress under the Articles of Confederation , which was the first U. S. Constitution.",
+        "If these included the power to decide between peace and war, Charles Pinckney of South Carolina promptly warned, Americans risked creating “ a monarchy, of the worst kind, to wit an elective one .”",
+        "Americans had recently fought a long and costly war to rid themselves of a king, George III. Were they now going to the trouble of electing one?",
+        "Even James Wilson of Pennsylvania , a vigorous advocate of a strong presidency, considered the British monarch’s prerogatives a poor guide to presidential authority. Decisions about war and peace, he believed, belonged to the legislature.",
+        "By Aug. 6, 1787, a draft constitution empowered the national legislature “ To make war .” But what if a foreign army landed on American shores while Congress was in recess? An invading army could hardly be expected to wait for Congress to assemble.",
+        "Eleven days later, Madison and Gerry proposed replacing “make” with “declare ,” leaving the president free to repel sudden attacks.",
+        "Speed was essential when the country came under attack. When Americans themselves contemplated attacking another country, however, delay was a virtue. Virginia’s George Mason , for one, favored “ clogging rather than facilitating war .”",
+        "Article I, Section 8 of the Constitution ultimately stipulated, “The Congress shall have Power … To declare War, grant Letters of Marque and Reprisal.” These letters authorized private shipowners to capture enemy vessels and their cargoes.",
+        "Much has since been made of that change of verb from “make” to “declare.” Some constitutional scholars have argued that the founders meant to leave the president free to make war, reserving to Congress the formal business of declaring it.",
+        "But that interpretation would have outraged many of the Americans who were being asked to ratify the Constitution.",
+        "“ This system will not hurry us into war ,” Wilson assured his fellow Pennsylvanians.",
+        "Article II of the Constitution does, of course, make the president “ Commander in Chief of the Army and Navy of the United States .” But the founders were thoroughly familiar with the title and its limitations.",
+        "Dating back to English military practice in the 1630s , the title had long been borne by colonial governors, who commanded provincial forces while assemblies controlled the purse strings.",
+        "Independence did little to alter this understanding. South Carolina’s Constitution of 1776 expressly prohibited its “president and commander-in-chief” from making war or peace without legislative consent.",
+        "Washington himself had spent eight years learning what it meant to be a commander in chief. His June 1775 commission instructed him “punctually to observe and follow such orders and directions” as Congress might give him."
+      ],
+      "external": true,
+      "order": 21
+    },
+    {
+      "id": "conversation-im-a-weight-loss-doctor-and-here-are-5-myths-i-wish-my-pat",
+      "title": "I’m a weight loss doctor, and here are 5 myths I wish my patients would ignore – and 1 thing I always recommend",
+      "dek": "’Tis the season for New Year’s resolutions – especially resolutions about losing weight.",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T14:16:02.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/im-a-weight-loss-doctor-and-here-are-5-myths-i-wish-my-patients-would-ignore-and-1-thing-i-always-recommend-298449"
+      },
+      "cover": "books",
+      "accent": "blue",
+      "paragraphs": [
+        "’Tis the season for New Year’s resolutions – especially resolutions about losing weight.",
+        "As an obesity medicine physician for more than 20 years, I have heard just about every weight loss recommendation imaginable. With the growing popularity of GLP-1 medications , weight loss trends and opinions seem more prevalent than ever.",
+        "But in reality, everyone is different, and no single diet, eating schedule or approach works for everyone. Successful weight management requires an individualized approach , not blind adherence to the latest fad.",
+        "Here are some of the most common weight loss recommendations I challenge in my practice.",
+        "Whenever someone tells me that they are juicing or drinking smoothies to lose weight, I get a little worked up. My first response: “If you want to gain weight, drink your calories.”",
+        "Why? Liquid calories often provide less satiety than solid foods . Whole foods generally require more chewing and take longer to consume and for the body to absorb. Blending or juicing fruits and vegetables can also change their nutritional properties, particularly when juicing removes much of the fiber. As a result, people may consume substantial calories without feeling as satisfied as they would after eating the same ingredients whole.",
+        "When I ask patients what they put into their smoothies, they often list nearly everything in their refrigerator: multiple fruits, vegetables, fruit juices and protein powders .",
+        "I then ask a simple question: If you had to sit down and physically eat every one of those ingredients instead of blending them into a drink, could you finish them all? Inevitably, they respond, “No way!”",
+        "Don’t get me wrong. Liquid nutrition plays an important role in certain weight management situations. For example, protein shakes can help patients after bariatric surgery who cannot physically tolerate enough solid protein to meet their nutritional needs to support healing.",
+        "A thoughtfully planned protein shake can be useful, but the key is to pay attention to total calories, protein, fiber and how well your food choices satisfy your hunger.",
+        "This is a widespread claim, but I don’t buy it. Many of my patients simply don’t feel hungry when they wake up. Should I force them to eat when they have no appetite? Absolutely not. Doing so would contradict one of the principles I consider most important in weight management: mindful eating .",
+        "People often recommend breakfast to control hunger throughout the day. However, research does not support this. A systematic review of randomized controlled trials , the gold standard for research, found no evidence that eating breakfast improves weight loss in adults. In fact, some studies found that people assigned to eat breakfast consumed more calories throughout the day.",
+        "I encourage patients to plan their meals around their individual hunger patterns, schedules and preferences. They should eat when they feel hungry, have time to enjoy their food, and can make thoughtful choices.",
+        "For example, scarfing down breakfast while rushing to work does not promote mindful eating. On the other hand, if a person enjoys relaxing in the evening and preparing a larger dinner, I encourage them to plan accordingly. They can eat less earlier in the day to accommodate the meal they enjoy most.",
+        "However, I also remind them not to use an entire day of restriction as an excuse to overeat at dinner. Plan for the larger meal, but don’t turn it into an uncontrolled binge.",
+        "Eating several small meals throughout the day does not help everyone lose weight.",
+        "Many of my patients struggle with emotional eating . For them, food represents much more than hunger or nutrition – it connects with emotions, stress, comfort and reward.",
+        "Recommending that these patients eat repeatedly throughout the day may expose them to food-related triggers more frequently. For some, this approach can make managing eating behaviors even more difficult.",
+        "Instead of prescribing a specific number of meals, I help patients identify an eating pattern that supports their hunger cues, lifestyle and relationship with food. Research suggests that increasing eating frequency does not automatically reduce energy intake or produce better weight outcomes.",
+        "If had a dollar for every time a patient told me, “I ate a salad today, so I was good,” my retirement in the Caribbean would be secured.",
+        "People often associate salads with healthy, low-calorie eating. However, a restaurant salad can contain hundreds or even more than a thousand calories, depending on its ingredients, toppings, dressings, cheeses, nuts and portion sizes.",
+        "It’s easy to assume that a salad contains almost no calories because it consists primarily of lettuce. People then feel justified in eating more throughout the remainder of the day because they believe they made such a healthy choice.",
+        "On the other hand, when someone eats a steak, that person may feel as though they have indulged or abandoned their diet. But a thoughtfully selected portion of lean steak may provide more protein and satiety, and fewer calories , than a restaurant salad.",
+        "The same principle applies to other foods that people automatically label as healthy or unhealthy . A bagel or muffin may seem like a better choice than a doughnut. However, a plain doughnut may contain fewer calories than certain oversized muffins or bagels."
+      ],
+      "external": true,
+      "order": 22
+    },
+    {
+      "id": "conversation-are-you-cheering-them-on-or-driving-them-crazy-how-to-supp",
+      "title": "Are you cheering them on or driving them crazy? How to support someone’s goals without becoming the person they avoid",
+      "dek": "Your partner said they wanted to spend less time on their phone. They did not realize they were appointing you to remark on every time they picked it up.",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T14:15:27.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/are-you-cheering-them-on-or-driving-them-crazy-how-to-support-someones-goals-without-becoming-the-person-they-avoid-297476"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "Your partner said they wanted to spend less time on their phone. They did not realize they were appointing you to remark on every time they picked it up.",
+        "Hearing “Weren’t you going to stop scrolling before bed?” – even if you keep an accusatory tone from your voice – is not very relaxing at the end of the day and may not be helpful anyway.",
+        "Around the new year, people often share plans to move more, sleep better or finally make that change they’ve been talking about. You remember their goals. You want to encourage them. But somewhere between “I’m here for you” and “Did you do it today?” your support can start to sound like supervision.",
+        "I teach business communication at Carnegie Mellon University, where I ask people to consider what their audience needs to hear and how their message will land. Those questions matter just as much in the living room as they do in the conference room.",
+        "How do you stay involved without becoming a nag your loved one wishes would just leave them alone?",
+        "Someone who mentions wanting better sleep might be sharing frustration, celebrating a decision, or asking for help. Each possibility invites a very different kind of response.",
+        "You don’t necessarily have to wait for someone to ask for advice, but research suggests that unsolicited advice can backfire when someone isn’t open to receiving it. The trick is figuring out what they want from the conversation before offering your two cents.",
+        "Before crafting a message, my students consider the recipient’s needs; at home, familiarity can make that step surprisingly easy to skip.",
+        "Consider a reminder like “You really need to put that phone away.” Research finds that this kind of controlling language can shift someone’s attention from considering your suggestion to defending their right to decide for themselves.",
+        "Your reminder may be about bedtime. What they hear may be about who’s in charge. In one study, people who felt health recommendations threatened their freedom reported more resistance and less willingness to follow them. Those who saw the advice as respectful and workable reported greater willingness to act.",
+        "Knowing they’re trying to scroll less does not establish that every phone sighting calls for comment. Try asking: “Would you like me to check in about that, or would you rather bring it up?” And if check-ins are welcome, agree on when and how. A stated goal is not a standing invitation for commentary.",
+        "Get curious before you get helpful. My husband and I sometimes ask each other, “Do you want me to listen, or do you want me to give you feedback?” It saves a lot of guessing and miscommunication.",
+        "A friend looking for a job might appreciate cover-letter feedback. They might also already have 24 tabs open on their browser and absolutely no desire to receive another job listing.",
+        "A meta-analysis of advice research suggests that people respond more favorably when they see advice as useful and respectfully delivered. Believing a suggestion will help also matters beyond the initial conversation. A study that followed advice recipients over several weeks found that those beliefs were linked to whether people followed through.",
+        "In my business presentation courses, “Be more confident” is the kind of feedback I encourage students to make more actionable. “Try pausing for a moment after your main point” gives a speaker something specific to practice.",
+        "At home, “You need to take better care of yourself” leaves plenty to figure out. “Would you like company on a walk?” offers a specific choice.",
+        "If you are the one receiving unwanted reminders, you can name their effect and request a change.",
+        "Try this: “I know you’re trying to help. When you comment every time I pick up my phone, though, I feel watched. Could we check in once a week instead?” Or this: “I appreciate that you care. I’ll let you know when I want help.”",
+        "In my MBA classroom, students learn to give specific, useful feedback and respect a classmate’s choice about whether and how to use it. That lesson applies at home, too: Offering advice gives someone an option, not an obligation.",
+        "People should be able to decline check-ins altogether. Perhaps unsurprisingly, studies comparing invited, unrequested or explicitly declined advice found that people responded less favorably when advice was given after they’d said they didn’t want any. Asking whether someone wants advice only works if you’re willing to hear “no.”",
+        "If someone asks you to ease up, try “Thanks for telling me” instead of a defensive “I’m just trying to help.” Then follow through: Check in less often, wait for them to bring it up, or stop sending suggestions, depending on what they requested.",
+        "Suppose your partner stayed up late scrolling again. Before reminding them of their goal, leave space to hear what happened.",
+        "“How’s your plan to get more sleep going? Want to talk about it?”",
+        "Maybe late evening feels like the only time that belongs to them. Maybe the plan needs adjusting. Chances are they don’t need your reminder in order to realize that the goal was slipping."
+      ],
+      "external": true,
+      "order": 23
+    },
+    {
+      "id": "nasa-counting-down-to-2027-two",
+      "title": "Counting Down to 2027: Two",
+      "dek": "Dark and light sediments swirl around in the center of Lake Skadar (also known as Lake Shkodra), the largest lake on the Balkan Peninsula . ",
+      "category": "环境",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/"
+      },
+      "cover": "wave",
+      "accent": "blue",
+      "paragraphs": [
+        "Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images and astronaut photographs of natural phenomena that happen to be shaped like numbers. The image above was cropped from a scene first published on May 31, 2020 . The original content is reposted below. For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat .",
+        "Dark and light sediments swirl around in the center of Lake Skadar (also known as Lake Shkodra), the largest lake on the Balkan Peninsula . This pattern captured the attention of an astronaut onboard the International Space Station (ISS).",
+        "Lake Skadar is a karst lake that straddles the border of Montenegro and Albania. It is an example of a cryptodepression , where parts of the lakebed extend below sea level. The curved, spine-like ridges running parallel with the southern shore are part of the Dinaric Alps , which are comprised mostly of easily erodible rocks such as limestone, dolomite, and other carbonates.",
+        "The swirling plume in the center of the lake is likely the mixing of sediment that has been transported downstream from higher elevations via snow-melt water and other mountain runoff. A major source of this sediment inflow comes from the Moraca River; its wide delta occupies much of the Montenegro shoreline. Smaller river deltas along the northern edges of the lake also contribute sediment. The Drin River and the Bojana River converge just south of the ancient lake-front city of Shkodër, which lies on the small delta of the Kir River. The lake and these rivers all ultimately drain into the Adriatic Sea.",
+        "As with many large freshwater lakes near cities, many of the native plants and animals in Lake Skadar became endangered due to human activity. Montenegro has since made the western portion of the lake a national park, and Albania declared its section as a nature reserve. Both efforts were made to protect many species of birds, microorganisms, and aquatic life, including eels, snails, and endemic fish species.",
+        "Astronaut photograph ISS062-E-40353 was acquired on February 21, 2020, with a Nikon D5 digital camera using a 400 millimeter lens and is provided by the ISS Crew Earth Observations Facility and the Earth Science and Remote Sensing Unit, Johnson Space Center. The image was taken by a member of the Expedition 62 crew. The image has been cropped and enhanced to improve contrast, and lens artifacts have been removed. The International Space Station Program supports the laboratory as part of the ISS National Lab to help astronauts take pictures of Earth that will be of the greatest value to scientists and the public, and to make those images freely available on the Internet.",
+        "Additional images taken by astronauts and cosmonauts can be viewed at the NASA/JSC Gateway to Astronaut Photography of Earth . Caption by Sara Schmidt, GeoControl Systems, JETS Contract at NASA-JSC."
+      ],
+      "external": true,
+      "order": 24
+    },
+    {
+      "id": "nasa-news-counting-down-to-2027-two",
+      "title": "Counting Down to 2027: Two",
+      "dek": "Dark and light sediments swirl around in the center of Lake Skadar (also known as Lake Shkodra), the largest lake on the Balkan Peninsula . ",
+      "category": "环境",
+      "tags": [
+        "NASA News"
+      ],
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T05:00:00.000Z",
+      "source": {
+        "name": "NASA News",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/"
+      },
+      "cover": "wave",
+      "accent": "blue",
+      "paragraphs": [
+        "Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images and astronaut photographs of natural phenomena that happen to be shaped like numbers. The image above was cropped from a scene first published on May 31, 2020 . The original content is reposted below. For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat .",
+        "Dark and light sediments swirl around in the center of Lake Skadar (also known as Lake Shkodra), the largest lake on the Balkan Peninsula . This pattern captured the attention of an astronaut onboard the International Space Station (ISS).",
+        "Lake Skadar is a karst lake that straddles the border of Montenegro and Albania. It is an example of a cryptodepression , where parts of the lakebed extend below sea level. The curved, spine-like ridges running parallel with the southern shore are part of the Dinaric Alps , which are comprised mostly of easily erodible rocks such as limestone, dolomite, and other carbonates.",
+        "The swirling plume in the center of the lake is likely the mixing of sediment that has been transported downstream from higher elevations via snow-melt water and other mountain runoff. A major source of this sediment inflow comes from the Moraca River; its wide delta occupies much of the Montenegro shoreline. Smaller river deltas along the northern edges of the lake also contribute sediment. The Drin River and the Bojana River converge just south of the ancient lake-front city of Shkodër, which lies on the small delta of the Kir River. The lake and these rivers all ultimately drain into the Adriatic Sea.",
+        "As with many large freshwater lakes near cities, many of the native plants and animals in Lake Skadar became endangered due to human activity. Montenegro has since made the western portion of the lake a national park, and Albania declared its section as a nature reserve. Both efforts were made to protect many species of birds, microorganisms, and aquatic life, including eels, snails, and endemic fish species.",
+        "Astronaut photograph ISS062-E-40353 was acquired on February 21, 2020, with a Nikon D5 digital camera using a 400 millimeter lens and is provided by the ISS Crew Earth Observations Facility and the Earth Science and Remote Sensing Unit, Johnson Space Center. The image was taken by a member of the Expedition 62 crew. The image has been cropped and enhanced to improve contrast, and lens artifacts have been removed. The International Space Station Program supports the laboratory as part of the ISS National Lab to help astronauts take pictures of Earth that will be of the greatest value to scientists and the public, and to make those images freely available on the Internet.",
+        "Additional images taken by astronauts and cosmonauts can be viewed at the NASA/JSC Gateway to Astronaut Photography of Earth . Caption by Sara Schmidt, GeoControl Systems, JETS Contract at NASA-JSC."
+      ],
+      "external": true,
+      "order": 25
+    },
+    {
+      "id": "conversation-cuba-strikes-underline-a-trump-return-to-quasi-feudal-impe",
+      "title": "Cuba strikes underline a Trump return to quasi-feudal imperialism in Latin America",
+      "dek": "U. S. precision airstrikes on Cuba came as a surprise to almost no one.",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-28T23:34:29.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/cuba-strikes-underline-a-trump-return-to-quasi-feudal-imperialism-in-latin-america-299657"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "U. S. precision airstrikes on Cuba came as a surprise to almost no one.",
+        "After all, the Trump administration had hinted for weeks at the possibility of military action against the Caribbean island. The U. S. military reportedly even warned the government in Havana ahead of time of its intention to attack an alleged drone and missile factory in Havana’s port in the early hours of Dec. 28, 2026.",
+        "The meaning of the attack, however, is more mysterious.",
+        "Washington’s justification for the offensive was overwhelmingly about national security. That’s hardly a shock – U. S. policymakers used similar reasoning to justify American intervention against Cuba ever since the the Cuban Revolution in 1959 .",
+        "Under the Trump administration, this policy has been framed under a broader aggressive hemispheric policy blueprint known as the Trump Corollary to the Monroe Doctrine – the 19th-century U. S. policy that aimed to keep foreign powers out of the Western Hemisphere.",
+        "But as a longtime expert on U. S. intervention in Latin America , I don’t think the current Trump regional policy is a simple reboot of that earlier interventionist policy, which President Teddy Roosevelt revamped and expanded in his own 1904 “Corollary .”",
+        "Rather, the best way to understand the Trump variant is by turning back the clock a few more centuries, to the apparently long-gone era of mercantilism – the quasi-feudal economic system based on exclusive imperial control of colonial riches.",
+        "In a news conference at Mar-a-Lago hours after the strikes, President Donald Trump and his most senior foreign policy aides repeatedly focused on the purported threat to U. S. national security that Cuba’s drones and missiles posed. Trump spoke of endangered “shipping lanes.” Secretary of State and National Security Adviser Marco Rubio, a longtime Cuba hawk, cited the danger posed by “the existence of sophisticated” weapons within 90 miles (145 kilometers) of the country.",
+        "U. S. policymakers have long cited Cuba’s distance to the U. S. as prima-facie evidence that the island either threatened — or needed to be absorbed by — its more powerful neighbor. In 1823, Secretary of State John Quincy Adams compared Cuba to a ripe apple about to “ gravitate ” into the U. S. orbit. Thomas Jefferson joined Adams in fearing that, if Spain lost Cuba, the island would attract the more powerful British.",
+        "In 1898, when the USS Maine exploded in Havana harbor – just feet from where today’s strikes occurred – many in the U. S. blamed Spain and called for securing Cuba against any other “attack” — though there has never been proof that Spain caused the explosion.",
+        "But the greatest fear among U. S. policymakers came after 1959, when the Fidel Castro-led revolution fed the U. S. narrative that American interests and allies were at risk not only in Cuba but also everywhere else in Latin America. The height of this proximity fear occurred during the Cuban missile crisis in 1962, when the placement of Soviet nuclear weapons in Cuba led to the very real threat of nuclear war.",
+        "Whatever threat drones or missiles might pose to the U. S. now is much more doubtful , however. On this, Trump and his aides were vague. They offered no real evidence and relied on conjecture to paint a picture of Cuban aggressive intentions.",
+        "No one at the news conference brought up the Pentagon’s 1998 study that concluded that Cuba had been reduced to posing only a “ negligible ” threat to the U. S. In the years since, a dire economy and the removal of powerful allies – first with the fall of the Soviet Union and then with the ousting last year of Venezuelan leader Nicolás Maduro – have stripped Havana of the means and money needed to sufficiently modernize its military . Even the 2026 U. S. Intelligence Community assessment of threats mentions Cuba only twice — as potentially sending migrants and having ties to Russia.",
+        "Chairman of the Joint Chiefs of Staff Dan Caine stated in the press briefing that the U. S. strikes were to deter “further aggression.” Yet the Cuban military has never launched an attack against U. S. forces anywhere in the world.",
+        "So if a Cuban attack is not the real reason for the Dec. 28 strikes, what is?",
+        "One could argue that the bombing of Cuba could instead be concerned with removing other foreign threats from Cuba and the region, as was a concern of the original Monroe Doctrine. Yet the administration has little evidence of what such a threat might be. Democracy promotion could be another goal, yet only Rubio spoke briefly in such terms at the Dec. 28 briefing.",
+        "The more fundamental reason seems to have been expressed by Trump himself. “The bottom line is,” Trump said, “[Cubans] will do as we say.”",
+        "That fits well with his broader approach to the hemisphere, which is in its simplest form the desire for control, both political and economic. That is also the fundamental approach the administration took in its removal of Maduro from power in Venezuela almost a year before the Cuban bombing. Since then, the U. S. has sought to work with a pliant leadership in Caracas to achieve Washington’s goals – including the control of domestic resources like oil.",
+        "It matters not how this is achieved or that – to its many critics – the policy benefits only a few . Trump’s vision is not meant to unleash universal liberalizing forces such as free markets and democracy. It is, in a word, “ neo-mercantilist .” While some define neo-mercantilism as the return of protectionism within a global trade regime, Trump shows us that it has a military and imperial counterpart.",
+        "That vision assumes that the world should be dominated by a few global powers, with China in the East, Russia in Eurasia and the U. S. in Latin America. The National Security Strategy of 2025 stated the latter in calling for “ American pre-eminence in the Western Hemisphere .” Its “with-us-or-against-us” tone was unequivocal and nonideological. It gave lip service to neither international law nor others’ national sovereignty — both core values in inter-American diplomacy.",
+        "Almost certainly, Trump will not be happy with this limited bombing, because it does not produce the control and the neo-mercantilism that he seemingly thinks should characterize U. S. -Latin American relations.",
+        "It’s too early to say, but among the factors influencing the U. S. administration’s next steps will be how the Cuban government responds, the reaction from Trump’s base, including Cubans in Florida, and how the lure of economic gains – and access to Cuban resources, including cobalt – might convince the administration and the Cuban government to negotiate.",
+        "I think it is likely that Trump will aim for a result in between the “clean” operation in Venezuela and the messy ongoing one in Iran. That range is broad, and we should believe Trump when he shrugs and says, “We’ll see what happens.”",
+        "Such comments chime with a common criticism of Trump: that he tends not to think ahead. As such, Cuba – and all who care about it – could be in for a chaotic ride."
+      ],
+      "external": true,
+      "order": 26
+    },
+    {
+      "id": "conversation-is-cuba-a-threat-to-the-us-why-yesterdays-menace-is-not-to",
+      "title": "Is Cuba a threat to the US? Why yesterday’s menace is not today’s danger",
+      "dek": "Just six days prior to the U. S. military’s “ targeted strike ” against an alleged offensive Cuban drone and missile program, President Donald Trump told Politico that there…",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-28T21:12:17.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/is-cuba-a-threat-to-the-us-why-yesterdays-menace-is-not-todays-danger-299655"
+      },
+      "cover": "books",
+      "accent": "blue",
+      "paragraphs": [
+        "Just six days prior to the U. S. military’s “ targeted strike ” against an alleged offensive Cuban drone and missile program, President Donald Trump told Politico that there was no immediate situation requiring military action against Cuba.",
+        "So what changed in the six days? Does Cuba, 90 miles from the U. S. mainland, pose a threat to U. S. national security interests?",
+        "Nations such as Cuba can pose a variety of security threats, which can be broadly categorized as either symmetric or asymmetric. Symmetric threats involve an ability to confront an adversary directly through comparable military capabilities. Asymmetric threats involve the use of often unconventional methods, such as terrorism, to circumvent an adversary’s military strengths.",
+        "I am accustomed to assessing security threats, having spent nearly four years in the U. S. intelligence community , subsequently directing the State Department’s Office of Counterterrorism Finance and Designations for more than a decade, and now teaching intelligence and national security courses as a professor. Threat assessment requires distinguishing between a hostile government’s capabilities, its intentions and indications, and warnings of an impending attack.",
+        "I believe that the Cuban regime is a threat, but principally to the freedom and welfare of the Cuban people, not to the national security of the United States.",
+        "During the height of the Cold War – the decades-long rivalry between the United States and the Soviet Union characterized by a nuclear arms race, espionage and proxy wars rather than direct military conflict between the two superpowers – Cuba posed a genuine symmetric military threat to U. S. national security interests.",
+        "This didn’t mean Cuba could go toe to toe with the U. S. military, but its alliance with the Soviets made it a perfect proxy for Soviet strategic capabilities and military ambitions.",
+        "The most notable example was the 1962 Cuban missile crisis when the Cuban government hosted Soviet nuclear missiles, bringing the two superpowers to the brink of a direct conflict.",
+        "Even then, the nuclear weapons were Soviet, not an independent Cuban arsenal. Moscow also supplied Cuba with tanks, combat aircraft, air defenses and naval vessels, a conventional arsenal that made it a substantial military power.",
+        "As a result, Cuba was able to project power throughout the Western Hemisphere – famously deploying troops to far-flung places like Angola in the 1970s . The projection of military power was only part of Havana’s Cold War strategy; it also advanced its agenda indirectly through armed movements.",
+        "Cuba, for example, projected an asymmetric challenge to U. S. interests in the Western Hemisphere by supporting Marxist and leftist revolutionary movements, such as Nicaragua’s Sandinista National Liberation Front, which would go on to topple the U. S. -supported Somoza government in the late 1970s .",
+        "Cuba also engaged in terrorism, supporting groups like the Colombia-based M-19 , which resulted in Cuba’s initial listing as a “state sponsor” of terrorism by the State Department in the early 1980s.",
+        "These are just a few examples, of many, where Cuba did indeed pose a threat to peace and stability in the region.",
+        "With the collapse of the Soviet Union in 1991 , the old Cold War military alignment and geopolitical setting that enabled Cuba’s strategic role was gone.",
+        "Even the Trump administration’s March 2026 Annual Threat Assessment did not hint of an imminent Cuban military attack. Cuba is mentioned two times in the report – describing mainly the hardship for Cubans on the island, the migration risk that comes from the deplorable conditions there, and the fact that Russia has retained a regional security relationship with the Cuban government.",
+        "A few months after that report, Axios broke a story that Cuba had acquired more than 300 military drones. Yet the Trump administration has not publicly presented compelling evidence that Cuba was preparing to launch an imminent attack against the U. S. mainland.",
+        "Given the overwhelming military superiority of the United States, initiating such an attack would be an act of strategic folly, potentially precipitating the very outcome the Cuban regime fears most – its own demise.",
+        "In my assessment, it is far more plausible that Cuba sought to develop a drone capability to deter U. S. military intervention.",
+        "Cuban military planners have undoubtedly observed how both Ukraine and Iran have employed drones in conflicts against militarily superior adversaries. For Cuban leaders, the acquisition of drones may have been viewed as a relatively inexpensive means of discouraging U. S. military intervention. Ironically, that effort at deterrence may have had precisely the opposite effect – hastening intervention based on the U. S. claim of such a threat from Cuba.",
+        "I have argued in the past that Cuba is not a threat to U. S. national security interests. In 2025, for The Conversation , I explained how Cuba was removed from the U. S. State Sponsor of Terrorism List, an issue I worked on directly when I was at the State Department, but later was returned to the list by the Trump administration for solely political reasons.",
+        "It was clear more than a decade ago that Cuba was out of the terrorism business. Independent of Cuba’s delisting, intergovernmental bodies like the global money laundering and terrorist financing watchdog, the Financial Action Task Force, rated Cuba in 2024 as largely compliant with 39 out of 40 recommendations related to battling terrorist financing and money laundering.",
+        "So, if not the U. S. public, who does the Cuban government pose a threat to?",
+        "The government’s repression is concrete and well documented . In the summer of 2026, Human Rights Watch, a global advocacy organization, said there were still approximately 800 Cuban political prisoners detained for their involvement in the July 2021 anti-government demonstrations. And in December, Human Rights Watch documented an intensified crackdown on journalists.",
+        "The Cuban government’s authoritarianism and economic failures are undeniable. But neither necessarily makes Cuba a threat to U. S. national security."
+      ],
+      "external": true,
+      "order": 27
+    },
+    {
+      "id": "conversation-us-attack-on-cuba-follows-decades-of-hostility-and-months-",
+      "title": "US attack on Cuba follows decades of hostility — and months of escalation",
+      "dek": "The announcement on Dec. 28, 2026, of a U. S. military strike on a Cuban naval shipyard came after months of increasing belligerence by the U. ",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-28T18:35:37.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/us-attack-on-cuba-follows-decades-of-hostility-and-months-of-escalation-299653"
+      },
+      "cover": "books",
+      "accent": "blue",
+      "paragraphs": [
+        "The announcement on Dec. 28, 2026, of a U. S. military strike on a Cuban naval shipyard came after months of increasing belligerence by the U. S. against that country’s government and people.",
+        "Since January 2026, the U. S. has ended the flow of Venezuelan oil to Cuba and used economic and military pressure to prevent other nations from trading with the island. White House officials have also spoken openly of “ taking Cuba ,” with President Donald Trump saying “ I think I can do anything I want with it .”",
+        "As a historian of Latin America and U. S. foreign policy , I believe that what’s missing from most analysis of this situation is the history of U. S. aggression against Cuba – and how this military action echoes those of the past. This is essential context for understanding the Trump administration’s escalation into direct military action. It also shows that the effort to cast Cuba as a threat to the United States is an inversion of the truth.",
+        "In 1823, U. S. Secretary of State John Quincy Adams identified Cuba as “an object of transcendent importance to the political and commercial interests of our Union.”",
+        "The 1959 Cuban Revolution that overthrew U. S. -backed dictator Fulgencio Batista and replaced him with Fidel Castro directly challenged those interests by asserting political autonomy and expropriating private property.",
+        "State Department officials observed in 1960 that “the majority of Cubans support Castro” because of the government’s redistributive measures and its “real honesty, courtesy, and idealism.” One official warned “that if the Cuban revolution is successful other countries in Latin America and perhaps elsewhere will use it as a model and we should decide whether or not we wish to have the Cuban revolution succeed.”",
+        "President Dwight Eisenhower’s CIA director had as early as 1959 approved plans to overthrow the Castro government . U. S. policy thereafter included direct sponsorship and a safe haven for Cuban paramilitary groups.",
+        "The CIA-led Bay of Pigs invasion in April 1961 is only the most famous episode of U. S. intervention. The U. S. trained 1,400 Cuban exiles to invade Cuba, hoping to ignite a nationwide rebellion. Instead, Cubans rallied behind the government.",
+        "Though U. S. analysts often criticize that invasion because it failed , it was also a major crime under international law . Several hundred Cubans were killed .",
+        "Fear of a repeat invasion also led Soviet Union premier Nikita Khrushchev to send nuclear missiles to Cuba , precipitating the Cuban missile crisis of October 1962 that nearly led to nuclear war.",
+        "Longtime CIA official Richard Helms later testified that in the early 1960s, “We had task forces that were striking at Cuba constantly. We were attempting to blow up power plants, we were attempting to ruin sugar mills, we were attempting to do all kinds of things during this period. This was a matter of American Government policy.”",
+        "In 1976, Luis Posada Carriles and Orlando Bosch , two Cuban exiles, planned the bombing of a Cuban civilian airliner near Barbados that killed all 73 people aboard.",
+        "“The C. I. A. taught us everything,” Posada Carriles said later. “They taught us explosives, how to kill, bomb, trained us in acts of sabotage.”",
+        "Both men were given refuge in the U. S. for the rest of their lives.",
+        "The Bay of Pigs invasion and the airline bombing violated the core principles of international law, including prohibitions on the unprovoked “ threat or use of force ” and collective punishment . The U. S. government itself defines “ international terrorism ” as “violent acts” intended “to influence the policy of a government by intimidation or coercion” or to “intimidate or coerce a civilian population.”",
+        "Another U. S. method of striking at Cuba was through economic sanctions, first imposed on the country in 1960. That year, a State Department official wrote that “every possible means should be undertaken promptly to weaken the economic life of Cuba” so as “to bring about hunger, desperation and overthrow of government.” The logic of collective punishment was clear: make Cubans suffer enough that they rebel against Castro.",
+        "The tightening of U. S. sanctions since Trump’s first term has reduced Cuba’s income from tourism , remittances and overseas medical missions. By choking off the supply of fuel, the U. S. has critically weakened the healthcare and sanitation systems that depend on electricity.",
+        "Medical professionals and United Nations observers have described scenes of ventilators and incubators left without power, pharmacies empty and healthcare workers forced into “ horrible decisions ” about who lives and dies. The infant mortality rate increased by 153% between 2018 and 2026, meaning that over 2,200 infants died who otherwise would have lived. Globally, sanctions kill roughly as many people as military conflicts do.",
+        "The focus of the May 2026 U. S. indictment for murder against Raúl Castro , younger brother of Fidel and his successor as leader, was an incident on Feb. 24, 1996, when the Cuban military shot down two planes. Raul Castro was defense minister at the time .",
+        "The planes were operated by Brothers to the Rescue , an anti-Castro group of Cuban exiles who said they were aiding Cuban emigres trying to reach Florida. The group’s head, and one of the surviving pilots that day, was José Basulto, a veteran CIA asset and participant in the Bay of Pigs invasion .",
+        "In 1962, Basulto fired a cannon and machine gun “ 16 times ” at a Cuban hotel, he later recounted. “I was trained as a terrorist by the United States,” Basulto once told an interviewer .",
+        "Basulto’s plane had entered Cuban airspace on Feb. 24, as a U. S. Customs Service specialist later testified . Correspondence from the day shows that Basulto did so knowingly . The previous July, he had told a TV audience, “We want confrontation.”",
+        "While the Cuban military could have de-escalated the situation more carefully that day, Cuba had been trying for months to stop the violations of its airspace .",
+        "The unprovoked U. S. bombing of Havana on Dec. 28, 2026, is the latest expression of this long, dark history."
+      ],
+      "external": true,
+      "order": 28
+    },
+    {
+      "id": "conversation-in-2027-space-agencies-are-preparing-for-space-exploration",
+      "title": "In 2027, space agencies are preparing for space exploration that prioritizes people",
+      "dek": "In 2027, humanity is set to see some major steps toward humans living beyond Earth’s orbit. ",
+      "category": "科学",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-28T17:07:50.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/in-2027-space-agencies-are-preparing-for-space-exploration-that-prioritizes-people-299178"
+      },
+      "cover": "bulb",
+      "accent": "yellow",
+      "paragraphs": [
+        "In 2027, humanity is set to see some major steps toward humans living beyond Earth’s orbit. For much of human spaceflight’s history, the greatest challenge has been getting astronauts into space and bringing them safely home. As space agencies and private companies prepare for the next generation of missions, however, another question is moving to the forefront: How do we design spacecraft that allow for humans not just to survive in space but to thrive?",
+        "Several planned missions could help answer that question. From new spacecraft designed to transport astronauts to the Moon to commercial space stations intended to support longer stays in orbit, these developments reflect a changing approach to spaceflight: designing technology not just to go to space, but to allow humans to live there comfortably, long term.",
+        "As a researcher studying human factors and human-centered design in spaceflight, I examine how astronauts interact with the technologies and environments that keep them safe. As a set of methods and principles, human-centered design incorporates both physical and psychological needs, capabilities and limitations, throughout the engineering process.",
+        "When the environment we’re designing for is space, even simple activities can become extraordinarily challenging. These considerations make the difference between a successful mission and a potentially dangerous situation.",
+        "2027’s slate of space missions will put human-centered design to the test.",
+        "NASA’s Artemis III mission , planned for mid-2027, represents an important step toward returning astronauts to the lunar surface . Although Artemis III will not land on the Moon, the mission will send four astronauts into Earth orbit to test spacecraft systems and procedures needed for future lunar landings.",
+        "During this mission, astronauts aboard NASA’s Orion spacecraft are expected to practice operations involving lunar lander test vehicles developed by SpaceX and Blue Origin. These activities will help engineers better understand how different spacecraft, their crews and mission controllers work together. Then, the following missions can attempt more challenging operations near and on the Moon, where communication from home can be more difficult.",
+        "The principles of human-centered design are meant to result in not only effective spacecraft that function in extreme environments but also spacecraft that accommodate the people operating and living within them. Controls must be intuitive, procedures must account for human limitations, and safety systems must remain effective when something out of the ordinary happens.",
+        "For the first 70 or so years of human spaceflight, designing space systems focused more on survival and performance, with the human adapting to the spacecraft. The current shift to human-centered design integrates the human in the design process, adapting the spacecraft to the human.",
+        "For example, imagine attempting to operate unfamiliar equipment while wearing bulky gloves, floating in microgravity or responding to an emergency hundreds of thousands of miles from Earth, or all three at once. These are precisely the types of challenges human factors and human-centered design engineers work to anticipate and mitigate failure points. Artemis III offers an opportunity to evaluate these interactions before astronauts face the additional challenges of operating in lunar orbit or on the Moon’s surface.",
+        "Getting astronauts into space is only part of the challenge. As missions become longer and take place further from home, the settings where astronauts live and work become increasingly important.",
+        "Vast, a commercial space company, is developing Haven-1 , a privately operated space station targeted for launch in early 2027. Designed to accommodate four astronauts for approximately two weeks at a time, Haven-1 incorporates features intended to make living and working in space more comfortable and productive.",
+        "These features include private sleeping quarters, communal living spaces, systems designed to simplify everyday activities and even a large window overlooking Earth.",
+        "While these features might seem like luxuries, they actually address important human needs, such as privacy, rest, social interaction and psychological well-being. These needs can all influence how effectively people perform their jobs , especially when living in confined environments for extended periods.",
+        "Consider how difficult it might be to spend weeks or months in a small space without opportunities for privacy or personal time. Now, imagine doing so while performing demanding technical tasks in an environment where mistakes can have detrimental and immediate consequences.",
+        "The lessons learned from Haven-1 and similar commercial space stations could help engineers develop future habitats for the Moon, Mars and beyond.",
+        "The U. S. is not alone in developing the next generation of human spacecraft. China’s Manned Space Agency is developing Mengzhou-1 , a spacecraft intended to support operations at its Tiangong space station and future missions to the Moon as early as 2030. The spacecraft incorporates updated safety systems, a larger crew cabin and reusable components.",
+        "In 2026, China successfully tested its emergency escape capability , which is designed to separate the spacecraft from its launch vehicle during a potentially dangerous phase of flight. Astronaut safety depends not only on preventing failures but also on ensuring that crews can survive when failures do occur, so these tests are important. Successful tests improve a crew’s awareness of safety protocols and psychological well-being as well.",
+        "Along with China, India is also advancing its human spaceflight capabilities through the Indian Space Research Organisation’s Gaganyaan program. Designed to eventually carry up to three astronauts into low Earth orbit, the Gaganyaan-4 spacecraft includes life-support systems, emergency escape capabilities and spacecraft technologies developed specifically for human occupants.",
+        "In 2027, India plans to conduct uncrewed demonstrations to evaluate these systems’ reliability and safety.",
+        "Though you might think human spaceflight requires humans, which of course is in the name, not every mission supporting humanity’s future in space will carry astronauts.",
+        "As our exploration moves farther from Earth, communication delays make it increasingly difficult for mission controllers to respond immediately to unplanned situations. Spacecraft must therefore become more capable of managing their own operations when a phone call home isn’t an option.",
+        "AstroForge, a company developing technologies for asteroid mining, plans to launch Autonomy-1 in early 2027. The spacecraft will test an artificial intelligence system called Solo, which is designed to manage operations without receiving commands from Earth after deployment.",
+        "Autonomy-1 will also carry a NASA Goddard Space Flight Center scientific instrument called COMPASS, which will collect data about the space environment surrounding the spacecraft."
+      ],
+      "external": true,
+      "order": 29
+    }
+  ]
+}
