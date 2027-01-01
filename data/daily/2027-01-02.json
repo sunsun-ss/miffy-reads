@@ -1,0 +1,1173 @@
+{
+  "generatedAt": "2027-01-01T23:17:40.786Z",
+  "date": "2027-01-02",
+  "failedSources": [
+    "NASA News"
+  ],
+  "articles": [
+    {
+      "id": "scitechdaily-l-a-wildfires-left-behind-alarmingly-high-levels-of-foreve",
+      "title": "L.A. Wildfires Left Behind Alarmingly High Levels of Forever Chemicals",
+      "dek": "A new study of the 2025 Los Angeles wildfires reveals unexpectedly high concentrations of forever chemicals in residential environments, including areas outside burn zones.",
+      "category": "环境",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2027-01-02",
+      "publishedAt": "2027-01-01T20:38:53.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/l-a-wildfires-left-behind-alarmingly-high-levels-of-forever-chemicals/"
+      },
+      "cover": "wave",
+      "accent": "blue",
+      "paragraphs": [
+        "A new study of the 2025 Los Angeles wildfires reveals unexpectedly high concentrations of forever chemicals in residential environments, including areas outside burn zones.",
+        "More than a month after the 2025 Los Angeles wildfires ended, ash in some destroyed homes contained concentrations of a little-studied forever chemical 10 times as high as any previously measured in typical American household dust. Similarly high concentrations were detected in homes outside the burn zones.",
+        "The compound, trifluoroacetic acid (TFA), belongs to a broad group of synthetic chemicals known as per- and polyfluoroalkyl substances (PFAS). Despite emerging concerns about its toxicity, TFA remains unregulated in the United States, and its effects on human health are poorly understood.",
+        "Led by researchers at Harvard T. H. Chan School of Public Health and Harvard John A. Paulson School of Engineering and Applied Sciences (Harvard SEAS), the study is the first to examine how urban wildfires affect residential exposure to PFAS, including TFA. The findings are reported in Environmental Science & Technology .",
+        "In the weeks following the fires, researchers from the L. A. Fire HEALTH consortium collected ash and soil samples from residential properties within and beyond the burn zones of the Palisades and Eaton fires.",
+        "TFA accounted for up to 85% of the PFAS detected in residential ash. Its concentrations in indoor ash and dust were between 12 and 27 times as high as those in soil. Only a small proportion of the PFAS detected were compounds being considered for regulation by the U. S. government.",
+        "Joseph Allen, professor of exposure assessment science at Harvard Chan School and study co-author, described the findings as evidence of an “understudied problem.”",
+        "“We’re seeing extremely high levels of a kind of forever chemical, TFA, that we don’t know much about, and that most people aren’t even looking for or measuring. That needs to change, especially since urban wildfires are becoming more frequent and threaten a growing number of people’s homes and health.”",
+        "Unlike wildfires that primarily consume vegetation, fires sweeping through residential neighborhoods also burn carpets, electronics, clothing, cookware, plastic toys, and numerous other products that can contain PFAS.",
+        "Many PFAS resist degradation in the environment, earning them the nickname forever chemicals. Exposure to certain compounds has been linked to immune system disruption, thyroid and metabolic disorders, and several types of cancer. The health effects of TFA remain largely unknown, although emerging evidence of toxicity has prompted regulatory discussions in the European Union.",
+        "“Chemical industries have shifted from manufacturing long-carbon-chain PFAS, some of which have been regulated and phased out, to shorter-carbon-chain compounds for which the health effects are unknown. We seem to be beginning a new era of large increases in use of ultrashort PFAS, including TFA,” said senior author Elsie Sunderland, Fred Kavli Professor of Environmental Chemistry and professor of earth and planetary sciences at Harvard.",
+        "By examining trace elements in the ash, researchers reconstructed which materials had burned and estimated the temperatures they had experienced. The analysis revealed that different burning conditions were associated with distinct patterns of PFAS contamination.",
+        "Fires reaching temperatures above 600 degrees Celsius (1,112 degrees Fahrenheit) were associated with elevated concentrations of several well-studied PFAS.",
+        "“When a fire was burning at these increased temperatures, it seemed to accelerate the conversion of ‘precursor’ PFAS into the terminal compounds we know to be associated with negative health effects,” said Sunderland."
+      ],
+      "external": true,
+      "order": 0
+    },
+    {
+      "id": "phys-common-bacteria-can-mess-with-the-timing-of-biological-clo",
+      "title": "Common bacteria can mess with the timing of biological clocks, new study finds",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2027-01-02",
+      "publishedAt": "2027-01-01T19:00:06.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Soluble components from diverse bacteria rapidly increased PERIOD2 levels and shifted circadian timing by hours in mouse cells and tissues without requiring live bacteria. In cell culture, daily exposure to bacterial signals sustained circadian oscillations, showing that microbial cues can help synchronize cellular clocks.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "New research at the University of California, Santa Cruz, reveals that—along with light, darkness and time of day—common bacteria can control our biological clocks. The study, to be published on Jan. 1 in Science Advances , reports that soluble bacterial components directly alter circadian rhythms, shifting the internal timing of mammalian cells by hours.",
+        "The research, led by Jacqueline Kimmey, an assistant professor of microbiology and environmental toxicology at UC Santa Cruz, shows how microbes represent a previously unrecognized, fundamental input for the mammalian circadian clock. Because humans and their evolutionary ancestors have lived amid bacteria throughout their existence, the study suggests microbial signals may serve as an ancient, natural synchronizer—helping cells stay aligned with the 24-hour day.",
+        "So, the influence of microbes on biological timing isn't necessarily bad. And this revelation opens new avenues for understanding host-microbe interactions and could inform novel approaches to treating circadian disruption, immune dysfunction and infectious diseases.",
+        "\"Microbes existed on the Earth first, long before complex multicellular life evolved,\" Kimmey said. \"We are constantly interacting with microbes in every environment—in our gut, in the air we breathe and in the soil. The fact that microbes have this ability to influence circadian rhythms speaks toward deep evolutionary and environmental relationships.\"",
+        "Circadian clocks are internal 24-hour timekeeping mechanisms that operate chemically within nearly every cell of the body. In mammals, this timekeeping starts with a master clock in the brain that transmits signals to the rest of the body. These cellular cogs then align physiology with the natural cycle of day and night. They dictate when we feel energetic or sleepy and regulate metabolic peak times. They also govern body temperature and control how our immune system responds to pathogens throughout the day."
+      ],
+      "external": true,
+      "order": 1
+    },
+    {
+      "id": "phys-new-imaging-technology-spots-genes-that-shape-soybean-root",
+      "title": "New imaging technology spots genes that shape soybean roots",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科技",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2027-01-02",
+      "publishedAt": "2027-01-01T19:00:04.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-imaging-technology-genes-soybean-roots.html"
+      },
+      "cover": "pencil",
+      "accent": "orange",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "RADICYL captured intact soybean root systems in 3D and quantified 15 traits across 371 soybean lines. Genetic and gene expression analyses linked RCE1 and NPR3 to root architecture. In Arabidopsis, mutations in the corresponding genes produced narrower root systems and shorter lateral roots, respectively.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "The global population is growing, and we need the food to support it. At the same time, extreme weather is becoming more frequent, increasing the likelihood of floods and droughts even in the world's agricultural regions. What if the solution to these problems has been growing beneath our feet all along?",
+        "That is the question the Salk Institute's Harnessing Plants Initiative is trying to answer. Nearly 10 years ago, a group of Salk scientists gathered with an idea: Let's develop plants that are both resilient and robust for food and farming purposes and pull down and store excess atmospheric carbon in the soil.",
+        "In a study published in Science Advances , the Harnessing Plants Initiative team introduced Root Architecture 3D Cylinder (RADICYL), a platform that photographs the intact root system of a soybean seedling from 72 angles.",
+        "Using RADICYL, the team measured 15 root traits across 371 soybean lines, including root width and depth. By combining those measurements with genetic data and maps of gene activity in individual root cell types, the researchers identified two promising candidates for further study: RCE1 and NPR3, genes linked to differences in root system shape.",
+        "Plants use their roots to stay put, reach for nutrients and water, and build relationships with symbiotic fungi, among other key functions. Understanding how roots grow and why they grow the ways they do is key to understanding plant resilience, productivity and resource use."
+      ],
+      "external": true,
+      "order": 2
+    },
+    {
+      "id": "scitechdaily-scientists-studied-34-000-amazon-trees-and-uncovered-a-sur",
+      "title": "Scientists Studied 34,000 Amazon Trees and Uncovered a Surprising Pattern",
+      "dek": "A survey of more than 34,000 Amazonian trees suggests that relying on a single measure of dominance could overlook species important to the rainforest’s carbon storage.",
+      "category": "科学",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2027-01-02",
+      "publishedAt": "2027-01-01T17:33:03.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/scientists-studied-34000-amazon-trees-and-uncovered-a-surprising-pattern/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "A survey of more than 34,000 Amazonian trees suggests that relying on a single measure of dominance could overlook species important to the rainforest’s carbon storage.",
+        "The most common trees in a forest aren’t necessarily the ones that contribute most to its biomass. A few large trees may account for more plant material than many smaller ones, while other species may grow across much greater distances.",
+        "Understanding which trees dominate the Amazon can help scientists explain how forests store carbon, produce new plant material, and respond to environmental change. One idea, known as the oligarchy hypothesis, suggests that a relatively small group of common tree species dominates large stretches of the Amazon, even where the mix of species varies from place to place.",
+        "To find out how best to identify these trees, researchers surveyed more than 34,000 trees across 140 forest plots in western Amazonia, covering approximately 1,240 miles (2,000 kilometers) from Ecuador to Bolivia.",
+        "The team traveled to remote lowland forests and worked with Indigenous communities and local botanists to identify 1,756 species. Researchers also measured the trunk diameter of every tree at breast height.",
+        "The team compared four ways of measuring dominance, and all four ranked the same palm, Iriartea deltoidea , first. Other species, including Pseudolmedia laevis , Rinorea viridifolia , Socratea exorrhiza , and Otoba parvifolia , also consistently ranked among the dominant trees.",
+        "Beyond these species, the methods began to produce different results. They disagreed on which other trees qualified as dominant and how many species belonged in that group, particularly across larger geographic areas.",
+        "For researchers interested in finding widespread species, the F index worked best. This method compares the number of trees of each species between pairs of forest plots, favoring species that grow across many locations.",
+        "Simply counting the total number of trees of each species, a measure known as abundance, came in second. Its simplicity also makes it easier for researchers to compare findings across tropical forests.",
+        "Another method, the h index, identifies species that make up at least a certain percentage of trees within at least that same percentage of forest plots. This approach considers both local abundance and regional distribution. However, it can group species with similar values together, resulting in more species qualifying as dominant.",
+        "Tree size tells a different story. Researchers found relatively few Hura crepitans and Ceiba pentandra trees, yet both ranked among the dominant species under the importance value index (IVI).",
+        "Unlike the other methods, the IVI considers basal area, or the combined cross-sectional area of a species’ trunks, alongside abundance and frequency. This makes it particularly useful for studying forest structure, biomass, and productivity.",
+        "Neither tree species qualified as dominant under the other three methods. For scientists studying how much plant material a forest contains or produces, however, overlooking these relatively uncommon trees could mean overlooking important contributors.",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News ."
+      ],
+      "external": true,
+      "order": 3
+    },
+    {
+      "id": "phys-emperor-penguin-bone-found-in-antwerp-dock-may-trace-back-",
+      "title": "Emperor penguin bone found in Antwerp dock may trace back to 1890s Belgian Antarctic expedition",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "文化",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2027-01-02",
+      "publishedAt": "2027-01-01T17:20:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-emperor-penguin-bone-antwerp-dock.html"
+      },
+      "cover": "books",
+      "accent": "yellow",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "A neck vertebra recovered from dredged sediment in Antwerp’s Churchill Dock was identified as an emperor penguin bone rather than an ancient fossil. The 1897–1899 Belgian Antarctic Expedition brought emperor penguins to Antwerp and is the most likely source, but the bone’s origin remains unconfirmed.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "In 2008, fossil collector Klaus Weiß was surveying the dredged sediments of the Churchill Dock in Antwerp, Belgium, when he came across an unusual bone: the large neck vertebra of an emperor penguin (Aptenodytes forsteri).",
+        "According to the short report published in the International Journal of Osteoarchaeology , penguins are native to the icy waters of the Antarctic and Subantarctic, so finding one on the other side of the planet suggested human involvement.",
+        "\"I was completely caught off guard, as that's the last thing you expect when a fossil collector who was hunting for shark teeth hands you a batch of specimens,\" said first author Gerald Mayr, a paleontologist at the Senckenberg Research Institute and Natural History Museum Frankfurt am Main in Germany.",
+        "The vertebra was discovered in the port of Antwerp, well known for its fossils, especially those dated to the Pliocene and Miocene, making it an attractive search spot for fossil hunters. When the vertebra was discovered, it too was initially thought to be an ancient fossil, but closer examination revealed a different, more recent origin, the study reported.",
+        "The distinct shape of the neck bone allowed the researchers to identify the find as avian, but it was too large and robust to match any native European bird, the study authors wrote. Even the rather large vertebrae of swans and bustards were much too small. \"The bone sat in my office drawer for several years before I realized it belonged to a penguin,\" Mayr said."
+      ],
+      "external": true,
+      "order": 4
+    },
+    {
+      "id": "scitechdaily-biologists-find-a-new-way-to-decode-dnas-most-elusive-secr",
+      "title": "Biologists Find a New Way To Decode DNA’s Most Elusive Secrets",
+      "dek": "Scientists have developed a new approach to mapping complex genomes, revealing genetic structures that conventional methods struggle to resolve.",
+      "category": "校园",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2027-01-02",
+      "publishedAt": "2027-01-01T16:22:37.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/biologists-find-a-new-way-to-decode-dnas-most-elusive-secrets/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "Scientists have developed a new approach to mapping complex genomes, revealing genetic structures that conventional methods struggle to resolve.",
+        "Scientists have developed a new way to reconstruct complex genomes that could help uncover genetic abnormalities linked to cancer and other serious diseases. The technique, developed at Chalmers University of Technology in Sweden, uses fluorescent patterns to map DNA regions that conventional sequencing methods struggle to reconstruct.",
+        "Using optical genome mapping, researchers successfully assembled the entire genome of baker’s yeast. Although much smaller than the human genome, yeast genomes contain similarly complex and repetitive DNA regions.",
+        "Changes in the genome can contribute to cancer, neurological disorders, blood disorders, and muscle diseases. Identifying these abnormalities could help scientists assess disease risk and identify potential treatments.",
+        "Conventional DNA sequencing provides detailed genetic information, but repetitive sequences make reconstructing the genome particularly challenging.",
+        "“If DNA can be likened to a 1,000-piece jigsaw puzzle depicting a landscape in which half the picture consists of blue sky, the blue pieces represent similar DNA sequences that occur repeatedly. They are easy to confuse with one another and difficult to place in the right position in the puzzle,” says Fredrik Westerlund, Professor of Molecular Life Sciences at Chalmers University of Technology.",
+        "Optical genome mapping uses fluorescent markers to reveal how large sections of DNA are organized. Much like assembling a puzzle from fewer, larger pieces, the technique provides less detail than sequencing but makes it easier to position DNA fragments correctly and identify assembly errors.",
+        "Until now, optical mapping has been easier to perform on bacterial genomes than on the more complex chromosomes of animals and plants.",
+        "In a study published in Nature Communications, researchers from Chalmers, Umeå University, and Lund University developed a computational tool that combines mapping data from numerous DNA molecules.",
+        "The team reconstructed the genomes of two yeast species at the chromosome level, identifying differences from existing genome assemblies, including a greater number of large repetitive sequences.",
+        "“Individual regions of the yeast genome have previously been studied using optical genome mapping, but the important new advance in our research is that we have managed to assemble the entire genome. Our method represents an important step towards being able to map even more complex genomes,” says Luis Mario Leal-Garza, first author of the study and a doctoral student in Molecular Life Sciences at Chalmers.",
+        "The technology builds on more than a decade of research. It generates a continuous fluorescent pattern along DNA molecules, providing more structural information than existing commercial optical mapping methods.",
+        "The research ultimately aims to improve the detection of genetic abnormalities associated with cancer. However, the technology requires further development before it can be used clinically.",
+        "“To bring the technology closer to clinical applications and, ultimately, the diagnosis of diseases in humans, we need to adapt it to equipment that is more efficient and has a higher throughput. This work is currently under way in our research group. In the longer term, our technology could complement existing commercial methods and thereby help improve the diagnosis of diseases, including cancer,” says Fredrik Westerlund, corresponding author of the study."
+      ],
+      "external": true,
+      "order": 5
+    },
+    {
+      "id": "phys-early-farmers-in-spain-baked-stone-to-make-blades-7-400-ye",
+      "title": "Early farmers in Spain baked stone to make blades 7,400 years ago",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "文化",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T15:00:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "About 7,400 years ago, early farmers in northeastern Spain heated local chert to make it fracture more cleanly when producing blades. Flake scars show that heating followed initial shaping, and comparisons with experimentally heated chert indicate temperatures often reached 200–250°C. The practice recurs in layers spanning roughly 1,000 years.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Early farmers in northeastern Spain had access to plenty of stone for making blades. Their problem was getting it to break where they wanted it to. About 7,400 years ago, they were already solving that problem by baking the rock partway through the job.",
+        "At Coves del Fem, a rock shelter in Catalonia, generations of toolmakers appear to have heated the stone to much the same temperature, often between 200°C and 250°C (392°F to 482°F). Keeping the stone in one piece took skill. Heat it too quickly, and pressure from water vapor trapped inside can crack it. Cool it too fast and it can crack, too.",
+        "Arnau Minguell of the Universitat Autònoma de Barcelona and his colleagues reconstructed the process from stone artifacts found at the shelter to try to determine how closely the toolmakers controlled the temperature. Their findings are published in PLOS One .",
+        "Early farmers could find chunks of a sedimentary rock called chert in nearby deposits left by the Montsant River. The local variety is coarse-grained and stubbornly resists breaking. Once heated, though, it tends to break more cleanly, leaving a smooth, glossy surface where a piece is chipped off.",
+        "Of the 1,495 stone artifacts the team examined, 353 bore both glossy and dull scars. The dull scars pointed to chips that were struck off before heating, and the shiny ones to chips struck off afterward."
+      ],
+      "external": true,
+      "order": 6
+    },
+    {
+      "id": "phys-rethinking-ac-electrosynthesis-direct-current-can-be-just-",
+      "title": "Rethinking AC electrosynthesis: Direct current can be just as selective and more efficient",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T13:20:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-rethinking-ac-electrosynthesis-current-efficient.html"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "In sequential phthalimide reductions, reaction time controlled product selectivity under both direct and alternating current. With optimized conditions, direct current matched alternating current in selectivity, gave higher yields on average, and required about one-third as much charge to maximize the partially reduced product in a model reaction.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "For more than a century, chemists who use electricity to drive chemical reactions have relied primarily on direct current (DC), in which electricity flows in one direction and each electrode maintains a fixed role. More recently, alternating current (AC), which periodically reverses direction, has attracted attention for its potential to control chemical reactions more precisely.",
+        "Now, researchers at the Institute for Basic Science (IBS) in South Korea have demonstrated that, for a family of sequential electrochemical reduction reactions, DC can match or even outperform AC in yield and selectivity while requiring less electrical charge.",
+        "Led by Director Bartosz A. Grzybowski of the IBS Center for Algorithmic and Robotized Synthesis (CARS) at the Ulsan National Institute of Science and Technology (UNIST), the research team published its findings in the Journal of the American Chemical Society ( JACS ).",
+        "Electrosynthesis offers a promising route to cleaner chemical manufacturing by reducing reliance on conventional chemical reagents and enabling reactions to be powered by renewable electricity. Understanding when AC offers genuine advantages over conventional DC is therefore important for developing efficient and scalable chemical processes.",
+        "In 2021, researchers at Scripps Research reported a technique called rapid alternating polarity (rAP), in which the current is reversed many times per second. They applied this technique to the electrochemical reduction of organic compounds containing carbonyl groups, in which a carbon atom is double-bonded to an oxygen atom."
+      ],
+      "external": true,
+      "order": 7
+    },
+    {
+      "id": "scitechdaily-scientists-trick-cancer-cells-into-eating-their-own-surviv",
+      "title": "Scientists Trick Cancer Cells Into Eating Their Own Survival Protein",
+      "dek": "Researchers have found a way to exploit the cell’s natural recycling machinery to remove a protein that supports cancer growth.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T13:17:05.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/scientists-trick-cancer-cells-into-eating-their-own-survival-protein/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "Researchers have found a way to exploit the cell’s natural recycling machinery to remove a protein that supports cancer growth.",
+        "Scientists have developed a way to turn a cell’s natural waste disposal system against a protein that helps cancer survive. In laboratory experiments with an aggressive form of breast cancer, an experimental compound reduced levels of the protein by up to 95% and substantially increased cancer cell death.",
+        "Rather than simply blocking the protein’s activity, the researchers designed molecules that direct it toward destruction, potentially disrupting several biological processes that cancer cells rely on.",
+        "The study, published in JACS Au , was conducted by Binyamin Insler, Liann Kassabri, and Dr. Raphael I. Benhamou at the Hebrew University of Jerusalem’s Faculty of Medicine.",
+        "The researchers targeted a protein called HuR, which helps stabilize messenger RNA molecules that carry instructions for producing proteins. By protecting these messages from degradation, HuR allows cells to continue producing certain proteins.",
+        "Cancer cells can exploit this mechanism to maintain the production of proteins involved in tumor growth, survival, and treatment resistance. Eliminating HuR could therefore interfere with multiple mechanisms that support cancer progression.",
+        "Previous research, including work by the Hebrew University team, has explored eliminating HuR through the proteasome, a cellular system responsible for breaking down proteins. The new approach instead uses lysosomes, compartments that digest and recycle cellular material.",
+        "The researchers engineered molecules that connect HuR to p62, a protein involved in autophagy. During this natural recycling process, unwanted cellular components are collected and delivered to lysosomes for degradation. Recruiting p62 effectively directs HuR into this disposal pathway.",
+        "The most effective compound, called HuR-LyD3, reduced HuR levels by up to 95% in laboratory-grown triple-negative breast cancer cells. This aggressive form of breast cancer has fewer targeted treatment options than some other breast cancer subtypes.",
+        "Treatment suppressed cell multiplication and reduced levels of several molecules associated with cancer growth and survival. The proportion of cells undergoing apoptosis, a form of programmed cell death, increased from approximately 6% to nearly 72% under the experimental conditions.",
+        "Experiments involving a second breast cancer cell line produced similar but less pronounced effects.",
+        "The compound did not significantly reduce the viability of noncancerous human fibroblasts, cells found in connective tissue, at the concentrations tested. However, experiments involving a single healthy cell type cannot establish the compound’s overall safety.",
+        "The findings expand the possibilities of targeted protein degradation, an area of research focused on removing disease-associated proteins rather than inhibiting their activity.",
+        "Further work will be needed to optimize the molecules, assess their effects on other healthy cell types, and evaluate their safety and effectiveness in animals before potential human trials can be considered."
+      ],
+      "external": true,
+      "order": 8
+    },
+    {
+      "id": "scitechdaily-regained-weight-may-be-biologically-different-scientists-d",
+      "title": "Regained Weight May Be Biologically Different, Scientists Discover",
+      "dek": "Scientists have uncovered a previously overlooked inflammatory signature in regained body fat that could have implications for personalized obesity treatment.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T12:06:35.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/regained-weight-may-be-biologically-different-scientists-discover/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "Scientists have uncovered a previously overlooked inflammatory signature in regained body fat that could have implications for personalized obesity treatment.",
+        "Fat tissue may retain a biological memory of weight loss even after a person regains the lost pounds. Researchers have discovered that women who experienced substantial weight regain following bariatric surgery had elevated inflammation in their fat tissue, despite appearing metabolically similar to women without a history of surgical weight loss.",
+        "The findings, published in The Journal of Clinical Endocrinology & Metabolism , suggest that weight cycling, commonly known as yo-yo dieting, may be associated with molecular changes that escape detection during routine medical assessments.",
+        "Bariatric surgery is among the most effective treatments for severe obesity, but some patients regain considerable weight and eventually require another procedure. Whether their newly accumulated fat behaves differently at a biological level remains poorly understood.",
+        "Researchers from Ben-Gurion University of the Negev’s Faculty of Health Sciences , Soroka University Medical Center, and Assuta Ashdod University Hospital investigated this question by examining 56 women with severe obesity. Of these, 35 were undergoing bariatric surgery for the first time, while 21 were undergoing a second procedure following substantial weight loss and regain.",
+        "Microscopic examinations revealed no significant differences in the major structural characteristics of fat tissue between the two groups. However, molecular analysis of subcutaneous fat, the layer of fat located beneath the skin, revealed greater activity in pathways associated with inflammation and immune responses among women undergoing repeat surgery. Their tissue also secreted higher levels of two inflammatory signaling proteins, IL-6 and IL-8.",
+        "“I was genuinely surprised by the RNA sequencing results. After finding no significant differences in the microscopic appearance of the adipose tissue, we discovered a distinct inflammatory signature at the molecular level,” said Dr. Ariel Shneyour, the study’s first author.",
+        "The human body tightly regulates its weight through biological mechanisms that can make sustained weight loss difficult. As obesity becomes more prevalent, repeated cycles of weight loss and regain are becoming increasingly common, although their long-term health consequences remain debated.",
+        "In the study, women undergoing repeat surgery were slightly older and had a lower average body mass index (BMI) than those undergoing their first procedure. Their laboratory results also indicated somewhat better metabolic health, despite the heightened inflammation within their fat tissue.",
+        "“Apparently, the biological state of adipose tissue is not always reflected by conventional clinical measurements or even by its microscopic appearance. Understanding these changes may eventually help us better assess individual risks and personalize obesity treatment,” added Dr. Yulia Haim, who co-led the study.",
+        "Previous research has linked repeat bariatric surgery to a higher risk of complications and less favorable weight loss outcomes. Assessing inflammation within fat tissue at the molecular level could potentially help doctors identify patients who are more vulnerable to these outcomes.",
+        "However, further research is needed to determine whether weight cycling directly contributes to the observed inflammation and whether these molecular changes can reliably predict surgical outcomes. The findings were limited to women with severe obesity who had undergone surgically induced weight loss, so they may not necessarily extend to other forms of weight cycling.",
+        "This study was supported by The Israel Science Foundation (ISF 194/24, 1107/25); by an internal collaboration support grant of the Faculty of Health Sciences, Ben-Gurion University of the Negev; and by the Deutsche Forschungsgemeinschaft (German Research Foundation) under Germany’s Excellence Strategy (EXC-3105/ 1–533765739).",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News ."
+      ],
+      "external": true,
+      "order": 9
+    },
+    {
+      "id": "nasa-2027-and-still-counting",
+      "title": "2027 and Still Counting",
+      "dek": "Numbers may be the language of math, but they also hide in plain sight across the planet—on land, in water, and in the air.",
+      "category": "环境",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/"
+      },
+      "cover": "wave",
+      "accent": "blue",
+      "paragraphs": [
+        "Editor’s note: Today’s story concludes our countdown to 2027, a series that featured satellite images of natural phenomena that happen to be shaped like numbers. For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat .",
+        "Numbers may be the language of math, but they also hide in plain sight across the planet—on land, in water, and in the air.",
+        "In December 2026, twin cyclones in the Indian Ocean danced a cross-equator duet in the shape of a two. The Richat Structure in northwestern Africa, long a landmark for astronauts, formed a giant zero in a satellite image from March 2026. Sediment swirls in Lake Skadar traced out another two in February 2020. And in October 2008, lake-effect and mountain snow lay in just the right places , painting a lucky number seven across the Northeast. The Andaman Islands in the Bay of Bengal punctuate the collage.",
+        "Satellites and astronauts captured these images, shown above, over nearly two decades. Line them up, and you get 2027. (Note that the images have been cropped and rotated, and the dual cyclone scene was flipped from its original form. ) The countdown to the new year may be over, but Earth will keep writing its own numbers.",
+        "The new year brings milestone numbers, too, including the anniversaries of some key satellite missions. May 4 will mark 25 years since the launch of Aqua , the second flagship of NASA’s Earth Observing System, designed to observe the planet as an interconnected whole. The aging satellite is still operational, though its drift means that it now passes overhead later in the afternoon—a shift that happened to open new science opportunities .",
+        "On July 23, it will be 55 years since the Landsat 1 satellite lifted off. It operated until 1978, and the Landsat missions that followed have continued to build upon its record of observations.",
+        "Other 2027 milestones belong not to the satellites, but to the science they helped advance. For instance, the Montreal Protocol, a treaty phasing out the consumption and production of ozone-depleting chemicals, turns 40 in September. After British Antarctic Survey scientists reported ozone thinning above their ground stations, NASA satellites revealed the continental scale of what came to be known as the “ozone hole.” Scientists have since tracked its size and chemistry while watching for signs of recovery .",
+        "And 30 years will have passed since the onset of the very strong El Niño of 1997-98, the first of that strength to be measured by satellite altimeters. Overlapping missions, from TOPEX/Poseidon through the Sentinel-6 satellites, have since built a continuous record of Earth’s sea surface heights, letting scientists compare how that event unfolded with those that have followed—including the strong-to-very-strong El Niño still underway as 2027 begins .",
+        "S. Geological Survey ; and astronaut photograph ISS062-E-40353 provided by the ISS Crew Earth Observations Facility and the Earth Science and Remote Sensing Unit, Johnson Space Center."
+      ],
+      "external": true,
+      "order": 10
+    },
+    {
+      "id": "nasa-nasa-applauds-president-trump-signing-bipartisan-2026-auth",
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "dek": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the…",
+      "category": "科学",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T03:02:03.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/news-release/nasa/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and directly supports national space policy priorities, including returning American astronauts to the surface of the Moon and establishing a Moon Base.",
+        "“There is an extraordinary future ahead for America in space, and we are incredibly fortunate to have the full support of President Trump and such strong bipartisan support in Congress to go realize it,” said NASA Administrator Jared Isaacman. “I am grateful to Chairman Cruz, Ranking Member Cantwell, Chairman Babin, and Ranking Member Lofgren for their considerable efforts to bring this bipartisan legislation together and to the members of both chambers who supported it. There is a great deal of history to be made in the years ahead, and it is an extraordinary privilege to serve alongside the men and women of NASA who will make it happen.”",
+        "Earlier this year, Isaacman hosted Ignition , laying the foundation for how NASA will achieve the President’s National Space Policy in its Golden Age of exploration and innovation. The authorization act endorses those priorities, including goals for human exploration at the Moon and Mars.",
+        "Early next year, NASA plans to launch its first Moon Base mission (Moon Base-1) to begin to build America’s enduring presence there. NASA’s Moon Base , will support science, technology, and exploration missions and will further cement American leadership in space while driving innovation with industry and international partners. The bill underscores and affirms the language in the President’s Executive Order , directing initial elements be in place by Dec. 31, 2030. The bill also highlights continued support of NASA’s CLPS ( Commercial Lunar Payload Services ) initiative, which calls for purchasing commercial deliveries of science and technology demonstrations to the Moon.",
+        "It also asks NASA to examine the growing commercial lunar market.",
+        "Closer to Earth, the authorization act extends U. S. policy to utilize the International Space Station through 2032, while preserving NASA’s flexibility to transition to commercial space stations. The act also authorizes NASA’s commercial low Earth orbit program and supports the transfer of research and development activities aboard the International Space Station to future commercial platforms.",
+        "The act reinforces a balanced science portfolio across the agency and supports efforts to unlock the next great breakthroughs in flight through the development of future experimental aircraft, or X-planes. It also advances NASA’s space nuclear power and propulsion efforts, including the deployment of a lunar surface reactor by 2030, consistent with the President’s National Space Policy.",
+        "George Alderman / Cheryl Warner Headquarters, Washington 202-358-1600 george. a. alderman@nasa. gov / cheryl. m. warner@nasa. gov"
+      ],
+      "external": true,
+      "order": 11
+    },
+    {
+      "id": "scitechdaily-new-research-reveals-the-hidden-reason-why-all-living-thin",
+      "title": "New Research Reveals the Hidden Reason Why All Living Things Produce Heat",
+      "dek": "Much of the energy that living things seemingly waste as heat may be the price of their remarkable ability to avoid mistakes and adapt to change.",
+      "category": "校园",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T02:08:57.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/new-research-reveals-the-hidden-reason-why-all-living-things-produce-heat/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "Much of the energy that living things seemingly waste as heat may be the price of their remarkable ability to avoid mistakes and adapt to change.",
+        "Your body turns a surprising share of the calories you eat into heat. On a cold morning, that might seem like a perfectly good use of breakfast. So why do plants and bacteria, which have little need to keep warm, give off so much heat, too?",
+        "The answer may have something to do with how good living cells are at avoiding mistakes. Take the job of building a protein, for instance. A cell has to string together a series of building blocks called amino acids in a specific order. Keeping errors to a minimum takes energy, some of which the cell inevitably loses as heat.",
+        "The same chemical mechanism that helps cells assemble proteins accurately also gives them the flexibility to respond to changes in their surroundings. According to Prof. Dr. Tanja Schilling, a physicist at the University of Freiburg, this mechanism can account for most of the heat living things produce.",
+        "“Hence, life produces heat because it is adaptable, precise, and flexible,” says Schilling.",
+        "To work out how much heat the mechanism generates, Schilling and her British colleagues, Prof. Dr. Wilson Poon of the University of Edinburgh and Prof. Dr. Patrick Warren of the Hartree Centre in Daresbury, turned to a familiar species of bacteria, Escherichia coli .",
+        "Drawing on two fields of theoretical physics and physical chemistry, stochastic thermodynamics and the theory of chemical reaction networks, the researchers calculated the rate at which the mechanism releases heat in E. coli . Their estimate accounted for a substantial share of the total heat output measured in experiments with the bacteria.",
+        "“With this study, we answer a fundamental question concerning the energy balance of all life,” says Schilling. The team published its findings in the Journal of the Royal Society Interface under the title “Why life is hot.”",
+        "The researchers also found that cells eventually reach a point where spending more energy buys them very little extra precision. Despite the considerable energy it takes to get there, living things appear to operate close to that limit.",
+        "“We were surprised to find that the mechanism is absolutely universal,” says Schilling. “It occurs not only in plants, animals, and bacteria but even in archaea, very old unicellular organisms.”",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "1. Deep Analysis Based on Topological Sequence Evolution",
+        "1. 1 Mapping of Medium and Structure: Cellular Metabolism and Fluidized Absolute Space In the Fluidized Absolute Space Theory (FAST), space is regarded as a dynamic fluidized ideal fluid medium, with incompressibility and inviscidity as its foundations. The “chemical reaction networks” and “reservoirs that are strongly out of equilibrium” mentioned in the report can be mapped, under the Topological Vortex Theory (TVT) framework, to the dynamic reconstruction of microscopic topological vortex networks within the absolute space medium.",
+        "The non-equilibrium steady state (NESS) maintained by cells through the consumption of high-energy molecules (such as ATP) is precisely to preserve the stability of specific topological vortices (biological information) in the fluidized medium, preventing their topological disintegration due to quantum turbulence or thermodynamic fluctuations."
+      ],
+      "external": true,
+      "order": 12
+    },
+    {
+      "id": "scitechdaily-a-star-racing-at-14-the-speed-of-light-may-explain-mysteri",
+      "title": "A Star Racing at 14% the Speed of Light May Explain Mysterious Cosmic Eruptions",
+      "dek": "A star racing around a supermassive black hole at roughly 14% of the speed of light may be responsible for mysterious X-ray eruptions that have puzzled astronomers for years.…",
+      "category": "校园",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T00:57:37.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/a-star-racing-at-14-the-speed-of-light-may-explain-mysterious-cosmic-eruptions/"
+      },
+      "cover": "pencil",
+      "accent": "blue",
+      "paragraphs": [
+        "A star racing around a supermassive black hole at roughly 14% of the speed of light may be responsible for mysterious X-ray eruptions that have puzzled astronomers for years. New computer simulations suggest that these bursts occur whenever the orbiting star crashes through an enormous disk of gas surrounding the black hole.",
+        "In two studies published in The Astrophysical Journal and The Astrophysical Journal Letters , researchers led by the University of Nevada, Las Vegas (UNLV) identified specific conditions needed to reproduce the observed eruptions. Their calculations indicate that the surrounding gas disk must be unusually thick and possess an extended atmosphere to account for the duration of the X-ray bursts.",
+        "The discovery could help astronomers investigate a phenomenon known as an extreme mass-ratio inspiral (EMRI). These systems can develop when compact stellar remnants (white dwarfs, neutron stars, or small black holes) become gravitationally bound to a supermassive black hole (typically at the centers of galaxies). Over time, the smaller object can gradually spiral inward, producing gravitational waves.",
+        "“These eruptions could provide a bridge between different specialties of astronomy,” said Zhaohuan Zhu, who led the research and directs UNLV’s Nevada Center for Astrophysics. “They may also help astronomers understand extreme mass-ratio inspirals (EMRIs), which are among the primary scientific targets of the future.”",
+        "The computational technique behind the discovery had surprisingly modest beginnings. Originally developed in Zhu’s computational physics class, the numerical method was designed to tackle fluid dynamics problems involving objects moving through surrounding material, much like a ball traveling through the air or a car being tested in a wind tunnel.",
+        "During a visit to UNLV, California Institute of Technology postdoctoral researcher Xiaoshan Huang recognized that the technique could be adapted to simulate a star moving at extreme speeds through a black hole’s gas disk.",
+        "“It was originally just a classroom project, and we wanted to see if we could implement a numerical method into our code,” said Shunquan Huang, a lead author and UNLV graduate researcher. “To our surprise, it worked remarkably well, which gave us the confidence to apply it to a real astrophysical problem.”",
+        "Zhu’s team is now investigating how stars interact with the disks surrounding supermassive black holes. Understanding these encounters could help researchers determine how stars come to occupy the extreme environments at galactic centers and how these regions evolve alongside their host galaxies.",
+        "“A scientist sees something and wants an explanation, or wants an understanding,” said Zhaohuan Zhu. “We looked at those X-ray eruptions and wanted an answer. But when you solve or discover one unknown, another is introduced. And you start to raise additional questions as you learn more.”",
+        "“It has been quite a journey, from developing a numerical method to using it to address an astrophysical problem,” said Huang. “And seeing it all come together with this published research has been incredibly rewarding in every way.”",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "Mysterious X-ray eruptions from the centers of galaxies may finally have an explanation. VERY GOOD.",
+        "I. Topological Order Evolution Analysis: From Fluid Media to X-ray Eruptions",
+        "From the perspective of Fluidized Absolute Space Theory (FAST) and Topological Vortex Theory (TVT), the core proposition that “structure determines existence, and all observables are the interactions of topological vortices and their fractal structures in an ideal fluid” perfectly aligns with the physical mechanism of this astronomical phenomenon:"
+      ],
+      "external": true,
+      "order": 13
+    },
+    {
+      "id": "scitechdaily-even-protected-waters-may-not-be-safe-for-caribbean-manta-",
+      "title": "Even Protected Waters May Not Be Safe for Caribbean Manta Rays",
+      "dek": "Long-term photographic surveys reveal how Caribbean manta rays repeatedly return to habitats where they may face significant human-related threats.",
+      "category": "环境",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2026-12-31T21:52:22.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/even-protected-waters-may-not-be-safe-for-caribbean-manta-rays/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "Long-term photographic surveys reveal how Caribbean manta rays repeatedly return to habitats where they may face significant human-related threats.",
+        "Approximately one in ten Atlantic manta rays identified off Mexico’s Yucatán Peninsula showed signs of injuries caused by human activity. Some had deep cuts across their bodies, while others had lost specialized fins that help them feed.",
+        "A study published in Frontiers in Fish Science found that fishing gear was the predominant source of human-related injuries. Researchers also detected no significant difference in injury risk between the three most frequently surveyed sites, regardless of their protected status.",
+        "“Of the 48 injured manta rays, 25 showed evidence of human-related injuries, and 22 of those were associated with fishing gear,” said Dr. Mauricio Hoyos-Padilla of Pelagios Kakunja, the study’s senior author. “These included cephalic lobes cut by fishing line, net scars on the body and face, deep lacerations, and gear still wrapped around the animal.”",
+        "Damage to the cephalic lobes was particularly common and could interfere with several aspects of manta ray behavior.",
+        "“Cephalic lobes are the two paddle-shaped fins at the front of the head that mantas unfurl to funnel plankton into their mouths,” explained first author Jane Vinesky of the Centro Interdisciplinario de Ciencias Marinas. “14 mantas had lobe damage, and nine had lost a lobe entirely. We expect that losing a lobe makes feeding less efficient, and because mantas also move these lobes during social and courtship interactions, it may affect communication too.”",
+        "Despite their popularity among divers and tourists, Atlantic manta rays remain poorly understood. Identifying their preferred habitats and exposure to human activity is critical to conservation efforts because these animals mature slowly and produce few offspring, limiting their ability to recover from population declines.",
+        "Between 2010 and 2022, researchers collected photographs of manta rays at four locations in the northwestern Caribbean: Holbox, Manta Valley, Cape Banks, and Bajo Corriente. Only Holbox and Bajo Corriente are located within marine protected areas.",
+        "The team identified 237 individual manta rays using photographs. Fifteen were recorded returning to the same location in subsequent seasons, while 13 were spotted multiple times within a single season.",
+        "“This suggests that these locations are potentially important habitats that mantas revisit over many years,” said Hoyos-Padilla.",
+        "Ocean currents influence the distribution of manta rays around the Yucatán Peninsula by determining when and where their planktonic food becomes abundant.",
+        "“The upwelling system off the Yucatán Peninsula brings cold, nutrient-rich water into the sunlit surface zone, triggering large phytoplankton blooms during spring and summer, when you can see huge manta ray congregations feeding at the surface,” explained Dr. Silvia Hinojosa Alvarez of the Instituto Mexicano del Seguro Social, the study’s second author. “In autumn and winter the current weakens and manta rays tend to feed in deeper waters.”",
+        "Researchers used the appearance of wounds to distinguish likely human-related injuries from those of natural origin. Cuts caused by fishing equipment typically have cleaner, straighter edges than wounds inflicted by predators.",
+        "Alongside damage to cephalic lobes, scientists documented five cases of net scarring, three of propeller scarring, two deep linear lacerations, and one manta ray entangled in fishing lines. They also recorded 18 natural injuries, including suspected predator bites that cost two males a clasper (a reproductive organ)."
+      ],
+      "external": true,
+      "order": 14
+    },
+    {
+      "id": "phys-turning-plants-into-efficient-biofactories",
+      "title": "Turning plants into efficient biofactories",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科技",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2026-12-31T18:00:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-efficient-biofactories.html"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Self-cleaving ribozymes processed RNA from synthetic multigene constructs in tobacco chloroplasts without slowing plant growth. The best-performing ribozyme outperformed a plant protein–dependent processing element, with target protein accumulation reaching about 10% of total leaf protein.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "One major advantage of chloroplast genetic engineering is the ability to introduce several synthetic genes into chloroplasts at once as a single piece of DNA. This offers considerable potential for using plants as production platforms for biomaterials, high-value proteins and pharmaceuticals.",
+        "However, the introduced gene sequences must first be transcribed into RNA and processed into smaller, individual RNA pieces, each encoding an individual protein sequence. RNA carries genetic information from DNA and serves as a template for protein production. Processing the RNA into separate molecules ensures that the corresponding proteins can be produced efficiently. This process relies largely on the plant's own proteins, which can become a limiting factor and impair plant growth if overused.",
+        "To overcome this bottleneck, research led by Dr. Zachary Taylor within the group of Professor Dr. Ralph Bock explored self-cleaving ribozymes as an alternative processing pathway, one that works independently of plant proteins. The findings are published in Proceedings of the National Academy of Sciences .",
+        "Ribozymes are RNA sequences capable of self-cleavage at specific sites, making them particularly attractive for synthetic biology because they can function in any organism or cellular compartment. By decoupling the required RNA processing step from the plant's own protein machinery, the team hypothesized that they could achieve even higher expression of their synthetic genes without impacting plant growth.",
+        "The researchers designed seven different gene constructs and introduced them into the chloroplasts of tobacco plants using a gene gun, which physically shoots gold particles coated with genetic material into plant cells."
+      ],
+      "external": true,
+      "order": 15
+    },
+    {
+      "id": "phys-california-storms-force-rose-parade-delay-as-worst-yet-to-",
+      "title": "California storms force Rose Parade delay as worst yet to come",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "环境",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2026-12-31T17:40:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-california-storms-rose-parade-delay.html"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Heavy rain and mountain blizzards caused flooding in Northern California and prompted the first postponement of the Rose Parade. Southern California faced its highest risk of life-threatening flash flooding on Friday, with debris flows possible in recent wildfire burn scars. El Niño favors heavier winter rainfall in California but does not directly cause individual storms.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Heavy rains and blinding mountain blizzards were slamming wide swaths of California on Wednesday, storms that threatened to dampen the New Year's holiday as organizers postponed the state's iconic Rose Parade.",
+        "The strength of the storm series that developed against the backdrop of the El Niño pattern appeared to be growing, the National Weather Service said, and the storms would persist until at least Friday, prompting some cities to scrap New Year's Eve celebrations as warnings from officials grew increasingly dire.",
+        "The Rose Parade, held every New Year's Day near Los Angeles, would be postponed by at least a day over the powerful storm, the first delay in its history.",
+        "\"We have determined that hosting the parade that day is not a safe or viable option,\" organizers said in a statement, adding they were hopeful that they could proceed on Jan. 2 but could not confirm the date until they had forecasts closer to that day.",
+        "The parade in Pasadena, which first took place in 1890, has never before been delayed but has been canceled four times: three times during World War II and in 2021 due to the COVID-19 pandemic."
+      ],
+      "external": true,
+      "order": 16
+    },
+    {
+      "id": "phys-eggs-survive-a-4-story-drop-with-less-than-half-an-inch-of",
+      "title": "Eggs survive a 4-story drop with less than half an inch of gel-soaked sponge",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2026-12-31T17:20:03.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-eggs-survive-story-inch-gel.html"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "A hydrogel that stiffens under rapid loading protected 5 of 6 eggs dropped 13 m when used in a 1-cm sponge lining; all comparison materials failed. In drop-hammer tests, the composite reduced peak force from 13 kN with plain sponge to 3 kN, with almost no rebound. Sealed samples retained about 97% of their impact-reduction performance after six months, but microbial growth remained a limitation.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Impact protection is important for things like packaging for fragile goods, sports equipment, workwear and many industrial applications. And although these materials have improved over the years, hard-enough impacts still cause damage.",
+        "Now, a team of researchers in China seems to have developed an upgrade for impact protection. In their new study, published in Advanced Functional Materials , they describe a new hydrogel that exhibits an impressive impact-hardening ability and outperformed every material they tested it against. When inserted into an ordinary sponge, it even protected an egg in a four-story fall.",
+        "Sponge and foam are widely used to cushion impacts, but they can transmit too much force or cause objects to bounce and then break on the second landing. Some studies have shown that adding certain nanoparticles, fibers or layered materials to soft polymers can make them stiffen during a sudden impact. However, the resulting mixtures can be too thick to soak easily into a porous support, like a sponge.",
+        "Many high-performance cushioning materials also rely on costly ingredients or complicated processing, making them impractical for things like parcel packaging. For example, protein-based materials have also shown strong impact protection, but their cost and complex preparation can make them hard to scale up.",
+        "The team involved in the new study found inspiration for an alternative in biological catch bonds, which can strengthen under force instead of giving way. These bonds show up in biological systems—for example, in bacterial adhesion or in cytoskeletons—and form new dynamic bonds upon impact. The researchers wanted to achieve this kind of strength in a less viscous gel with low-cost materials, ideally in a way that scales up easily."
+      ],
+      "external": true,
+      "order": 17
+    },
+    {
+      "id": "nasa-whats-up-january-2027-skywatching-tips-from-nasa",
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "dek": "Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke!",
+      "category": "环境",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2026-12-31T17:00:05.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
+      },
+      "cover": "wave",
+      "accent": "blue",
+      "paragraphs": [
+        "Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke!",
+        "Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and a chance to see a comet after sunset.",
+        "Before sunrise on January 3rd, look southeast for the crescent Moon. That brilliant point of light nearby? That’s Venus. You may have noticed that Venus is only visible for a few hours before sunrise or after sunset. That’s because it orbits closer to the Sun than Earth does. So from our perspective, it never strays too far from the Sun in the sky. But on January 3rd, Venus reaches what astronomers call its greatest western elongation.",
+        "That’s when the planet appears farthest west of the Sun in our sky, reaching a distance of about 47 degrees. That separation gives Venus plenty of time to rise above the horizon before the Sun comes up, making this a great time to catch our planetary neighbor in the morning sky. If clouds roll in that morning, try again the next clear day. The Moon will have moved on, but Venus will still be shining before sunrise.",
+        "The Quadrantid meteor shower peaks overnight between January 3rd and 4th. The crescent Moon leaves much of the night dark this year, so faint meteors are easier to spot. What makes those meteor streaks? Each January, Earth crosses a trail of dust left by an asteroid called 2003 EH1. As a grain of that debris speeds into our atmosphere, it produces a quick flash of light. To view this shower from the Northern Hemisphere, try the hours before dawn on January 4th. Pick a dark spot with a wide view. Give your eyes a half an hour to adjust and watch for streaks anywhere overhead.",
+        "On January 22nd, look east as the evening sky darkens. The rising full Moon is a supermoon, the closest of 2027. If you have a telescope, wait until the Moon is higher in the sky. Then take a look along its southern edge. There are two particular craters to look for here.",
+        "Start with Kircher in the southwest, then follow the curve of the Moon around to Schomberger near the south pole. See how they look like ovals? Now look at the craters near the middle of the Moon. Those look rounder. It’s all about our view from Earth. Near the edge, we’re looking across the craters at an angle.",
+        "In late January, look for comet Encke low in the western sky after sunset. If you’re in the Northern Hemisphere, the evenings of January 23rd through the 25th are a good time to try spotting it, but you’ll need a telescope for this one. Encke moves a little from night to night, so use this chart for the evening you’re watching. Look for a faint, fuzzy patch among the stars. Encke takes just over three years to go around the Sun. It may brighten as it gets closer to the Sun in early February, but by then it’ll be lower in the twilight and harder to spot.",
+        "You can stay up to date on all of NASA’s missions exploring the solar system and beyond at NASA Science .",
+        "I’m Raquel Villanueva from NASA’s Jet Propulsion Laboratory , and that’s What’s Up this month.",
+        "The Night Sky Network is a nationwide coalition of amateur astronomy clubs bringing the science, technology, and inspiration of NASA’s missions to the general public.",
+        "NASA’s interactive map for observing the Moon each day of the year."
+      ],
+      "external": true,
+      "order": 18
+    },
+    {
+      "id": "nasa-counting-down-to-2027-one",
+      "title": "Counting Down to 2027: One",
+      "dek": "New Zealand’s stunning scenery has famously provided the backdrop for fictional worlds in fantasy films. ",
+      "category": "环境",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-31T05:00:00.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/"
+      },
+      "cover": "wave",
+      "accent": "blue",
+      "paragraphs": [
+        "Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images of natural phenomena that happen to be shaped like numbers. The image above was cropped from a scene first published on September 13, 2024 . The original content is reposted below. For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat .",
+        "New Zealand’s stunning scenery has famously provided the backdrop for fictional worlds in fantasy films. A unique cloud that forms over the Otago region of the country’s South Island also evokes the otherworldly, while very much existing in reality.",
+        "The elongated lenticular cloud seen here, known locally as the “Taieri Pet,” is a product of the particular weather patterns and topography on the southern part of New Zealand’s South Island. The OLI (Operational Land Imager) on Landsat 8 acquired this image of the phenomenon on September 7, 2024.",
+        "Lenticular clouds form when prevailing winds encounter a topographic barrier, such as a mountain range. Wind that is forced to flow up and over the mountains creates a kind of wave in the atmosphere. Air cools at the crest of the wave, and the water vapor it contains condenses into clouds. Conversely, falling air leads to warming and evaporation.",
+        "“The Taieri Pet is a common feature found in the skies near Middlemarch, Otago,” said meteorologist John Law of New Zealand’s MetService . Here, strong winds from the northwest pour over the steep-sided, flat-topped Rock and Pillar Range, which runs almost perpendicular to those prevailing winds. “As the cloud forms on the crest of this wave, it remains almost stationary in the sky and is shaped by the strong winds blowing through it,” Law said.",
+        "Lenticular clouds appear smooth with well-defined edges. Ground-based and airborne observers have described them as a “huge stack of pancakes” or a “pile of plates” that seem to hover in one place. But those looks can be deceiving. “The appearance of the Taieri Pet is a great indicator of strong winds high in the atmosphere,” Law said. Conditions in and around these types of clouds pose aviation hazards in the form of vertical currents, severe turbulence , and icing. In some settings, lenticulars can signal that precipitation is on the way."
+      ],
+      "external": true,
+      "order": 19
+    },
+    {
+      "id": "nasa-2026-nasa-engineering-safety-center-honor-awards",
+      "title": "2026 NASA Engineering & Safety Center Honor Awards",
+      "dek": "In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making.",
+      "category": "科技",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-30T20:20:27.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making.",
+        "In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology.",
+        "In recognition of outstanding leadership, innovation, and collaboration that advanced NESC capabilities, strengthened mission support, and accelerated critical technical progress.",
+        "In recognition of exemplary technical leadership of the Exploration Systems Modeling and Simulation Assessment in support of the Artemis Program.",
+        "In recognition of outstanding innovation in orbital decay analysis and development of tools that reduce uncertainty in reentry predictions.",
+        "In recognition of engineering excellence for modeling and evaluation of docking loads associated with Human Landing System low-g propellant motion.",
+        "In recognition of outstanding engineering rigor contributing to Commercial Crew’s VRIO Anomaly and vital support to the Science Mission Directorate SwiftLY Link Spacecraft.",
+        "In recognition of engineering excellence on the Exploration Systems Independent Modeling and Simulation Assessment, advancing multibody ascent, liftoff clearance, and peer training.",
+        "In recognition of advancing mission assessment efficiency, data-driven decision-making, disposal planning, and agency priorities through exceptional technical excellence.",
+        "In recognition of exceptional technical rigor in spacesuit abrasion and cut resistance testing; and successfully integrating NASA standards into ASTM specification.",
+        "In recognition of engineering rigor in rapid model development and novel fluid property analysis that mitigated a critical safety risk through expedited analytical iteration.",
+        "In recognition of engineering excellence and innovation in developing advanced orbital decay analysis tools that enhance NASA’s mission planning and disposal strategy evaluation.",
+        "In recognition of engineering excellence into understanding thermal protection system material behavior in support of Artemis-I and Crew Dragon anomaly investigations.",
+        "In recognition of engineering excellence in advancing NASA contamination‑control and thermal‑chemistry testing, ensuring high‑quality data for mission success."
+      ],
+      "external": true,
+      "order": 20
+    },
+    {
+      "id": "nasa-nasas-artemis-iii-short-stack-tanking-test-countdown-expla",
+      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+      "dek": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of…",
+      "category": "科学",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-30T19:21:39.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting teams across the country will conduct a tanking test no earlier than Wednesday, Jan. 6 of the SLS (Space Launch System) rocket in its short stack configuration. The SLS short stack is comprised of the core stage and twin solid rocket boosters without the spacer and Orion spacecraft.",
+        "Artemis III will require teams to coordinate the launches of three large, complex rockets. The multi-launch approach will continue with future lunar missions, and executing those campaigns will require NASA and its partners to launch reliably while maintaining highly proficient teams. The short stack tanking test provides an early opportunity to check out the SLS rocket and ground systems and sharpen the procedures teams will use during launch operations.",
+        "NASA rolled the SLS short stack on Dec. 28, from Kennedy’s Vehicle Assembly Building to Launch Pad 39B. At the pad, teams will load the core stage with super-cold liquid hydrogen and liquid oxygen to evaluate the new quick disconnect interfaces that NASA teams manufactured and demonstrate updated propellant loading procedures developed for the short stack configuration.",
+        "The tanking test will include practicing terminal count, which is the final ten minutes of the countdown, bringing the core stage tanks to flight pressure and putting the redesigned quick disconnect interfaces through pressures and loads representative of a launch attempt. Engineers will measure leakage at the interfaces to verify it remains within allowable limits as the countdown continues to T-30 seconds, or the final 30 seconds before an actual launch would occur. At that point, the ground launch sequencer transitions to the automated launch sequencer, demonstrating the automated transition and putting the rocket and ground systems in a safe configuration.",
+        "Following cutoff after T-30 seconds, teams recycle the clock to T-10 minutes to complete additional test objectives, including a quick disconnect pressurization test of the ground support cryogenic lines to evaluate a method for preventing contamination from entering. Teams also plan to gather data on the quick disconnects and propellant loading rates of the new interfaces, providing an opportunity to evaluate the performance of their redesign under operational conditions before they are used in future launch operations. Additionally, teams will practice some contingency operations, including scenarios that might require going to secondary or redundant systems.",
+        "The countdown contains “L Minus” and “T Minus” times. “L minus” indicates how far the team is from liftoff in hours and minutes. “T minus” time is a sequence of events that are built into the launch countdown. Pauses in the countdown, or “holds,” are built into the countdown to allow the launch team to target a precise launch window, and to provide a cushion of time for certain tasks and procedures without impacting the overall schedule. During planned holds in the countdown process, the countdown clock is intentionally stopped and the T- time also stops. The L- time, however, continues to advance.",
+        "Below are some of the key events that take place at each milestone after the countdown begins.",
+        "Inside the terminal countdown, teams have a few options to hold the count if needed.",
+        "For the short stack tanking test, the countdown stops short of ignition and liftoff, but the work leading up to that point closely mirrors a launch attempt. The data gathered will help teams evaluate the rocket and ground systems under launch-like conditions, while the practice will help keep teams proficient as they prepare for the complex Artemis III launch campaign."
+      ],
+      "external": true,
+      "order": 21
+    },
+    {
+      "id": "conversation-the-constitutions-framers-all-agreed-on-one-thing-a-presid",
+      "title": "The Constitution’s framers all agreed on one thing: A president shouldn’t have the power to start a war",
+      "dek": "President Donald Trump has again ordered the U. S. military to attack another country without first obtaining congressional authorization.",
+      "category": "文化",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-31",
+      "publishedAt": "2026-12-30T16:37:15.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/the-constitutions-framers-all-agreed-on-one-thing-a-president-shouldnt-have-the-power-to-start-a-war-299678"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "President Donald Trump has again ordered the U. S. military to attack another country without first obtaining congressional authorization.",
+        "This time the target was Cuba, which Trump described as a “ direct threat ” to the United States.",
+        "The decision has reignited a familiar controversy over the limits of presidential power . It is a controversy that would have puzzled the men who invented the American presidency.",
+        "The delegates who gathered in Philadelphia in the summer of 1787 to draft the Constitution disagreed about almost everything. But on one question they were remarkably of one mind: No single individual should have the power to take the country to war. By the framers’ standards, Trump effectively declared war when he ordered the strike on Cuba.",
+        "There was one conspicuous dissenter among the delegates debating the war power. On Aug. 17, Pierce Butler of South Carolina suggested entrusting that power to the president, who, in Butler’s estimation , would possess “all the requisite qualities, and will not make war but when the Nation will support it.”",
+        "Elbridge Gerry of Massachusetts could scarcely believe his ears . He “never expected to hear in a republic a motion to empower the Executive alone to declare war.” Nobody seconded Butler’s proposal.",
+        "As a historian of the American founding and the presidency , I find something particularly revealing about this exchange. Presiding over the constitutional convention was George Washington, America’s most celebrated military commander and the man widely expected to become its first president.",
+        "If ever there was an occasion to entrust the power of war and peace to a single individual, this was it.",
+        "The question had troubled the delegates from the outset.",
+        "On May 29, 1787, Virginia Governor Edmund Randolph introduced a plan for a new Constitution . According to this plan, the executive would inherit certain powers exercised by Congress under the Articles of Confederation , which was the first U. S. Constitution.",
+        "If these included the power to decide between peace and war, Charles Pinckney of South Carolina promptly warned, Americans risked creating “ a monarchy, of the worst kind, to wit an elective one .”",
+        "Americans had recently fought a long and costly war to rid themselves of a king, George III. Were they now going to the trouble of electing one?",
+        "Even James Wilson of Pennsylvania , a vigorous advocate of a strong presidency, considered the British monarch’s prerogatives a poor guide to presidential authority. Decisions about war and peace, he believed, belonged to the legislature.",
+        "By Aug. 6, 1787, a draft constitution empowered the national legislature “ To make war .” But what if a foreign army landed on American shores while Congress was in recess? An invading army could hardly be expected to wait for Congress to assemble.",
+        "Eleven days later, Madison and Gerry proposed replacing “make” with “declare ,” leaving the president free to repel sudden attacks.",
+        "Speed was essential when the country came under attack. When Americans themselves contemplated attacking another country, however, delay was a virtue. Virginia’s George Mason , for one, favored “ clogging rather than facilitating war .”",
+        "Article I, Section 8 of the Constitution ultimately stipulated, “The Congress shall have Power … To declare War, grant Letters of Marque and Reprisal.” These letters authorized private shipowners to capture enemy vessels and their cargoes.",
+        "Much has since been made of that change of verb from “make” to “declare.” Some constitutional scholars have argued that the founders meant to leave the president free to make war, reserving to Congress the formal business of declaring it.",
+        "But that interpretation would have outraged many of the Americans who were being asked to ratify the Constitution.",
+        "“ This system will not hurry us into war ,” Wilson assured his fellow Pennsylvanians.",
+        "Article II of the Constitution does, of course, make the president “ Commander in Chief of the Army and Navy of the United States .” But the founders were thoroughly familiar with the title and its limitations.",
+        "Dating back to English military practice in the 1630s , the title had long been borne by colonial governors, who commanded provincial forces while assemblies controlled the purse strings.",
+        "Independence did little to alter this understanding. South Carolina’s Constitution of 1776 expressly prohibited its “president and commander-in-chief” from making war or peace without legislative consent.",
+        "Washington himself had spent eight years learning what it meant to be a commander in chief. His June 1775 commission instructed him “punctually to observe and follow such orders and directions” as Congress might give him."
+      ],
+      "external": true,
+      "order": 22
+    },
+    {
+      "id": "conversation-im-a-weight-loss-doctor-and-here-are-5-myths-i-wish-my-pat",
+      "title": "I’m a weight loss doctor, and here are 5 myths I wish my patients would ignore – and 1 thing I always recommend",
+      "dek": "’Tis the season for New Year’s resolutions – especially resolutions about losing weight.",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T14:16:02.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/im-a-weight-loss-doctor-and-here-are-5-myths-i-wish-my-patients-would-ignore-and-1-thing-i-always-recommend-298449"
+      },
+      "cover": "books",
+      "accent": "blue",
+      "paragraphs": [
+        "’Tis the season for New Year’s resolutions – especially resolutions about losing weight.",
+        "As an obesity medicine physician for more than 20 years, I have heard just about every weight loss recommendation imaginable. With the growing popularity of GLP-1 medications , weight loss trends and opinions seem more prevalent than ever.",
+        "But in reality, everyone is different, and no single diet, eating schedule or approach works for everyone. Successful weight management requires an individualized approach , not blind adherence to the latest fad.",
+        "Here are some of the most common weight loss recommendations I challenge in my practice.",
+        "Whenever someone tells me that they are juicing or drinking smoothies to lose weight, I get a little worked up. My first response: “If you want to gain weight, drink your calories.”",
+        "Why? Liquid calories often provide less satiety than solid foods . Whole foods generally require more chewing and take longer to consume and for the body to absorb. Blending or juicing fruits and vegetables can also change their nutritional properties, particularly when juicing removes much of the fiber. As a result, people may consume substantial calories without feeling as satisfied as they would after eating the same ingredients whole.",
+        "When I ask patients what they put into their smoothies, they often list nearly everything in their refrigerator: multiple fruits, vegetables, fruit juices and protein powders .",
+        "I then ask a simple question: If you had to sit down and physically eat every one of those ingredients instead of blending them into a drink, could you finish them all? Inevitably, they respond, “No way!”",
+        "Don’t get me wrong. Liquid nutrition plays an important role in certain weight management situations. For example, protein shakes can help patients after bariatric surgery who cannot physically tolerate enough solid protein to meet their nutritional needs to support healing.",
+        "A thoughtfully planned protein shake can be useful, but the key is to pay attention to total calories, protein, fiber and how well your food choices satisfy your hunger.",
+        "This is a widespread claim, but I don’t buy it. Many of my patients simply don’t feel hungry when they wake up. Should I force them to eat when they have no appetite? Absolutely not. Doing so would contradict one of the principles I consider most important in weight management: mindful eating .",
+        "People often recommend breakfast to control hunger throughout the day. However, research does not support this. A systematic review of randomized controlled trials , the gold standard for research, found no evidence that eating breakfast improves weight loss in adults. In fact, some studies found that people assigned to eat breakfast consumed more calories throughout the day.",
+        "I encourage patients to plan their meals around their individual hunger patterns, schedules and preferences. They should eat when they feel hungry, have time to enjoy their food, and can make thoughtful choices.",
+        "For example, scarfing down breakfast while rushing to work does not promote mindful eating. On the other hand, if a person enjoys relaxing in the evening and preparing a larger dinner, I encourage them to plan accordingly. They can eat less earlier in the day to accommodate the meal they enjoy most.",
+        "However, I also remind them not to use an entire day of restriction as an excuse to overeat at dinner. Plan for the larger meal, but don’t turn it into an uncontrolled binge.",
+        "Eating several small meals throughout the day does not help everyone lose weight.",
+        "Many of my patients struggle with emotional eating . For them, food represents much more than hunger or nutrition – it connects with emotions, stress, comfort and reward.",
+        "Recommending that these patients eat repeatedly throughout the day may expose them to food-related triggers more frequently. For some, this approach can make managing eating behaviors even more difficult.",
+        "Instead of prescribing a specific number of meals, I help patients identify an eating pattern that supports their hunger cues, lifestyle and relationship with food. Research suggests that increasing eating frequency does not automatically reduce energy intake or produce better weight outcomes.",
+        "If had a dollar for every time a patient told me, “I ate a salad today, so I was good,” my retirement in the Caribbean would be secured.",
+        "People often associate salads with healthy, low-calorie eating. However, a restaurant salad can contain hundreds or even more than a thousand calories, depending on its ingredients, toppings, dressings, cheeses, nuts and portion sizes.",
+        "It’s easy to assume that a salad contains almost no calories because it consists primarily of lettuce. People then feel justified in eating more throughout the remainder of the day because they believe they made such a healthy choice.",
+        "On the other hand, when someone eats a steak, that person may feel as though they have indulged or abandoned their diet. But a thoughtfully selected portion of lean steak may provide more protein and satiety, and fewer calories , than a restaurant salad.",
+        "The same principle applies to other foods that people automatically label as healthy or unhealthy . A bagel or muffin may seem like a better choice than a doughnut. However, a plain doughnut may contain fewer calories than certain oversized muffins or bagels."
+      ],
+      "external": true,
+      "order": 23
+    },
+    {
+      "id": "conversation-are-you-cheering-them-on-or-driving-them-crazy-how-to-supp",
+      "title": "Are you cheering them on or driving them crazy? How to support someone’s goals without becoming the person they avoid",
+      "dek": "Your partner said they wanted to spend less time on their phone. They did not realize they were appointing you to remark on every time they picked it up.",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-30",
+      "publishedAt": "2026-12-30T14:15:27.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/are-you-cheering-them-on-or-driving-them-crazy-how-to-support-someones-goals-without-becoming-the-person-they-avoid-297476"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "Your partner said they wanted to spend less time on their phone. They did not realize they were appointing you to remark on every time they picked it up.",
+        "Hearing “Weren’t you going to stop scrolling before bed?” – even if you keep an accusatory tone from your voice – is not very relaxing at the end of the day and may not be helpful anyway.",
+        "Around the new year, people often share plans to move more, sleep better or finally make that change they’ve been talking about. You remember their goals. You want to encourage them. But somewhere between “I’m here for you” and “Did you do it today?” your support can start to sound like supervision.",
+        "I teach business communication at Carnegie Mellon University, where I ask people to consider what their audience needs to hear and how their message will land. Those questions matter just as much in the living room as they do in the conference room.",
+        "How do you stay involved without becoming a nag your loved one wishes would just leave them alone?",
+        "Someone who mentions wanting better sleep might be sharing frustration, celebrating a decision, or asking for help. Each possibility invites a very different kind of response.",
+        "You don’t necessarily have to wait for someone to ask for advice, but research suggests that unsolicited advice can backfire when someone isn’t open to receiving it. The trick is figuring out what they want from the conversation before offering your two cents.",
+        "Before crafting a message, my students consider the recipient’s needs; at home, familiarity can make that step surprisingly easy to skip.",
+        "Consider a reminder like “You really need to put that phone away.” Research finds that this kind of controlling language can shift someone’s attention from considering your suggestion to defending their right to decide for themselves.",
+        "Your reminder may be about bedtime. What they hear may be about who’s in charge. In one study, people who felt health recommendations threatened their freedom reported more resistance and less willingness to follow them. Those who saw the advice as respectful and workable reported greater willingness to act.",
+        "Knowing they’re trying to scroll less does not establish that every phone sighting calls for comment. Try asking: “Would you like me to check in about that, or would you rather bring it up?” And if check-ins are welcome, agree on when and how. A stated goal is not a standing invitation for commentary.",
+        "Get curious before you get helpful. My husband and I sometimes ask each other, “Do you want me to listen, or do you want me to give you feedback?” It saves a lot of guessing and miscommunication.",
+        "A friend looking for a job might appreciate cover-letter feedback. They might also already have 24 tabs open on their browser and absolutely no desire to receive another job listing.",
+        "A meta-analysis of advice research suggests that people respond more favorably when they see advice as useful and respectfully delivered. Believing a suggestion will help also matters beyond the initial conversation. A study that followed advice recipients over several weeks found that those beliefs were linked to whether people followed through.",
+        "In my business presentation courses, “Be more confident” is the kind of feedback I encourage students to make more actionable. “Try pausing for a moment after your main point” gives a speaker something specific to practice.",
+        "At home, “You need to take better care of yourself” leaves plenty to figure out. “Would you like company on a walk?” offers a specific choice.",
+        "If you are the one receiving unwanted reminders, you can name their effect and request a change.",
+        "Try this: “I know you’re trying to help. When you comment every time I pick up my phone, though, I feel watched. Could we check in once a week instead?” Or this: “I appreciate that you care. I’ll let you know when I want help.”",
+        "In my MBA classroom, students learn to give specific, useful feedback and respect a classmate’s choice about whether and how to use it. That lesson applies at home, too: Offering advice gives someone an option, not an obligation.",
+        "People should be able to decline check-ins altogether. Perhaps unsurprisingly, studies comparing invited, unrequested or explicitly declined advice found that people responded less favorably when advice was given after they’d said they didn’t want any. Asking whether someone wants advice only works if you’re willing to hear “no.”",
+        "If someone asks you to ease up, try “Thanks for telling me” instead of a defensive “I’m just trying to help.” Then follow through: Check in less often, wait for them to bring it up, or stop sending suggestions, depending on what they requested.",
+        "Suppose your partner stayed up late scrolling again. Before reminding them of their goal, leave space to hear what happened.",
+        "“How’s your plan to get more sleep going? Want to talk about it?”",
+        "Maybe late evening feels like the only time that belongs to them. Maybe the plan needs adjusting. Chances are they don’t need your reminder in order to realize that the goal was slipping."
+      ],
+      "external": true,
+      "order": 24
+    },
+    {
+      "id": "conversation-cuba-strikes-underline-a-trump-return-to-quasi-feudal-impe",
+      "title": "Cuba strikes underline a Trump return to quasi-feudal imperialism in Latin America",
+      "dek": "U. S. precision airstrikes on Cuba came as a surprise to almost no one.",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-28T23:34:29.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/cuba-strikes-underline-a-trump-return-to-quasi-feudal-imperialism-in-latin-america-299657"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "U. S. precision airstrikes on Cuba came as a surprise to almost no one.",
+        "After all, the Trump administration had hinted for weeks at the possibility of military action against the Caribbean island. The U. S. military reportedly even warned the government in Havana ahead of time of its intention to attack an alleged drone and missile factory in Havana’s port in the early hours of Dec. 28, 2026.",
+        "The meaning of the attack, however, is more mysterious.",
+        "Washington’s justification for the offensive was overwhelmingly about national security. That’s hardly a shock – U. S. policymakers used similar reasoning to justify American intervention against Cuba ever since the the Cuban Revolution in 1959 .",
+        "Under the Trump administration, this policy has been framed under a broader aggressive hemispheric policy blueprint known as the Trump Corollary to the Monroe Doctrine – the 19th-century U. S. policy that aimed to keep foreign powers out of the Western Hemisphere.",
+        "But as a longtime expert on U. S. intervention in Latin America , I don’t think the current Trump regional policy is a simple reboot of that earlier interventionist policy, which President Teddy Roosevelt revamped and expanded in his own 1904 “Corollary .”",
+        "Rather, the best way to understand the Trump variant is by turning back the clock a few more centuries, to the apparently long-gone era of mercantilism – the quasi-feudal economic system based on exclusive imperial control of colonial riches.",
+        "In a news conference at Mar-a-Lago hours after the strikes, President Donald Trump and his most senior foreign policy aides repeatedly focused on the purported threat to U. S. national security that Cuba’s drones and missiles posed. Trump spoke of endangered “shipping lanes.” Secretary of State and National Security Adviser Marco Rubio, a longtime Cuba hawk, cited the danger posed by “the existence of sophisticated” weapons within 90 miles (145 kilometers) of the country.",
+        "U. S. policymakers have long cited Cuba’s distance to the U. S. as prima-facie evidence that the island either threatened — or needed to be absorbed by — its more powerful neighbor. In 1823, Secretary of State John Quincy Adams compared Cuba to a ripe apple about to “ gravitate ” into the U. S. orbit. Thomas Jefferson joined Adams in fearing that, if Spain lost Cuba, the island would attract the more powerful British.",
+        "In 1898, when the USS Maine exploded in Havana harbor – just feet from where today’s strikes occurred – many in the U. S. blamed Spain and called for securing Cuba against any other “attack” — though there has never been proof that Spain caused the explosion.",
+        "But the greatest fear among U. S. policymakers came after 1959, when the Fidel Castro-led revolution fed the U. S. narrative that American interests and allies were at risk not only in Cuba but also everywhere else in Latin America. The height of this proximity fear occurred during the Cuban missile crisis in 1962, when the placement of Soviet nuclear weapons in Cuba led to the very real threat of nuclear war.",
+        "Whatever threat drones or missiles might pose to the U. S. now is much more doubtful , however. On this, Trump and his aides were vague. They offered no real evidence and relied on conjecture to paint a picture of Cuban aggressive intentions.",
+        "No one at the news conference brought up the Pentagon’s 1998 study that concluded that Cuba had been reduced to posing only a “ negligible ” threat to the U. S. In the years since, a dire economy and the removal of powerful allies – first with the fall of the Soviet Union and then with the ousting last year of Venezuelan leader Nicolás Maduro – have stripped Havana of the means and money needed to sufficiently modernize its military . Even the 2026 U. S. Intelligence Community assessment of threats mentions Cuba only twice — as potentially sending migrants and having ties to Russia.",
+        "Chairman of the Joint Chiefs of Staff Dan Caine stated in the press briefing that the U. S. strikes were to deter “further aggression.” Yet the Cuban military has never launched an attack against U. S. forces anywhere in the world.",
+        "So if a Cuban attack is not the real reason for the Dec. 28 strikes, what is?",
+        "One could argue that the bombing of Cuba could instead be concerned with removing other foreign threats from Cuba and the region, as was a concern of the original Monroe Doctrine. Yet the administration has little evidence of what such a threat might be. Democracy promotion could be another goal, yet only Rubio spoke briefly in such terms at the Dec. 28 briefing.",
+        "The more fundamental reason seems to have been expressed by Trump himself. “The bottom line is,” Trump said, “[Cubans] will do as we say.”",
+        "That fits well with his broader approach to the hemisphere, which is in its simplest form the desire for control, both political and economic. That is also the fundamental approach the administration took in its removal of Maduro from power in Venezuela almost a year before the Cuban bombing. Since then, the U. S. has sought to work with a pliant leadership in Caracas to achieve Washington’s goals – including the control of domestic resources like oil.",
+        "It matters not how this is achieved or that – to its many critics – the policy benefits only a few . Trump’s vision is not meant to unleash universal liberalizing forces such as free markets and democracy. It is, in a word, “ neo-mercantilist .” While some define neo-mercantilism as the return of protectionism within a global trade regime, Trump shows us that it has a military and imperial counterpart.",
+        "That vision assumes that the world should be dominated by a few global powers, with China in the East, Russia in Eurasia and the U. S. in Latin America. The National Security Strategy of 2025 stated the latter in calling for “ American pre-eminence in the Western Hemisphere .” Its “with-us-or-against-us” tone was unequivocal and nonideological. It gave lip service to neither international law nor others’ national sovereignty — both core values in inter-American diplomacy.",
+        "Almost certainly, Trump will not be happy with this limited bombing, because it does not produce the control and the neo-mercantilism that he seemingly thinks should characterize U. S. -Latin American relations.",
+        "It’s too early to say, but among the factors influencing the U. S. administration’s next steps will be how the Cuban government responds, the reaction from Trump’s base, including Cubans in Florida, and how the lure of economic gains – and access to Cuban resources, including cobalt – might convince the administration and the Cuban government to negotiate.",
+        "I think it is likely that Trump will aim for a result in between the “clean” operation in Venezuela and the messy ongoing one in Iran. That range is broad, and we should believe Trump when he shrugs and says, “We’ll see what happens.”",
+        "Such comments chime with a common criticism of Trump: that he tends not to think ahead. As such, Cuba – and all who care about it – could be in for a chaotic ride."
+      ],
+      "external": true,
+      "order": 25
+    },
+    {
+      "id": "conversation-is-cuba-a-threat-to-the-us-why-yesterdays-menace-is-not-to",
+      "title": "Is Cuba a threat to the US? Why yesterday’s menace is not today’s danger",
+      "dek": "Just six days prior to the U. S. military’s “ targeted strike ” against an alleged offensive Cuban drone and missile program, President Donald Trump told Politico that there…",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-28T21:12:17.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/is-cuba-a-threat-to-the-us-why-yesterdays-menace-is-not-todays-danger-299655"
+      },
+      "cover": "books",
+      "accent": "blue",
+      "paragraphs": [
+        "Just six days prior to the U. S. military’s “ targeted strike ” against an alleged offensive Cuban drone and missile program, President Donald Trump told Politico that there was no immediate situation requiring military action against Cuba.",
+        "So what changed in the six days? Does Cuba, 90 miles from the U. S. mainland, pose a threat to U. S. national security interests?",
+        "Nations such as Cuba can pose a variety of security threats, which can be broadly categorized as either symmetric or asymmetric. Symmetric threats involve an ability to confront an adversary directly through comparable military capabilities. Asymmetric threats involve the use of often unconventional methods, such as terrorism, to circumvent an adversary’s military strengths.",
+        "I am accustomed to assessing security threats, having spent nearly four years in the U. S. intelligence community , subsequently directing the State Department’s Office of Counterterrorism Finance and Designations for more than a decade, and now teaching intelligence and national security courses as a professor. Threat assessment requires distinguishing between a hostile government’s capabilities, its intentions and indications, and warnings of an impending attack.",
+        "I believe that the Cuban regime is a threat, but principally to the freedom and welfare of the Cuban people, not to the national security of the United States.",
+        "During the height of the Cold War – the decades-long rivalry between the United States and the Soviet Union characterized by a nuclear arms race, espionage and proxy wars rather than direct military conflict between the two superpowers – Cuba posed a genuine symmetric military threat to U. S. national security interests.",
+        "This didn’t mean Cuba could go toe to toe with the U. S. military, but its alliance with the Soviets made it a perfect proxy for Soviet strategic capabilities and military ambitions.",
+        "The most notable example was the 1962 Cuban missile crisis when the Cuban government hosted Soviet nuclear missiles, bringing the two superpowers to the brink of a direct conflict.",
+        "Even then, the nuclear weapons were Soviet, not an independent Cuban arsenal. Moscow also supplied Cuba with tanks, combat aircraft, air defenses and naval vessels, a conventional arsenal that made it a substantial military power.",
+        "As a result, Cuba was able to project power throughout the Western Hemisphere – famously deploying troops to far-flung places like Angola in the 1970s . The projection of military power was only part of Havana’s Cold War strategy; it also advanced its agenda indirectly through armed movements.",
+        "Cuba, for example, projected an asymmetric challenge to U. S. interests in the Western Hemisphere by supporting Marxist and leftist revolutionary movements, such as Nicaragua’s Sandinista National Liberation Front, which would go on to topple the U. S. -supported Somoza government in the late 1970s .",
+        "Cuba also engaged in terrorism, supporting groups like the Colombia-based M-19 , which resulted in Cuba’s initial listing as a “state sponsor” of terrorism by the State Department in the early 1980s.",
+        "These are just a few examples, of many, where Cuba did indeed pose a threat to peace and stability in the region.",
+        "With the collapse of the Soviet Union in 1991 , the old Cold War military alignment and geopolitical setting that enabled Cuba’s strategic role was gone.",
+        "Even the Trump administration’s March 2026 Annual Threat Assessment did not hint of an imminent Cuban military attack. Cuba is mentioned two times in the report – describing mainly the hardship for Cubans on the island, the migration risk that comes from the deplorable conditions there, and the fact that Russia has retained a regional security relationship with the Cuban government.",
+        "A few months after that report, Axios broke a story that Cuba had acquired more than 300 military drones. Yet the Trump administration has not publicly presented compelling evidence that Cuba was preparing to launch an imminent attack against the U. S. mainland.",
+        "Given the overwhelming military superiority of the United States, initiating such an attack would be an act of strategic folly, potentially precipitating the very outcome the Cuban regime fears most – its own demise.",
+        "In my assessment, it is far more plausible that Cuba sought to develop a drone capability to deter U. S. military intervention.",
+        "Cuban military planners have undoubtedly observed how both Ukraine and Iran have employed drones in conflicts against militarily superior adversaries. For Cuban leaders, the acquisition of drones may have been viewed as a relatively inexpensive means of discouraging U. S. military intervention. Ironically, that effort at deterrence may have had precisely the opposite effect – hastening intervention based on the U. S. claim of such a threat from Cuba.",
+        "I have argued in the past that Cuba is not a threat to U. S. national security interests. In 2025, for The Conversation , I explained how Cuba was removed from the U. S. State Sponsor of Terrorism List, an issue I worked on directly when I was at the State Department, but later was returned to the list by the Trump administration for solely political reasons.",
+        "It was clear more than a decade ago that Cuba was out of the terrorism business. Independent of Cuba’s delisting, intergovernmental bodies like the global money laundering and terrorist financing watchdog, the Financial Action Task Force, rated Cuba in 2024 as largely compliant with 39 out of 40 recommendations related to battling terrorist financing and money laundering.",
+        "So, if not the U. S. public, who does the Cuban government pose a threat to?",
+        "The government’s repression is concrete and well documented . In the summer of 2026, Human Rights Watch, a global advocacy organization, said there were still approximately 800 Cuban political prisoners detained for their involvement in the July 2021 anti-government demonstrations. And in December, Human Rights Watch documented an intensified crackdown on journalists.",
+        "The Cuban government’s authoritarianism and economic failures are undeniable. But neither necessarily makes Cuba a threat to U. S. national security."
+      ],
+      "external": true,
+      "order": 26
+    },
+    {
+      "id": "conversation-us-attack-on-cuba-follows-decades-of-hostility-and-months-",
+      "title": "US attack on Cuba follows decades of hostility — and months of escalation",
+      "dek": "The announcement on Dec. 28, 2026, of a U. S. military strike on a Cuban naval shipyard came after months of increasing belligerence by the U. ",
+      "category": "社会",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-28T18:35:37.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/us-attack-on-cuba-follows-decades-of-hostility-and-months-of-escalation-299653"
+      },
+      "cover": "books",
+      "accent": "blue",
+      "paragraphs": [
+        "The announcement on Dec. 28, 2026, of a U. S. military strike on a Cuban naval shipyard came after months of increasing belligerence by the U. S. against that country’s government and people.",
+        "Since January 2026, the U. S. has ended the flow of Venezuelan oil to Cuba and used economic and military pressure to prevent other nations from trading with the island. White House officials have also spoken openly of “ taking Cuba ,” with President Donald Trump saying “ I think I can do anything I want with it .”",
+        "As a historian of Latin America and U. S. foreign policy , I believe that what’s missing from most analysis of this situation is the history of U. S. aggression against Cuba – and how this military action echoes those of the past. This is essential context for understanding the Trump administration’s escalation into direct military action. It also shows that the effort to cast Cuba as a threat to the United States is an inversion of the truth.",
+        "In 1823, U. S. Secretary of State John Quincy Adams identified Cuba as “an object of transcendent importance to the political and commercial interests of our Union.”",
+        "The 1959 Cuban Revolution that overthrew U. S. -backed dictator Fulgencio Batista and replaced him with Fidel Castro directly challenged those interests by asserting political autonomy and expropriating private property.",
+        "State Department officials observed in 1960 that “the majority of Cubans support Castro” because of the government’s redistributive measures and its “real honesty, courtesy, and idealism.” One official warned “that if the Cuban revolution is successful other countries in Latin America and perhaps elsewhere will use it as a model and we should decide whether or not we wish to have the Cuban revolution succeed.”",
+        "President Dwight Eisenhower’s CIA director had as early as 1959 approved plans to overthrow the Castro government . U. S. policy thereafter included direct sponsorship and a safe haven for Cuban paramilitary groups.",
+        "The CIA-led Bay of Pigs invasion in April 1961 is only the most famous episode of U. S. intervention. The U. S. trained 1,400 Cuban exiles to invade Cuba, hoping to ignite a nationwide rebellion. Instead, Cubans rallied behind the government.",
+        "Though U. S. analysts often criticize that invasion because it failed , it was also a major crime under international law . Several hundred Cubans were killed .",
+        "Fear of a repeat invasion also led Soviet Union premier Nikita Khrushchev to send nuclear missiles to Cuba , precipitating the Cuban missile crisis of October 1962 that nearly led to nuclear war.",
+        "Longtime CIA official Richard Helms later testified that in the early 1960s, “We had task forces that were striking at Cuba constantly. We were attempting to blow up power plants, we were attempting to ruin sugar mills, we were attempting to do all kinds of things during this period. This was a matter of American Government policy.”",
+        "In 1976, Luis Posada Carriles and Orlando Bosch , two Cuban exiles, planned the bombing of a Cuban civilian airliner near Barbados that killed all 73 people aboard.",
+        "“The C. I. A. taught us everything,” Posada Carriles said later. “They taught us explosives, how to kill, bomb, trained us in acts of sabotage.”",
+        "Both men were given refuge in the U. S. for the rest of their lives.",
+        "The Bay of Pigs invasion and the airline bombing violated the core principles of international law, including prohibitions on the unprovoked “ threat or use of force ” and collective punishment . The U. S. government itself defines “ international terrorism ” as “violent acts” intended “to influence the policy of a government by intimidation or coercion” or to “intimidate or coerce a civilian population.”",
+        "Another U. S. method of striking at Cuba was through economic sanctions, first imposed on the country in 1960. That year, a State Department official wrote that “every possible means should be undertaken promptly to weaken the economic life of Cuba” so as “to bring about hunger, desperation and overthrow of government.” The logic of collective punishment was clear: make Cubans suffer enough that they rebel against Castro.",
+        "The tightening of U. S. sanctions since Trump’s first term has reduced Cuba’s income from tourism , remittances and overseas medical missions. By choking off the supply of fuel, the U. S. has critically weakened the healthcare and sanitation systems that depend on electricity.",
+        "Medical professionals and United Nations observers have described scenes of ventilators and incubators left without power, pharmacies empty and healthcare workers forced into “ horrible decisions ” about who lives and dies. The infant mortality rate increased by 153% between 2018 and 2026, meaning that over 2,200 infants died who otherwise would have lived. Globally, sanctions kill roughly as many people as military conflicts do.",
+        "The focus of the May 2026 U. S. indictment for murder against Raúl Castro , younger brother of Fidel and his successor as leader, was an incident on Feb. 24, 1996, when the Cuban military shot down two planes. Raul Castro was defense minister at the time .",
+        "The planes were operated by Brothers to the Rescue , an anti-Castro group of Cuban exiles who said they were aiding Cuban emigres trying to reach Florida. The group’s head, and one of the surviving pilots that day, was José Basulto, a veteran CIA asset and participant in the Bay of Pigs invasion .",
+        "In 1962, Basulto fired a cannon and machine gun “ 16 times ” at a Cuban hotel, he later recounted. “I was trained as a terrorist by the United States,” Basulto once told an interviewer .",
+        "Basulto’s plane had entered Cuban airspace on Feb. 24, as a U. S. Customs Service specialist later testified . Correspondence from the day shows that Basulto did so knowingly . The previous July, he had told a TV audience, “We want confrontation.”",
+        "While the Cuban military could have de-escalated the situation more carefully that day, Cuba had been trying for months to stop the violations of its airspace .",
+        "The unprovoked U. S. bombing of Havana on Dec. 28, 2026, is the latest expression of this long, dark history."
+      ],
+      "external": true,
+      "order": 27
+    },
+    {
+      "id": "conversation-in-2027-space-agencies-are-preparing-for-space-exploration",
+      "title": "In 2027, space agencies are preparing for space exploration that prioritizes people",
+      "dek": "In 2027, humanity is set to see some major steps toward humans living beyond Earth’s orbit. ",
+      "category": "科学",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-28T17:07:50.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/in-2027-space-agencies-are-preparing-for-space-exploration-that-prioritizes-people-299178"
+      },
+      "cover": "bulb",
+      "accent": "yellow",
+      "paragraphs": [
+        "In 2027, humanity is set to see some major steps toward humans living beyond Earth’s orbit. For much of human spaceflight’s history, the greatest challenge has been getting astronauts into space and bringing them safely home. As space agencies and private companies prepare for the next generation of missions, however, another question is moving to the forefront: How do we design spacecraft that allow for humans not just to survive in space but to thrive?",
+        "Several planned missions could help answer that question. From new spacecraft designed to transport astronauts to the Moon to commercial space stations intended to support longer stays in orbit, these developments reflect a changing approach to spaceflight: designing technology not just to go to space, but to allow humans to live there comfortably, long term.",
+        "As a researcher studying human factors and human-centered design in spaceflight, I examine how astronauts interact with the technologies and environments that keep them safe. As a set of methods and principles, human-centered design incorporates both physical and psychological needs, capabilities and limitations, throughout the engineering process.",
+        "When the environment we’re designing for is space, even simple activities can become extraordinarily challenging. These considerations make the difference between a successful mission and a potentially dangerous situation.",
+        "2027’s slate of space missions will put human-centered design to the test.",
+        "NASA’s Artemis III mission , planned for mid-2027, represents an important step toward returning astronauts to the lunar surface . Although Artemis III will not land on the Moon, the mission will send four astronauts into Earth orbit to test spacecraft systems and procedures needed for future lunar landings.",
+        "During this mission, astronauts aboard NASA’s Orion spacecraft are expected to practice operations involving lunar lander test vehicles developed by SpaceX and Blue Origin. These activities will help engineers better understand how different spacecraft, their crews and mission controllers work together. Then, the following missions can attempt more challenging operations near and on the Moon, where communication from home can be more difficult.",
+        "The principles of human-centered design are meant to result in not only effective spacecraft that function in extreme environments but also spacecraft that accommodate the people operating and living within them. Controls must be intuitive, procedures must account for human limitations, and safety systems must remain effective when something out of the ordinary happens.",
+        "For the first 70 or so years of human spaceflight, designing space systems focused more on survival and performance, with the human adapting to the spacecraft. The current shift to human-centered design integrates the human in the design process, adapting the spacecraft to the human.",
+        "For example, imagine attempting to operate unfamiliar equipment while wearing bulky gloves, floating in microgravity or responding to an emergency hundreds of thousands of miles from Earth, or all three at once. These are precisely the types of challenges human factors and human-centered design engineers work to anticipate and mitigate failure points. Artemis III offers an opportunity to evaluate these interactions before astronauts face the additional challenges of operating in lunar orbit or on the Moon’s surface.",
+        "Getting astronauts into space is only part of the challenge. As missions become longer and take place further from home, the settings where astronauts live and work become increasingly important.",
+        "Vast, a commercial space company, is developing Haven-1 , a privately operated space station targeted for launch in early 2027. Designed to accommodate four astronauts for approximately two weeks at a time, Haven-1 incorporates features intended to make living and working in space more comfortable and productive.",
+        "These features include private sleeping quarters, communal living spaces, systems designed to simplify everyday activities and even a large window overlooking Earth.",
+        "While these features might seem like luxuries, they actually address important human needs, such as privacy, rest, social interaction and psychological well-being. These needs can all influence how effectively people perform their jobs , especially when living in confined environments for extended periods.",
+        "Consider how difficult it might be to spend weeks or months in a small space without opportunities for privacy or personal time. Now, imagine doing so while performing demanding technical tasks in an environment where mistakes can have detrimental and immediate consequences.",
+        "The lessons learned from Haven-1 and similar commercial space stations could help engineers develop future habitats for the Moon, Mars and beyond.",
+        "The U. S. is not alone in developing the next generation of human spacecraft. China’s Manned Space Agency is developing Mengzhou-1 , a spacecraft intended to support operations at its Tiangong space station and future missions to the Moon as early as 2030. The spacecraft incorporates updated safety systems, a larger crew cabin and reusable components.",
+        "In 2026, China successfully tested its emergency escape capability , which is designed to separate the spacecraft from its launch vehicle during a potentially dangerous phase of flight. Astronaut safety depends not only on preventing failures but also on ensuring that crews can survive when failures do occur, so these tests are important. Successful tests improve a crew’s awareness of safety protocols and psychological well-being as well.",
+        "Along with China, India is also advancing its human spaceflight capabilities through the Indian Space Research Organisation’s Gaganyaan program. Designed to eventually carry up to three astronauts into low Earth orbit, the Gaganyaan-4 spacecraft includes life-support systems, emergency escape capabilities and spacecraft technologies developed specifically for human occupants.",
+        "In 2027, India plans to conduct uncrewed demonstrations to evaluate these systems’ reliability and safety.",
+        "Though you might think human spaceflight requires humans, which of course is in the name, not every mission supporting humanity’s future in space will carry astronauts.",
+        "As our exploration moves farther from Earth, communication delays make it increasingly difficult for mission controllers to respond immediately to unplanned situations. Spacecraft must therefore become more capable of managing their own operations when a phone call home isn’t an option.",
+        "AstroForge, a company developing technologies for asteroid mining, plans to launch Autonomy-1 in early 2027. The spacecraft will test an artificial intelligence system called Solo, which is designed to manage operations without receiving commands from Earth after deployment.",
+        "Autonomy-1 will also carry a NASA Goddard Space Flight Center scientific instrument called COMPASS, which will collect data about the space environment surrounding the spacecraft."
+      ],
+      "external": true,
+      "order": 28
+    },
+    {
+      "id": "conversation-how-can-you-start-collecting-art-an-artists-tips-for-curat",
+      "title": "How can you start collecting art? An artist’s tips for curating your own home collection",
+      "dek": "You’ve finally done it. You’ve opened the door to a fresh apartment with bare walls, ready for you to transform into your dream home.",
+      "category": "文化",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-28T17:05:33.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/how-can-you-start-collecting-art-an-artists-tips-for-curating-your-own-home-collection-291091"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "You’ve finally done it. You’ve opened the door to a fresh apartment with bare walls, ready for you to transform into your dream home.",
+        "It’s exciting – but as you stare at the blank space, maybe you’re filled with decision fatigue just thinking about decorations and art. Trust me, I get it. As someone who curates and installs exhibitions at a university gallery , I’m used to confronting an empty space to fill. I’m also an artist and have curated my home so that I’m surrounded by artwork and objects by artists I admire and who inspire me.",
+        "Knowing where to begin finding and collecting original artwork can feel daunting, but it doesn’t have to. Over the years, I’ve gathered some tips and tricks that can help as you start choosing pieces you love.",
+        "First, take some time to reflect on how you might curate art in your home. Consider the vibe you want.",
+        "Do you envision a space that is cozy, eclectic, modern or maybe vintage? Perhaps you are a “more is more” type and love a salon wall with many small pieces grouped. Or maybe you’re a minimalist and would like a few carefully selected artworks.",
+        "As you go about your daily life, notice what catches your eye. Are there certain colors or textures you’re most drawn to? Colors can enhance the tone and mood you’re trying to create.",
+        "Color can carry meaning even before the narrative of the artwork or scene is clear. But colors don’t have specific universal meanings – context matters. What a color is surrounded by, and how you feel about the colors you choose to emphasize, are most important.",
+        "No one’s 20s and 30s look the same. You might be saving for a mortgage or just struggling to pay rent. You could be swiping dating apps, or trying to understand childcare. No matter your current challenges, our Quarter Life series has articles to share in the group chat, or just to remind you that you’re not alone.",
+        "Five ways to find your personal style outside of trends and algorithms",
+        "What’s your apocalypse skill? Finding a future‑proof hobby can bring fulfilment today",
+        "Five ways to enjoy fashion as a hobby without indulging in overconsumption",
+        "The tangible and psychological qualities in an artwork, like color palette and mark making , have potential to resonate deeply and conjure specific and personal recollections in the viewer. Consider the layering and direction of brushstrokes on a canvas; line quality, the thickness or thinness, in an etching or drawing; the soft or hard edges of a ceramic form – what feelings might these evoke?",
+        "When I see the color chartreuse, for example, I recall living in Tennessee and experiencing the bright, lush, greenish yellows emerging in the woods in the early spring. Lean into memories and emotions as you consider artwork for your home.",
+        "Now that you have a few starting points, it’s time to begin collecting.",
+        "Hop online to look up local artist guilds and galleries in your community. Artist guilds are groups of artists who regularly meet, organize events, educational opportunities and exhibitions, and sometimes share studio space. An art gallery’s goal is to showcase the work of artists, connect the work to a broad audience and, hopefully, sell their artists’ works.",
+        "I personally enjoy attending the pottery guild sale in my city. There are functional ceramic pieces like mugs, bowls and plates, but there are also ceramic clocks, wall-hanging vessels, lamps, tiles – these can add dimension to a living room wall.",
+        "Art galleries can be excellent venues to acquire art from local and regional artists at affordable prices. Chat with the gallerist about the type of work you’re interested in and your price range. Building connections between clients and artists is what they do best.",
+        "It’s important to note that there are many types of galleries that offer a range of work for different budgets: co-op galleries, artist-run spaces, artist markets and larger commercial galleries. A little research ahead of time can help you plan a trip to a gallery that suits your collecting goals. For instance, Var Gallery in Milwaukee, Wisconsin, has a Small Works Gallery where all works are 6 inches by 6 inches (15 centimeters square) or smaller and are typically priced in the US$100 to $150 range.",
+        "Nonprofit organizations often hold silent auctions or art sales to raise funds for their programming and mission. Social media and local papers will advertise these events. Not only could you walk away with original art, but you can support an organization in your community, too.",
+        "Art fairs and festivals abound in warmer months. Tents and booths displaying artwork at various prices line city streets. In my home state, the Ann Arbor Art Fair is one of the largest – featuring over 1,000 artists and covering a 30-block radius.",
+        "Some are small. Others are larger, nationally renowned events, such as Affordable Art Fair , which happens indoors in multiple locations, including New York, Boston, London and Melbourne. Artwork from this fair can be purchased through a payment plan, allowing the buyer to pay in smaller increments over time.",
+        "Many cities have a variety of art festivals, some with an emphasis on work by emerging artists; others more curated, with established artists. What I love about an art fair is that you are able to directly engage with the artist. You can learn about their work and even ask whether they have anything within your price range, or whether they take commissions.",
+        "Check out the lineup for seasonal art fairs in your area, such as holiday markets, too.",
+        "Social media is a huge resource for finding artists who are selling work out of their studios. While you are on their pages, see whether they have information about upcoming art fairs, gallery shows and other events they’re participating in. One of my favorite ceramists holds an annual “studio sale” in the winter where she prices work affordably and markets the event through her e-newsletter and social media handles."
+      ],
+      "external": true,
+      "order": 29
+    }
+  ]
+}

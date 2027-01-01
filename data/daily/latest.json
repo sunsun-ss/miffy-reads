@@ -1,44 +1,553 @@
 {
-  "generatedAt": "2026-12-31T23:12:52.955Z",
-  "date": "2027-01-01",
-  "failedSources": [],
+  "generatedAt": "2027-01-01T23:17:40.786Z",
+  "date": "2027-01-02",
+  "failedSources": [
+    "NASA News"
+  ],
   "articles": [
     {
-      "id": "scitechdaily-scientists-reveal-how-many-people-actually-keep-their-new-",
-      "title": "Scientists Reveal How Many People Actually Keep Their New Year’s Resolutions",
-      "dek": "A yearlong study challenges the popular belief that most New Year’s resolutions fail and raises questions about the advice we follow to keep them.",
+      "id": "scitechdaily-l-a-wildfires-left-behind-alarmingly-high-levels-of-foreve",
+      "title": "L.A. Wildfires Left Behind Alarmingly High Levels of Forever Chemicals",
+      "dek": "A new study of the 2025 Los Angeles wildfires reveals unexpectedly high concentrations of forever chemicals in residential environments, including areas outside burn zones.",
+      "category": "环境",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2027-01-02",
+      "publishedAt": "2027-01-01T20:38:53.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/l-a-wildfires-left-behind-alarmingly-high-levels-of-forever-chemicals/"
+      },
+      "cover": "wave",
+      "accent": "blue",
+      "paragraphs": [
+        "A new study of the 2025 Los Angeles wildfires reveals unexpectedly high concentrations of forever chemicals in residential environments, including areas outside burn zones.",
+        "More than a month after the 2025 Los Angeles wildfires ended, ash in some destroyed homes contained concentrations of a little-studied forever chemical 10 times as high as any previously measured in typical American household dust. Similarly high concentrations were detected in homes outside the burn zones.",
+        "The compound, trifluoroacetic acid (TFA), belongs to a broad group of synthetic chemicals known as per- and polyfluoroalkyl substances (PFAS). Despite emerging concerns about its toxicity, TFA remains unregulated in the United States, and its effects on human health are poorly understood.",
+        "Led by researchers at Harvard T. H. Chan School of Public Health and Harvard John A. Paulson School of Engineering and Applied Sciences (Harvard SEAS), the study is the first to examine how urban wildfires affect residential exposure to PFAS, including TFA. The findings are reported in Environmental Science & Technology .",
+        "In the weeks following the fires, researchers from the L. A. Fire HEALTH consortium collected ash and soil samples from residential properties within and beyond the burn zones of the Palisades and Eaton fires.",
+        "TFA accounted for up to 85% of the PFAS detected in residential ash. Its concentrations in indoor ash and dust were between 12 and 27 times as high as those in soil. Only a small proportion of the PFAS detected were compounds being considered for regulation by the U. S. government.",
+        "Joseph Allen, professor of exposure assessment science at Harvard Chan School and study co-author, described the findings as evidence of an “understudied problem.”",
+        "“We’re seeing extremely high levels of a kind of forever chemical, TFA, that we don’t know much about, and that most people aren’t even looking for or measuring. That needs to change, especially since urban wildfires are becoming more frequent and threaten a growing number of people’s homes and health.”",
+        "Unlike wildfires that primarily consume vegetation, fires sweeping through residential neighborhoods also burn carpets, electronics, clothing, cookware, plastic toys, and numerous other products that can contain PFAS.",
+        "Many PFAS resist degradation in the environment, earning them the nickname forever chemicals. Exposure to certain compounds has been linked to immune system disruption, thyroid and metabolic disorders, and several types of cancer. The health effects of TFA remain largely unknown, although emerging evidence of toxicity has prompted regulatory discussions in the European Union.",
+        "“Chemical industries have shifted from manufacturing long-carbon-chain PFAS, some of which have been regulated and phased out, to shorter-carbon-chain compounds for which the health effects are unknown. We seem to be beginning a new era of large increases in use of ultrashort PFAS, including TFA,” said senior author Elsie Sunderland, Fred Kavli Professor of Environmental Chemistry and professor of earth and planetary sciences at Harvard.",
+        "By examining trace elements in the ash, researchers reconstructed which materials had burned and estimated the temperatures they had experienced. The analysis revealed that different burning conditions were associated with distinct patterns of PFAS contamination.",
+        "Fires reaching temperatures above 600 degrees Celsius (1,112 degrees Fahrenheit) were associated with elevated concentrations of several well-studied PFAS.",
+        "“When a fire was burning at these increased temperatures, it seemed to accelerate the conversion of ‘precursor’ PFAS into the terminal compounds we know to be associated with negative health effects,” said Sunderland."
+      ],
+      "external": true,
+      "order": 0
+    },
+    {
+      "id": "phys-common-bacteria-can-mess-with-the-timing-of-biological-clo",
+      "title": "Common bacteria can mess with the timing of biological clocks, new study finds",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2027-01-02",
+      "publishedAt": "2027-01-01T19:00:06.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-common-bacteria-mess-biological-clocks.html"
+      },
+      "cover": "star",
+      "accent": "blue",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "Soluble components from diverse bacteria rapidly increased PERIOD2 levels and shifted circadian timing by hours in mouse cells and tissues without requiring live bacteria. In cell culture, daily exposure to bacterial signals sustained circadian oscillations, showing that microbial cues can help synchronize cellular clocks.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "New research at the University of California, Santa Cruz, reveals that—along with light, darkness and time of day—common bacteria can control our biological clocks. The study, to be published on Jan. 1 in Science Advances , reports that soluble bacterial components directly alter circadian rhythms, shifting the internal timing of mammalian cells by hours.",
+        "The research, led by Jacqueline Kimmey, an assistant professor of microbiology and environmental toxicology at UC Santa Cruz, shows how microbes represent a previously unrecognized, fundamental input for the mammalian circadian clock. Because humans and their evolutionary ancestors have lived amid bacteria throughout their existence, the study suggests microbial signals may serve as an ancient, natural synchronizer—helping cells stay aligned with the 24-hour day.",
+        "So, the influence of microbes on biological timing isn't necessarily bad. And this revelation opens new avenues for understanding host-microbe interactions and could inform novel approaches to treating circadian disruption, immune dysfunction and infectious diseases.",
+        "\"Microbes existed on the Earth first, long before complex multicellular life evolved,\" Kimmey said. \"We are constantly interacting with microbes in every environment—in our gut, in the air we breathe and in the soil. The fact that microbes have this ability to influence circadian rhythms speaks toward deep evolutionary and environmental relationships.\"",
+        "Circadian clocks are internal 24-hour timekeeping mechanisms that operate chemically within nearly every cell of the body. In mammals, this timekeeping starts with a master clock in the brain that transmits signals to the rest of the body. These cellular cogs then align physiology with the natural cycle of day and night. They dictate when we feel energetic or sleepy and regulate metabolic peak times. They also govern body temperature and control how our immune system responds to pathogens throughout the day."
+      ],
+      "external": true,
+      "order": 1
+    },
+    {
+      "id": "phys-new-imaging-technology-spots-genes-that-shape-soybean-root",
+      "title": "New imaging technology spots genes that shape soybean roots",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科技",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2027-01-02",
+      "publishedAt": "2027-01-01T19:00:04.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-imaging-technology-genes-soybean-roots.html"
+      },
+      "cover": "pencil",
+      "accent": "orange",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "RADICYL captured intact soybean root systems in 3D and quantified 15 traits across 371 soybean lines. Genetic and gene expression analyses linked RCE1 and NPR3 to root architecture. In Arabidopsis, mutations in the corresponding genes produced narrower root systems and shorter lateral roots, respectively.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "The global population is growing, and we need the food to support it. At the same time, extreme weather is becoming more frequent, increasing the likelihood of floods and droughts even in the world's agricultural regions. What if the solution to these problems has been growing beneath our feet all along?",
+        "That is the question the Salk Institute's Harnessing Plants Initiative is trying to answer. Nearly 10 years ago, a group of Salk scientists gathered with an idea: Let's develop plants that are both resilient and robust for food and farming purposes and pull down and store excess atmospheric carbon in the soil.",
+        "In a study published in Science Advances , the Harnessing Plants Initiative team introduced Root Architecture 3D Cylinder (RADICYL), a platform that photographs the intact root system of a soybean seedling from 72 angles.",
+        "Using RADICYL, the team measured 15 root traits across 371 soybean lines, including root width and depth. By combining those measurements with genetic data and maps of gene activity in individual root cell types, the researchers identified two promising candidates for further study: RCE1 and NPR3, genes linked to differences in root system shape.",
+        "Plants use their roots to stay put, reach for nutrients and water, and build relationships with symbiotic fungi, among other key functions. Understanding how roots grow and why they grow the ways they do is key to understanding plant resilience, productivity and resource use."
+      ],
+      "external": true,
+      "order": 2
+    },
+    {
+      "id": "scitechdaily-scientists-studied-34-000-amazon-trees-and-uncovered-a-sur",
+      "title": "Scientists Studied 34,000 Amazon Trees and Uncovered a Surprising Pattern",
+      "dek": "A survey of more than 34,000 Amazonian trees suggests that relying on a single measure of dominance could overlook species important to the rainforest’s carbon storage.",
+      "category": "科学",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2027-01-02",
+      "publishedAt": "2027-01-01T17:33:03.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/scientists-studied-34000-amazon-trees-and-uncovered-a-surprising-pattern/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "A survey of more than 34,000 Amazonian trees suggests that relying on a single measure of dominance could overlook species important to the rainforest’s carbon storage.",
+        "The most common trees in a forest aren’t necessarily the ones that contribute most to its biomass. A few large trees may account for more plant material than many smaller ones, while other species may grow across much greater distances.",
+        "Understanding which trees dominate the Amazon can help scientists explain how forests store carbon, produce new plant material, and respond to environmental change. One idea, known as the oligarchy hypothesis, suggests that a relatively small group of common tree species dominates large stretches of the Amazon, even where the mix of species varies from place to place.",
+        "To find out how best to identify these trees, researchers surveyed more than 34,000 trees across 140 forest plots in western Amazonia, covering approximately 1,240 miles (2,000 kilometers) from Ecuador to Bolivia.",
+        "The team traveled to remote lowland forests and worked with Indigenous communities and local botanists to identify 1,756 species. Researchers also measured the trunk diameter of every tree at breast height.",
+        "The team compared four ways of measuring dominance, and all four ranked the same palm, Iriartea deltoidea , first. Other species, including Pseudolmedia laevis , Rinorea viridifolia , Socratea exorrhiza , and Otoba parvifolia , also consistently ranked among the dominant trees.",
+        "Beyond these species, the methods began to produce different results. They disagreed on which other trees qualified as dominant and how many species belonged in that group, particularly across larger geographic areas.",
+        "For researchers interested in finding widespread species, the F index worked best. This method compares the number of trees of each species between pairs of forest plots, favoring species that grow across many locations.",
+        "Simply counting the total number of trees of each species, a measure known as abundance, came in second. Its simplicity also makes it easier for researchers to compare findings across tropical forests.",
+        "Another method, the h index, identifies species that make up at least a certain percentage of trees within at least that same percentage of forest plots. This approach considers both local abundance and regional distribution. However, it can group species with similar values together, resulting in more species qualifying as dominant.",
+        "Tree size tells a different story. Researchers found relatively few Hura crepitans and Ceiba pentandra trees, yet both ranked among the dominant species under the importance value index (IVI).",
+        "Unlike the other methods, the IVI considers basal area, or the combined cross-sectional area of a species’ trunks, alongside abundance and frequency. This makes it particularly useful for studying forest structure, biomass, and productivity.",
+        "Neither tree species qualified as dominant under the other three methods. For scientists studying how much plant material a forest contains or produces, however, overlooking these relatively uncommon trees could mean overlooking important contributors.",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News ."
+      ],
+      "external": true,
+      "order": 3
+    },
+    {
+      "id": "phys-emperor-penguin-bone-found-in-antwerp-dock-may-trace-back-",
+      "title": "Emperor penguin bone found in Antwerp dock may trace back to 1890s Belgian Antarctic expedition",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "文化",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2027-01-02",
+      "publishedAt": "2027-01-01T17:20:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-emperor-penguin-bone-antwerp-dock.html"
+      },
+      "cover": "books",
+      "accent": "yellow",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "A neck vertebra recovered from dredged sediment in Antwerp’s Churchill Dock was identified as an emperor penguin bone rather than an ancient fossil. The 1897–1899 Belgian Antarctic Expedition brought emperor penguins to Antwerp and is the most likely source, but the bone’s origin remains unconfirmed.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "In 2008, fossil collector Klaus Weiß was surveying the dredged sediments of the Churchill Dock in Antwerp, Belgium, when he came across an unusual bone: the large neck vertebra of an emperor penguin (Aptenodytes forsteri).",
+        "According to the short report published in the International Journal of Osteoarchaeology , penguins are native to the icy waters of the Antarctic and Subantarctic, so finding one on the other side of the planet suggested human involvement.",
+        "\"I was completely caught off guard, as that's the last thing you expect when a fossil collector who was hunting for shark teeth hands you a batch of specimens,\" said first author Gerald Mayr, a paleontologist at the Senckenberg Research Institute and Natural History Museum Frankfurt am Main in Germany.",
+        "The vertebra was discovered in the port of Antwerp, well known for its fossils, especially those dated to the Pliocene and Miocene, making it an attractive search spot for fossil hunters. When the vertebra was discovered, it too was initially thought to be an ancient fossil, but closer examination revealed a different, more recent origin, the study reported.",
+        "The distinct shape of the neck bone allowed the researchers to identify the find as avian, but it was too large and robust to match any native European bird, the study authors wrote. Even the rather large vertebrae of swans and bustards were much too small. \"The bone sat in my office drawer for several years before I realized it belonged to a penguin,\" Mayr said."
+      ],
+      "external": true,
+      "order": 4
+    },
+    {
+      "id": "scitechdaily-biologists-find-a-new-way-to-decode-dnas-most-elusive-secr",
+      "title": "Biologists Find a New Way To Decode DNA’s Most Elusive Secrets",
+      "dek": "Scientists have developed a new approach to mapping complex genomes, revealing genetic structures that conventional methods struggle to resolve.",
+      "category": "校园",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2027-01-02",
+      "publishedAt": "2027-01-01T16:22:37.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/biologists-find-a-new-way-to-decode-dnas-most-elusive-secrets/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "Scientists have developed a new approach to mapping complex genomes, revealing genetic structures that conventional methods struggle to resolve.",
+        "Scientists have developed a new way to reconstruct complex genomes that could help uncover genetic abnormalities linked to cancer and other serious diseases. The technique, developed at Chalmers University of Technology in Sweden, uses fluorescent patterns to map DNA regions that conventional sequencing methods struggle to reconstruct.",
+        "Using optical genome mapping, researchers successfully assembled the entire genome of baker’s yeast. Although much smaller than the human genome, yeast genomes contain similarly complex and repetitive DNA regions.",
+        "Changes in the genome can contribute to cancer, neurological disorders, blood disorders, and muscle diseases. Identifying these abnormalities could help scientists assess disease risk and identify potential treatments.",
+        "Conventional DNA sequencing provides detailed genetic information, but repetitive sequences make reconstructing the genome particularly challenging.",
+        "“If DNA can be likened to a 1,000-piece jigsaw puzzle depicting a landscape in which half the picture consists of blue sky, the blue pieces represent similar DNA sequences that occur repeatedly. They are easy to confuse with one another and difficult to place in the right position in the puzzle,” says Fredrik Westerlund, Professor of Molecular Life Sciences at Chalmers University of Technology.",
+        "Optical genome mapping uses fluorescent markers to reveal how large sections of DNA are organized. Much like assembling a puzzle from fewer, larger pieces, the technique provides less detail than sequencing but makes it easier to position DNA fragments correctly and identify assembly errors.",
+        "Until now, optical mapping has been easier to perform on bacterial genomes than on the more complex chromosomes of animals and plants.",
+        "In a study published in Nature Communications, researchers from Chalmers, Umeå University, and Lund University developed a computational tool that combines mapping data from numerous DNA molecules.",
+        "The team reconstructed the genomes of two yeast species at the chromosome level, identifying differences from existing genome assemblies, including a greater number of large repetitive sequences.",
+        "“Individual regions of the yeast genome have previously been studied using optical genome mapping, but the important new advance in our research is that we have managed to assemble the entire genome. Our method represents an important step towards being able to map even more complex genomes,” says Luis Mario Leal-Garza, first author of the study and a doctoral student in Molecular Life Sciences at Chalmers.",
+        "The technology builds on more than a decade of research. It generates a continuous fluorescent pattern along DNA molecules, providing more structural information than existing commercial optical mapping methods.",
+        "The research ultimately aims to improve the detection of genetic abnormalities associated with cancer. However, the technology requires further development before it can be used clinically.",
+        "“To bring the technology closer to clinical applications and, ultimately, the diagnosis of diseases in humans, we need to adapt it to equipment that is more efficient and has a higher throughput. This work is currently under way in our research group. In the longer term, our technology could complement existing commercial methods and thereby help improve the diagnosis of diseases, including cancer,” says Fredrik Westerlund, corresponding author of the study."
+      ],
+      "external": true,
+      "order": 5
+    },
+    {
+      "id": "phys-early-farmers-in-spain-baked-stone-to-make-blades-7-400-ye",
+      "title": "Early farmers in Spain baked stone to make blades 7,400 years ago",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "文化",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T15:00:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-early-farmers-spain-stone-blades.html"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "About 7,400 years ago, early farmers in northeastern Spain heated local chert to make it fracture more cleanly when producing blades. Flake scars show that heating followed initial shaping, and comparisons with experimentally heated chert indicate temperatures often reached 200–250°C. The practice recurs in layers spanning roughly 1,000 years.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "Early farmers in northeastern Spain had access to plenty of stone for making blades. Their problem was getting it to break where they wanted it to. About 7,400 years ago, they were already solving that problem by baking the rock partway through the job.",
+        "At Coves del Fem, a rock shelter in Catalonia, generations of toolmakers appear to have heated the stone to much the same temperature, often between 200°C and 250°C (392°F to 482°F). Keeping the stone in one piece took skill. Heat it too quickly, and pressure from water vapor trapped inside can crack it. Cool it too fast and it can crack, too.",
+        "Arnau Minguell of the Universitat Autònoma de Barcelona and his colleagues reconstructed the process from stone artifacts found at the shelter to try to determine how closely the toolmakers controlled the temperature. Their findings are published in PLOS One .",
+        "Early farmers could find chunks of a sedimentary rock called chert in nearby deposits left by the Montsant River. The local variety is coarse-grained and stubbornly resists breaking. Once heated, though, it tends to break more cleanly, leaving a smooth, glossy surface where a piece is chipped off.",
+        "Of the 1,495 stone artifacts the team examined, 353 bore both glossy and dull scars. The dull scars pointed to chips that were struck off before heating, and the shiny ones to chips struck off afterward."
+      ],
+      "external": true,
+      "order": 6
+    },
+    {
+      "id": "phys-rethinking-ac-electrosynthesis-direct-current-can-be-just-",
+      "title": "Rethinking AC electrosynthesis: Direct current can be just as selective and more efficient",
+      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+      "category": "科学",
+      "tags": [
+        "Phys.org"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T13:20:01.000Z",
+      "source": {
+        "name": "Phys.org",
+        "license": "Free daily science news",
+        "licenseLabel": "免费日更科学资讯",
+        "url": "https://phys.org/news/2026-12-rethinking-ac-electrosynthesis-current-efficient.html"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
+        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
+        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
+        "Notable science stories in this browser. No account needed.",
+        "Phys. org can't send alerts until you allow them in your browser.",
+        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
+        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
+        "In sequential phthalimide reductions, reaction time controlled product selectivity under both direct and alternating current. With optimized conditions, direct current matched alternating current in selectivity, gave higher yields on average, and required about one-third as much charge to maximize the partially reduced product in a model reaction.",
+        "This summary was automatically generated using AI. Full disclaimer",
+        "For more than a century, chemists who use electricity to drive chemical reactions have relied primarily on direct current (DC), in which electricity flows in one direction and each electrode maintains a fixed role. More recently, alternating current (AC), which periodically reverses direction, has attracted attention for its potential to control chemical reactions more precisely.",
+        "Now, researchers at the Institute for Basic Science (IBS) in South Korea have demonstrated that, for a family of sequential electrochemical reduction reactions, DC can match or even outperform AC in yield and selectivity while requiring less electrical charge.",
+        "Led by Director Bartosz A. Grzybowski of the IBS Center for Algorithmic and Robotized Synthesis (CARS) at the Ulsan National Institute of Science and Technology (UNIST), the research team published its findings in the Journal of the American Chemical Society ( JACS ).",
+        "Electrosynthesis offers a promising route to cleaner chemical manufacturing by reducing reliance on conventional chemical reagents and enabling reactions to be powered by renewable electricity. Understanding when AC offers genuine advantages over conventional DC is therefore important for developing efficient and scalable chemical processes.",
+        "In 2021, researchers at Scripps Research reported a technique called rapid alternating polarity (rAP), in which the current is reversed many times per second. They applied this technique to the electrochemical reduction of organic compounds containing carbonyl groups, in which a carbon atom is double-bonded to an oxygen atom."
+      ],
+      "external": true,
+      "order": 7
+    },
+    {
+      "id": "scitechdaily-scientists-trick-cancer-cells-into-eating-their-own-surviv",
+      "title": "Scientists Trick Cancer Cells Into Eating Their Own Survival Protein",
+      "dek": "Researchers have found a way to exploit the cell’s natural recycling machinery to remove a protein that supports cancer growth.",
       "category": "健康",
       "tags": [
         "SciTechDaily"
       ],
       "date": "2027-01-01",
-      "publishedAt": "2026-12-31T20:41:42.000Z",
+      "publishedAt": "2027-01-01T13:17:05.000Z",
       "source": {
         "name": "SciTechDaily",
         "license": "Free daily tech news",
         "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/scientists-reveal-how-many-people-actually-keep-their-new-years-resolutions/"
+        "url": "https://scitechdaily.com/scientists-trick-cancer-cells-into-eating-their-own-survival-protein/"
       },
       "cover": "flower",
       "accent": "pink",
       "paragraphs": [
-        "A yearlong study challenges the popular belief that most New Year’s resolutions fail and raises questions about the advice we follow to keep them.",
-        "Every January, millions of people promise themselves they will exercise more, eat better, save money, or finally cut back on screen time. Conventional wisdom suggests that most of those promises will be forgotten within weeks. New research suggests otherwise.",
-        "A study led by Stockholm University found that nearly six in ten respondents were still largely keeping their New Year’s resolutions a full year after making them. The findings challenge the widespread assumption that resolutions rarely lead to lasting changes.",
-        "The researchers also uncovered something unexpected about the advice people commonly receive when setting new goals. Several familiar strategies designed to improve the odds of success provided no clear overall benefit.",
-        "“New Year’s resolutions have an undeservedly bad reputation. In our study, we found that as many as six in ten of those who responded after a year were still largely sticking to their resolution,” says Per Carlbring, Professor at the Department of Psychology, Stockholm University.",
-        "The study, published in PLOS One , examined resolutions made for 2024 and 2025. It expands on research the same team conducted in 2020 into the effectiveness of New Year’s resolutions.",
-        "A total of 554 people completed the initial questionnaire. Over the following year, researchers asked participants each month to assess how well they had maintained their resolutions during the previous 30 days, using a scale ranging from 0 to 100 percent.",
-        "At the end of January, 81 percent of respondents said they were following their resolutions either completely or partially. By April, that figure had declined to 67 percent.",
-        "Despite the early drop, a majority continued to report success at the end of the year. Of the 453 people who completed the final survey, 59. 4 percent said they had kept their resolution.",
-        "Exercise (32 percent), weight loss (13 percent) and healthier eating (11 percent) were the most common goals among both men and women. Success rates were also remarkably similar, with 59 percent of women and 60 percent of men reporting that they had followed through.",
-        "To investigate whether certain strategies could improve success rates, researchers divided participants into four groups. Three groups received different types of guidance at the beginning of the year, while the remaining group received no advice.",
-        "The results challenged some familiar assumptions about how people achieve their goals.",
-        "“What surprised us was that the group who received traditional advice at the beginning of the year – such as asking a friend for support, setting intermediate goals or making their goal specific or measurable – did no better than the group who received no advice at all.”",
-        "Among respondents who received no guidance, 57. 8 percent reported success. The figure was just over 53 percent for those who recruited someone to support them and just over 56 percent for those who established intermediate goals."
+        "Researchers have found a way to exploit the cell’s natural recycling machinery to remove a protein that supports cancer growth.",
+        "Scientists have developed a way to turn a cell’s natural waste disposal system against a protein that helps cancer survive. In laboratory experiments with an aggressive form of breast cancer, an experimental compound reduced levels of the protein by up to 95% and substantially increased cancer cell death.",
+        "Rather than simply blocking the protein’s activity, the researchers designed molecules that direct it toward destruction, potentially disrupting several biological processes that cancer cells rely on.",
+        "The study, published in JACS Au , was conducted by Binyamin Insler, Liann Kassabri, and Dr. Raphael I. Benhamou at the Hebrew University of Jerusalem’s Faculty of Medicine.",
+        "The researchers targeted a protein called HuR, which helps stabilize messenger RNA molecules that carry instructions for producing proteins. By protecting these messages from degradation, HuR allows cells to continue producing certain proteins.",
+        "Cancer cells can exploit this mechanism to maintain the production of proteins involved in tumor growth, survival, and treatment resistance. Eliminating HuR could therefore interfere with multiple mechanisms that support cancer progression.",
+        "Previous research, including work by the Hebrew University team, has explored eliminating HuR through the proteasome, a cellular system responsible for breaking down proteins. The new approach instead uses lysosomes, compartments that digest and recycle cellular material.",
+        "The researchers engineered molecules that connect HuR to p62, a protein involved in autophagy. During this natural recycling process, unwanted cellular components are collected and delivered to lysosomes for degradation. Recruiting p62 effectively directs HuR into this disposal pathway.",
+        "The most effective compound, called HuR-LyD3, reduced HuR levels by up to 95% in laboratory-grown triple-negative breast cancer cells. This aggressive form of breast cancer has fewer targeted treatment options than some other breast cancer subtypes.",
+        "Treatment suppressed cell multiplication and reduced levels of several molecules associated with cancer growth and survival. The proportion of cells undergoing apoptosis, a form of programmed cell death, increased from approximately 6% to nearly 72% under the experimental conditions.",
+        "Experiments involving a second breast cancer cell line produced similar but less pronounced effects.",
+        "The compound did not significantly reduce the viability of noncancerous human fibroblasts, cells found in connective tissue, at the concentrations tested. However, experiments involving a single healthy cell type cannot establish the compound’s overall safety.",
+        "The findings expand the possibilities of targeted protein degradation, an area of research focused on removing disease-associated proteins rather than inhibiting their activity.",
+        "Further work will be needed to optimize the molecules, assess their effects on other healthy cell types, and evaluate their safety and effectiveness in animals before potential human trials can be considered."
       ],
       "external": true,
-      "order": 0
+      "order": 8
+    },
+    {
+      "id": "scitechdaily-regained-weight-may-be-biologically-different-scientists-d",
+      "title": "Regained Weight May Be Biologically Different, Scientists Discover",
+      "dek": "Scientists have uncovered a previously overlooked inflammatory signature in regained body fat that could have implications for personalized obesity treatment.",
+      "category": "健康",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T12:06:35.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/regained-weight-may-be-biologically-different-scientists-discover/"
+      },
+      "cover": "flower",
+      "accent": "pink",
+      "paragraphs": [
+        "Scientists have uncovered a previously overlooked inflammatory signature in regained body fat that could have implications for personalized obesity treatment.",
+        "Fat tissue may retain a biological memory of weight loss even after a person regains the lost pounds. Researchers have discovered that women who experienced substantial weight regain following bariatric surgery had elevated inflammation in their fat tissue, despite appearing metabolically similar to women without a history of surgical weight loss.",
+        "The findings, published in The Journal of Clinical Endocrinology & Metabolism , suggest that weight cycling, commonly known as yo-yo dieting, may be associated with molecular changes that escape detection during routine medical assessments.",
+        "Bariatric surgery is among the most effective treatments for severe obesity, but some patients regain considerable weight and eventually require another procedure. Whether their newly accumulated fat behaves differently at a biological level remains poorly understood.",
+        "Researchers from Ben-Gurion University of the Negev’s Faculty of Health Sciences , Soroka University Medical Center, and Assuta Ashdod University Hospital investigated this question by examining 56 women with severe obesity. Of these, 35 were undergoing bariatric surgery for the first time, while 21 were undergoing a second procedure following substantial weight loss and regain.",
+        "Microscopic examinations revealed no significant differences in the major structural characteristics of fat tissue between the two groups. However, molecular analysis of subcutaneous fat, the layer of fat located beneath the skin, revealed greater activity in pathways associated with inflammation and immune responses among women undergoing repeat surgery. Their tissue also secreted higher levels of two inflammatory signaling proteins, IL-6 and IL-8.",
+        "“I was genuinely surprised by the RNA sequencing results. After finding no significant differences in the microscopic appearance of the adipose tissue, we discovered a distinct inflammatory signature at the molecular level,” said Dr. Ariel Shneyour, the study’s first author.",
+        "The human body tightly regulates its weight through biological mechanisms that can make sustained weight loss difficult. As obesity becomes more prevalent, repeated cycles of weight loss and regain are becoming increasingly common, although their long-term health consequences remain debated.",
+        "In the study, women undergoing repeat surgery were slightly older and had a lower average body mass index (BMI) than those undergoing their first procedure. Their laboratory results also indicated somewhat better metabolic health, despite the heightened inflammation within their fat tissue.",
+        "“Apparently, the biological state of adipose tissue is not always reflected by conventional clinical measurements or even by its microscopic appearance. Understanding these changes may eventually help us better assess individual risks and personalize obesity treatment,” added Dr. Yulia Haim, who co-led the study.",
+        "Previous research has linked repeat bariatric surgery to a higher risk of complications and less favorable weight loss outcomes. Assessing inflammation within fat tissue at the molecular level could potentially help doctors identify patients who are more vulnerable to these outcomes.",
+        "However, further research is needed to determine whether weight cycling directly contributes to the observed inflammation and whether these molecular changes can reliably predict surgical outcomes. The findings were limited to women with severe obesity who had undergone surgically induced weight loss, so they may not necessarily extend to other forms of weight cycling.",
+        "This study was supported by The Israel Science Foundation (ISF 194/24, 1107/25); by an internal collaboration support grant of the Faculty of Health Sciences, Ben-Gurion University of the Negev; and by the Deutsche Forschungsgemeinschaft (German Research Foundation) under Germany’s Excellence Strategy (EXC-3105/ 1–533765739).",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News ."
+      ],
+      "external": true,
+      "order": 9
+    },
+    {
+      "id": "nasa-2027-and-still-counting",
+      "title": "2027 and Still Counting",
+      "dek": "Numbers may be the language of math, but they also hide in plain sight across the planet—on land, in water, and in the air.",
+      "category": "环境",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/"
+      },
+      "cover": "wave",
+      "accent": "blue",
+      "paragraphs": [
+        "Editor’s note: Today’s story concludes our countdown to 2027, a series that featured satellite images of natural phenomena that happen to be shaped like numbers. For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat .",
+        "Numbers may be the language of math, but they also hide in plain sight across the planet—on land, in water, and in the air.",
+        "In December 2026, twin cyclones in the Indian Ocean danced a cross-equator duet in the shape of a two. The Richat Structure in northwestern Africa, long a landmark for astronauts, formed a giant zero in a satellite image from March 2026. Sediment swirls in Lake Skadar traced out another two in February 2020. And in October 2008, lake-effect and mountain snow lay in just the right places , painting a lucky number seven across the Northeast. The Andaman Islands in the Bay of Bengal punctuate the collage.",
+        "Satellites and astronauts captured these images, shown above, over nearly two decades. Line them up, and you get 2027. (Note that the images have been cropped and rotated, and the dual cyclone scene was flipped from its original form. ) The countdown to the new year may be over, but Earth will keep writing its own numbers.",
+        "The new year brings milestone numbers, too, including the anniversaries of some key satellite missions. May 4 will mark 25 years since the launch of Aqua , the second flagship of NASA’s Earth Observing System, designed to observe the planet as an interconnected whole. The aging satellite is still operational, though its drift means that it now passes overhead later in the afternoon—a shift that happened to open new science opportunities .",
+        "On July 23, it will be 55 years since the Landsat 1 satellite lifted off. It operated until 1978, and the Landsat missions that followed have continued to build upon its record of observations.",
+        "Other 2027 milestones belong not to the satellites, but to the science they helped advance. For instance, the Montreal Protocol, a treaty phasing out the consumption and production of ozone-depleting chemicals, turns 40 in September. After British Antarctic Survey scientists reported ozone thinning above their ground stations, NASA satellites revealed the continental scale of what came to be known as the “ozone hole.” Scientists have since tracked its size and chemistry while watching for signs of recovery .",
+        "And 30 years will have passed since the onset of the very strong El Niño of 1997-98, the first of that strength to be measured by satellite altimeters. Overlapping missions, from TOPEX/Poseidon through the Sentinel-6 satellites, have since built a continuous record of Earth’s sea surface heights, letting scientists compare how that event unfolded with those that have followed—including the strong-to-very-strong El Niño still underway as 2027 begins .",
+        "S. Geological Survey ; and astronaut photograph ISS062-E-40353 provided by the ISS Crew Earth Observations Facility and the Earth Science and Remote Sensing Unit, Johnson Space Center."
+      ],
+      "external": true,
+      "order": 10
+    },
+    {
+      "id": "nasa-nasa-applauds-president-trump-signing-bipartisan-2026-auth",
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "dek": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the…",
+      "category": "科学",
+      "tags": [
+        "NASA"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T03:02:03.000Z",
+      "source": {
+        "name": "NASA",
+        "license": "Public Domain",
+        "licenseLabel": "公有领域",
+        "url": "https://www.nasa.gov/news-release/nasa/"
+      },
+      "cover": "orbit",
+      "accent": "lilac",
+      "paragraphs": [
+        "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and directly supports national space policy priorities, including returning American astronauts to the surface of the Moon and establishing a Moon Base.",
+        "“There is an extraordinary future ahead for America in space, and we are incredibly fortunate to have the full support of President Trump and such strong bipartisan support in Congress to go realize it,” said NASA Administrator Jared Isaacman. “I am grateful to Chairman Cruz, Ranking Member Cantwell, Chairman Babin, and Ranking Member Lofgren for their considerable efforts to bring this bipartisan legislation together and to the members of both chambers who supported it. There is a great deal of history to be made in the years ahead, and it is an extraordinary privilege to serve alongside the men and women of NASA who will make it happen.”",
+        "Earlier this year, Isaacman hosted Ignition , laying the foundation for how NASA will achieve the President’s National Space Policy in its Golden Age of exploration and innovation. The authorization act endorses those priorities, including goals for human exploration at the Moon and Mars.",
+        "Early next year, NASA plans to launch its first Moon Base mission (Moon Base-1) to begin to build America’s enduring presence there. NASA’s Moon Base , will support science, technology, and exploration missions and will further cement American leadership in space while driving innovation with industry and international partners. The bill underscores and affirms the language in the President’s Executive Order , directing initial elements be in place by Dec. 31, 2030. The bill also highlights continued support of NASA’s CLPS ( Commercial Lunar Payload Services ) initiative, which calls for purchasing commercial deliveries of science and technology demonstrations to the Moon.",
+        "It also asks NASA to examine the growing commercial lunar market.",
+        "Closer to Earth, the authorization act extends U. S. policy to utilize the International Space Station through 2032, while preserving NASA’s flexibility to transition to commercial space stations. The act also authorizes NASA’s commercial low Earth orbit program and supports the transfer of research and development activities aboard the International Space Station to future commercial platforms.",
+        "The act reinforces a balanced science portfolio across the agency and supports efforts to unlock the next great breakthroughs in flight through the development of future experimental aircraft, or X-planes. It also advances NASA’s space nuclear power and propulsion efforts, including the deployment of a lunar surface reactor by 2030, consistent with the President’s National Space Policy.",
+        "George Alderman / Cheryl Warner Headquarters, Washington 202-358-1600 george. a. alderman@nasa. gov / cheryl. m. warner@nasa. gov"
+      ],
+      "external": true,
+      "order": 11
+    },
+    {
+      "id": "scitechdaily-new-research-reveals-the-hidden-reason-why-all-living-thin",
+      "title": "New Research Reveals the Hidden Reason Why All Living Things Produce Heat",
+      "dek": "Much of the energy that living things seemingly waste as heat may be the price of their remarkable ability to avoid mistakes and adapt to change.",
+      "category": "校园",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T02:08:57.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/new-research-reveals-the-hidden-reason-why-all-living-things-produce-heat/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "Much of the energy that living things seemingly waste as heat may be the price of their remarkable ability to avoid mistakes and adapt to change.",
+        "Your body turns a surprising share of the calories you eat into heat. On a cold morning, that might seem like a perfectly good use of breakfast. So why do plants and bacteria, which have little need to keep warm, give off so much heat, too?",
+        "The answer may have something to do with how good living cells are at avoiding mistakes. Take the job of building a protein, for instance. A cell has to string together a series of building blocks called amino acids in a specific order. Keeping errors to a minimum takes energy, some of which the cell inevitably loses as heat.",
+        "The same chemical mechanism that helps cells assemble proteins accurately also gives them the flexibility to respond to changes in their surroundings. According to Prof. Dr. Tanja Schilling, a physicist at the University of Freiburg, this mechanism can account for most of the heat living things produce.",
+        "“Hence, life produces heat because it is adaptable, precise, and flexible,” says Schilling.",
+        "To work out how much heat the mechanism generates, Schilling and her British colleagues, Prof. Dr. Wilson Poon of the University of Edinburgh and Prof. Dr. Patrick Warren of the Hartree Centre in Daresbury, turned to a familiar species of bacteria, Escherichia coli .",
+        "Drawing on two fields of theoretical physics and physical chemistry, stochastic thermodynamics and the theory of chemical reaction networks, the researchers calculated the rate at which the mechanism releases heat in E. coli . Their estimate accounted for a substantial share of the total heat output measured in experiments with the bacteria.",
+        "“With this study, we answer a fundamental question concerning the energy balance of all life,” says Schilling. The team published its findings in the Journal of the Royal Society Interface under the title “Why life is hot.”",
+        "The researchers also found that cells eventually reach a point where spending more energy buys them very little extra precision. Despite the considerable energy it takes to get there, living things appear to operate close to that limit.",
+        "“We were surprised to find that the mechanism is absolutely universal,” says Schilling. “It occurs not only in plants, animals, and bacteria but even in archaea, very old unicellular organisms.”",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "1. Deep Analysis Based on Topological Sequence Evolution",
+        "1. 1 Mapping of Medium and Structure: Cellular Metabolism and Fluidized Absolute Space In the Fluidized Absolute Space Theory (FAST), space is regarded as a dynamic fluidized ideal fluid medium, with incompressibility and inviscidity as its foundations. The “chemical reaction networks” and “reservoirs that are strongly out of equilibrium” mentioned in the report can be mapped, under the Topological Vortex Theory (TVT) framework, to the dynamic reconstruction of microscopic topological vortex networks within the absolute space medium.",
+        "The non-equilibrium steady state (NESS) maintained by cells through the consumption of high-energy molecules (such as ATP) is precisely to preserve the stability of specific topological vortices (biological information) in the fluidized medium, preventing their topological disintegration due to quantum turbulence or thermodynamic fluctuations."
+      ],
+      "external": true,
+      "order": 12
+    },
+    {
+      "id": "scitechdaily-a-star-racing-at-14-the-speed-of-light-may-explain-mysteri",
+      "title": "A Star Racing at 14% the Speed of Light May Explain Mysterious Cosmic Eruptions",
+      "dek": "A star racing around a supermassive black hole at roughly 14% of the speed of light may be responsible for mysterious X-ray eruptions that have puzzled astronomers for years.…",
+      "category": "校园",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2027-01-01T00:57:37.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/a-star-racing-at-14-the-speed-of-light-may-explain-mysterious-cosmic-eruptions/"
+      },
+      "cover": "pencil",
+      "accent": "blue",
+      "paragraphs": [
+        "A star racing around a supermassive black hole at roughly 14% of the speed of light may be responsible for mysterious X-ray eruptions that have puzzled astronomers for years. New computer simulations suggest that these bursts occur whenever the orbiting star crashes through an enormous disk of gas surrounding the black hole.",
+        "In two studies published in The Astrophysical Journal and The Astrophysical Journal Letters , researchers led by the University of Nevada, Las Vegas (UNLV) identified specific conditions needed to reproduce the observed eruptions. Their calculations indicate that the surrounding gas disk must be unusually thick and possess an extended atmosphere to account for the duration of the X-ray bursts.",
+        "The discovery could help astronomers investigate a phenomenon known as an extreme mass-ratio inspiral (EMRI). These systems can develop when compact stellar remnants (white dwarfs, neutron stars, or small black holes) become gravitationally bound to a supermassive black hole (typically at the centers of galaxies). Over time, the smaller object can gradually spiral inward, producing gravitational waves.",
+        "“These eruptions could provide a bridge between different specialties of astronomy,” said Zhaohuan Zhu, who led the research and directs UNLV’s Nevada Center for Astrophysics. “They may also help astronomers understand extreme mass-ratio inspirals (EMRIs), which are among the primary scientific targets of the future.”",
+        "The computational technique behind the discovery had surprisingly modest beginnings. Originally developed in Zhu’s computational physics class, the numerical method was designed to tackle fluid dynamics problems involving objects moving through surrounding material, much like a ball traveling through the air or a car being tested in a wind tunnel.",
+        "During a visit to UNLV, California Institute of Technology postdoctoral researcher Xiaoshan Huang recognized that the technique could be adapted to simulate a star moving at extreme speeds through a black hole’s gas disk.",
+        "“It was originally just a classroom project, and we wanted to see if we could implement a numerical method into our code,” said Shunquan Huang, a lead author and UNLV graduate researcher. “To our surprise, it worked remarkably well, which gave us the confidence to apply it to a real astrophysical problem.”",
+        "Zhu’s team is now investigating how stars interact with the disks surrounding supermassive black holes. Understanding these encounters could help researchers determine how stars come to occupy the extreme environments at galactic centers and how these regions evolve alongside their host galaxies.",
+        "“A scientist sees something and wants an explanation, or wants an understanding,” said Zhaohuan Zhu. “We looked at those X-ray eruptions and wanted an answer. But when you solve or discover one unknown, another is introduced. And you start to raise additional questions as you learn more.”",
+        "“It has been quite a journey, from developing a numerical method to using it to address an astrophysical problem,” said Huang. “And seeing it all come together with this published research has been incredibly rewarding in every way.”",
+        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
+        "Mysterious X-ray eruptions from the centers of galaxies may finally have an explanation. VERY GOOD.",
+        "I. Topological Order Evolution Analysis: From Fluid Media to X-ray Eruptions",
+        "From the perspective of Fluidized Absolute Space Theory (FAST) and Topological Vortex Theory (TVT), the core proposition that “structure determines existence, and all observables are the interactions of topological vortices and their fractal structures in an ideal fluid” perfectly aligns with the physical mechanism of this astronomical phenomenon:"
+      ],
+      "external": true,
+      "order": 13
+    },
+    {
+      "id": "scitechdaily-even-protected-waters-may-not-be-safe-for-caribbean-manta-",
+      "title": "Even Protected Waters May Not Be Safe for Caribbean Manta Rays",
+      "dek": "Long-term photographic surveys reveal how Caribbean manta rays repeatedly return to habitats where they may face significant human-related threats.",
+      "category": "环境",
+      "tags": [
+        "SciTechDaily"
+      ],
+      "date": "2027-01-01",
+      "publishedAt": "2026-12-31T21:52:22.000Z",
+      "source": {
+        "name": "SciTechDaily",
+        "license": "Free daily tech news",
+        "licenseLabel": "免费日更科技资讯",
+        "url": "https://scitechdaily.com/even-protected-waters-may-not-be-safe-for-caribbean-manta-rays/"
+      },
+      "cover": "leaf",
+      "accent": "green",
+      "paragraphs": [
+        "Long-term photographic surveys reveal how Caribbean manta rays repeatedly return to habitats where they may face significant human-related threats.",
+        "Approximately one in ten Atlantic manta rays identified off Mexico’s Yucatán Peninsula showed signs of injuries caused by human activity. Some had deep cuts across their bodies, while others had lost specialized fins that help them feed.",
+        "A study published in Frontiers in Fish Science found that fishing gear was the predominant source of human-related injuries. Researchers also detected no significant difference in injury risk between the three most frequently surveyed sites, regardless of their protected status.",
+        "“Of the 48 injured manta rays, 25 showed evidence of human-related injuries, and 22 of those were associated with fishing gear,” said Dr. Mauricio Hoyos-Padilla of Pelagios Kakunja, the study’s senior author. “These included cephalic lobes cut by fishing line, net scars on the body and face, deep lacerations, and gear still wrapped around the animal.”",
+        "Damage to the cephalic lobes was particularly common and could interfere with several aspects of manta ray behavior.",
+        "“Cephalic lobes are the two paddle-shaped fins at the front of the head that mantas unfurl to funnel plankton into their mouths,” explained first author Jane Vinesky of the Centro Interdisciplinario de Ciencias Marinas. “14 mantas had lobe damage, and nine had lost a lobe entirely. We expect that losing a lobe makes feeding less efficient, and because mantas also move these lobes during social and courtship interactions, it may affect communication too.”",
+        "Despite their popularity among divers and tourists, Atlantic manta rays remain poorly understood. Identifying their preferred habitats and exposure to human activity is critical to conservation efforts because these animals mature slowly and produce few offspring, limiting their ability to recover from population declines.",
+        "Between 2010 and 2022, researchers collected photographs of manta rays at four locations in the northwestern Caribbean: Holbox, Manta Valley, Cape Banks, and Bajo Corriente. Only Holbox and Bajo Corriente are located within marine protected areas.",
+        "The team identified 237 individual manta rays using photographs. Fifteen were recorded returning to the same location in subsequent seasons, while 13 were spotted multiple times within a single season.",
+        "“This suggests that these locations are potentially important habitats that mantas revisit over many years,” said Hoyos-Padilla.",
+        "Ocean currents influence the distribution of manta rays around the Yucatán Peninsula by determining when and where their planktonic food becomes abundant.",
+        "“The upwelling system off the Yucatán Peninsula brings cold, nutrient-rich water into the sunlit surface zone, triggering large phytoplankton blooms during spring and summer, when you can see huge manta ray congregations feeding at the surface,” explained Dr. Silvia Hinojosa Alvarez of the Instituto Mexicano del Seguro Social, the study’s second author. “In autumn and winter the current weakens and manta rays tend to feed in deeper waters.”",
+        "Researchers used the appearance of wounds to distinguish likely human-related injuries from those of natural origin. Cuts caused by fishing equipment typically have cleaner, straighter edges than wounds inflicted by predators.",
+        "Alongside damage to cephalic lobes, scientists documented five cases of net scarring, three of propeller scarring, two deep linear lacerations, and one manta ray entangled in fishing lines. They also recorded 18 natural injuries, including suspected predator bites that cost two males a clasper (a reproductive organ)."
+      ],
+      "external": true,
+      "order": 14
     },
     {
       "id": "phys-turning-plants-into-efficient-biofactories",
@@ -75,7 +584,7 @@
         "The researchers designed seven different gene constructs and introduced them into the chloroplasts of tobacco plants using a gene gun, which physically shoots gold particles coated with genetic material into plant cells."
       ],
       "external": true,
-      "order": 1
+      "order": 15
     },
     {
       "id": "phys-california-storms-force-rose-parade-delay-as-worst-yet-to-",
@@ -112,7 +621,7 @@
         "The parade in Pasadena, which first took place in 1890, has never before been delayed but has been canceled four times: three times during World War II and in 2021 due to the COVID-19 pandemic."
       ],
       "external": true,
-      "order": 2
+      "order": 16
     },
     {
       "id": "phys-eggs-survive-a-4-story-drop-with-less-than-half-an-inch-of",
@@ -149,44 +658,7 @@
         "The team involved in the new study found inspiration for an alternative in biological catch bonds, which can strengthen under force instead of giving way. These bonds show up in biological systems—for example, in bacterial adhesion or in cytoskeletons—and form new dynamic bonds upon impact. The researchers wanted to achieve this kind of strength in a less viscous gel with low-cost materials, ideally in a way that scales up easily."
       ],
       "external": true,
-      "order": 3
-    },
-    {
-      "id": "scitechdaily-squid-are-breaking-the-rules-of-how-brains-grow",
-      "title": "Squid Are Breaking the Rules of How Brains Grow",
-      "dek": "Squid are challenging long-held ideas about how complex brains develop, revealing a different evolutionary route to building a sophisticated nervous system.",
-      "category": "健康",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2027-01-01",
-      "publishedAt": "2026-12-31T17:19:13.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/"
-      },
-      "cover": "flower",
-      "accent": "pink",
-      "paragraphs": [
-        "Squid are challenging long-held ideas about how complex brains develop, revealing a different evolutionary route to building a sophisticated nervous system.",
-        "Within months of hatching, a cephalopod’s brain can grow to more than 200 times its original size. Scientists studying newly hatched bobtail squid have now traced the supply of new neurons to a little-studied organ where the cells are produced before making their way into the brain.",
-        "Squid and other cephalopods are the only animals besides some vertebrates that develop relatively large brains so rapidly. In most vertebrates, however, new neurons are produced in a handful of specialized regions within the brain itself. The discovery, published in Science , reveals a fundamentally different approach to brain development. The research was led by scientists at Johns Hopkins Medicine, Harvard University, and the Marine Biological Laboratory at Woods Hole.",
-        "“This basic research discovery helps us realize that the path that vertebrates took to a large brain is not the only path used to get there,” says Loyal Goff, Ph. D. , the senior study author and associate professor of neuroscience and genetic medicine at the Johns Hopkins University School of Medicine. “Virtually all of the neurons that go into making this brain in squid come from a source that is outside of the central nervous system — and outside of the brain.”",
-        "While previous research had described how neurons develop in the squid retina, much less was known about where the cells that populate the central brain originate. To investigate, Goff’s team collaborated with researchers led by Caroline Albertin, Ph. D. , a co-corresponding study author and assistant professor at Harvard University who conducted the research while a fellow at the Marine Biological Laboratory.",
-        "The researchers added a compound called F-ara-EdU, a synthetic version of the DNA building block thymidine, to water tanks housing newly hatched bobtail squid. The compound becomes incorporated into the DNA of dividing stem cells, allowing scientists to track the cells using fluorescence.",
-        "Initially, no fluorescent signals appeared in the squid brains.",
-        "“We know that squid brains grow fast and there should have been lots of cell division, but there wasn’t,” says Goff.",
-        "This is a rotating three-dimensional view of an optically cleared Euprymna berryi hatchling brain complex, seen from the posterior aspect, after three days of continuous exposure to F-ara-EdU. F-ara-EdU (magenta) marks cells born during the labeling period. The posterior migratory streams emerge from the posterior part of the anterior chamber organ and extend dorsomedially across the posterior surface of the optic lobes. Several substreams merge into a single thicker path that projects toward the optic stalk. This is shown in the supplementary movie S2 of the manuscript. Credit: Jessica Stock, Ph. D. | Science",
-        "By the seventh day, thousands of fluorescently labeled cells that appeared to be developing neurons had become detectable. The researchers traced their origins to the fluffy, light tissue of a structure known as the anterior chamber organ (ACO). From there, two streams of developing neurons traveled to distinct parts of the central brain, the supraesophageal region and the optic lobe.",
-        "“We didn’t know this area was a major source of proliferating neurons,” says Goff.",
-        "Removing the ACO on one side of a squid prevented new neurons from forming in specific parts of its brain.",
-        "“We found this area is required for neurogenesis and different pieces make neurons specific to distinct parts of the central brain,” says Goff.",
-        "The researchers propose calling these neuron-producing sites fontes neurales , meaning neural fountains, a name that reflects how developing neurons flow from their place of origin into the brain."
-      ],
-      "external": true,
-      "order": 4
+      "order": 17
     },
     {
       "id": "nasa-whats-up-january-2027-skywatching-tips-from-nasa",
@@ -221,264 +693,7 @@
         "NASA’s interactive map for observing the Moon each day of the year."
       ],
       "external": true,
-      "order": 5
-    },
-    {
-      "id": "nasa-news-whats-up-january-2027-skywatching-tips-from-nasa",
-      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
-      "dek": "Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke!",
-      "category": "环境",
-      "tags": [
-        "NASA News"
-      ],
-      "date": "2027-01-01",
-      "publishedAt": "2026-12-31T17:00:05.000Z",
-      "source": {
-        "name": "NASA News",
-        "license": "Public Domain",
-        "licenseLabel": "公有领域",
-        "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/"
-      },
-      "cover": "wave",
-      "accent": "blue",
-      "paragraphs": [
-        "Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke!",
-        "Venus shines near the crescent Moon before dawn, the first meteors of the new year, a supermoon, and a chance to see a comet after sunset.",
-        "Before sunrise on January 3rd, look southeast for the crescent Moon. That brilliant point of light nearby? That’s Venus. You may have noticed that Venus is only visible for a few hours before sunrise or after sunset. That’s because it orbits closer to the Sun than Earth does. So from our perspective, it never strays too far from the Sun in the sky. But on January 3rd, Venus reaches what astronomers call its greatest western elongation.",
-        "That’s when the planet appears farthest west of the Sun in our sky, reaching a distance of about 47 degrees. That separation gives Venus plenty of time to rise above the horizon before the Sun comes up, making this a great time to catch our planetary neighbor in the morning sky. If clouds roll in that morning, try again the next clear day. The Moon will have moved on, but Venus will still be shining before sunrise.",
-        "The Quadrantid meteor shower peaks overnight between January 3rd and 4th. The crescent Moon leaves much of the night dark this year, so faint meteors are easier to spot. What makes those meteor streaks? Each January, Earth crosses a trail of dust left by an asteroid called 2003 EH1. As a grain of that debris speeds into our atmosphere, it produces a quick flash of light. To view this shower from the Northern Hemisphere, try the hours before dawn on January 4th. Pick a dark spot with a wide view. Give your eyes a half an hour to adjust and watch for streaks anywhere overhead.",
-        "On January 22nd, look east as the evening sky darkens. The rising full Moon is a supermoon, the closest of 2027. If you have a telescope, wait until the Moon is higher in the sky. Then take a look along its southern edge. There are two particular craters to look for here.",
-        "Start with Kircher in the southwest, then follow the curve of the Moon around to Schomberger near the south pole. See how they look like ovals? Now look at the craters near the middle of the Moon. Those look rounder. It’s all about our view from Earth. Near the edge, we’re looking across the craters at an angle.",
-        "In late January, look for comet Encke low in the western sky after sunset. If you’re in the Northern Hemisphere, the evenings of January 23rd through the 25th are a good time to try spotting it, but you’ll need a telescope for this one. Encke moves a little from night to night, so use this chart for the evening you’re watching. Look for a faint, fuzzy patch among the stars. Encke takes just over three years to go around the Sun. It may brighten as it gets closer to the Sun in early February, but by then it’ll be lower in the twilight and harder to spot.",
-        "You can stay up to date on all of NASA’s missions exploring the solar system and beyond at NASA Science .",
-        "I’m Raquel Villanueva from NASA’s Jet Propulsion Laboratory , and that’s What’s Up this month.",
-        "The Night Sky Network is a nationwide coalition of amateur astronomy clubs bringing the science, technology, and inspiration of NASA’s missions to the general public.",
-        "NASA’s interactive map for observing the Moon each day of the year."
-      ],
-      "external": true,
-      "order": 6
-    },
-    {
-      "id": "phys-a-cry-of-anger-can-sound-like-fear-from-one-culture-to-ano",
-      "title": "A cry of anger can sound like fear from one culture to another",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "文化",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2027-01-01",
-      "publishedAt": "2026-12-31T16:40:01.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-cry-anger-culture.html"
-      },
-      "cover": "cup",
-      "accent": "orange",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Acoustic cues distinguishing acted fear and anger cries varied across French, Hadza, and Darkhad participants. Vowel quality differed by emotion in Hadza and Darkhad cries but not in French cries. French listeners classified French cries most accurately and misidentified Hadza anger as fear 62% of the time.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "In a study of fear and anger vocalizations, when Hadza volunteers in Tanzania imagined charging into battle and gave an angry cry, French listeners often got the scene backward. They had to decide whether the cry came from the attacker or the person afraid of being attacked. They chose fear 62% of the time. When French volunteers played the attacker, the same listeners made that mistake just 25% of the time.",
-        "There wasn't a word to translate in any of the recordings. Yet even in a wordless cry, the clues that distinguish anger from fear can vary from one culture to another, Aitana García Arasco and her colleagues report in Proceedings of the Royal Society B .",
-        "In an earlier experiment , drama students in Britain acted out much the same confrontation. Their screams of distress were higher in pitch than their aggressive roars. A high, piercing cry might sound the alarm, while a low roar could make an attacker sound more intimidating.",
-        "Would people from other cultures make the same distinction?",
-        "García Arasco and her colleagues recorded 137 people. Hadza hunter-gatherers in Tanzania stepped out of earshot of their camps for the recordings. Darkhad herders in northern Mongolia made their cries inside their yurts. The French participants, all from the Saint-Étienne area, used a soundproof booth."
-      ],
-      "external": true,
-      "order": 7
-    },
-    {
-      "id": "scitechdaily-honeybee-semen-holds-the-secret-to-fighting-a-deadly-fungu",
-      "title": "Honeybee Semen Holds the Secret to Fighting a Deadly Fungus",
-      "dek": "A surprising discovery in honeybee semen has revealed a natural chemical defense that could help protect colonies from a deadly fungal parasite.",
-      "category": "科学",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2027-01-01",
-      "publishedAt": "2026-12-31T16:08:35.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/honeybee-semen-holds-the-secret-to-fighting-a-deadly-fungus/"
-      },
-      "cover": "orbit",
-      "accent": "lilac",
-      "paragraphs": [
-        "A surprising discovery in honeybee semen has revealed a natural chemical defense that could help protect colonies from a deadly fungal parasite.",
-        "Honeybees have evolved an unexpected chemical defense against a potentially deadly fungal parasite. Researchers at the University of California, Riverside (UCR) have discovered that a combination of acids in male honeybees’ seminal fluid helps protect the insects from infection. Their experiments also revealed that supplementing the bees’ diet with natural acids found in lemons and rhubarb can strengthen this protection.",
-        "The findings, published in the Proceedings of the National Academy of Sciences , point to a potential new strategy for helping beekeepers protect their colonies against Nosema, a parasite that can kill infected bees.",
-        "“It lives in the midgut of the bee and eats the bee’s gut tissue,” said Boris Baer, UCR entomology professor and paper lead author. “When bees can’t digest their food anymore or absorb nutrients, they can starve from the inside out.”",
-        "Nosema ceranae infects honeybees worldwide. Although infected individuals may appear healthy, the parasite can significantly shorten their lives and undermine the productivity of entire colonies. In one field study conducted in Spain, untreated infected colonies produced approximately half as much honey as those that received treatment.",
-        "Researchers at UCR’s Center for Integrative Bee Research ( CIBER ) identified three acids and a protein in honeybee seminal fluid that help defend against Nosema. Finding these protective substances in reproductive fluid makes evolutionary sense.",
-        "Honeybees can become infected by ingesting parasite spores in contaminated food or water. However, previous research by CIBER also established that infected males can transmit the parasite to queens during mating.",
-        "“Males evolved this defensive system in their ejaculate because the absolute worst thing for the hive is to give the queen this disease,” Baer said.",
-        "Having previously established that the fluid carrying sperm could combat Nosema, the scientists wanted to determine which substances were responsible. An analysis revealed 165 different compounds, among which the team identified three acids already known for their antifungal properties: benzoic acid, citric acid, and oxalic acid.",
-        "However, the bees’ natural chemical defenses appear to take approximately two weeks after infection to begin suppressing the parasite.",
-        "Rather than allowing the infection to progress while the bees mount their own defenses, researchers explored whether providing these compounds through food could offer earlier protection. Some of the acids occur naturally in lemons and rhubarb and can be mixed into the sugar water commonly fed to honeybees.",
-        "In laboratory experiments, bees given the supplemental acids experienced approximately 73% less infection than those receiving plain sugar water.",
-        "The researchers evaluated each acid individually, using concentrations comparable to those measured in male honeybee seminal fluid. Even among worker bees that remained infected after receiving the supplements, the number of parasite spores in their digestive systems was lower. Bees given citric acid also experienced fewer deaths.",
-        "The results suggest that the protective effects involve more than simply creating an acidic environment. Although oxalic acid lowered the pH of the sugar water more than either of the other compounds, bees that consumed it carried more parasite spores than those given citric or benzoic acid. This indicates that the substances may disrupt the parasite through additional biological or chemical mechanisms."
-      ],
-      "external": true,
-      "order": 8
-    },
-    {
-      "id": "phys-molecular-map-reveals-how-a-west-african-plant-hijacks-the",
-      "title": "Molecular map reveals how a West African plant hijacks the biology of sweet taste",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "科学",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2027-01-01",
-      "publishedAt": "2026-12-31T16:00:01.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-molecular-reveals-west-african-hijacks.html"
-      },
-      "cover": "star",
-      "accent": "blue",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Cryo-electron microscopy showed that thaumatin, a sweet protein from a West African fruit, binds to multiple sites on the outside of the human sweet taste receptor. This binding closes the receptor’s Venus flytrap domain and activates it without thaumatin entering the pocket that binds sugars.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "Sweetness isn't just for sugars. Proteins can have a sugary taste as well, including thaumatin, a sweet protein made by a West African fruit. Molecule for molecule, it's more than 100,000 times sweeter than common table sugar.",
-        "Building on work last year that revealed the structure of the human sweet taste receptor, scientists at Columbia's Zuckerman Institute have now uncovered how thaumatin gloms onto this sensor. They detailed their findings in the journal Cell .",
-        "\"People have for many years wondered how thaumatin binds to the sweet receptor to achieve its amazing effects,\" said study co-lead author Zhengyuan Lu, who took part in this work while a graduate student at the lab of Charles Zuker.",
-        "Part of the mystery has stemmed from the immense size of thaumatin, the largest known sweet protein. Natural sugars, such as glucose, sucrose and lactose, are much smaller. So are common artificial sweeteners, such as aspartame and sucralose. These molecules can activate the sweet taste receptor by entering a pocket within it. But thaumatin is far too big to fit in this pocket.",
-        "To explore how thaumatin works its magic, the scientists took a look at the protein while it was stuck to a human sweet taste receptor, using cryo-electron microscopy (cryo-EM)."
-      ],
-      "external": true,
-      "order": 9
-    },
-    {
-      "id": "phys-experiment-finds-first-evidence-of-solar-neutrino-absorpti",
-      "title": "Experiment finds first evidence of solar neutrino absorption on argon",
-      "dek": "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-      "category": "科学",
-      "tags": [
-        "Phys.org"
-      ],
-      "date": "2026-12-31",
-      "publishedAt": "2026-12-31T14:40:01.000Z",
-      "source": {
-        "name": "Phys.org",
-        "license": "Free daily science news",
-        "licenseLabel": "免费日更科学资讯",
-        "url": "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html"
-      },
-      "cover": "bulb",
-      "accent": "yellow",
-      "paragraphs": [
-        "You'll get both, from Phys. org. Want other sites, topics, or just one? Choose them in a free Science X account — sign up with the same address.",
-        "This site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.",
-        "Check your inbox. We sent a confirmation link to . Open it to start your newsletters.",
-        "Notable science stories in this browser. No account needed.",
-        "Phys. org can't send alerts until you allow them in your browser.",
-        "One account for Phys. org, Medical Xpress and Tech Xplore. Learn more",
-        "By continuing with Google, Facebook or Apple, you agree to the Terms of Use .",
-        "Six candidate events in liquid argon, with fewer than one background event expected, provide the first evidence of solar electron-neutrino absorption on argon-40. For neutrino energies of 12. 0–14. 5 MeV, the estimated average cross section was 2. 4 times the reference prediction, with substantial uncertainty.",
-        "This summary was automatically generated using AI. Full disclaimer",
-        "Neutrinos are elementary particles with no electric charge that interact very weakly with other matter. While the fusion reactions in the sun produce a vast number of neutrinos, detecting their interactions with other matter can be challenging and requires highly sensitive instruments.",
-        "One way to search for signs of these particles entails trying to detect events in which an electron neutrino is absorbed by an atomic nucleus. These events alter the nucleus and prompt the production of an electron, resulting in signals that can be picked up by sensitive detectors.",
-        "The DEAP Collaboration, the large team analyzing data collected by the DEAP-3600 detector, recently gathered the first evidence of solar neutrino absorption in the element argon. Their paper, published in Physical Review Letters , reports six neutrino absorption candidate events in data collected by the DEAP detector.",
-        "\"The concept for the work originated in a very mundane way during a conversation between colleagues in the DEAP collaboration,\" Dr. Andrew Erlandson at Canadian Nuclear Laboratories, Carleton University and SNOLAB told Phys. org. \"In a nutshell, one of us came across R. S. Raghavan's paper from 1986 and asked the question: Can we get our high-energy backgrounds understood to a point where we have sensitivity to this interaction? If so, we might be able to be the first to detect solar neutrinos in liquid argon in this way.\"",
-        "The main goal of the DEAP Collaboration's study was to search for evidence of solar electron-neutrino absorption on argon-40, an interaction that Raghavan proposed could be used to study low-energy neutrinos. More specifically, they wanted to determine whether the interaction between solar neutrinos and liquid argon could be promising for studying neutrino physics."
-      ],
-      "external": true,
-      "order": 10
-    },
-    {
-      "id": "scitechdaily-a-1-000-year-old-viking-sword-may-be-a-medieval-counterfei",
-      "title": "A 1,000-Year-Old Viking Sword May Be a Medieval Counterfeit",
-      "dek": "Hidden chemical signatures in Viking Age swords offer new clues to the extensive trade networks that once connected Finland with the rest of Europe.",
-      "category": "校园",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-31",
-      "publishedAt": "2026-12-31T12:49:57.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/a-1000-year-old-viking-sword-may-be-a-medieval-counterfeit/"
-      },
-      "cover": "leaf",
-      "accent": "green",
-      "paragraphs": [
-        "Hidden chemical signatures in Viking Age swords offer new clues to the extensive trade networks that once connected Finland with the rest of Europe.",
-        "A Viking Age sword discovered in Pöytyä, Finland, may be a thousand-year-old counterfeit. A misspelled inscription on its blade initially raised suspicions, but new scientific analyses have provided physical evidence that the weapon was produced differently from other swords of the period.",
-        "University of Helsinki researchers Elisabeth Holmqvist-Sipilä and Mikko Moilanen examined the chemical and lead isotope compositions of 14 Viking Age swords recovered in Finland. Their findings offer new insights into ancient swordmaking techniques, the circulation of raw materials, and the trade networks that supplied northern Europe with valuable weapons.",
-        "The Pöytyä sword bears a misspelled version of the Ulfberht inscription, a name associated with some of the most desirable weapons of the Viking Age. Its unusual metal composition further supports the possibility that it was an imitation.",
-        "“The Pöytyä sword’s metal composition clearly differed from that of the other swords studied. The findings support the interpretation that it was a copy imitating the original manufacturing traditions,” says Moilanen.",
-        "“It’s possible that it was made in Finland, but we can’t yet confirm its precise origin.”",
-        "Dating largely from the 10th and 11th centuries, Ulfberht swords were most likely manufactured in what is now Germany’s Rhineland region. Their high value and popularity encouraged other swordsmiths to produce cheaper imitations, often using low-carbon iron containing slag impurities.",
-        "The characteristic inscription, +ULFBERH+T, is thought to represent the name of a swordsmith or workshop. However, the weapons were produced over approximately 200 years, ruling out a single individual as their sole manufacturer. The crosses in the inscription may indicate a connection to a religious institution, although the name Ulfberht does not appear in surviving written records from the period.",
-        "Of the approximately 170 Ulfberht swords known across Europe, 31 have been discovered in Finland. The country has yielded around 450 Viking Age swords and sword fragments, the third-highest number globally after Norway and Sweden.",
-        "Chemical analyses of a sword discovered in Hattula, Finland, revealed that the metal used to construct its blade did not come from a single source. Different sections displayed distinct chemical characteristics and lead isotope signatures, indicating that the swordsmith combined iron of different origins.",
-        "“This demonstrates that iron from different sources was combined to make the same sword. The finding highlights the technical complexity and demanding craftsmanship of Viking Age swordmaking,” notes Moilanen.",
-        "Despite considerable differences in their appearance and decoration, several of the swords had remarkably similar lead isotope compositions. Six specimens showed particularly close similarities, suggesting a connection between their raw materials.",
-        "“This suggests that different swords were made from iron originating from the same geological region or from nearby raw material sources, potentially in several workshops,” says Holmqvist-Sipilä.",
-        "The findings challenge the assumption that Viking Age sword blades originated from only a handful of major manufacturing centers. Different workshops may have obtained iron from common sources, although the researchers have not yet identified the metal’s precise geographic origins."
-      ],
-      "external": true,
-      "order": 11
-    },
-    {
-      "id": "scitechdaily-a-30-year-old-idea-could-bring-practical-quantum-computers",
-      "title": "A 30-Year-Old Idea Could Bring Practical Quantum Computers Much Closer",
-      "dek": "A decades-old idea could bring practical quantum computing closer to reality by allowing machines to reduce errors without knowing the correct answer in advance.",
-      "category": "科学",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-31",
-      "publishedAt": "2026-12-31T11:38:13.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/a-30-year-old-idea-could-bring-practical-quantum-computers-much-closer/"
-      },
-      "cover": "orbit",
-      "accent": "lilac",
-      "paragraphs": [
-        "A decades-old idea could bring practical quantum computing closer to reality by allowing machines to reduce errors without knowing the correct answer in advance.",
-        "When a quantum computer uses the result of one calculation to start the next, it can carry over any errors that crept in along the way. Simply reading the result to check for mistakes can change the very information the computer still needs.",
-        "Physicists at MIT have found a way to reduce those errors without having to know exactly what caused them or even what the correct result should look like. In experiments on IBM quantum processors, the researchers prepared the same quantum information up to five times and combined the imperfect versions into a single, more accurate one.",
-        "“We know there is a theoretical advantage to quantum computing. The only thing keeping us from seeing this advantage in the real world is noise,” says Zhaoyi Li, a graduate student in MIT’s Department of Physics and an author of the study.",
-        "An ordinary computer bit holds either a 0 or a 1. A quantum bit, or qubit, can exist in a combination of the two known as a superposition. Each additional qubit doubles the number of possible patterns of zeros and ones that can coexist in that superposition, a property that could help quantum computers solve certain problems far faster than conventional machines.",
-        "Read a qubit directly, though, and you get either a 0 or a 1. The original superposition is lost.",
-        "Scientists can use properties of electrons, atoms, and particles of light called photons to make qubits. Interactions with their surroundings can disturb the information they hold, introducing what physicists call noise. Even neighboring qubits can interfere with one another, allowing errors to spread in patterns that are difficult to trace.",
-        "“For a system of several thousand atoms, the noise could become extremely complicated,” Li says. “The atoms could talk to each other when you don’t want them to talk to each other, which could cause correlated errors.”",
-        "As far back as the 1990s, physicists were exploring whether they could recover a cleaner quantum state by combining several noisy versions of it. The MIT researchers liken the idea, known as quantum purity amplification (QPA), to layering several grainy photographs of the same scene. In pictures of a tree, for instance, the branches would line up from one image to the next, while the specks of noise would fall in different places. Even someone who had never seen the tree could make out finer details in the combined image.",
-        "“There were indications this protocol would work, but beyond one or two qubits, no one knew the best possible way to do it,” Li says.",
-        "In a paper published in PRX Quantum , Li and his colleagues describe an efficient mathematical procedure for carrying out QPA on quantum systems of any size, in principle. The procedure uses a process called symmetrization, which treats the different preparations of a quantum state as interchangeable.",
-        "“We can quantify what part of the quantum state is the same, what is different,” Li explains. “We just throw away the difference as noise, and we keep a purer snapshot. Crucially, the entire process preserves the quantum nature of the qubits, which can be used in another computation.”",
-        "For their first small-scale demonstration, the researchers accessed IBM’s Marrakesh and Boston quantum processors through the cloud. Each chip contains 156 superconducting qubits called transmons, microscopic circuits that behave much like artificial atoms, with distinct energy levels.",
-        "The team programmed up to five pairs of qubits to follow identical instructions. Each pair was supposed to end up in the same quantum state, although the kinds and severity of errors could vary from pair to pair. The researchers also deliberately introduced different amounts of noise so they could test the procedure under controlled conditions."
-      ],
-      "external": true,
-      "order": 12
+      "order": 18
     },
     {
       "id": "nasa-counting-down-to-2027-one",
@@ -507,110 +722,7 @@
         "Lenticular clouds appear smooth with well-defined edges. Ground-based and airborne observers have described them as a “huge stack of pancakes” or a “pile of plates” that seem to hover in one place. But those looks can be deceiving. “The appearance of the Taieri Pet is a great indicator of strong winds high in the atmosphere,” Law said. Conditions in and around these types of clouds pose aviation hazards in the form of vertical currents, severe turbulence , and icing. In some settings, lenticulars can signal that precipitation is on the way."
       ],
       "external": true,
-      "order": 13
-    },
-    {
-      "id": "nasa-news-counting-down-to-2027-one",
-      "title": "Counting Down to 2027: One",
-      "dek": "New Zealand’s stunning scenery has famously provided the backdrop for fictional worlds in fantasy films. ",
-      "category": "环境",
-      "tags": [
-        "NASA News"
-      ],
-      "date": "2026-12-31",
-      "publishedAt": "2026-12-31T05:00:00.000Z",
-      "source": {
-        "name": "NASA News",
-        "license": "Public Domain",
-        "licenseLabel": "公有领域",
-        "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/"
-      },
-      "cover": "wave",
-      "accent": "blue",
-      "paragraphs": [
-        "Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images of natural phenomena that happen to be shaped like numbers. The image above was cropped from a scene first published on September 13, 2024 . The original content is reposted below. For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat .",
-        "New Zealand’s stunning scenery has famously provided the backdrop for fictional worlds in fantasy films. A unique cloud that forms over the Otago region of the country’s South Island also evokes the otherworldly, while very much existing in reality.",
-        "The elongated lenticular cloud seen here, known locally as the “Taieri Pet,” is a product of the particular weather patterns and topography on the southern part of New Zealand’s South Island. The OLI (Operational Land Imager) on Landsat 8 acquired this image of the phenomenon on September 7, 2024.",
-        "Lenticular clouds form when prevailing winds encounter a topographic barrier, such as a mountain range. Wind that is forced to flow up and over the mountains creates a kind of wave in the atmosphere. Air cools at the crest of the wave, and the water vapor it contains condenses into clouds. Conversely, falling air leads to warming and evaporation.",
-        "“The Taieri Pet is a common feature found in the skies near Middlemarch, Otago,” said meteorologist John Law of New Zealand’s MetService . Here, strong winds from the northwest pour over the steep-sided, flat-topped Rock and Pillar Range, which runs almost perpendicular to those prevailing winds. “As the cloud forms on the crest of this wave, it remains almost stationary in the sky and is shaped by the strong winds blowing through it,” Law said.",
-        "Lenticular clouds appear smooth with well-defined edges. Ground-based and airborne observers have described them as a “huge stack of pancakes” or a “pile of plates” that seem to hover in one place. But those looks can be deceiving. “The appearance of the Taieri Pet is a great indicator of strong winds high in the atmosphere,” Law said. Conditions in and around these types of clouds pose aviation hazards in the form of vertical currents, severe turbulence , and icing. In some settings, lenticulars can signal that precipitation is on the way."
-      ],
-      "external": true,
-      "order": 14
-    },
-    {
-      "id": "scitechdaily-promising-parkinsons-supplement-fails-in-major-clinical-tr",
-      "title": "Promising Parkinson’s Supplement Fails in Major Clinical Trial",
-      "dek": "A major clinical trial has raised new questions about the therapeutic potential of NAD-boosting supplements in Parkinson’s disease.",
-      "category": "健康",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-31",
-      "publishedAt": "2026-12-31T00:24:27.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/promising-parkinsons-supplement-fails-in-major-clinical-trial/"
-      },
-      "cover": "flower",
-      "accent": "pink",
-      "paragraphs": [
-        "A major clinical trial has raised new questions about the therapeutic potential of NAD-boosting supplements in Parkinson’s disease.",
-        "A supplement once considered a promising candidate for slowing Parkinson’s disease has failed to deliver clinical benefits in a major Phase 3 trial. The study, published in JAMA , found that people taking the supplement experienced slightly greater symptom progression than those receiving a placebo.",
-        "The trial involved 410 people with early Parkinson’s disease and investigated nicotinamide riboside (NR), a compound that increases cellular levels of nicotinamide adenine dinucleotide (NAD). Although the treatment successfully stimulated NAD metabolism, it failed to produce the protective effects scientists had hoped to see.",
-        "NAD plays a central role in cellular energy production, DNA repair, and the regulation of inflammation. Previous laboratory experiments and smaller clinical studies had suggested that increasing NAD availability might help protect nerve cells affected by Parkinson’s disease.",
-        "These findings prompted the launch of NOPARK, the largest clinical trial to date of an NAD-boosting treatment for a neurological disorder. Led by Professor Charalampos Tzoulis at Haukeland University Hospital and the University of Bergen, the study recruited participants across 11 medical centers in Norway.",
-        "Participants were randomly assigned to receive either 500 mg of NR twice daily or an identical placebo for 52 weeks. Neither the patients nor the research teams knew which treatment each participant received.",
-        "Researchers assessed disease progression using the MDS-UPDRS scale, a widely used clinical tool for evaluating Parkinson’s disease symptoms and their impact on daily functioning. Higher scores indicate greater disease severity.",
-        "Over the course of the year, scores increased by an average of 2. 45 points among participants receiving NR, while those in the placebo group remained largely unchanged. The adjusted difference between the groups was 2. 72 points in favor of the placebo. Although statistically significant, the difference fell below the commonly accepted threshold for a clinically meaningful change.",
-        "Brain imaging also revealed no evidence that NR accelerated or slowed changes in the brain’s dopamine system, which is progressively damaged in Parkinson’s disease. Adverse events occurred at similar frequencies in both groups.",
-        "“We had a strong biological rationale for testing this treatment, and earlier, smaller clinical studies had produced encouraging findings. NR clearly increased NAD metabolism, but this did not translate into clinical improvement. Our results therefore do not support NR as a treatment to slow Parkinson’s disease,” says Professor and study director Charalampos Tzoulis.",
-        "Based on the trial results, the researchers advise people with Parkinson’s disease against using NR or other NAD-boosting supplements outside controlled clinical studies.",
-        "However, the findings do not establish whether increasing NAD levels could benefit people with other medical conditions. The biological processes underlying different diseases vary, and potential therapeutic effects must be evaluated through separate clinical trials.",
-        "The research team plans to examine the trial data in greater detail to understand why increased NAD metabolism did not translate into clinical benefits. Scientists will also investigate whether certain patient subgroups responded differently to the treatment, potentially informing the development of future therapies.",
-        "“We are deeply grateful to the participants and their families for their trust, time, and commitment. Although the results were not what we had hoped for, their contribution has answered an important medical question and provided valuable guidance for future research. We also thank our colleagues at all 11 centers, whose dedication made this national study possible,” says Professor Tzoulis."
-      ],
-      "external": true,
-      "order": 15
-    },
-    {
-      "id": "scitechdaily-scientists-discover-a-natural-compound-that-destroys-cance",
-      "title": "Scientists Discover a Natural Compound That Destroys Cancer’s “Survival Switch”",
-      "dek": "A naturally occurring compound found in the medicinal plant Centipeda minima could offer a new way to target a protein that helps breast cancer cells survive and has long…",
-      "category": "健康",
-      "tags": [
-        "SciTechDaily"
-      ],
-      "date": "2026-12-31",
-      "publishedAt": "2026-12-30T23:13:23.000Z",
-      "source": {
-        "name": "SciTechDaily",
-        "license": "Free daily tech news",
-        "licenseLabel": "免费日更科技资讯",
-        "url": "https://scitechdaily.com/scientists-discover-a-natural-compound-that-destroys-cancers-survival-switch/"
-      },
-      "cover": "flower",
-      "accent": "pink",
-      "paragraphs": [
-        "A naturally occurring compound found in the medicinal plant Centipeda minima could offer a new way to target a protein that helps breast cancer cells survive and has long resisted conventional drug development.",
-        "Researchers from Hubei University of Medicine discovered that Brevilin A (BrA) exploits the cell’s own protein disposal machinery to disrupt cancer cell metabolism and suppress tumor growth. Their findings were published in the Chinese Journal of Natural Medicines .",
-        "Krüppel-like factor 5 (KLF5) is a protein involved in cancer cell proliferation, mitochondrial function, and metastasis. Its irregular molecular structure, however, makes it particularly difficult to target with conventional drugs.",
-        "BrA acts as a “molecular glue,” increasing the binding affinity between KLF5 and an enzyme called WWP2 nearly 70-fold. The enzyme marks KLF5 for destruction through the cell’s natural protein degradation machinery.",
-        "The destruction of KLF5 impaired mitochondrial respiration, reduced cellular energy production, and triggered oxidative stress. It also disrupted the endoplasmic reticulum, a cellular structure responsible for protein synthesis and processing.",
-        "“BrA significantly inhibited BC cell proliferation and induced severe mitochondrial dysfunction and endoplasmic reticulum (ER) stress,” the researchers explain.",
-        "Restoring KLF5 levels reversed these disruptions, confirming the protein’s central role in the compound’s anticancer activity.",
-        "BrA suppressed tumor growth in zebrafish and mice implanted with human breast cancer cells. In mice, its effectiveness under the experimental conditions was comparable to that of cisplatin, a widely used chemotherapy drug.",
-        "No significant toxicity was observed at the tested effective doses, although higher doses caused liver and cardiovascular damage in zebrafish.",
-        "The findings suggest that natural compounds could provide an alternative strategy for targeting cancer-associated proteins that have resisted conventional drug development. Further research is needed to establish BrA’s long-term safety and effectiveness in humans.",
-        "Funding: National Natural Science Foundation of China, Hubei Provincial Natural Science Foundation, Scientific Research Plan of Department of Education of Hubei Province, National Training Program of Innovation and Entrepreneurship for Undergraduates",
-        "Never miss a breakthrough: Join the SciTechDaily newsletter. Follow us on Google and Google News .",
-        "EVERYONE NEEDS SALVATION HERE ARE THE WORDS OF SALVATION PLEASE FORGIVE ME JESUS IM A SINNER COME INTO MY HEART AND SAVE ME FROM MY SIN I NO THAT YOU ARE THE SAVIOR AND I NO THAT YOU DIED FOR ME ON CALVARY AND I NO THAT GOD RAISE YOU FROM THE DEAD AND YOU ARE ALIVE AND I THANKYOU FOR YOUR SALVATION IN JESUS HOLY NAME AMEN AND ITS IMPORTANT TO ALWAYS ASK FOR FORGIVENESS EVERY NIGHT AND HOPE SOMEONE GETS SAVED ITS IMPORTANT",
-        "Based on the core axioms of the Fluidized Absolute Space Theory (FAST) and the Topological Vortex Theory (TVT)—namely, “structure determines existence, and all observables are the interactions of topological vortices and their fractal structures in an ideal fluid”—we conduct a topological sequence evolution analysis of this report on the targeted degradation of the KLF5 protein by Brevilin A (BrA), an extract from the medicinal plantCentipeda minima."
-      ],
-      "external": true,
-      "order": 16
+      "order": 19
     },
     {
       "id": "nasa-2026-nasa-engineering-safety-center-honor-awards",
@@ -647,44 +759,7 @@
         "In recognition of engineering excellence in advancing NASA contamination‑control and thermal‑chemistry testing, ensuring high‑quality data for mission success."
       ],
       "external": true,
-      "order": 17
-    },
-    {
-      "id": "nasa-news-2026-nasa-engineering-safety-center-honor-awards",
-      "title": "2026 NASA Engineering & Safety Center Honor Awards",
-      "dek": "In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making.",
-      "category": "科技",
-      "tags": [
-        "NASA News"
-      ],
-      "date": "2026-12-31",
-      "publishedAt": "2026-12-30T20:20:27.000Z",
-      "source": {
-        "name": "NASA News",
-        "license": "Public Domain",
-        "licenseLabel": "公有领域",
-        "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
-      },
-      "cover": "orbit",
-      "accent": "lilac",
-      "paragraphs": [
-        "In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making.",
-        "In recognition of visionary leadership advancing NESC commercial parts assessments and recommendations, transforming NASA’s agency-wide parts acceptance methodology.",
-        "In recognition of outstanding leadership, innovation, and collaboration that advanced NESC capabilities, strengthened mission support, and accelerated critical technical progress.",
-        "In recognition of exemplary technical leadership of the Exploration Systems Modeling and Simulation Assessment in support of the Artemis Program.",
-        "In recognition of outstanding innovation in orbital decay analysis and development of tools that reduce uncertainty in reentry predictions.",
-        "In recognition of engineering excellence for modeling and evaluation of docking loads associated with Human Landing System low-g propellant motion.",
-        "In recognition of outstanding engineering rigor contributing to Commercial Crew’s VRIO Anomaly and vital support to the Science Mission Directorate SwiftLY Link Spacecraft.",
-        "In recognition of engineering excellence on the Exploration Systems Independent Modeling and Simulation Assessment, advancing multibody ascent, liftoff clearance, and peer training.",
-        "In recognition of advancing mission assessment efficiency, data-driven decision-making, disposal planning, and agency priorities through exceptional technical excellence.",
-        "In recognition of exceptional technical rigor in spacesuit abrasion and cut resistance testing; and successfully integrating NASA standards into ASTM specification.",
-        "In recognition of engineering rigor in rapid model development and novel fluid property analysis that mitigated a critical safety risk through expedited analytical iteration.",
-        "In recognition of engineering excellence and innovation in developing advanced orbital decay analysis tools that enhance NASA’s mission planning and disposal strategy evaluation.",
-        "In recognition of engineering excellence into understanding thermal protection system material behavior in support of Artemis-I and Crew Dragon anomaly investigations.",
-        "In recognition of engineering excellence in advancing NASA contamination‑control and thermal‑chemistry testing, ensuring high‑quality data for mission success."
-      ],
-      "external": true,
-      "order": 18
+      "order": 20
     },
     {
       "id": "nasa-nasas-artemis-iii-short-stack-tanking-test-countdown-expla",
@@ -716,39 +791,7 @@
         "For the short stack tanking test, the countdown stops short of ignition and liftoff, but the work leading up to that point closely mirrors a launch attempt. The data gathered will help teams evaluate the rocket and ground systems under launch-like conditions, while the practice will help keep teams proficient as they prepare for the complex Artemis III launch campaign."
       ],
       "external": true,
-      "order": 19
-    },
-    {
-      "id": "nasa-news-nasas-artemis-iii-short-stack-tanking-test-countdown-expla",
-      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
-      "dek": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of…",
-      "category": "科学",
-      "tags": [
-        "NASA News"
-      ],
-      "date": "2026-12-31",
-      "publishedAt": "2026-12-30T19:21:39.000Z",
-      "source": {
-        "name": "NASA News",
-        "license": "Public Domain",
-        "licenseLabel": "公有领域",
-        "url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/"
-      },
-      "cover": "star",
-      "accent": "blue",
-      "paragraphs": [
-        "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting teams across the country will conduct a tanking test no earlier than Wednesday, Jan. 6 of the SLS (Space Launch System) rocket in its short stack configuration. The SLS short stack is comprised of the core stage and twin solid rocket boosters without the spacer and Orion spacecraft.",
-        "Artemis III will require teams to coordinate the launches of three large, complex rockets. The multi-launch approach will continue with future lunar missions, and executing those campaigns will require NASA and its partners to launch reliably while maintaining highly proficient teams. The short stack tanking test provides an early opportunity to check out the SLS rocket and ground systems and sharpen the procedures teams will use during launch operations.",
-        "NASA rolled the SLS short stack on Dec. 28, from Kennedy’s Vehicle Assembly Building to Launch Pad 39B. At the pad, teams will load the core stage with super-cold liquid hydrogen and liquid oxygen to evaluate the new quick disconnect interfaces that NASA teams manufactured and demonstrate updated propellant loading procedures developed for the short stack configuration.",
-        "The tanking test will include practicing terminal count, which is the final ten minutes of the countdown, bringing the core stage tanks to flight pressure and putting the redesigned quick disconnect interfaces through pressures and loads representative of a launch attempt. Engineers will measure leakage at the interfaces to verify it remains within allowable limits as the countdown continues to T-30 seconds, or the final 30 seconds before an actual launch would occur. At that point, the ground launch sequencer transitions to the automated launch sequencer, demonstrating the automated transition and putting the rocket and ground systems in a safe configuration.",
-        "Following cutoff after T-30 seconds, teams recycle the clock to T-10 minutes to complete additional test objectives, including a quick disconnect pressurization test of the ground support cryogenic lines to evaluate a method for preventing contamination from entering. Teams also plan to gather data on the quick disconnects and propellant loading rates of the new interfaces, providing an opportunity to evaluate the performance of their redesign under operational conditions before they are used in future launch operations. Additionally, teams will practice some contingency operations, including scenarios that might require going to secondary or redundant systems.",
-        "The countdown contains “L Minus” and “T Minus” times. “L minus” indicates how far the team is from liftoff in hours and minutes. “T minus” time is a sequence of events that are built into the launch countdown. Pauses in the countdown, or “holds,” are built into the countdown to allow the launch team to target a precise launch window, and to provide a cushion of time for certain tasks and procedures without impacting the overall schedule. During planned holds in the countdown process, the countdown clock is intentionally stopped and the T- time also stops. The L- time, however, continues to advance.",
-        "Below are some of the key events that take place at each milestone after the countdown begins.",
-        "Inside the terminal countdown, teams have a few options to hold the count if needed.",
-        "For the short stack tanking test, the countdown stops short of ignition and liftoff, but the work leading up to that point closely mirrors a launch attempt. The data gathered will help teams evaluate the rocket and ground systems under launch-like conditions, while the practice will help keep teams proficient as they prepare for the complex Artemis III launch campaign."
-      ],
-      "external": true,
-      "order": 20
+      "order": 21
     },
     {
       "id": "conversation-the-constitutions-framers-all-agreed-on-one-thing-a-presid",
@@ -795,7 +838,7 @@
         "Washington himself had spent eight years learning what it meant to be a commander in chief. His June 1775 commission instructed him “punctually to observe and follow such orders and directions” as Congress might give him."
       ],
       "external": true,
-      "order": 21
+      "order": 22
     },
     {
       "id": "conversation-im-a-weight-loss-doctor-and-here-are-5-myths-i-wish-my-pat",
@@ -842,7 +885,7 @@
         "The same principle applies to other foods that people automatically label as healthy or unhealthy . A bagel or muffin may seem like a better choice than a doughnut. However, a plain doughnut may contain fewer calories than certain oversized muffins or bagels."
       ],
       "external": true,
-      "order": 22
+      "order": 23
     },
     {
       "id": "conversation-are-you-cheering-them-on-or-driving-them-crazy-how-to-supp",
@@ -889,67 +932,7 @@
         "Maybe late evening feels like the only time that belongs to them. Maybe the plan needs adjusting. Chances are they don’t need your reminder in order to realize that the goal was slipping."
       ],
       "external": true,
-      "order": 23
-    },
-    {
-      "id": "nasa-counting-down-to-2027-two",
-      "title": "Counting Down to 2027: Two",
-      "dek": "Dark and light sediments swirl around in the center of Lake Skadar (also known as Lake Shkodra), the largest lake on the Balkan Peninsula . ",
-      "category": "环境",
-      "tags": [
-        "NASA"
-      ],
-      "date": "2026-12-30",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "source": {
-        "name": "NASA",
-        "license": "Public Domain",
-        "licenseLabel": "公有领域",
-        "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/"
-      },
-      "cover": "wave",
-      "accent": "blue",
-      "paragraphs": [
-        "Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images and astronaut photographs of natural phenomena that happen to be shaped like numbers. The image above was cropped from a scene first published on May 31, 2020 . The original content is reposted below. For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat .",
-        "Dark and light sediments swirl around in the center of Lake Skadar (also known as Lake Shkodra), the largest lake on the Balkan Peninsula . This pattern captured the attention of an astronaut onboard the International Space Station (ISS).",
-        "Lake Skadar is a karst lake that straddles the border of Montenegro and Albania. It is an example of a cryptodepression , where parts of the lakebed extend below sea level. The curved, spine-like ridges running parallel with the southern shore are part of the Dinaric Alps , which are comprised mostly of easily erodible rocks such as limestone, dolomite, and other carbonates.",
-        "The swirling plume in the center of the lake is likely the mixing of sediment that has been transported downstream from higher elevations via snow-melt water and other mountain runoff. A major source of this sediment inflow comes from the Moraca River; its wide delta occupies much of the Montenegro shoreline. Smaller river deltas along the northern edges of the lake also contribute sediment. The Drin River and the Bojana River converge just south of the ancient lake-front city of Shkodër, which lies on the small delta of the Kir River. The lake and these rivers all ultimately drain into the Adriatic Sea.",
-        "As with many large freshwater lakes near cities, many of the native plants and animals in Lake Skadar became endangered due to human activity. Montenegro has since made the western portion of the lake a national park, and Albania declared its section as a nature reserve. Both efforts were made to protect many species of birds, microorganisms, and aquatic life, including eels, snails, and endemic fish species.",
-        "Astronaut photograph ISS062-E-40353 was acquired on February 21, 2020, with a Nikon D5 digital camera using a 400 millimeter lens and is provided by the ISS Crew Earth Observations Facility and the Earth Science and Remote Sensing Unit, Johnson Space Center. The image was taken by a member of the Expedition 62 crew. The image has been cropped and enhanced to improve contrast, and lens artifacts have been removed. The International Space Station Program supports the laboratory as part of the ISS National Lab to help astronauts take pictures of Earth that will be of the greatest value to scientists and the public, and to make those images freely available on the Internet.",
-        "Additional images taken by astronauts and cosmonauts can be viewed at the NASA/JSC Gateway to Astronaut Photography of Earth . Caption by Sara Schmidt, GeoControl Systems, JETS Contract at NASA-JSC."
-      ],
-      "external": true,
       "order": 24
-    },
-    {
-      "id": "nasa-news-counting-down-to-2027-two",
-      "title": "Counting Down to 2027: Two",
-      "dek": "Dark and light sediments swirl around in the center of Lake Skadar (also known as Lake Shkodra), the largest lake on the Balkan Peninsula . ",
-      "category": "环境",
-      "tags": [
-        "NASA News"
-      ],
-      "date": "2026-12-30",
-      "publishedAt": "2026-12-30T05:00:00.000Z",
-      "source": {
-        "name": "NASA News",
-        "license": "Public Domain",
-        "licenseLabel": "公有领域",
-        "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/"
-      },
-      "cover": "wave",
-      "accent": "blue",
-      "paragraphs": [
-        "Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images and astronaut photographs of natural phenomena that happen to be shaped like numbers. The image above was cropped from a scene first published on May 31, 2020 . The original content is reposted below. For more earthly NASA numbers and letters, see the ABCs and 123s collection and Your Name in Landsat .",
-        "Dark and light sediments swirl around in the center of Lake Skadar (also known as Lake Shkodra), the largest lake on the Balkan Peninsula . This pattern captured the attention of an astronaut onboard the International Space Station (ISS).",
-        "Lake Skadar is a karst lake that straddles the border of Montenegro and Albania. It is an example of a cryptodepression , where parts of the lakebed extend below sea level. The curved, spine-like ridges running parallel with the southern shore are part of the Dinaric Alps , which are comprised mostly of easily erodible rocks such as limestone, dolomite, and other carbonates.",
-        "The swirling plume in the center of the lake is likely the mixing of sediment that has been transported downstream from higher elevations via snow-melt water and other mountain runoff. A major source of this sediment inflow comes from the Moraca River; its wide delta occupies much of the Montenegro shoreline. Smaller river deltas along the northern edges of the lake also contribute sediment. The Drin River and the Bojana River converge just south of the ancient lake-front city of Shkodër, which lies on the small delta of the Kir River. The lake and these rivers all ultimately drain into the Adriatic Sea.",
-        "As with many large freshwater lakes near cities, many of the native plants and animals in Lake Skadar became endangered due to human activity. Montenegro has since made the western portion of the lake a national park, and Albania declared its section as a nature reserve. Both efforts were made to protect many species of birds, microorganisms, and aquatic life, including eels, snails, and endemic fish species.",
-        "Astronaut photograph ISS062-E-40353 was acquired on February 21, 2020, with a Nikon D5 digital camera using a 400 millimeter lens and is provided by the ISS Crew Earth Observations Facility and the Earth Science and Remote Sensing Unit, Johnson Space Center. The image was taken by a member of the Expedition 62 crew. The image has been cropped and enhanced to improve contrast, and lens artifacts have been removed. The International Space Station Program supports the laboratory as part of the ISS National Lab to help astronauts take pictures of Earth that will be of the greatest value to scientists and the public, and to make those images freely available on the Internet.",
-        "Additional images taken by astronauts and cosmonauts can be viewed at the NASA/JSC Gateway to Astronaut Photography of Earth . Caption by Sara Schmidt, GeoControl Systems, JETS Contract at NASA-JSC."
-      ],
-      "external": true,
-      "order": 25
     },
     {
       "id": "conversation-cuba-strikes-underline-a-trump-return-to-quasi-feudal-impe",
@@ -996,7 +979,7 @@
         "Such comments chime with a common criticism of Trump: that he tends not to think ahead. As such, Cuba – and all who care about it – could be in for a chaotic ride."
       ],
       "external": true,
-      "order": 26
+      "order": 25
     },
     {
       "id": "conversation-is-cuba-a-threat-to-the-us-why-yesterdays-menace-is-not-to",
@@ -1043,7 +1026,7 @@
         "The Cuban government’s authoritarianism and economic failures are undeniable. But neither necessarily makes Cuba a threat to U. S. national security."
       ],
       "external": true,
-      "order": 27
+      "order": 26
     },
     {
       "id": "conversation-us-attack-on-cuba-follows-decades-of-hostility-and-months-",
@@ -1090,7 +1073,7 @@
         "The unprovoked U. S. bombing of Havana on Dec. 28, 2026, is the latest expression of this long, dark history."
       ],
       "external": true,
-      "order": 28
+      "order": 27
     },
     {
       "id": "conversation-in-2027-space-agencies-are-preparing-for-space-exploration",
@@ -1135,6 +1118,53 @@
         "As our exploration moves farther from Earth, communication delays make it increasingly difficult for mission controllers to respond immediately to unplanned situations. Spacecraft must therefore become more capable of managing their own operations when a phone call home isn’t an option.",
         "AstroForge, a company developing technologies for asteroid mining, plans to launch Autonomy-1 in early 2027. The spacecraft will test an artificial intelligence system called Solo, which is designed to manage operations without receiving commands from Earth after deployment.",
         "Autonomy-1 will also carry a NASA Goddard Space Flight Center scientific instrument called COMPASS, which will collect data about the space environment surrounding the spacecraft."
+      ],
+      "external": true,
+      "order": 28
+    },
+    {
+      "id": "conversation-how-can-you-start-collecting-art-an-artists-tips-for-curat",
+      "title": "How can you start collecting art? An artist’s tips for curating your own home collection",
+      "dek": "You’ve finally done it. You’ve opened the door to a fresh apartment with bare walls, ready for you to transform into your dream home.",
+      "category": "文化",
+      "tags": [
+        "The Conversation"
+      ],
+      "date": "2026-12-29",
+      "publishedAt": "2026-12-28T17:05:33.000Z",
+      "source": {
+        "name": "The Conversation",
+        "license": "CC BY-ND 4.0",
+        "licenseLabel": "CC BY-ND 4.0",
+        "url": "https://theconversation.com/how-can-you-start-collecting-art-an-artists-tips-for-curating-your-own-home-collection-291091"
+      },
+      "cover": "cup",
+      "accent": "orange",
+      "paragraphs": [
+        "You’ve finally done it. You’ve opened the door to a fresh apartment with bare walls, ready for you to transform into your dream home.",
+        "It’s exciting – but as you stare at the blank space, maybe you’re filled with decision fatigue just thinking about decorations and art. Trust me, I get it. As someone who curates and installs exhibitions at a university gallery , I’m used to confronting an empty space to fill. I’m also an artist and have curated my home so that I’m surrounded by artwork and objects by artists I admire and who inspire me.",
+        "Knowing where to begin finding and collecting original artwork can feel daunting, but it doesn’t have to. Over the years, I’ve gathered some tips and tricks that can help as you start choosing pieces you love.",
+        "First, take some time to reflect on how you might curate art in your home. Consider the vibe you want.",
+        "Do you envision a space that is cozy, eclectic, modern or maybe vintage? Perhaps you are a “more is more” type and love a salon wall with many small pieces grouped. Or maybe you’re a minimalist and would like a few carefully selected artworks.",
+        "As you go about your daily life, notice what catches your eye. Are there certain colors or textures you’re most drawn to? Colors can enhance the tone and mood you’re trying to create.",
+        "Color can carry meaning even before the narrative of the artwork or scene is clear. But colors don’t have specific universal meanings – context matters. What a color is surrounded by, and how you feel about the colors you choose to emphasize, are most important.",
+        "No one’s 20s and 30s look the same. You might be saving for a mortgage or just struggling to pay rent. You could be swiping dating apps, or trying to understand childcare. No matter your current challenges, our Quarter Life series has articles to share in the group chat, or just to remind you that you’re not alone.",
+        "Five ways to find your personal style outside of trends and algorithms",
+        "What’s your apocalypse skill? Finding a future‑proof hobby can bring fulfilment today",
+        "Five ways to enjoy fashion as a hobby without indulging in overconsumption",
+        "The tangible and psychological qualities in an artwork, like color palette and mark making , have potential to resonate deeply and conjure specific and personal recollections in the viewer. Consider the layering and direction of brushstrokes on a canvas; line quality, the thickness or thinness, in an etching or drawing; the soft or hard edges of a ceramic form – what feelings might these evoke?",
+        "When I see the color chartreuse, for example, I recall living in Tennessee and experiencing the bright, lush, greenish yellows emerging in the woods in the early spring. Lean into memories and emotions as you consider artwork for your home.",
+        "Now that you have a few starting points, it’s time to begin collecting.",
+        "Hop online to look up local artist guilds and galleries in your community. Artist guilds are groups of artists who regularly meet, organize events, educational opportunities and exhibitions, and sometimes share studio space. An art gallery’s goal is to showcase the work of artists, connect the work to a broad audience and, hopefully, sell their artists’ works.",
+        "I personally enjoy attending the pottery guild sale in my city. There are functional ceramic pieces like mugs, bowls and plates, but there are also ceramic clocks, wall-hanging vessels, lamps, tiles – these can add dimension to a living room wall.",
+        "Art galleries can be excellent venues to acquire art from local and regional artists at affordable prices. Chat with the gallerist about the type of work you’re interested in and your price range. Building connections between clients and artists is what they do best.",
+        "It’s important to note that there are many types of galleries that offer a range of work for different budgets: co-op galleries, artist-run spaces, artist markets and larger commercial galleries. A little research ahead of time can help you plan a trip to a gallery that suits your collecting goals. For instance, Var Gallery in Milwaukee, Wisconsin, has a Small Works Gallery where all works are 6 inches by 6 inches (15 centimeters square) or smaller and are typically priced in the US$100 to $150 range.",
+        "Nonprofit organizations often hold silent auctions or art sales to raise funds for their programming and mission. Social media and local papers will advertise these events. Not only could you walk away with original art, but you can support an organization in your community, too.",
+        "Art fairs and festivals abound in warmer months. Tents and booths displaying artwork at various prices line city streets. In my home state, the Ann Arbor Art Fair is one of the largest – featuring over 1,000 artists and covering a 30-block radius.",
+        "Some are small. Others are larger, nationally renowned events, such as Affordable Art Fair , which happens indoors in multiple locations, including New York, Boston, London and Melbourne. Artwork from this fair can be purchased through a payment plan, allowing the buyer to pay in smaller increments over time.",
+        "Many cities have a variety of art festivals, some with an emphasis on work by emerging artists; others more curated, with established artists. What I love about an art fair is that you are able to directly engage with the artist. You can learn about their work and even ask whether they have anything within your price range, or whether they take commissions.",
+        "Check out the lineup for seasonal art fairs in your area, such as holiday markets, too.",
+        "Social media is a huge resource for finding artists who are selling work out of their studios. While you are on their pages, see whether they have information about upcoming art fairs, gallery shows and other events they’re participating in. One of my favorite ceramists holds an annual “studio sale” in the winter where she prices work affordably and markets the event through her e-newsletter and social media handles."
       ],
       "external": true,
       "order": 29
